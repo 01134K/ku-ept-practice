@@ -1,17 +1,23 @@
 {
   "id": "structure-sample",
+  "set": "sample",
+  "setName": "ข้อสอบตัวอย่าง KU-EPT",
+  "part": "structure",
   "order": 1,
   "title": "Part I: Structure",
   "titleTh": "โครงสร้างประโยค (ไวยากรณ์)",
-  "source": "ข้อสอบตัวอย่าง KU-EPT (EPT_sample_PR.pdf)",
   "directions": "Choose the most appropriate word or phrase for each blank.",
   "directionsTh": "เลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่าง",
-  "shuffle": true,
   "questions": [
     {
       "id": "s1",
       "prompt": "UV rays emitted by _____ sun can cause skin cancer.",
-      "choices": ["the", "–", "a", "an"],
+      "choices": [
+        "the",
+        "–",
+        "a",
+        "an"
+      ],
       "answer": 1,
       "explanation": "ข้อนี้วัดเรื่อง **Article (คำนำหน้านาม)** คือคำเล็ก ๆ ที่วางหน้าคำนาม ได้แก่ a / an / the\n\n**the** ใช้กับสิ่งที่ผู้พูดและผู้ฟังรู้ว่าหมายถึงอันไหน และใช้กับ **สิ่งที่มีหนึ่งเดียวในโลก** เช่น the sun (ดวงอาทิตย์), the moon (ดวงจันทร์), the earth (โลก), the sky (ท้องฟ้า)\n\nดวงอาทิตย์มีดวงเดียว ทุกคนรู้ว่าหมายถึงดวงไหน จึงต้องใช้ **the sun**",
       "choiceNotes": [
@@ -25,7 +31,12 @@
     {
       "id": "s2",
       "prompt": "It _____ me a lot to have my hair done last week.",
-      "choices": ["cost", "costs", "was costed", "was costing"],
+      "choices": [
+        "cost",
+        "costs",
+        "was costed",
+        "was costing"
+      ],
       "answer": 1,
       "explanation": "ข้อนี้วัดเรื่อง **Tense (กาล — รูปกริยาที่บอกเวลา)** ร่วมกับ **Irregular verb (กริยาที่ผันไม่ปกติ)**\n\n1) คำบอกเวลา **last week** (สัปดาห์ที่แล้ว) = เหตุการณ์จบแล้วในอดีต → ใช้ **Past simple (อดีตธรรมดา)**\n2) กริยา cost (มีราคา/ทำให้เสีย) ผันเป็น **cost – cost – cost** (ทั้ง 3 ช่องเหมือนกัน) ดังนั้นรูปอดีตคือ **cost**\n\nโครงสร้าง: **It costs + คน + จำนวนเงิน/a lot + to V** = 'การทำ... ทำให้ใครเสียเงินเท่าไร'",
       "choiceNotes": [
@@ -39,7 +50,12 @@
     {
       "id": "s3",
       "prompt": "Not many of his colleagues like Peter because he is such a _____ guy.",
-      "choices": ["bad-temper", "bad-tempering", "bad-tempered", "bad-tempers"],
+      "choices": [
+        "bad-temper",
+        "bad-tempering",
+        "bad-tempered",
+        "bad-tempers"
+      ],
       "answer": 3,
       "explanation": "ข้อนี้วัดเรื่อง **Compound adjective (คำคุณศัพท์ประสม)** = คำคุณศัพท์ (คำที่บอกลักษณะของคำนาม) ที่เกิดจากการเอาหลายคำมาต่อกันด้วยขีด -\n\nตำแหน่งช่องว่างอยู่ระหว่าง **such a ___ guy** → หน้าคำนาม guy ต้องเป็น **คุณศัพท์** เพื่อบอกว่าเขาเป็นคนแบบไหน\n\nสูตรที่ใช้บ่อย: **คุณศัพท์ + คำนาม + -ed** = 'มีลักษณะ...'\n• bad + temper (อารมณ์) + ed → **bad-tempered** = อารมณ์ร้าย\n• blue + eye + ed → blue-eyed = ตาสีฟ้า\n• kind + heart + ed → kind-hearted = ใจดี",
       "choiceNotes": [
@@ -53,7 +69,12 @@
     {
       "id": "s4",
       "prompt": "It is practical _____ alternative energy sources to replace traditional ones.",
-      "choices": ["to invest in", "investing at", "to invest with", "investing on"],
+      "choices": [
+        "to invest in",
+        "investing at",
+        "to invest with",
+        "investing on"
+      ],
       "answer": 1,
       "explanation": "ข้อนี้วัด 2 เรื่องพร้อมกัน\n\n1) **โครงสร้าง It is + คุณศัพท์ + to V** — It ในที่นี้เป็น **ประธานหลอก (Dummy subject)** คือมาจองที่ประธานไว้ก่อน ตัวประธานจริงคือส่วน 'to invest in...' ที่ตามมา เช่น It is important to sleep early. (การนอนเร็วนั้นสำคัญ)\n\n2) **Collocation (คำที่มักใช้คู่กัน)** — invest ต้องตามด้วย **in** เสมอ: **invest in** something = ลงทุนใน...\n\nรวมกันจึงได้ **to invest in**",
       "choiceNotes": [
@@ -67,7 +88,12 @@
     {
       "id": "s5",
       "prompt": "The wonderful thing about microwaves is that _____ clouds, smoke, haze, and water vapor.",
-      "choices": ["can travel through", "traveling through", "they can travel through", "to travel through"],
+      "choices": [
+        "can travel through",
+        "traveling through",
+        "they can travel through",
+        "to travel through"
+      ],
       "answer": 3,
       "explanation": "ข้อนี้วัดเรื่อง **Noun clause (อนุประโยคที่ทำหน้าที่เป็นคำนาม)**\n\n**Clause (อนุประโยค)** = กลุ่มคำที่มีทั้ง **ประธาน (Subject = ผู้ทำ)** และ **กริยาแท้ (Finite verb = กริยาที่ผันตามประธานและเวลาได้)**\n\nคำว่า **that** ในที่นี้เปิดอนุประโยคใหม่ ดังนั้นหลัง that ต้องมีครบ **ประธาน + กริยา**\n\nthat **they** (= microwaves) **can travel through** clouds... → มีประธาน they และกริยา can travel ครบ",
       "choiceNotes": [
@@ -81,7 +107,12 @@
     {
       "id": "s6",
       "prompt": "Swiss adventurers are preparing _____ solar-powered plane for _____ first international flight next month.",
-      "choices": ["its / their", "theirs / their", "theirs / its", "their / its"],
+      "choices": [
+        "its / their",
+        "theirs / their",
+        "theirs / its",
+        "their / its"
+      ],
       "answer": 4,
       "explanation": "ข้อนี้วัดเรื่อง **Possessive adjective (คุณศัพท์แสดงความเป็นเจ้าของ)** เช่น my, your, his, her, its, our, their ซึ่ง **ต้องวางหน้าคำนามเสมอ**\n\nเทียบกับ **Possessive pronoun (สรรพนามแสดงความเป็นเจ้าของ)** เช่น mine, yours, theirs ซึ่ง **ยืนเดี่ยว ๆ** แทนทั้งก้อน 'ของ... + คำนาม' จึงวางหน้าคำนามไม่ได้\n\nช่องที่ 1: เครื่องบินเป็นของ Swiss adventurers (นักผจญภัยหลายคน = พหูพจน์) → **their** plane\nช่องที่ 2: เที่ยวบินแรกเป็นของเครื่องบิน (สิ่งของ 1 ชิ้น = เอกพจน์) → **its** first flight",
       "choiceNotes": [
@@ -95,7 +126,12 @@
     {
       "id": "s7",
       "prompt": "A flood warning has been issued for people living on both sides of the Chao Phraya River to _____ their belongings to higher places.",
-      "choices": ["rise", "raise", "arise", "arisen"],
+      "choices": [
+        "rise",
+        "raise",
+        "arise",
+        "arisen"
+      ],
       "answer": 2,
       "explanation": "ข้อนี้วัดเรื่อง **Transitive verb (สกรรมกริยา — กริยาที่ต้องมีกรรม)** กับ **Intransitive verb (อกรรมกริยา — กริยาที่ไม่ต้องมีกรรม)**\n\n**กรรม (Object)** = สิ่งที่ถูกกระทำ\n\n• **raise** = ยก/ทำให้บางสิ่งสูงขึ้น → ต้องมีกรรม เช่น raise your hand\n• **rise** = (ตัวเอง) ขึ้น เช่น The sun rises. → ไม่มีกรรม\n• **arise** = เกิดขึ้น (ปัญหา/โอกาส) → ไม่มีกรรม\n\nหลังช่องว่างมี **their belongings** (ข้าวของของพวกเขา) เป็นกรรม คือสิ่งที่ถูกยก → ต้องใช้ **raise**",
       "choiceNotes": [

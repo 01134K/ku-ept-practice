@@ -1,12 +1,13 @@
 {
   "id": "reading-sample",
+  "set": "sample",
+  "setName": "ข้อสอบตัวอย่าง KU-EPT",
+  "part": "reading",
   "order": 3,
   "title": "Part III: Reading",
   "titleTh": "การอ่าน",
-  "source": "ข้อสอบตัวอย่าง KU-EPT (EPT_sample_PR.pdf)",
   "directions": "Read the passage and choose the most appropriate answer for each question.",
   "directionsTh": "อ่านบทความแล้วเลือกคำตอบที่เหมาะสมที่สุดสำหรับแต่ละคำถาม",
-  "shuffle": true,
   "passages": [
     {
       "id": "meat",
@@ -23,7 +24,12 @@
         {
           "id": "r41",
           "prompt": "The word \"hefty\" in paragraph 1 refers to _____.",
-          "choices": ["moderate", "reasonable", "cheap", "high"],
+          "choices": [
+            "moderate",
+            "reasonable",
+            "cheap",
+            "high"
+          ],
           "answer": 4,
           "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — บริบท (Context) คือข้อความรอบ ๆ คำที่ช่วยบอกความหมาย\n\nประโยค: If you do not want to pay **hefty** prices for **imported** beef, try buffalo meat...\n= ถ้าคุณไม่อยากจ่ายราคา ___ สำหรับเนื้อวัว **นำเข้า** ก็ลองเนื้อควายแทน\n\nเบาะแส:\n• ของ **นำเข้า** มักราคาแพง\n• ผู้เขียนเสนอ **ทางเลือกอื่น** เพราะคนไม่อยากจ่ายราคาแบบนี้ → ต้องเป็นราคาที่ไม่ดีสำหรับผู้ซื้อ\n\nดังนั้น hefty prices = ราคา **สูง** → **high**",
           "choiceNotes": [
@@ -37,7 +43,12 @@
         {
           "id": "r42",
           "prompt": "What does \"craving\" in paragraph 1 mean?",
-          "choices": ["Taste", "Desire", "Choice", "Search"],
+          "choices": [
+            "Taste",
+            "Desire",
+            "Choice",
+            "Search"
+          ],
           "answer": 2,
           "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)**\n\nประโยค: That will **satisfy** your **craving** for red meat.\n= สิ่งนั้น (เนื้อควาย) จะ **ทำให้ ___ ของคุณที่มีต่อเนื้อแดง ได้รับการเติมเต็ม**\n\nเบาะแสสำคัญคือกริยา **satisfy** (ทำให้พอใจ / สนองความต้องการ) สิ่งที่ถูก 'สนอง' ได้ก็คือ **ความอยาก / ความต้องการ**\n\ncraving = ความอยากอย่างแรง → ใกล้เคียงที่สุดคือ **Desire** (ความปรารถนา ความอยาก)",
           "choiceNotes": [

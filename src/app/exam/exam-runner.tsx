@@ -145,15 +145,15 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
       <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-6 lg:grid-cols-[1fr_15rem]">
         <main className="min-w-0 space-y-12">
           {sections.map((s) => (
-            <section key={s.chapter.id}>
+            <section key={s.part.id}>
               <div className="mb-5 border-l-4 border-primary pl-4">
-                <h2 className="text-2xl font-bold">{s.chapter.title}</h2>
-                {s.chapter.titleTh && <p className="text-muted-foreground">{s.chapter.titleTh}</p>}
-                {s.chapter.directions && (
+                <h2 className="text-2xl font-bold">{s.part.title}</h2>
+                {s.part.titleTh && <p className="text-muted-foreground">{s.part.titleTh}</p>}
+                {s.part.directions && (
                   <p className="mt-2 text-sm">
-                    <strong>Directions:</strong> {s.chapter.directions}
-                    {s.chapter.directionsTh && (
-                      <span className="block text-muted-foreground">{s.chapter.directionsTh}</span>
+                    <strong>Directions:</strong> {s.part.directions}
+                    {s.part.directionsTh && (
+                      <span className="block text-muted-foreground">{s.part.directionsTh}</span>
                     )}
                   </p>
                 )}
@@ -202,8 +202,8 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
         <aside className="hidden lg:block">
           <Card className="sticky top-24 gap-4 p-4">
             {sections.map((s) => (
-              <div key={s.chapter.id}>
-                <p className="mb-2 text-xs font-semibold text-muted-foreground">{s.chapter.title}</p>
+              <div key={s.part.id}>
+                <p className="mb-2 text-xs font-semibold text-muted-foreground">{s.part.title}</p>
                 <div className="grid grid-cols-5 gap-1.5">
                   {s.units
                     .flatMap((u) => u.items)

@@ -1,12 +1,13 @@
 {
   "id": "cloze-sample",
+  "set": "sample",
+  "setName": "ข้อสอบตัวอย่าง KU-EPT",
+  "part": "cloze",
   "order": 2,
   "title": "Part II: Cloze Test",
   "titleTh": "เติมคำในบทความ",
-  "source": "ข้อสอบตัวอย่าง KU-EPT (EPT_sample_PR.pdf)",
   "directions": "Choose the most appropriate word or phrase for each blank.",
   "directionsTh": "อ่านบทความแล้วเลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่างแต่ละช่อง",
-  "shuffle": true,
   "passages": [
     {
       "id": "koala",
@@ -18,7 +19,12 @@
       "questions": [
         {
           "id": "c26",
-          "choices": ["into", "with", "for", "at"],
+          "choices": [
+            "into",
+            "with",
+            "for",
+            "at"
+          ],
           "answer": 1,
           "explanation": "ข้อนี้วัดเรื่อง **Collocation (คำที่มักใช้คู่กัน)** ของคำนาม inquiry\n\n**inquiry** = การสอบสวน / การไต่สวนอย่างเป็นทางการ และใช้คู่กับ **into** เสมอ\n**an inquiry into + เรื่อง** = การสอบสวนเรื่อง...\n\nอ่านรวม: a Senate inquiry **into** the status, health, and sustainability... = การไต่สวนของวุฒิสภาเรื่องสถานะ สุขภาพ และความยั่งยืนของประชากรโคอาลา\n\nคำอื่นที่ใช้ into ในความหมายเดียวกัน: investigation into, research into, look into",
           "choiceNotes": [
@@ -31,7 +37,12 @@
         },
         {
           "id": "c27",
-          "choices": ["have killed", "have been killed", "killed", "were killed"],
+          "choices": [
+            "have killed",
+            "have been killed",
+            "killed",
+            "were killed"
+          ],
           "answer": 2,
           "explanation": "ข้อนี้วัด 2 เรื่องพร้อมกัน\n\n1) **Tense (กาล)** — คำว่า **since + จุดเวลาในอดีต** (since the arrival of European settlers) บอกว่าเหตุการณ์เริ่มในอดีตและต่อเนื่องมาถึงปัจจุบัน → ใช้ **Present perfect (have/has + V3)**\n\n2) **Voice (มุมมองประโยค)** — ประธาน Millions (โคอาลานับล้านตัว) เป็น **ผู้ถูกฆ่า** ไม่ใช่ผู้ฆ่า → ต้องใช้ **Passive voice (ประโยคถูกกระทำ) = be + V3**\n\nรวมกัน: have + **been** + killed = **have been killed** (ถูกฆ่าไปแล้ว)",
           "choiceNotes": [
@@ -44,7 +55,12 @@
         },
         {
           "id": "c28",
-          "choices": ["in spite of", "in addition to", "contrary to", "as a result of"],
+          "choices": [
+            "in spite of",
+            "in addition to",
+            "contrary to",
+            "as a result of"
+          ],
           "answer": 4,
           "explanation": "ข้อนี้วัดเรื่อง **Connector (คำเชื่อม)** ที่บอกความสัมพันธ์ของความคิด\n\nอ่านประโยค: tens of thousands have died ___ habitat destruction, disease... and dog attacks.\n= โคอาลาหลายหมื่นตัวตาย ___ การทำลายที่อยู่อาศัย โรค และการถูกสุนัขกัด\n\nสิ่งที่ตามมาเป็น **สาเหตุ** ของการตาย → ต้องใช้คำเชื่อมบอก **เหตุ–ผล**\n**as a result of** = เป็นผลมาจาก / เนื่องจาก",
           "choiceNotes": [

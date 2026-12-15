@@ -17,8 +17,10 @@ import {
   formatDate,
   formatDuration,
   overtimeMs,
+  partsOf,
   percent,
   resolvePlan,
+  setsOf,
   storage,
   type ResolvedItem,
 } from "@/lib/exam";
@@ -62,8 +64,11 @@ export function ResultView({ chapters }: { chapters: Chapter[] }) {
   const wrongCount = attempt.score.total - attempt.score.correct;
 
   function retry() {
+    const prev = attempt!.plan;
     const plan = buildPlan(chapters, {
-      chapterIds: attempt!.plan.chapterIds,
+      // ผลสอบรุ่นแรกไม่ได้เก็บ setIds/counts ไว้ — ใช้ทุกชุด ทุกข้อแทน
+      setIds: prev.setIds ?? setsOf(chapters).map((s) => s.id),
+      counts: prev.counts ?? Object.fromEntries(partsOf(chapters).map((p) => [p.id, 9999])),
       name: attempt!.plan.name,
       shuffleChoices: attempt!.plan.shuffleChoices,
       timeLimitMin: attempt!.plan.timeLimitMin,
@@ -158,8 +163,8 @@ export function ResultView({ chapters }: { chapters: Chapter[] }) {
           const units = s.units.filter((u) => u.items.some(visible));
           if (!units.length) return null;
           return (
-            <section key={s.chapter.id}>
-              <h3 className="mb-4 border-l-4 border-primary pl-3 text-lg font-bold">{s.chapter.title}</h3>
+            <section key={s.part.id}>
+              <h3 className="mb-4 border-l-4 border-primary pl-3 text-lg font-bold">{s.part.title}</h3>
               <div className="space-y-6">
                 {units.map((u, i) => (
                   <div key={u.passage?.id ?? i} className="space-y-4">
@@ -226,6 +231,9 @@ function ReviewCard({ item, chosen }: { item: ResolvedItem; chosen: number | und
         <div className="flex-1 pt-0.5">
           {q.prompt ? <Prompt text={q.prompt} /> : <span className="text-muted-foreground">ช่องว่าง ({item.number})</span>}
         </div>
+        <Badge variant="outline" className="hidden text-muted-foreground sm:inline-flex">
+          {item.setName}
+        </Badge>
         <Badge className={right ? "bg-ok-soft text-ok" : "bg-bad-soft text-bad"}>
           {right ? <Check /> : <X />}
           {status}

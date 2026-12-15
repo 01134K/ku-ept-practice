@@ -1,7 +1,7 @@
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
-import type { Chapter, ChapterSummary, Question } from "./types";
+import type { Chapter, Question } from "./types";
 
 const DATA_DIR = path.join(process.cwd(), "data", "chapters");
 
@@ -45,6 +45,9 @@ function loadAll(): Loaded[] {
     if (ids.has(chapter.id)) fail(file, `id บท "${chapter.id}" ซ้ำกับไฟล์ ${ids.get(chapter.id)}`);
     ids.set(chapter.id, file);
     if (!chapter.title) fail(file, `ต้องมี "title"`);
+    if (!chapter.set) fail(file, `ต้องมี "set" (รหัสชุดข้อสอบ เช่น "sample" หรือ "set2")`);
+    if (!chapter.part) fail(file, `ต้องมี "part" (เช่น "structure", "cloze", "reading")`);
+    chapter.order ??= 0;
 
     const seen = new Set<string>();
     (chapter.questions ?? []).forEach((q) => checkQuestion(file, q, "questions", seen));
@@ -62,21 +65,6 @@ function loadAll(): Loaded[] {
   );
 }
 
-export function countQuestions(c: Chapter) {
-  return (c.questions?.length ?? 0) + (c.passages ?? []).reduce((n, p) => n + p.questions.length, 0);
-}
-
 export function getChapters(): Chapter[] {
   return loadAll().map((l) => l.chapter);
-}
-
-export function getChapterSummaries(): ChapterSummary[] {
-  return loadAll().map(({ chapter, file }) => ({
-    id: chapter.id,
-    title: chapter.title,
-    titleTh: chapter.titleTh,
-    source: chapter.source,
-    questionCount: countQuestions(chapter),
-    file,
-  }));
 }

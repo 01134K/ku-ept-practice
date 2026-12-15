@@ -27,19 +27,23 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
-import { buildPlan, formatDate, formatDuration, overtimeMs, percent, storage } from "@/lib/exam";
-import type { Attempt, Chapter, ChapterSummary, InProgress } from "@/lib/types";
+import { buildPlan, formatDate, formatDuration, overtimeMs, partsOf, percent, setsOf, storage } from "@/lib/exam";
+import type { Attempt, Chapter, InProgress, StartSettings } from "@/lib/types";
 
 // KU-EPT จริง: 80 ข้อ 180 นาที
 const REAL_MIN_PER_QUESTION = 180 / 80;
 
-type TimeMode = "none" | "real" | "custom";
+type TimeMode = StartSettings["timeMode"];
 type Pending = { kind: "discard" } | { kind: "start" } | { kind: "remove"; id: string } | { kind: "clear" } | null;
 
-export function StartScreen({ chapters, summaries }: { chapters: Chapter[]; summaries: ChapterSummary[] }) {
+export function StartScreen({ chapters }: { chapters: Chapter[] }) {
   const router = useRouter();
   const fileInput = useRef<HTMLInputElement>(null);
-  const [selected, setSelected] = useState<string[]>(() => summaries.map((s) => s.id));
+  const sets = useMemo(() => setsOf(chapters), [chapters]);
+  const parts = useMemo(() => partsOf(chapters), [chapters]);
+  const [setIds, setSetIds] = useState<string[]>(() => sets.map((s) => s.id));
+  // จำนวนข้อที่ต้องการต่อพาร์ต: ไม่มีค่า = ทั้งหมดที่มี, 0 = ไม่เอาพาร์ตนี้
+  const [counts, setCounts] = useState<Record<string, number>>({});
   const [name, setName] = useState("");
   const [shuffleChoices, setShuffleChoices] = useState(false);
   const [timeMode, setTimeMode] = useState<TimeMode>("real");
@@ -52,24 +56,57 @@ export function StartScreen({ chapters, summaries }: { chapters: Chapter[]; summ
     // อ่าน localStorage หลัง mount เท่านั้น (ฝั่ง server ไม่มี)
     /* eslint-disable react-hooks/set-state-in-effect */
     setName(storage.getName());
+    const saved = storage.getSettings();
+    if (saved) {
+      const known = saved.setIds.filter((id) => sets.some((s) => s.id === id));
+      if (known.length) setSetIds(known);
+      setCounts(saved.counts);
+      setShuffleChoices(saved.shuffleChoices);
+      setTimeMode(saved.timeMode);
+      setCustomMin(saved.customMin);
+    }
     setCurrent(storage.getCurrent());
     setHistory(storage.getHistory());
     /* eslint-enable react-hooks/set-state-in-effect */
-  }, []);
+  }, [sets]);
 
-  const total = summaries.filter((s) => selected.includes(s.id)).reduce((n, s) => n + s.questionCount, 0);
+  /** จำนวนข้อที่มีในคลังของแต่ละพาร์ต จากชุดที่เลือก */
+  const available = (part: string) =>
+    sets.filter((s) => setIds.includes(s.id)).reduce((n, s) => n + (s.counts[part] ?? 0), 0);
+  const effective = (part: string) => {
+    const avail = available(part);
+    return counts[part] === undefined ? avail : Math.min(Math.max(0, counts[part]), avail);
+  };
+  const plannedCounts = Object.fromEntries(parts.map((p) => [p.id, effective(p.id)]));
+  const total = Object.values(plannedCounts).reduce((a, b) => a + b, 0);
   const realMin = Math.ceil(total * REAL_MIN_PER_QUESTION);
   const timeLimitMin = timeMode === "none" ? 0 : timeMode === "real" ? realMin : Math.max(1, customMin || 1);
 
   const best = useMemo(() => history.reduce((b, a) => Math.max(b, percent(a.score)), 0), [history]);
 
-  function toggle(id: string, on: boolean) {
-    setSelected((s) => (on ? [...s, id] : s.filter((x) => x !== id)));
+  function toggleSet(id: string, on: boolean) {
+    setSetIds((s) => (on ? [...s, id] : s.filter((x) => x !== id)));
+  }
+
+  function setCount(part: string, n: number | undefined) {
+    setCounts((c) => {
+      const next = { ...c };
+      if (n === undefined) delete next[part];
+      else next[part] = n;
+      return next;
+    });
   }
 
   function start() {
     storage.setName(name.trim());
-    const plan = buildPlan(chapters, { chapterIds: selected, name: name.trim(), shuffleChoices, timeLimitMin });
+    storage.setSettings({ setIds, counts, shuffleChoices, timeMode, customMin });
+    const plan = buildPlan(chapters, {
+      setIds,
+      counts: plannedCounts,
+      name: name.trim(),
+      shuffleChoices,
+      timeLimitMin,
+    });
     storage.setCurrent({ plan, answers: {}, startedAt: Date.now() });
     router.push("/exam");
   }
@@ -194,36 +231,116 @@ export function StartScreen({ chapters, summaries }: { chapters: Chapter[]; summ
 
         <CardContent className="space-y-6 py-5 text-base">
           <section>
-            <h3 className="mb-2 font-semibold">1. เลือกบทที่จะทำ</h3>
+            <div className="mb-2 flex items-center justify-between gap-2">
+              <h3 className="font-semibold">1. เลือกชุดข้อสอบ</h3>
+              {sets.length > 1 && (
+                <Button
+                  variant="link"
+                  className="h-auto p-0"
+                  onClick={() => setSetIds(setIds.length === sets.length ? [] : sets.map((x) => x.id))}
+                >
+                  {setIds.length === sets.length ? "ไม่เลือกเลย" : "เลือกทุกชุด"}
+                </Button>
+              )}
+            </div>
             <div className="space-y-2">
-              {summaries.map((s) => (
+              {sets.map((set) => (
                 <Label
-                  key={s.id}
-                  htmlFor={`ch-${s.id}`}
+                  key={set.id}
+                  htmlFor={`set-${set.id}`}
                   className="flex cursor-pointer items-start gap-3 rounded-xl border p-3 text-base font-normal transition-colors hover:bg-muted/60 has-data-[state=checked]:border-primary has-data-[state=checked]:bg-brand-soft"
                 >
                   <Checkbox
-                    id={`ch-${s.id}`}
-                    checked={selected.includes(s.id)}
-                    onCheckedChange={(v) => toggle(s.id, v === true)}
+                    id={`set-${set.id}`}
+                    checked={setIds.includes(set.id)}
+                    onCheckedChange={(v) => toggleSet(set.id, v === true)}
                     className="mt-1"
                   />
                   <span className="flex-1 leading-snug">
-                    <span className="font-medium">{s.title}</span>
-                    {s.titleTh && <span className="text-muted-foreground"> — {s.titleTh}</span>}
-                    <span className="mt-1 block text-sm text-muted-foreground">{s.source}</span>
+                    <span className="font-medium">{set.name}</span>
+                    <span className="mt-1 block text-sm text-muted-foreground">
+                      {parts
+                        .filter((p) => set.counts[p.id])
+                        .map((p) => `${shortTitle(p.title)} ${set.counts[p.id]}`)
+                        .join(" · ")}
+                    </span>
                   </span>
                   <Badge variant="outline" className="tabular-nums">
-                    {s.questionCount} ข้อ
+                    {set.total} ข้อ
                   </Badge>
                 </Label>
               ))}
-              {summaries.length === 0 && <p className="text-muted-foreground">ยังไม่มีไฟล์ข้อสอบใน data/chapters</p>}
+              {sets.length === 0 && <p className="text-muted-foreground">ยังไม่มีไฟล์ข้อสอบใน data/chapters</p>}
             </div>
           </section>
 
           <section>
-            <h3 className="mb-2 font-semibold">2. ตั้งค่า</h3>
+            <h3 className="mb-1 font-semibold">2. จำนวนข้อที่ใช้ทดสอบ</h3>
+            <p className="mb-2 text-sm text-muted-foreground">
+              ถ้าเลือกน้อยกว่าที่มี ระบบจะสุ่มข้อจากชุดที่เลือกให้ใหม่ทุกครั้ง
+            </p>
+            <div className="space-y-2">
+              {parts.map((p) => {
+                const avail = available(p.id);
+                const n = effective(p.id);
+                const from = sets.filter((x) => setIds.includes(x.id) && x.counts[p.id]);
+                return (
+                  <div
+                    key={p.id}
+                    className={`flex flex-col gap-3 rounded-xl border p-3 sm:flex-row sm:items-center ${
+                      n > 0 ? "border-primary bg-brand-soft" : ""
+                    }`}
+                  >
+                    <Label htmlFor={`part-${p.id}`} className="flex flex-1 cursor-pointer items-start gap-3 text-base font-normal">
+                      <Checkbox
+                        id={`part-${p.id}`}
+                        checked={n > 0}
+                        disabled={avail === 0}
+                        onCheckedChange={(v) => setCount(p.id, v === true ? undefined : 0)}
+                        className="mt-1"
+                      />
+                      <span className="flex-1 leading-snug">
+                        <span className="font-medium">{p.title}</span>
+                        {p.titleTh && <span className="text-muted-foreground"> — {p.titleTh}</span>}
+                        <span className="mt-1 block text-sm text-muted-foreground">
+                          มีในคลัง {avail} ข้อ
+                          {from.length > 0 && ` (จาก ${from.map((x) => `${x.name} ${x.counts[p.id]}`).join(", ")})`}
+                          {p.realCount && ` · ข้อสอบจริง ${p.realCount} ข้อ`}
+                        </span>
+                      </span>
+                    </Label>
+                    <div className="flex items-center gap-2 pl-7 sm:pl-0">
+                      <span className="text-sm text-muted-foreground">ใช้</span>
+                      <Input
+                        type="number"
+                        min={0}
+                        max={avail}
+                        value={n}
+                        disabled={avail === 0}
+                        onChange={(e) => setCount(p.id, Math.max(0, Math.floor(Number(e.target.value) || 0)))}
+                        aria-label={`จำนวนข้อ ${p.title}`}
+                        className="h-9 w-20 bg-card text-center text-base tabular-nums"
+                      />
+                      <span className="text-sm text-muted-foreground tabular-nums">/ {avail}</span>
+                      {p.realCount !== undefined && avail >= p.realCount && n !== p.realCount && (
+                        <Button variant="outline" size="sm" onClick={() => setCount(p.id, p.realCount)}>
+                          เท่าข้อสอบจริง
+                        </Button>
+                      )}
+                      {n !== avail && avail > 0 && (
+                        <Button variant="outline" size="sm" onClick={() => setCount(p.id, undefined)}>
+                          ทั้งหมด
+                        </Button>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+
+          <section>
+            <h3 className="mb-2 font-semibold">3. ตั้งค่า</h3>
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="space-y-1.5">
                 <Label htmlFor="name" className="text-muted-foreground">
@@ -385,7 +502,7 @@ export function StartScreen({ chapters, summaries }: { chapters: Chapter[]; summ
                       <p className="truncate text-sm text-muted-foreground">
                         {formatDate(a.finishedAt)} · ใช้เวลา {formatDuration(a.finishedAt - a.startedAt)} ·{" "}
                         {Object.values(a.byChapter)
-                          .map((c) => `${c.title.replace(/^Part [IVX]+:\s*/, "")} ${c.correct}/${c.total}`)
+                          .map((c) => `${shortTitle(c.title)} ${c.correct}/${c.total}`)
                           .join(", ")}
                       </p>
                     </div>
@@ -418,4 +535,9 @@ export function StartScreen({ chapters, summaries }: { chapters: Chapter[]; summ
       />
     </main>
   );
+}
+
+/** "Part I: Structure" -> "Structure" */
+function shortTitle(title: string) {
+  return title.replace(/^Part [IVX]+:\s*/, "");
 }
