@@ -71,6 +71,8 @@ export type InProgress = {
   plan: ExamPlan;
   answers: Answers;
   startedAt: number;
+  /** หมดเวลาแล้วแต่ผู้สอบเลือกทำต่อ */
+  overtime?: boolean;
 };
 
 export type Score = { correct: number; total: number };

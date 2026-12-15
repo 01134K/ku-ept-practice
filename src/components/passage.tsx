@@ -4,8 +4,8 @@ import type { Passage } from "@/lib/types";
 export type BlankState = "empty" | "answered" | "ok" | "bad";
 
 const blankStyle: Record<BlankState, string> = {
-  empty: "border-line bg-surface-2 text-muted",
-  answered: "border-brand bg-brand-soft text-brand-strong",
+  empty: "border-border bg-muted text-muted-foreground",
+  answered: "border-primary bg-brand-soft text-accent-foreground",
   ok: "border-ok bg-ok-soft text-ok",
   bad: "border-bad bg-bad-soft text-bad",
 };
@@ -24,13 +24,13 @@ export function PassageView({
   stateOf: (questionId: string) => BlankState;
 }) {
   return (
-    <article className="rounded-2xl border border-line bg-surface p-5 sm:p-6">
+    <article className="rounded-2xl border bg-card p-5 sm:p-6">
       {passage.title && <h3 className="mb-3 text-lg font-semibold">{passage.title}</h3>}
       <div className="space-y-4">
         {passage.paragraphs.map((para, i) => (
           <p key={i} className="flex gap-3">
             {passage.numberedParagraphs && (
-              <span className="mt-0.5 shrink-0 text-sm font-semibold text-muted tabular-nums">{i + 1}</span>
+              <span className="mt-0.5 shrink-0 text-sm font-semibold text-muted-foreground tabular-nums">{i + 1}</span>
             )}
             <span>
               {para.split(/(\[\[[^\]]+\]\])/g).map((part, j) => {

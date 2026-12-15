@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Sarabun } from "next/font/google";
+import { Toaster } from "@/components/ui/sonner";
+import { TooltipProvider } from "@/components/ui/tooltip";
 import "./globals.css";
 
 const sarabun = Sarabun({
@@ -16,7 +18,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="th" className={`${sarabun.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col font-sans text-[17px] leading-relaxed">{children}</body>
+      <body className="flex min-h-full flex-col text-[17px] leading-relaxed">
+        <TooltipProvider>{children}</TooltipProvider>
+        <Toaster position="top-center" richColors />
+      </body>
     </html>
   );
 }

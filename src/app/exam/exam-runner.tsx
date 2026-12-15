@@ -3,8 +3,25 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { AlarmClock, Send, Timer, TimerOff } from "lucide-react";
+import { ConfirmDialog } from "@/components/confirm-dialog";
 import { PassageView } from "@/components/passage";
 import { Prompt } from "@/components/text";
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogMedia,
+  AlertDialogTitle,
+} from "@/components/ui/alert-dialog";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { Label } from "@/components/ui/label";
+import { Progress } from "@/components/ui/progress";
+import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { formatDuration, resolvePlan, scoreAttempt, storage, type ResolvedItem } from "@/lib/exam";
 import type { Answers, Chapter, InProgress } from "@/lib/types";
 
@@ -12,6 +29,8 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
   const router = useRouter();
   const [state, setState] = useState<InProgress | null | undefined>(undefined);
   const [now, setNow] = useState(0);
+  const [confirmOpen, setConfirmOpen] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
   const submitted = useRef(false);
 
   useEffect(() => {
@@ -26,19 +45,25 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
   const sections = useMemo(() => (state ? resolvePlan(state.plan, chapters) : []), [state, chapters]);
   const items = useMemo(() => sections.flatMap((s) => s.units.flatMap((u) => u.items)), [sections]);
 
-  const answer = useCallback((qid: string, choice: number) => {
+  const update = useCallback((fn: (s: InProgress) => InProgress) => {
     setState((s) => {
       if (!s) return s;
-      const next = { ...s, answers: { ...s.answers, [qid]: choice } };
+      const next = fn(s);
       storage.setCurrent(next);
       return next;
     });
   }, []);
 
+  const answer = useCallback(
+    (qid: string, choice: number) => update((s) => ({ ...s, answers: { ...s.answers, [qid]: choice } })),
+    [update],
+  );
+
   const submit = useCallback(
     (answers: Answers) => {
       if (!state || submitted.current) return;
       submitted.current = true;
+      setSubmitting(true);
       const { score, byChapter } = scoreAttempt(sections, answers);
       storage.addAttempt({
         plan: state.plan,
@@ -54,41 +79,47 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
     [state, sections, router],
   );
 
-  const limitMs = state ? state.plan.timeLimitMin * 60_000 : 0;
-  const elapsed = state ? now - state.startedAt : 0;
-  const remaining = limitMs ? limitMs - elapsed : null;
-
-  useEffect(() => {
-    if (state && remaining !== null && remaining <= 0) submit(state.answers);
-  }, [remaining, state, submit]);
-
-  if (state === undefined) return <p className="p-8 text-center text-muted">กำลังโหลด…</p>;
+  if (state === undefined) return <p className="p-8 text-center text-muted-foreground">กำลังโหลด…</p>;
 
   if (state === null)
     return (
       <main className="mx-auto max-w-md px-4 py-16 text-center">
         <p className="text-lg">ยังไม่ได้เริ่มชุดข้อสอบ</p>
-        <Link href="/" className="mt-4 inline-block rounded-xl bg-brand px-5 py-2.5 font-semibold text-on-brand">
-          ไปหน้าเริ่มสอบ
-        </Link>
+        <Button asChild size="lg" className="mt-4">
+          <Link href="/">ไปหน้าเริ่มสอบ</Link>
+        </Button>
       </main>
     );
 
+  const limitMs = state.plan.timeLimitMin * 60_000;
+  const elapsed = Math.max(0, now - state.startedAt);
+  const timeUp = limitMs > 0 && elapsed >= limitMs;
   const answeredCount = items.filter((it) => state.answers[it.qid] !== undefined).length;
+  const unanswered = items.length - answeredCount;
 
-  function confirmSubmit() {
-    const left = items.length - answeredCount;
-    const msg = left
-      ? `ยังไม่ได้ตอบอีก ${left} ข้อ ต้องการส่งคำตอบเลยใช่ไหม?`
-      : "ส่งคำตอบและดูผลคะแนน?";
-    if (confirm(msg)) submit(state!.answers);
-  }
+  let clock: { text: string; tone: string; label: string; icon: typeof Timer };
+  if (!limitMs) clock = { text: formatDuration(elapsed), tone: "bg-muted", label: "เวลาที่ใช้ไป", icon: Timer };
+  else if (!timeUp)
+    clock = {
+      text: formatDuration(limitMs - elapsed),
+      tone: limitMs - elapsed < 5 * 60_000 ? "bg-bad-soft text-bad" : "bg-muted",
+      label: "เวลาที่เหลือ",
+      icon: Timer,
+    };
+  else
+    clock = {
+      text: `+${formatDuration(elapsed - limitMs)}`,
+      tone: "bg-bad-soft text-bad",
+      label: "เกินเวลา",
+      icon: TimerOff,
+    };
+  const ClockIcon = clock.icon;
 
   return (
     <>
-      <header className="sticky top-0 z-20 border-b border-line bg-surface/95 backdrop-blur">
+      <header className="sticky top-0 z-20 border-b bg-card/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3">
-          <Link href="/" className="hidden text-sm font-semibold text-brand sm:block">
+          <Link href="/" className="hidden text-sm font-semibold text-primary sm:block">
             KU-EPT
           </Link>
           <div className="flex-1">
@@ -96,29 +127,18 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
               <span className="font-semibold tabular-nums">
                 {answeredCount}/{items.length}
               </span>
-              <span className="text-muted">ข้อที่ตอบแล้ว</span>
+              <span className="text-muted-foreground">ข้อที่ตอบแล้ว</span>
             </div>
-            <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-surface-2">
-              <div
-                className="h-full rounded-full bg-brand transition-all"
-                style={{ width: `${items.length ? (answeredCount / items.length) * 100 : 0}%` }}
-              />
-            </div>
+            <Progress value={items.length ? (answeredCount / items.length) * 100 : 0} className="mt-1" />
           </div>
-          <div
-            className={`rounded-lg px-3 py-1.5 text-center font-semibold tabular-nums ${
-              remaining !== null && remaining < 5 * 60_000 ? "bg-bad-soft text-bad" : "bg-surface-2"
-            }`}
-            title={remaining !== null ? "เวลาที่เหลือ" : "เวลาที่ใช้ไป"}
-          >
-            {remaining !== null ? formatDuration(remaining) : formatDuration(elapsed)}
+          <div className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 ${clock.tone}`} title={clock.label}>
+            <ClockIcon className="size-4" />
+            <span className="font-semibold tabular-nums">{clock.text}</span>
+            <span className="hidden text-xs sm:inline">{clock.label}</span>
           </div>
-          <button
-            onClick={confirmSubmit}
-            className="rounded-lg bg-brand px-4 py-2 font-semibold text-on-brand hover:bg-brand-strong"
-          >
-            ส่งคำตอบ
-          </button>
+          <Button size="lg" onClick={() => setConfirmOpen(true)}>
+            <Send /> ส่งคำตอบ
+          </Button>
         </div>
       </header>
 
@@ -126,13 +146,15 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
         <main className="min-w-0 space-y-12">
           {sections.map((s) => (
             <section key={s.chapter.id}>
-              <div className="mb-5 border-l-4 border-brand pl-4">
+              <div className="mb-5 border-l-4 border-primary pl-4">
                 <h2 className="text-2xl font-bold">{s.chapter.title}</h2>
-                {s.chapter.titleTh && <p className="text-muted">{s.chapter.titleTh}</p>}
+                {s.chapter.titleTh && <p className="text-muted-foreground">{s.chapter.titleTh}</p>}
                 {s.chapter.directions && (
                   <p className="mt-2 text-sm">
                     <strong>Directions:</strong> {s.chapter.directions}
-                    {s.chapter.directionsTh && <span className="block text-muted">{s.chapter.directionsTh}</span>}
+                    {s.chapter.directionsTh && (
+                      <span className="block text-muted-foreground">{s.chapter.directionsTh}</span>
+                    )}
                   </p>
                 )}
               </div>
@@ -167,44 +189,85 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
             </section>
           ))}
 
-          <div className="rounded-2xl border border-line bg-surface p-6 text-center">
-            <p className="text-muted">
+          <Card className="items-center p-6 text-center text-base">
+            <p className="text-muted-foreground">
               ตอบแล้ว {answeredCount} จาก {items.length} ข้อ
             </p>
-            <button
-              onClick={confirmSubmit}
-              className="mt-3 rounded-xl bg-brand px-6 py-3 font-semibold text-on-brand hover:bg-brand-strong"
-            >
-              ส่งคำตอบและดูเฉลย
-            </button>
-          </div>
+            <Button size="lg" className="h-11 px-6 text-base" onClick={() => setConfirmOpen(true)}>
+              <Send /> ส่งคำตอบและดูเฉลย
+            </Button>
+          </Card>
         </main>
 
         <aside className="hidden lg:block">
-          <nav className="sticky top-24 rounded-2xl border border-line bg-surface p-4">
+          <Card className="sticky top-24 gap-4 p-4">
             {sections.map((s) => (
-              <div key={s.chapter.id} className="mb-4 last:mb-0">
-                <p className="mb-2 text-xs font-semibold text-muted">{s.chapter.title}</p>
+              <div key={s.chapter.id}>
+                <p className="mb-2 text-xs font-semibold text-muted-foreground">{s.chapter.title}</p>
                 <div className="grid grid-cols-5 gap-1.5">
-                  {s.units.flatMap((u) => u.items).map((it) => (
-                    <a
-                      key={it.qid}
-                      href={`#q-${it.number}`}
-                      className={`grid h-8 place-items-center rounded-md text-sm tabular-nums ${
-                        state.answers[it.qid] !== undefined
-                          ? "bg-brand font-semibold text-on-brand"
-                          : "border border-line hover:bg-surface-2"
-                      }`}
-                    >
-                      {it.number}
-                    </a>
-                  ))}
+                  {s.units
+                    .flatMap((u) => u.items)
+                    .map((it) => (
+                      <Button
+                        key={it.qid}
+                        asChild
+                        size="sm"
+                        variant={state.answers[it.qid] !== undefined ? "default" : "outline"}
+                        className="tabular-nums"
+                      >
+                        <a href={`#q-${it.number}`}>{it.number}</a>
+                      </Button>
+                    ))}
                 </div>
               </div>
             ))}
-          </nav>
+          </Card>
         </aside>
       </div>
+
+      <ConfirmDialog
+        open={confirmOpen}
+        onOpenChange={setConfirmOpen}
+        icon={<Send className="text-primary" />}
+        title="ส่งคำตอบ?"
+        description={
+          unanswered
+            ? `ยังไม่ได้ตอบอีก ${unanswered} ข้อ ข้อที่ไม่ได้ตอบจะนับเป็นผิด`
+            : `ตอบครบทั้ง ${items.length} ข้อแล้ว ส่งเพื่อดูคะแนนและเฉลย`
+        }
+        cancelLabel="กลับไปทำต่อ"
+        confirmLabel="ส่งคำตอบ"
+        onConfirm={() => submit(state.answers)}
+      />
+
+      {/* หมดเวลา: ให้ผู้สอบเลือกเองว่าจะส่งเลยหรือทำต่อ (จับเวลาเกินต่อไป) */}
+      <AlertDialog open={timeUp && !state.overtime && !submitting}>
+        <AlertDialogContent onEscapeKeyDown={(e) => e.preventDefault()}>
+          <AlertDialogHeader>
+            <AlertDialogMedia className="bg-bad-soft text-bad">
+              <AlarmClock />
+            </AlertDialogMedia>
+            <AlertDialogTitle className="text-lg font-semibold">หมดเวลาแล้ว</AlertDialogTitle>
+            <AlertDialogDescription className="text-base">
+              ครบ {state.plan.timeLimitMin} นาทีแล้ว ตอบไป {answeredCount}/{items.length} ข้อ
+              <br />
+              ถ้าอยากทำให้เสร็จ เลือก “ทำต่อ” ได้ ระบบจะจับเวลาต่อ และบันทึกไว้ว่าใช้เวลาเกินไปเท่าไร
+            </AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogAction
+              size="lg"
+              variant="outline"
+              onClick={() => update((s) => ({ ...s, overtime: true }))}
+            >
+              <Timer /> ทำต่อ (จับเวลาต่อ)
+            </AlertDialogAction>
+            <AlertDialogAction size="lg" onClick={() => submit(state.answers)}>
+              <Send /> ส่งคำตอบเลย
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
     </>
   );
 }
@@ -220,39 +283,40 @@ function QuestionCard({
 }) {
   const { question: q } = item;
   return (
-    <div id={`q-${item.number}`} className="rounded-2xl border border-line bg-surface p-5">
+    <Card id={`q-${item.number}`} className="gap-4 p-5 text-base">
       <div className="flex gap-3">
-        <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-surface-2 text-sm font-bold tabular-nums">
+        <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-muted text-sm font-bold tabular-nums">
           {item.number}
         </span>
         <div className="flex-1 pt-0.5">
-          {q.prompt ? <Prompt text={q.prompt} /> : <span className="text-muted">เลือกคำตอบสำหรับช่องว่าง ({item.number})</span>}
+          {q.prompt ? (
+            <Prompt text={q.prompt} />
+          ) : (
+            <span className="text-muted-foreground">เลือกคำตอบสำหรับช่องว่าง ({item.number})</span>
+          )}
         </div>
       </div>
-      <div className="mt-4 grid gap-2 sm:pl-11">
+      <RadioGroup
+        value={chosen !== undefined ? String(chosen) : ""}
+        onValueChange={(v) => onChoose(item.qid, Number(v))}
+        className="gap-2 sm:pl-11"
+        aria-label={`ตัวเลือกข้อ ${item.number}`}
+      >
         {item.choiceOrder.map((orig, i) => {
-          const active = chosen === orig;
+          const id = `${item.qid}-${orig}`;
           return (
-            <button
+            <Label
               key={orig}
-              onClick={() => onChoose(item.qid, orig)}
-              aria-pressed={active}
-              className={`flex items-start gap-3 rounded-xl border px-3 py-2.5 text-left transition-colors ${
-                active ? "border-brand bg-brand-soft" : "border-line hover:bg-surface-2"
-              }`}
+              htmlFor={id}
+              className="flex cursor-pointer items-center gap-3 rounded-xl border px-3 py-2.5 text-base font-normal transition-colors hover:bg-muted/60 has-data-[state=checked]:border-primary has-data-[state=checked]:bg-brand-soft"
             >
-              <span
-                className={`grid size-6 shrink-0 place-items-center rounded-full text-sm font-semibold ${
-                  active ? "bg-brand text-on-brand" : "bg-surface-2 text-muted"
-                }`}
-              >
-                {i + 1}
-              </span>
-              <span>{q.choices[orig - 1]}</span>
-            </button>
+              <RadioGroupItem id={id} value={String(orig)} />
+              <span className="w-4 text-sm font-semibold text-muted-foreground tabular-nums">{i + 1}.</span>
+              <span className="flex-1">{q.choices[orig - 1]}</span>
+            </Label>
           );
         })}
-      </div>
-    </div>
+      </RadioGroup>
+    </Card>
   );
 }

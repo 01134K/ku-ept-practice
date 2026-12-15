@@ -129,6 +129,14 @@ export const storage = {
   removeAttempt: (id: string) =>
     write(HISTORY_KEY, read<Attempt[]>(HISTORY_KEY, []).filter((a) => a.plan.id !== id)),
   clearHistory: () => write(HISTORY_KEY, null),
+  /** รวมประวัติจากไฟล์สำรอง (ข้ามรายการที่มีอยู่แล้ว) คืนจำนวนที่เพิ่มเข้ามา */
+  importHistory: (list: Attempt[]) => {
+    const current = read<Attempt[]>(HISTORY_KEY, []);
+    const ids = new Set(current.map((a) => a.plan.id));
+    const added = list.filter((a) => a?.plan?.id && a.score && !ids.has(a.plan.id));
+    write(HISTORY_KEY, [...current, ...added].sort((a, b) => b.finishedAt - a.finishedAt));
+    return added.length;
+  },
   getName: () => read<string>(NAME_KEY, ""),
   setName: (n: string) => write(NAME_KEY, n),
 };
@@ -144,6 +152,12 @@ export function formatDuration(ms: number) {
 
 export function formatDate(ts: number) {
   return new Date(ts).toLocaleString("th-TH", { dateStyle: "medium", timeStyle: "short" });
+}
+
+/** เวลาที่ใช้เกินเวลาที่กำหนด (0 ถ้าไม่เกินหรือไม่ได้จำกัดเวลา) */
+export function overtimeMs(a: Pick<Attempt, "plan" | "startedAt" | "finishedAt">) {
+  if (!a.plan.timeLimitMin) return 0;
+  return Math.max(0, a.finishedAt - a.startedAt - a.plan.timeLimitMin * 60_000);
 }
 
 export const percent = (s: Score) => (s.total ? Math.round((s.correct / s.total) * 100) : 0);

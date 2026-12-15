@@ -40,7 +40,7 @@ export function Prompt({ text }: { text: string }) {
           <span
             key={i}
             aria-label="ช่องว่าง"
-            className="mx-1 inline-block w-16 translate-y-0.5 border-b-2 border-brand align-baseline"
+            className="mx-1 inline-block w-16 translate-y-0.5 border-b-2 border-primary align-baseline"
           />
         ) : (
           <Fragment key={i}>{part}</Fragment>
