@@ -2,10 +2,12 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
   BookOpenCheck,
   ChevronDown,
+  Minus,
+  Plus,
   Clock,
   Download,
   HardDrive,
@@ -13,8 +15,10 @@ import {
   PlayCircle,
   RotateCcw,
   Shuffle,
+  Timer,
   Trash2,
   Upload,
+  UserRound,
 } from "lucide-react";
 import { toast } from "sonner";
 import { ConfirmDialog } from "@/components/confirm-dialog";
@@ -29,8 +33,9 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { buildPlan, formatDate, formatDuration, overtimeMs, partsOf, percent, setsOf, storage } from "@/lib/exam";
-import type { Attempt, Chapter, InProgress, StartSettings } from "@/lib/types";
+import type { Attempt, Chapter, InProgress, PartInfo, StartSettings } from "@/lib/types";
 
 // KU-EPT จริง: 80 ข้อ 180 นาที
 const REAL_MIN_PER_QUESTION = 180 / 80;
@@ -234,26 +239,24 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
 
         <CardContent className="space-y-6 py-5 text-base">
           <Collapsible open={setsOpen} onOpenChange={setSetsOpen} className="rounded-xl border">
-            <CollapsibleTrigger className="flex w-full items-center gap-3 rounded-xl p-3 text-left hover:bg-muted/60">
-              <span className="min-w-0 flex-1">
-                <span className="block font-semibold">1. เลือกชุดข้อสอบ</span>
-                <span
-                  className={`block truncate text-sm ${setIds.length ? "text-muted-foreground" : "text-destructive"}`}
-                >
-                  {setIds.length === 0
+            <CollapsibleTrigger className="w-full rounded-xl text-left hover:bg-muted/60">
+              <StepHeader
+                step={1}
+                title="เลือกชุดข้อสอบ"
+                summary={
+                  setIds.length === 0
                     ? "ยังไม่ได้เลือกชุด — แตะเพื่อเลือก"
                     : `เลือก ${setIds.length}/${sets.length} ชุด · ${sets
                         .filter((x) => setIds.includes(x.id))
                         .map((x) => x.name)
-                        .join(", ")}`}
-                </span>
-              </span>
-              <Badge variant="secondary" className="shrink-0 tabular-nums">
-                {setIds.length}/{sets.length}
-              </Badge>
-              <ChevronDown
-                className={`size-5 shrink-0 text-muted-foreground transition-transform ${setsOpen ? "rotate-180" : ""}`}
-              />
+                        .join(", ")}`
+                }
+                warn={setIds.length === 0}
+              >
+                <ChevronDown
+                  className={`size-5 shrink-0 text-muted-foreground transition-transform ${setsOpen ? "rotate-180" : ""}`}
+                />
+              </StepHeader>
             </CollapsibleTrigger>
             <CollapsibleContent className="space-y-2 border-t p-3">
               {sets.length > 1 && (
@@ -297,94 +300,41 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
             </CollapsibleContent>
           </Collapsible>
 
-          <section>
-            <h3 className="mb-1 font-semibold">2. จำนวนข้อที่ใช้ทดสอบ</h3>
-            <p className="mb-2 text-sm text-muted-foreground">
-              ถ้าเลือกน้อยกว่าที่มี ระบบจะสุ่มข้อจากชุดที่เลือกให้ใหม่ทุกครั้ง
-            </p>
-            <div className="space-y-2">
-              {parts.map((p) => {
-                const avail = available(p.id);
-                const n = effective(p.id);
-                const from = sets.filter((x) => setIds.includes(x.id) && x.counts[p.id]);
-                return (
-                  <div
-                    key={p.id}
-                    className={`flex flex-col gap-3 rounded-xl border p-3 md:flex-row md:items-center ${
-                      n > 0 ? "border-primary bg-brand-soft" : ""
-                    } ${avail === 0 ? "opacity-60" : ""}`}
-                  >
-                    <Label
-                      htmlFor={`part-${p.id}`}
-                      className="flex min-w-0 flex-1 cursor-pointer items-start gap-3 text-base font-normal"
-                    >
-                      <Checkbox
-                        id={`part-${p.id}`}
-                        checked={n > 0}
-                        disabled={avail === 0}
-                        onCheckedChange={(v) => setCount(p.id, v === true ? undefined : 0)}
-                        className="mt-1"
-                      />
-                      <span className="min-w-0 flex-1 leading-snug">
-                        <span className="font-medium">{p.title}</span>
-                        {p.titleTh && (
-                          <span className="block text-sm text-muted-foreground sm:inline sm:text-base">
-                            <span className="hidden sm:inline"> — </span>
-                            {p.titleTh}
-                          </span>
-                        )}
-                        <span className="mt-1 block text-sm text-muted-foreground">
-                          มีในคลัง <strong className="text-foreground">{avail}</strong> ข้อ
-                          {p.realCount && ` · ข้อสอบจริง ${p.realCount} ข้อ`}
-                        </span>
-                        {from.length > 0 && (
-                          <span className="mt-1.5 flex flex-wrap gap-1">
-                            {from.map((x) => (
-                              <Badge key={x.id} variant="outline" className="bg-card font-normal">
-                                {x.name} · {x.counts[p.id]}
-                              </Badge>
-                            ))}
-                          </span>
-                        )}
-                      </span>
-                    </Label>
-                    <div className="flex flex-wrap items-center gap-2 pl-7 md:shrink-0 md:pl-0">
-                      <span className="text-sm text-muted-foreground">ใช้</span>
-                      <Input
-                        type="number"
-                        inputMode="numeric"
-                        min={0}
-                        max={avail}
-                        value={n}
-                        disabled={avail === 0}
-                        onChange={(e) => setCount(p.id, Math.max(0, Math.floor(Number(e.target.value) || 0)))}
-                        aria-label={`จำนวนข้อ ${p.title}`}
-                        className="h-10 w-20 bg-card text-center text-base tabular-nums"
-                      />
-                      <span className="text-sm text-muted-foreground tabular-nums">/ {avail} ข้อ</span>
-                      {p.realCount !== undefined && avail >= p.realCount && n !== p.realCount && (
-                        <Button variant="outline" onClick={() => setCount(p.id, p.realCount)}>
-                          เท่าข้อสอบจริง
-                        </Button>
-                      )}
-                      {n !== avail && avail > 0 && (
-                        <Button variant="outline" onClick={() => setCount(p.id, undefined)}>
-                          ทั้งหมด
-                        </Button>
-                      )}
-                    </div>
-                  </div>
-                );
-              })}
+          <section className="rounded-xl border">
+            <StepHeader
+              step={2}
+              title="จำนวนข้อที่ใช้ทดสอบ"
+              summary={`รวม ${total} ข้อ · ถ้าใช้น้อยกว่าที่มี ระบบจะสุ่มข้อใหม่ทุกครั้ง`}
+              warn={total === 0}
+            />
+            <div className="space-y-2 border-t p-3">
+              {parts.map((p) => (
+                <PartRow
+                  key={p.id}
+                  part={p}
+                  available={available(p.id)}
+                  value={effective(p.id)}
+                  from={sets
+                    .filter((x) => setIds.includes(x.id) && x.counts[p.id])
+                    .map((x) => ({ id: x.id, name: x.name, count: x.counts[p.id] }))}
+                  onChange={(n) => setCount(p.id, n)}
+                />
+              ))}
             </div>
           </section>
 
-          <section>
-            <h3 className="mb-2 font-semibold">3. ตั้งค่า</h3>
-            <div className="grid gap-4 sm:grid-cols-2">
-              <div className="space-y-1.5">
+          <section className="rounded-xl border">
+            <StepHeader
+              step={3}
+              title="ตั้งค่า"
+              summary={`${timeLimitMin ? `เวลา ${timeLimitMin} นาที` : "ไม่จำกัดเวลา"} · ${
+                shuffleChoices ? "สลับตัวเลือก" : "ไม่สลับตัวเลือก"
+              }`}
+            />
+            <div className="grid gap-4 border-t p-3 sm:grid-cols-2">
+              <div className="space-y-1.5 sm:col-span-2">
                 <Label htmlFor="name" className="text-muted-foreground">
-                  ชื่อผู้สอบ (ไม่ใส่ก็ได้)
+                  <UserRound className="size-3.5" /> ชื่อผู้สอบ (ไม่ใส่ก็ได้)
                 </Label>
                 <Input
                   id="name"
@@ -395,35 +345,48 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
                 />
               </div>
               <div className="space-y-1.5">
-                <Label className="text-muted-foreground">
+                <Label htmlFor="time-mode" className="text-muted-foreground">
                   <Clock className="size-3.5" /> เวลา
                 </Label>
                 <Select value={timeMode} onValueChange={(v) => setTimeMode(v as TimeMode)}>
-                  <SelectTrigger className="h-10! w-full text-base">
+                  <SelectTrigger id="time-mode" className="h-10! w-full text-base">
                     <SelectValue />
                   </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="real">เทียบเวลาสอบจริง ({realMin} นาที)</SelectItem>
-                    <SelectItem value="custom">กำหนดเอง</SelectItem>
-                    <SelectItem value="none">ไม่จำกัดเวลา (จับเวลาอย่างเดียว)</SelectItem>
+                  <SelectContent position="popper" align="start">
+                    {(
+                      [
+                        ["real", "เทียบเวลาสอบจริง", `เฉลี่ย 2.25 นาทีต่อข้อ (${realMin} นาที)`],
+                        ["custom", "กำหนดเอง", "ใส่จำนวนนาทีเอง"],
+                        ["none", "ไม่จำกัดเวลา", "จับเวลาอย่างเดียว"],
+                      ] as const
+                    ).map(([value, label, hint]) => (
+                      <SelectItem key={value} value={value} className="py-2">
+                        <span className="flex flex-col">
+                          <span className="text-base">{label}</span>
+                          <span className="text-xs text-muted-foreground in-data-[slot=select-value]:hidden">
+                            {hint}
+                          </span>
+                        </span>
+                      </SelectItem>
+                    ))}
                   </SelectContent>
                 </Select>
               </div>
-              {timeMode === "custom" && (
-                <div className="space-y-1.5">
-                  <Label htmlFor="minutes" className="text-muted-foreground">
-                    จำนวนนาที
-                  </Label>
-                  <Input
-                    id="minutes"
-                    type="number"
-                    min={1}
-                    value={customMin}
-                    onChange={(e) => setCustomMin(Number(e.target.value))}
-                    className="h-10 text-base"
-                  />
-                </div>
-              )}
+              <div className="space-y-1.5">
+                <Label htmlFor="minutes" className="text-muted-foreground">
+                  <Timer className="size-3.5" /> จำนวนนาที
+                </Label>
+                <Input
+                  id="minutes"
+                  type={timeMode === "none" ? "text" : "number"}
+                  inputMode="numeric"
+                  min={1}
+                  disabled={timeMode !== "custom"}
+                  value={timeMode === "none" ? "ไม่จำกัด" : timeMode === "real" ? realMin : customMin}
+                  onChange={(e) => setCustomMin(Number(e.target.value))}
+                  className="h-10 text-base tabular-nums"
+                />
+              </div>
               <Label
                 htmlFor="shuffle-choices"
                 className="flex cursor-pointer items-center gap-3 rounded-xl border p-3 text-base font-normal sm:col-span-2"
@@ -584,4 +547,158 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
 /** "Part I: Structure" -> "Structure" */
 function shortTitle(title: string) {
   return title.replace(/^Part [IVX]+:\s*/, "");
+}
+
+/** หัวของแต่ละขั้น (1. 2. 3.) ให้หน้าตาเหมือนกันทุกขั้น */
+function StepHeader({
+  step,
+  title,
+  summary,
+  warn = false,
+  children,
+}: {
+  step: number;
+  title: string;
+  summary: string;
+  warn?: boolean;
+  children?: ReactNode;
+}) {
+  return (
+    <div className="flex items-center gap-3 p-3">
+      <span className="grid size-7 shrink-0 place-items-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
+        {step}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block font-semibold">{title}</span>
+        <span className={`line-clamp-2 text-sm ${warn ? "text-destructive" : "text-muted-foreground"}`}>
+          {summary}
+        </span>
+      </span>
+      {children}
+    </div>
+  );
+}
+
+/** แถวของพาร์ต: เลือกใช้/ไม่ใช้ และจำนวนข้อ (ปุ่มทุกปุ่มแสดงตลอด ไม่ทำให้ layout ขยับ) */
+function PartRow({
+  part,
+  available,
+  value,
+  from,
+  onChange,
+}: {
+  part: PartInfo;
+  available: number;
+  value: number;
+  from: { id: string; name: string; count: number }[];
+  /** undefined = ใช้ทั้งหมดที่มี */
+  onChange: (n: number | undefined) => void;
+}) {
+  const id = `part-${part.id}`;
+  const on = value > 0;
+  const real = part.realCount;
+  const preset = on && value === available ? "all" : on && value === real ? "real" : "";
+  const clamp = (n: number) => Math.min(available, Math.max(0, Math.floor(n) || 0));
+
+  return (
+    <div
+      className={`flex flex-col overflow-hidden rounded-xl border md:flex-row md:items-stretch ${
+        on ? "border-primary bg-brand-soft" : ""
+      } ${available === 0 ? "opacity-60" : ""}`}
+    >
+      <Label htmlFor={id} className="flex min-w-0 flex-1 cursor-pointer items-start gap-3 p-3 text-base font-normal">
+        <Checkbox
+          id={id}
+          checked={on}
+          disabled={available === 0}
+          onCheckedChange={(v) => onChange(v === true ? undefined : 0)}
+          className="mt-1"
+        />
+        <span className="min-w-0 flex-1 leading-snug">
+          <span className="font-medium">{part.title}</span>
+          {part.titleTh && (
+            <span className="block text-sm text-muted-foreground sm:inline sm:text-base">
+              <span className="hidden sm:inline"> — </span>
+              {part.titleTh}
+            </span>
+          )}
+          <span className="mt-1 block text-sm text-muted-foreground">
+            มีในคลัง <strong className="text-foreground">{available}</strong> ข้อ
+            {real && ` · ข้อสอบจริง ${real} ข้อ`}
+          </span>
+          {from.length > 0 && (
+            <span className="mt-1.5 flex flex-wrap gap-1">
+              {from.map((x) => (
+                <Badge key={x.id} variant="outline" className="bg-card font-normal">
+                  {x.name} · {x.count}
+                </Badge>
+              ))}
+            </span>
+          )}
+        </span>
+      </Label>
+
+      <div className="flex flex-col items-center justify-center gap-2 border-t border-dashed p-3 md:w-64 md:shrink-0 md:border-t-0 md:border-l">
+        <div className="flex items-center gap-1.5">
+          <Button
+            variant="outline"
+            size="icon-lg"
+            aria-label="ลดจำนวนข้อ"
+            disabled={value <= 0}
+            onClick={() => onChange(value - 1)}
+            className="bg-card"
+          >
+            <Minus />
+          </Button>
+          <Input
+            type="number"
+            inputMode="numeric"
+            min={0}
+            max={available}
+            value={value}
+            disabled={available === 0}
+            onChange={(e) => onChange(clamp(Number(e.target.value)))}
+            aria-label={`จำนวนข้อ ${part.title}`}
+            className="h-9 w-16 bg-card text-center text-base tabular-nums"
+          />
+          <Button
+            variant="outline"
+            size="icon-lg"
+            aria-label="เพิ่มจำนวนข้อ"
+            disabled={value >= available}
+            onClick={() => onChange(value + 1)}
+            className="bg-card"
+          >
+            <Plus />
+          </Button>
+          <span className="w-14 text-sm text-muted-foreground tabular-nums">/ {available}</span>
+        </div>
+        <ToggleGroup
+          type="single"
+          variant="outline"
+          size="sm"
+          value={preset}
+          onValueChange={(v) => v && onChange(v === "all" ? undefined : real)}
+          disabled={available === 0}
+        >
+          <ToggleGroupItem
+            value="all"
+            className="bg-card px-3 data-[state=on]:bg-primary data-[state=on]:text-primary-foreground"
+          >
+            ทั้งหมด
+          </ToggleGroupItem>
+          {real !== undefined && (
+            <ToggleGroupItem
+              value="real"
+              disabled={available < real}
+              title={available < real ? `ในคลังมีไม่ถึง ${real} ข้อ` : undefined}
+              className="bg-card px-3 data-[state=on]:bg-primary data-[state=on]:text-primary-foreground"
+            >
+              เท่าข้อสอบจริง ({real})
+            </ToggleGroupItem>
+          )}
+        </ToggleGroup>
+      </div>
+    </div>
+  );
 }
