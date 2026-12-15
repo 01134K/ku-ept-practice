@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# KU-EPT Practice — เว็บฝึกทำข้อสอบ
 
-## Getting Started
-
-First, run the development server:
+## วิธีเปิดใช้งาน
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cd exam-web
+./run.sh          # ติดตั้งแพ็กเกจให้เอง (ถ้ายังไม่มี) แล้วเปิดเบราว์เซอร์ที่ http://localhost:3000
+./run.sh prod     # โหมด build (เพิ่ม JSON แล้วต้องรันใหม่)
+PORT=4000 ./run.sh
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **หน้าแรก (`/`)** — หน้าก่อนเข้าสอบ: เลือกบท ตั้งเวลา สลับตัวเลือกได้ และดูประวัติคะแนน
+- **`/exam`** — หน้าทำข้อสอบ (บันทึกคำตอบอัตโนมัติ ถ้าปิดหน้าไปก็กลับมาทำต่อได้)
+- **`/result?id=...`** — ผลคะแนน เฉลย และเหตุผลของแต่ละข้อ
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+คะแนนเก็บใน localStorage ของเบราว์เซอร์ (อยู่ในเครื่อง/เบราว์เซอร์ที่ใช้ทำเท่านั้น)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## การสลับข้อ
 
-## Learn More
+- **บท** (ไฟล์ JSON แต่ละไฟล์) เรียงตาม `order` เสมอ ไม่สลับ
+- **ข้อ** ในแต่ละบทสลับใหม่ทุกครั้ง (ปิดได้ด้วย `"shuffle": false`)
+- ข้อที่อยู่ในบทความ (passage) สลับตามบทความ ถ้าไม่อยากให้สลับ (เช่น Cloze) ใส่ `"shuffleQuestions": false`
 
-To learn more about Next.js, take a look at the following resources:
+## เพิ่มข้อสอบ
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+สร้างไฟล์ `.json` ใหม่ใน `data/chapters/` (เช่น `04-structure-set2.json`) แล้วรีเฟรชหน้าเว็บ บทใหม่จะขึ้นเอง
+ถ้า JSON ผิด หน้าเว็บจะแจ้งชื่อไฟล์และจุดที่ผิด
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+> ถ้ารันแบบ `npm run build && npm start` ต้อง build ใหม่หลังเพิ่มไฟล์
 
-## Deploy on Vercel
+### แบบข้อเดี่ยว (Structure)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```json
+{
+  "id": "structure-set2",
+  "order": 4,
+  "title": "Part I: Structure (ชุดที่ 2)",
+  "titleTh": "โครงสร้างประโยค",
+  "directions": "Choose the most appropriate word or phrase for each blank.",
+  "directionsTh": "เลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่าง",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "She _____ to school every day.",
+      "choices": ["go", "goes", "going", "gone"],
+      "answer": 2,
+      "explanation": "ประธาน **She** เป็นเอกพจน์ ใช้ Present simple ต้องเติม -s\n\nย่อหน้าใหม่ใช้บรรทัดว่าง",
+      "choiceNotes": ["ผิด — ...", "ถูก — ...", "ผิด — ...", "ผิด — ..."],
+      "tip": "เทคนิคตัดตัวเลือก (ไม่ใส่ก็ได้)"
+    }
+  ]
+}
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### แบบมีบทความ (Cloze / Reading)
+
+```json
+{
+  "id": "reading-set2",
+  "order": 6,
+  "title": "Part III: Reading (ชุดที่ 2)",
+  "passages": [
+    {
+      "id": "p1",
+      "title": "ชื่อบทความ",
+      "shuffleQuestions": true,
+      "numberedParagraphs": true,
+      "paragraphs": ["ย่อหน้าที่ 1 ...", "ย่อหน้าที่ 2 ..."],
+      "questions": [
+        { "id": "r1", "prompt": "What is the main idea?", "choices": ["...", "...", "...", "..."], "answer": 1, "explanation": "..." }
+      ]
+    }
+  ]
+}
+```
+
+สำหรับ Cloze ให้ใส่ `[[id ของข้อ]]` ตรงตำแหน่งช่องว่างในบทความ เช่น `"a Senate inquiry [[c26]] the status..."` และข้อนั้นไม่ต้องมี `prompt`
+
+### กติกาของแต่ละช่อง
+
+| ช่อง | ต้องมี | ความหมาย |
+|---|---|---|
+| `id` (บท) | ✓ | ห้ามซ้ำกับไฟล์อื่น (ใช้ผูกกับประวัติคะแนน อย่าเปลี่ยนภายหลัง) |
+| `order` | | ลำดับบท เลขน้อยมาก่อน |
+| `title` | ✓ | ชื่อบท |
+| `id` (ข้อ) | ✓ | ห้ามซ้ำภายในไฟล์เดียวกัน |
+| `choices` | ✓ | ตัวเลือก (อย่างน้อย 2) |
+| `answer` | ✓ | เลขตัวเลือกที่ถูก **เริ่มนับจาก 1** |
+| `explanation` | ✓ | เหตุผลของคำตอบ ใช้ `**ตัวหนา**` และ `\n` ขึ้นบรรทัดใหม่ได้ |
+| `choiceNotes` | | เหตุผลรายตัวเลือก ต้องมีจำนวนเท่ากับ `choices` |
+| `tip` | | เทคนิค แสดงในกล่องสีเหลืองตอนดูเฉลย |

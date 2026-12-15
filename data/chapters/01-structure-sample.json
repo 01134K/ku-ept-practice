@@ -1,0 +1,110 @@
+{
+  "id": "structure-sample",
+  "order": 1,
+  "title": "Part I: Structure",
+  "titleTh": "โครงสร้างประโยค (ไวยากรณ์)",
+  "source": "ข้อสอบตัวอย่าง KU-EPT (EPT_sample_PR.pdf)",
+  "directions": "Choose the most appropriate word or phrase for each blank.",
+  "directionsTh": "เลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่าง",
+  "shuffle": true,
+  "questions": [
+    {
+      "id": "s1",
+      "prompt": "UV rays emitted by _____ sun can cause skin cancer.",
+      "choices": ["the", "–", "a", "an"],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Article (คำนำหน้านาม)** คือคำเล็ก ๆ ที่วางหน้าคำนาม ได้แก่ a / an / the\n\n**the** ใช้กับสิ่งที่ผู้พูดและผู้ฟังรู้ว่าหมายถึงอันไหน และใช้กับ **สิ่งที่มีหนึ่งเดียวในโลก** เช่น the sun (ดวงอาทิตย์), the moon (ดวงจันทร์), the earth (โลก), the sky (ท้องฟ้า)\n\nดวงอาทิตย์มีดวงเดียว ทุกคนรู้ว่าหมายถึงดวงไหน จึงต้องใช้ **the sun**",
+      "choiceNotes": [
+        "ถูก — สิ่งที่มีหนึ่งเดียวในโลกใช้ the",
+        "ผิด — sun เป็นคำนามนับได้ (Countable noun = นามที่นับเป็นหน่วยได้) รูปเอกพจน์ (หนึ่งสิ่ง) จะยืนเปล่า ๆ ไม่ได้ ต้องมีคำนำหน้า",
+        "ผิด — a แปลว่า 'อันใดอันหนึ่ง ไม่เจาะจง' แต่ดวงอาทิตย์มีดวงเดียว เจาะจงอยู่แล้ว",
+        "ผิด — an ใช้หน้าคำที่ขึ้นต้นด้วยเสียงสระ (a, e, i, o, u) แต่ sun ขึ้นต้นด้วยเสียง /s/ และความหมายก็ผิดเหมือนข้อ a"
+      ],
+      "tip": "เห็นคำว่า sun, moon, earth, world, sky, sea → นึกถึง the ก่อนเลย"
+    },
+    {
+      "id": "s2",
+      "prompt": "It _____ me a lot to have my hair done last week.",
+      "choices": ["cost", "costs", "was costed", "was costing"],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Tense (กาล — รูปกริยาที่บอกเวลา)** ร่วมกับ **Irregular verb (กริยาที่ผันไม่ปกติ)**\n\n1) คำบอกเวลา **last week** (สัปดาห์ที่แล้ว) = เหตุการณ์จบแล้วในอดีต → ใช้ **Past simple (อดีตธรรมดา)**\n2) กริยา cost (มีราคา/ทำให้เสีย) ผันเป็น **cost – cost – cost** (ทั้ง 3 ช่องเหมือนกัน) ดังนั้นรูปอดีตคือ **cost**\n\nโครงสร้าง: **It costs + คน + จำนวนเงิน/a lot + to V** = 'การทำ... ทำให้ใครเสียเงินเท่าไร'",
+      "choiceNotes": [
+        "ถูก — cost ช่อง 2 (อดีต) = cost",
+        "ผิด — costs เป็นปัจจุบัน (Present simple) ไม่เข้ากับ last week",
+        "ผิด — 'was costed' เป็น Passive voice (ประโยคถูกกระทำ) แต่ประโยคนี้ It (การทำผม) เป็นผู้ทำให้เสียเงินเอง ไม่ได้ถูกกระทำ และในความหมายนี้ cost ไม่ใช้รูป passive",
+        "ผิด — 'was costing' เป็น Past continuous (อดีตกำลังทำ) ใช้กับเหตุการณ์ที่กำลังดำเนินอยู่ ณ ขณะหนึ่ง แต่ข้อนี้เป็นเรื่องที่จบไปแล้วครั้งเดียว"
+      ],
+      "tip": "หาคำบอกเวลาในประโยคก่อน (last week, yesterday, ago → อดีต) แล้วตัดตัวเลือกที่ tense ไม่ตรงทิ้ง"
+    },
+    {
+      "id": "s3",
+      "prompt": "Not many of his colleagues like Peter because he is such a _____ guy.",
+      "choices": ["bad-temper", "bad-tempering", "bad-tempered", "bad-tempers"],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Compound adjective (คำคุณศัพท์ประสม)** = คำคุณศัพท์ (คำที่บอกลักษณะของคำนาม) ที่เกิดจากการเอาหลายคำมาต่อกันด้วยขีด -\n\nตำแหน่งช่องว่างอยู่ระหว่าง **such a ___ guy** → หน้าคำนาม guy ต้องเป็น **คุณศัพท์** เพื่อบอกว่าเขาเป็นคนแบบไหน\n\nสูตรที่ใช้บ่อย: **คุณศัพท์ + คำนาม + -ed** = 'มีลักษณะ...'\n• bad + temper (อารมณ์) + ed → **bad-tempered** = อารมณ์ร้าย\n• blue + eye + ed → blue-eyed = ตาสีฟ้า\n• kind + heart + ed → kind-hearted = ใจดี",
+      "choiceNotes": [
+        "ผิด — bad-temper เป็นคำนาม (อารมณ์ร้าย) ไม่ใช่คำที่บอกลักษณะ",
+        "ผิด — ไม่มีคำนี้ในภาษาอังกฤษ temper ในความหมายนี้ไม่ได้ใช้เป็นกริยาแล้วเติม -ing",
+        "ถูก — คุณศัพท์ประสมรูป 'คุณศัพท์ + นาม + ed'",
+        "ผิด — bad-tempers เป็นคำนามพหูพจน์ (หลายอัน) วางขยาย guy ไม่ได้"
+      ],
+      "tip": "ช่องว่างอยู่ระหว่าง a/the กับคำนาม → ต้องการคุณศัพท์ ตัดรูปคำนามทิ้งก่อน"
+    },
+    {
+      "id": "s4",
+      "prompt": "It is practical _____ alternative energy sources to replace traditional ones.",
+      "choices": ["to invest in", "investing at", "to invest with", "investing on"],
+      "answer": 1,
+      "explanation": "ข้อนี้วัด 2 เรื่องพร้อมกัน\n\n1) **โครงสร้าง It is + คุณศัพท์ + to V** — It ในที่นี้เป็น **ประธานหลอก (Dummy subject)** คือมาจองที่ประธานไว้ก่อน ตัวประธานจริงคือส่วน 'to invest in...' ที่ตามมา เช่น It is important to sleep early. (การนอนเร็วนั้นสำคัญ)\n\n2) **Collocation (คำที่มักใช้คู่กัน)** — invest ต้องตามด้วย **in** เสมอ: **invest in** something = ลงทุนใน...\n\nรวมกันจึงได้ **to invest in**",
+      "choiceNotes": [
+        "ถูก — It is practical + to V และ invest คู่กับ in",
+        "ผิด — invest ไม่ใช้คู่กับ at",
+        "ผิด — รูป to V ถูก แต่ invest with ผิดคู่คำ (with ใช้กับ 'ลงทุนร่วมกับใคร' ไม่ใช่ลงทุนในอะไร)",
+        "ผิด — invest ไม่ใช้คู่กับ on"
+      ],
+      "tip": "ทำทีละชั้น: ชั้นแรกดูโครงสร้าง (to V หรือ V-ing) ชั้นสองดูคำบุพบท (in/at/with/on) ที่ต้องจำเป็นคู่"
+    },
+    {
+      "id": "s5",
+      "prompt": "The wonderful thing about microwaves is that _____ clouds, smoke, haze, and water vapor.",
+      "choices": ["can travel through", "traveling through", "they can travel through", "to travel through"],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Noun clause (อนุประโยคที่ทำหน้าที่เป็นคำนาม)**\n\n**Clause (อนุประโยค)** = กลุ่มคำที่มีทั้ง **ประธาน (Subject = ผู้ทำ)** และ **กริยาแท้ (Finite verb = กริยาที่ผันตามประธานและเวลาได้)**\n\nคำว่า **that** ในที่นี้เปิดอนุประโยคใหม่ ดังนั้นหลัง that ต้องมีครบ **ประธาน + กริยา**\n\nthat **they** (= microwaves) **can travel through** clouds... → มีประธาน they และกริยา can travel ครบ",
+      "choiceNotes": [
+        "ผิด — มีกริยา can travel แต่ขาดประธาน",
+        "ผิด — traveling เป็นกริยาไม่แท้ (V-ing) และไม่มีประธาน จึงไม่เป็นอนุประโยค",
+        "ถูก — มีประธาน they + กริยาแท้ can travel ครบ",
+        "ผิด — to travel เป็นกริยาไม่แท้ (to V) และไม่มีประธาน"
+      ],
+      "tip": "เห็น that / because / when / if ตามด้วยช่องว่าง → เช็กว่าหลังคำเชื่อมมี 'ประธาน + กริยาแท้' ครบหรือยัง"
+    },
+    {
+      "id": "s6",
+      "prompt": "Swiss adventurers are preparing _____ solar-powered plane for _____ first international flight next month.",
+      "choices": ["its / their", "theirs / their", "theirs / its", "their / its"],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Possessive adjective (คุณศัพท์แสดงความเป็นเจ้าของ)** เช่น my, your, his, her, its, our, their ซึ่ง **ต้องวางหน้าคำนามเสมอ**\n\nเทียบกับ **Possessive pronoun (สรรพนามแสดงความเป็นเจ้าของ)** เช่น mine, yours, theirs ซึ่ง **ยืนเดี่ยว ๆ** แทนทั้งก้อน 'ของ... + คำนาม' จึงวางหน้าคำนามไม่ได้\n\nช่องที่ 1: เครื่องบินเป็นของ Swiss adventurers (นักผจญภัยหลายคน = พหูพจน์) → **their** plane\nช่องที่ 2: เที่ยวบินแรกเป็นของเครื่องบิน (สิ่งของ 1 ชิ้น = เอกพจน์) → **its** first flight",
+      "choiceNotes": [
+        "ผิด — ช่องแรกเจ้าของคือคนหลายคน ต้องใช้ their ไม่ใช่ its",
+        "ผิด — theirs วางหน้าคำนามไม่ได้ และช่องสองเจ้าของคือเครื่องบิน ต้องใช้ its",
+        "ผิด — theirs วางหน้าคำนาม plane ไม่ได้",
+        "ถูก — their (ของนักผจญภัย) / its (ของเครื่องบิน)"
+      ],
+      "tip": "ถามตัวเองทุกช่องว่า 'ของใคร?' แล้วดูว่าเจ้าของเป็นเอกพจน์หรือพหูพจน์ / คนหรือสิ่งของ"
+    },
+    {
+      "id": "s7",
+      "prompt": "A flood warning has been issued for people living on both sides of the Chao Phraya River to _____ their belongings to higher places.",
+      "choices": ["rise", "raise", "arise", "arisen"],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Transitive verb (สกรรมกริยา — กริยาที่ต้องมีกรรม)** กับ **Intransitive verb (อกรรมกริยา — กริยาที่ไม่ต้องมีกรรม)**\n\n**กรรม (Object)** = สิ่งที่ถูกกระทำ\n\n• **raise** = ยก/ทำให้บางสิ่งสูงขึ้น → ต้องมีกรรม เช่น raise your hand\n• **rise** = (ตัวเอง) ขึ้น เช่น The sun rises. → ไม่มีกรรม\n• **arise** = เกิดขึ้น (ปัญหา/โอกาส) → ไม่มีกรรม\n\nหลังช่องว่างมี **their belongings** (ข้าวของของพวกเขา) เป็นกรรม คือสิ่งที่ถูกยก → ต้องใช้ **raise**",
+      "choiceNotes": [
+        "ผิด — rise ไม่มีกรรม แต่ประโยคนี้มีกรรม their belongings",
+        "ถูก — raise + กรรม = ยกของขึ้น",
+        "ผิด — arise แปลว่าเกิดขึ้น ไม่มีกรรม ความหมายไม่เข้า",
+        "ผิด — arisen เป็นกริยาช่อง 3 วางหลัง to ไม่ได้ (หลัง to ต้องเป็นกริยาช่อง 1)"
+      ],
+      "tip": "ดูคำหลังช่องว่าง: มีคำนามที่ถูกกระทำตามมา → เลือกกริยาที่ต้องมีกรรม (raise, lay, set)"
+    }
+  ]
+}

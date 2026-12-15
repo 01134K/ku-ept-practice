@@ -1,0 +1,79 @@
+{
+  "id": "cloze-sample",
+  "order": 2,
+  "title": "Part II: Cloze Test",
+  "titleTh": "เติมคำในบทความ",
+  "source": "ข้อสอบตัวอย่าง KU-EPT (EPT_sample_PR.pdf)",
+  "directions": "Choose the most appropriate word or phrase for each blank.",
+  "directionsTh": "อ่านบทความแล้วเลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่างแต่ละช่อง",
+  "shuffle": true,
+  "passages": [
+    {
+      "id": "koala",
+      "title": "Koalas in Australia",
+      "shuffleQuestions": false,
+      "paragraphs": [
+        "The Australian government has angered koala conservationists by again delaying a decision on whether to add the national icon to the country's endangered species list. Last year, a Senate inquiry [[c26]] the status, health, and sustainability of Australia's koala population heard that there could be as few as 43,000 koalas left in the country. Millions [[c27]] since the arrival of European settlers in the 18th century. Numbers were slashed again during open hunting seasons in the early 20th century and, in recent decades, tens of thousands have died [[c28]] habitat destruction, disease – including Chlamydia and retrovirus – and dog attacks. On average, four koalas are admitted every week to Australia Zoo Wildlife Hospital, [[c29]], after being hit by cars. The animals are also vulnerable to bushfires and drought."
+      ],
+      "questions": [
+        {
+          "id": "c26",
+          "choices": ["into", "with", "for", "at"],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Collocation (คำที่มักใช้คู่กัน)** ของคำนาม inquiry\n\n**inquiry** = การสอบสวน / การไต่สวนอย่างเป็นทางการ และใช้คู่กับ **into** เสมอ\n**an inquiry into + เรื่อง** = การสอบสวนเรื่อง...\n\nอ่านรวม: a Senate inquiry **into** the status, health, and sustainability... = การไต่สวนของวุฒิสภาเรื่องสถานะ สุขภาพ และความยั่งยืนของประชากรโคอาลา\n\nคำอื่นที่ใช้ into ในความหมายเดียวกัน: investigation into, research into, look into",
+          "choiceNotes": [
+            "ถูก — inquiry into = การสอบสวนเรื่อง...",
+            "ผิด — inquiry with ไม่ใช่คู่คำที่ถูกต้องในความหมายนี้",
+            "ผิด — inquiry for ไม่ใช้ในความหมาย 'สอบสวนเรื่อง'",
+            "ผิด — inquiry at ใช้บอกสถานที่ ไม่ใช่เรื่องที่ถูกสอบสวน"
+          ],
+          "tip": "คำนามที่แปลว่า 'การสืบ/การค้นลงไปในเรื่อง' (inquiry, investigation, research) มักคู่กับ into — นึกภาพ 'เจาะลงไปข้างใน'"
+        },
+        {
+          "id": "c27",
+          "choices": ["have killed", "have been killed", "killed", "were killed"],
+          "answer": 2,
+          "explanation": "ข้อนี้วัด 2 เรื่องพร้อมกัน\n\n1) **Tense (กาล)** — คำว่า **since + จุดเวลาในอดีต** (since the arrival of European settlers) บอกว่าเหตุการณ์เริ่มในอดีตและต่อเนื่องมาถึงปัจจุบัน → ใช้ **Present perfect (have/has + V3)**\n\n2) **Voice (มุมมองประโยค)** — ประธาน Millions (โคอาลานับล้านตัว) เป็น **ผู้ถูกฆ่า** ไม่ใช่ผู้ฆ่า → ต้องใช้ **Passive voice (ประโยคถูกกระทำ) = be + V3**\n\nรวมกัน: have + **been** + killed = **have been killed** (ถูกฆ่าไปแล้ว)",
+          "choiceNotes": [
+            "ผิด — tense ถูก แต่เป็นประโยคกระทำ (active) จะแปลว่าโคอาลาไปฆ่าคนอื่น",
+            "ถูก — Present perfect + Passive",
+            "ผิด — Past simple และเป็นประโยคกระทำ",
+            "ผิด — เป็น passive ถูก แต่ Past simple ไม่ใช้กับ since"
+          ],
+          "tip": "เห็น since / for + ช่วงเวลา → มองหา have/has ก่อน แล้วค่อยถามว่าประธาน 'ทำเอง' หรือ 'ถูกทำ'"
+        },
+        {
+          "id": "c28",
+          "choices": ["in spite of", "in addition to", "contrary to", "as a result of"],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Connector (คำเชื่อม)** ที่บอกความสัมพันธ์ของความคิด\n\nอ่านประโยค: tens of thousands have died ___ habitat destruction, disease... and dog attacks.\n= โคอาลาหลายหมื่นตัวตาย ___ การทำลายที่อยู่อาศัย โรค และการถูกสุนัขกัด\n\nสิ่งที่ตามมาเป็น **สาเหตุ** ของการตาย → ต้องใช้คำเชื่อมบอก **เหตุ–ผล**\n**as a result of** = เป็นผลมาจาก / เนื่องจาก",
+          "choiceNotes": [
+            "ผิด — in spite of = แม้ว่า (บอกความขัดแย้ง) ความหมายไม่เข้า",
+            "ผิด — in addition to = นอกจาก... แล้ว (บอกการเพิ่มเติม)",
+            "ผิด — contrary to = ตรงกันข้ามกับ",
+            "ถูก — as a result of = เป็นผลมาจาก (บอกสาเหตุ)"
+          ],
+          "tip": "แปลความสัมพันธ์ของ 2 ฝั่งก่อน: เหตุ–ผล / ขัดแย้ง / เพิ่มเติม แล้วค่อยเลือกคำเชื่อมที่อยู่ในกลุ่มนั้น"
+        },
+        {
+          "id": "c29",
+          "choices": [
+            "the country's largest wildlife hospital",
+            "the country's wildlife largest hospital",
+            "the country's largest hospital wildlife",
+            "the country's hospital largest wildlife"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **ลำดับคำในนามวลี (Noun phrase = กลุ่มคำที่มีคำนามเป็นแกน)**\n\nช่องนี้เป็น **Appositive (ส่วนขยายนามที่วางซ้อนต่อท้าย)** คือคั่นด้วย comma เพื่ออธิบายเพิ่มว่า Australia Zoo Wildlife Hospital คืออะไร\n\nลำดับที่ถูกในภาษาอังกฤษ:\n**ตัวกำหนด (the country's) → คุณศัพท์ (largest) → นามที่ทำหน้าที่ขยาย (wildlife) → คำนามหลัก (hospital)**\n\nคำนามหลัก (Head noun) ต้องอยู่ท้ายสุดเสมอ และ wildlife ซึ่งเป็นคำนามที่ทำหน้าที่ขยาย (บอกว่าโรงพยาบาลประเภทไหน) ต้องชิดติดกับ hospital\n→ the country's largest wildlife hospital = โรงพยาบาลสัตว์ป่าที่ใหญ่ที่สุดของประเทศ",
+          "choiceNotes": [
+            "ถูก — ตัวกำหนด + คุณศัพท์ + นามขยาย + นามหลัก",
+            "ผิด — largest ต้องอยู่หน้า wildlife ไม่ใช่แทรกระหว่าง wildlife กับ hospital",
+            "ผิด — คำนามหลัก hospital ต้องอยู่ท้ายสุด",
+            "ผิด — ลำดับสลับทั้งหมด คำนามหลักไม่อยู่ท้าย"
+          ],
+          "tip": "หาคำนามหลัก (สิ่งที่ประโยคพูดถึงจริง ๆ) แล้ววางไว้ท้ายสุด จากนั้นคำขยายที่ 'เป็นประเภท' จะอยู่ชิดที่สุด"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "reading-sample",
+  "order": 3,
+  "title": "Part III: Reading",
+  "titleTh": "การอ่าน",
+  "source": "ข้อสอบตัวอย่าง KU-EPT (EPT_sample_PR.pdf)",
+  "directions": "Read the passage and choose the most appropriate answer for each question.",
+  "directionsTh": "อ่านบทความแล้วเลือกคำตอบที่เหมาะสมที่สุดสำหรับแต่ละคำถาม",
+  "shuffle": true,
+  "passages": [
+    {
+      "id": "meat",
+      "title": "Choosing Leaner Meats",
+      "shuffleQuestions": true,
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "If you do not want to pay hefty prices for imported beef, try buffalo meat, which may not have the organic label but will be grass-fed and leaner than cow meat. That will satisfy your craving for red meat. Fresh meat markets in Bangkok and the Northeast mostly sell cow meat, but if you are living in the North, the markets mainly sell buffalo meat.",
+        "As for white meat, veal is often considered white meat in culinary or cultural contexts. You can go for veal and eat no more than four ounces per meal. A four-oz serving of veal contains 0.115 oz of fat while a three-oz portion of skinless chicken breast contains 0.105 oz of fat.",
+        "A much leaner and tastier alternative to chicken is turkey with its white and dark meats that are packed with a gamy flavor.",
+        "Now that you are getting the go-ahead for meats, don't forget to take everything in moderation and make sure to trim the fats. For optimal health, balance your diet with whole grains, nuts, seeds, fruits, and vegetables."
+      ],
+      "questions": [
+        {
+          "id": "r41",
+          "prompt": "The word \"hefty\" in paragraph 1 refers to _____.",
+          "choices": ["moderate", "reasonable", "cheap", "high"],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — บริบท (Context) คือข้อความรอบ ๆ คำที่ช่วยบอกความหมาย\n\nประโยค: If you do not want to pay **hefty** prices for **imported** beef, try buffalo meat...\n= ถ้าคุณไม่อยากจ่ายราคา ___ สำหรับเนื้อวัว **นำเข้า** ก็ลองเนื้อควายแทน\n\nเบาะแส:\n• ของ **นำเข้า** มักราคาแพง\n• ผู้เขียนเสนอ **ทางเลือกอื่น** เพราะคนไม่อยากจ่ายราคาแบบนี้ → ต้องเป็นราคาที่ไม่ดีสำหรับผู้ซื้อ\n\nดังนั้น hefty prices = ราคา **สูง** → **high**",
+          "choiceNotes": [
+            "ผิด — moderate = ปานกลาง ถ้าราคาปานกลางคงไม่ต้องหาทางเลือกอื่น",
+            "ผิด — reasonable = สมเหตุสมผล เป็นความหมายเชิงบวก ขัดกับ 'ไม่อยากจ่าย'",
+            "ผิด — cheap = ถูก ตรงข้ามกับบริบท",
+            "ถูก — high = สูง ตรงกับ 'ไม่อยากจ่าย' และ 'ของนำเข้า'"
+          ],
+          "tip": "ถ้าตัวเลือก 3 ตัวมีความหมายเชิงบวกคล้ายกัน (moderate, reasonable, cheap) แล้วมีตัวเดียวที่ต่างขั้ว ให้เช็กตัวที่ต่างนั้นก่อน"
+        },
+        {
+          "id": "r42",
+          "prompt": "What does \"craving\" in paragraph 1 mean?",
+          "choices": ["Taste", "Desire", "Choice", "Search"],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)**\n\nประโยค: That will **satisfy** your **craving** for red meat.\n= สิ่งนั้น (เนื้อควาย) จะ **ทำให้ ___ ของคุณที่มีต่อเนื้อแดง ได้รับการเติมเต็ม**\n\nเบาะแสสำคัญคือกริยา **satisfy** (ทำให้พอใจ / สนองความต้องการ) สิ่งที่ถูก 'สนอง' ได้ก็คือ **ความอยาก / ความต้องการ**\n\ncraving = ความอยากอย่างแรง → ใกล้เคียงที่สุดคือ **Desire** (ความปรารถนา ความอยาก)",
+          "choiceNotes": [
+            "ผิด — Taste = รสชาติ ใช้กับ satisfy ได้ไม่เป็นธรรมชาติ และไม่ใช่ความหมายของ craving",
+            "ถูก — Desire = ความอยาก ความต้องการ",
+            "ผิด — Choice = ทางเลือก",
+            "ผิด — Search = การค้นหา"
+          ],
+          "tip": "ดูกริยาที่มาคู่กับคำศัพท์ที่ถาม (satisfy + ___) — คู่คำมักบอกความหมายได้"
+        },
+        {
+          "id": "r43",
+          "prompt": "Which is NOT true about buffalo meat?",
+          "choices": [
+            "It is not expensive, and it is a local product in the North.",
+            "It is grass-fed and so is leaner than cow meat.",
+            "It can satisfy your desire for red meat.",
+            "It tastes as good as red meat although it is not."
+          ],
+          "answer": 4,
+          "explanation": "คำถามแบบ **NOT true (ข้อใดไม่จริง)** ต้องหาข้อมูลยืนยันให้ได้ 3 ตัวเลือก ตัวที่เหลือ (ขัดกับบทความหรือบทความไม่ได้บอก) คือคำตอบ\n\nตัวเลือก 4 บอกว่า 'เนื้อควายอร่อยเท่าเนื้อแดง **แม้ว่ามันจะไม่ใช่เนื้อแดง**' — แต่ย่อหน้าที่ 1 บอกว่าเนื้อควาย 'will satisfy your craving for **red meat**' แปลว่าเนื้อควาย **เป็นเนื้อแดง** อยู่แล้ว และบทความไม่ได้เปรียบเทียบรสชาติเลย → **ไม่จริง**",
+          "choiceNotes": [
+            "จริง — ผู้เขียนเสนอเนื้อควายแทนเนื้อนำเข้าราคาแพง (= ไม่แพง) และตลาดในภาคเหนือขายเนื้อควายเป็นหลัก (= สินค้าท้องถิ่น)",
+            "จริง — 'will be grass-fed and leaner than cow meat'",
+            "จริง — 'That will satisfy your craving for red meat' (craving = desire)",
+            "ไม่จริง — เนื้อควายเป็นเนื้อแดง และบทความไม่ได้พูดถึงรสชาติ"
+          ],
+          "tip": "ข้อ NOT true: ขีดถูกตัวเลือกที่หาหลักฐานเจอทีละข้อ อย่าเลือกจากความรู้สึก"
+        },
+        {
+          "id": "r44",
+          "prompt": "What is the author's advice?",
+          "choices": [
+            "Eat buffalo meat that has an organic label.",
+            "Eat chicken, which is leaner and tastier than turkey.",
+            "Eat meat in moderation.",
+            "Eat a good balance of various kinds of meats."
+          ],
+          "answer": 3,
+          "explanation": "คำถามนี้ถาม **คำแนะนำของผู้เขียน** มักอยู่ในย่อหน้าสุดท้าย\n\nย่อหน้าที่ 4: don't forget to take everything **in moderation** = อย่าลืมกินทุกอย่างแต่ **พอประมาณ**\n\n→ ตรงกับ **Eat meat in moderation.**\n\n**moderation** = ความพอดี ไม่มากเกินไป",
+          "choiceNotes": [
+            "ผิด — บทความบอกว่าเนื้อควาย 'may not have the organic label' (อาจไม่มีฉลากออร์แกนิก)",
+            "ผิด — กลับด้าน บทความบอกว่า turkey ลีนและอร่อยกว่า chicken",
+            "ถูก — 'take everything in moderation'",
+            "ผิด — บทความให้สมดุลอาหารด้วยธัญพืช ถั่ว เมล็ดพืช ผลไม้ และผัก ไม่ใช่เนื้อหลายชนิด"
+          ],
+          "tip": "ระวังตัวลวงแบบ 'กลับด้าน' (A กว่า B → B กว่า A) และแบบ 'ใช้คำในบทความแต่ความหมายผิด' (balance)"
+        },
+        {
+          "id": "r45",
+          "prompt": "According to the passage, which of the following is NOT true?",
+          "choices": [
+            "Turkey contains less fat than chicken.",
+            "Cow meat contains more fat than buffalo meat.",
+            "It's easier to buy cow meat in the Northeast than in the North.",
+            "Veal has about the same amount of fat as chicken."
+          ],
+          "answer": 4,
+          "explanation": "คำถามแบบ **NOT true** — ยืนยันตัวเลือกที่จริงให้ได้ 3 ตัว\n\n1) ย่อหน้า 3: turkey เป็น 'a much **leaner** ... alternative to chicken' (leaner = ไขมันน้อยกว่า) → จริง\n2) ย่อหน้า 1: buffalo meat is 'leaner than cow meat' = เนื้อวัวมีไขมันมากกว่า → จริง\n3) ย่อหน้า 1: ภาคอีสานขายเนื้อวัวเป็นส่วนใหญ่ ส่วนภาคเหนือขายเนื้อควาย → จริง\n\nตัวเลือก 4 จึงเป็นคำตอบ — ตัวเลข 0.115 กับ 0.105 ดูใกล้กัน แต่เป็นการเทียบ **คนละขนาด** (veal 4 ออนซ์ vs chicken 3 ออนซ์) บทความไม่ได้สรุปว่าไขมันพอ ๆ กัน และถ้าคิดต่อ 1 ออนซ์จะได้ veal ≈ 0.029 กับ chicken ≈ 0.035 ซึ่งไม่เท่ากัน",
+          "choiceNotes": [
+            "จริง — turkey 'much leaner' กว่า chicken",
+            "จริง — buffalo 'leaner than cow meat'",
+            "จริง — Northeast ขายเนื้อวัวเป็นหลัก ภาคเหนือขายเนื้อควาย",
+            "ไม่จริง — ตัวเลขเทียบคนละปริมาณ บทความไม่ได้บอกว่าไขมันเท่ากัน"
+          ],
+          "tip": "เจอตัวเลขในบทความ ให้เช็กหน่วยและปริมาณที่เอามาเทียบว่าเท่ากันไหม ตัวลวงชอบใช้ตัวเลขที่ 'ดูใกล้กัน'"
+        }
+      ]
+    }
+  ]
+}
