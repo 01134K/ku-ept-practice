@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   BookOpenCheck,
+  ChevronDown,
   Clock,
   Download,
   HardDrive,
@@ -22,6 +23,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Checkbox } from "@/components/ui/checkbox";
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -51,6 +53,7 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
   const [current, setCurrent] = useState<InProgress | null>(null);
   const [history, setHistory] = useState<Attempt[]>([]);
   const [pending, setPending] = useState<Pending>(null);
+  const [setsOpen, setSetsOpen] = useState(false);
 
   useEffect(() => {
     // อ่าน localStorage หลัง mount เท่านั้น (ฝั่ง server ไม่มี)
@@ -230,20 +233,40 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
         </CardHeader>
 
         <CardContent className="space-y-6 py-5 text-base">
-          <section>
-            <div className="mb-2 flex items-center justify-between gap-2">
-              <h3 className="font-semibold">1. เลือกชุดข้อสอบ</h3>
-              {sets.length > 1 && (
-                <Button
-                  variant="link"
-                  className="h-auto p-0"
-                  onClick={() => setSetIds(setIds.length === sets.length ? [] : sets.map((x) => x.id))}
+          <Collapsible open={setsOpen} onOpenChange={setSetsOpen} className="rounded-xl border">
+            <CollapsibleTrigger className="flex w-full items-center gap-3 rounded-xl p-3 text-left hover:bg-muted/60">
+              <span className="min-w-0 flex-1">
+                <span className="block font-semibold">1. เลือกชุดข้อสอบ</span>
+                <span
+                  className={`block truncate text-sm ${setIds.length ? "text-muted-foreground" : "text-destructive"}`}
                 >
-                  {setIds.length === sets.length ? "ไม่เลือกเลย" : "เลือกทุกชุด"}
-                </Button>
+                  {setIds.length === 0
+                    ? "ยังไม่ได้เลือกชุด — แตะเพื่อเลือก"
+                    : `เลือก ${setIds.length}/${sets.length} ชุด · ${sets
+                        .filter((x) => setIds.includes(x.id))
+                        .map((x) => x.name)
+                        .join(", ")}`}
+                </span>
+              </span>
+              <Badge variant="secondary" className="shrink-0 tabular-nums">
+                {setIds.length}/{sets.length}
+              </Badge>
+              <ChevronDown
+                className={`size-5 shrink-0 text-muted-foreground transition-transform ${setsOpen ? "rotate-180" : ""}`}
+              />
+            </CollapsibleTrigger>
+            <CollapsibleContent className="space-y-2 border-t p-3">
+              {sets.length > 1 && (
+                <div className="flex justify-end">
+                  <Button
+                    variant="link"
+                    className="h-auto p-0"
+                    onClick={() => setSetIds(setIds.length === sets.length ? [] : sets.map((x) => x.id))}
+                  >
+                    {setIds.length === sets.length ? "ไม่เลือกเลย" : "เลือกทุกชุด"}
+                  </Button>
+                </div>
               )}
-            </div>
-            <div className="space-y-2">
               {sets.map((set) => (
                 <Label
                   key={set.id}
@@ -256,7 +279,7 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
                     onCheckedChange={(v) => toggleSet(set.id, v === true)}
                     className="mt-1"
                   />
-                  <span className="flex-1 leading-snug">
+                  <span className="min-w-0 flex-1 leading-snug">
                     <span className="font-medium">{set.name}</span>
                     <span className="mt-1 block text-sm text-muted-foreground">
                       {parts
@@ -265,14 +288,14 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
                         .join(" · ")}
                     </span>
                   </span>
-                  <Badge variant="outline" className="tabular-nums">
+                  <Badge variant="outline" className="shrink-0 tabular-nums">
                     {set.total} ข้อ
                   </Badge>
                 </Label>
               ))}
               {sets.length === 0 && <p className="text-muted-foreground">ยังไม่มีไฟล์ข้อสอบใน data/chapters</p>}
-            </div>
-          </section>
+            </CollapsibleContent>
+          </Collapsible>
 
           <section>
             <h3 className="mb-1 font-semibold">2. จำนวนข้อที่ใช้ทดสอบ</h3>
@@ -287,11 +310,14 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
                 return (
                   <div
                     key={p.id}
-                    className={`flex flex-col gap-3 rounded-xl border p-3 sm:flex-row sm:items-center ${
+                    className={`flex flex-col gap-3 rounded-xl border p-3 md:flex-row md:items-center ${
                       n > 0 ? "border-primary bg-brand-soft" : ""
-                    }`}
+                    } ${avail === 0 ? "opacity-60" : ""}`}
                   >
-                    <Label htmlFor={`part-${p.id}`} className="flex flex-1 cursor-pointer items-start gap-3 text-base font-normal">
+                    <Label
+                      htmlFor={`part-${p.id}`}
+                      className="flex min-w-0 flex-1 cursor-pointer items-start gap-3 text-base font-normal"
+                    >
                       <Checkbox
                         id={`part-${p.id}`}
                         checked={n > 0}
@@ -299,36 +325,50 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
                         onCheckedChange={(v) => setCount(p.id, v === true ? undefined : 0)}
                         className="mt-1"
                       />
-                      <span className="flex-1 leading-snug">
+                      <span className="min-w-0 flex-1 leading-snug">
                         <span className="font-medium">{p.title}</span>
-                        {p.titleTh && <span className="text-muted-foreground"> — {p.titleTh}</span>}
+                        {p.titleTh && (
+                          <span className="block text-sm text-muted-foreground sm:inline sm:text-base">
+                            <span className="hidden sm:inline"> — </span>
+                            {p.titleTh}
+                          </span>
+                        )}
                         <span className="mt-1 block text-sm text-muted-foreground">
-                          มีในคลัง {avail} ข้อ
-                          {from.length > 0 && ` (จาก ${from.map((x) => `${x.name} ${x.counts[p.id]}`).join(", ")})`}
+                          มีในคลัง <strong className="text-foreground">{avail}</strong> ข้อ
                           {p.realCount && ` · ข้อสอบจริง ${p.realCount} ข้อ`}
                         </span>
+                        {from.length > 0 && (
+                          <span className="mt-1.5 flex flex-wrap gap-1">
+                            {from.map((x) => (
+                              <Badge key={x.id} variant="outline" className="bg-card font-normal">
+                                {x.name} · {x.counts[p.id]}
+                              </Badge>
+                            ))}
+                          </span>
+                        )}
                       </span>
                     </Label>
-                    <div className="flex items-center gap-2 pl-7 sm:pl-0">
+                    <div className="flex flex-wrap items-center gap-2 pl-7 md:shrink-0 md:pl-0">
                       <span className="text-sm text-muted-foreground">ใช้</span>
                       <Input
                         type="number"
+                        inputMode="numeric"
                         min={0}
                         max={avail}
                         value={n}
                         disabled={avail === 0}
                         onChange={(e) => setCount(p.id, Math.max(0, Math.floor(Number(e.target.value) || 0)))}
                         aria-label={`จำนวนข้อ ${p.title}`}
-                        className="h-9 w-20 bg-card text-center text-base tabular-nums"
+                        className="h-10 w-20 bg-card text-center text-base tabular-nums"
                       />
-                      <span className="text-sm text-muted-foreground tabular-nums">/ {avail}</span>
+                      <span className="text-sm text-muted-foreground tabular-nums">/ {avail} ข้อ</span>
                       {p.realCount !== undefined && avail >= p.realCount && n !== p.realCount && (
-                        <Button variant="outline" size="sm" onClick={() => setCount(p.id, p.realCount)}>
+                        <Button variant="outline" onClick={() => setCount(p.id, p.realCount)}>
                           เท่าข้อสอบจริง
                         </Button>
                       )}
                       {n !== avail && avail > 0 && (
-                        <Button variant="outline" size="sm" onClick={() => setCount(p.id, undefined)}>
+                        <Button variant="outline" onClick={() => setCount(p.id, undefined)}>
                           ทั้งหมด
                         </Button>
                       )}
@@ -481,7 +521,7 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
               return (
                 <div key={a.plan.id}>
                   {i > 0 && <Separator />}
-                  <div className="flex items-center gap-3 p-4">
+                  <div className="grid grid-cols-[auto_1fr] items-center gap-3 p-4 sm:flex">
                     <div
                       className={`grid size-14 shrink-0 place-items-center rounded-xl text-lg font-bold tabular-nums ${
                         p >= 60 ? "bg-ok-soft text-ok" : "bg-bad-soft text-bad"
@@ -499,25 +539,29 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
                           </Badge>
                         )}
                       </p>
-                      <p className="truncate text-sm text-muted-foreground">
-                        {formatDate(a.finishedAt)} · ใช้เวลา {formatDuration(a.finishedAt - a.startedAt)} ·{" "}
+                      <p className="text-sm text-muted-foreground">
+                        {formatDate(a.finishedAt)} · ใช้เวลา {formatDuration(a.finishedAt - a.startedAt)}
+                      </p>
+                      <p className="text-sm text-muted-foreground">
                         {Object.values(a.byChapter)
                           .map((c) => `${shortTitle(c.title)} ${c.correct}/${c.total}`)
-                          .join(", ")}
+                          .join(" · ")}
                       </p>
                     </div>
-                    <Button variant="outline" asChild>
-                      <Link href={`/result?id=${a.plan.id}`}>ดูเฉลย</Link>
-                    </Button>
-                    <Button
-                      variant="ghost"
-                      size="icon"
-                      aria-label="ลบผลสอบนี้"
-                      className="text-muted-foreground hover:text-destructive"
-                      onClick={() => setPending({ kind: "remove", id: a.plan.id })}
-                    >
-                      <Trash2 />
-                    </Button>
+                    <div className="col-span-2 flex justify-end gap-1 sm:col-span-1 sm:shrink-0">
+                      <Button variant="outline" asChild>
+                        <Link href={`/result?id=${a.plan.id}`}>ดูเฉลย</Link>
+                      </Button>
+                      <Button
+                        variant="ghost"
+                        size="icon"
+                        aria-label="ลบผลสอบนี้"
+                        className="text-muted-foreground hover:text-destructive"
+                        onClick={() => setPending({ kind: "remove", id: a.plan.id })}
+                      >
+                        <Trash2 />
+                      </Button>
+                    </div>
                   </div>
                 </div>
               );
