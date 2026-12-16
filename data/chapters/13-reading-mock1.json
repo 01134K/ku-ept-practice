@@ -1,0 +1,851 @@
+{
+  "id": "reading-mock1",
+  "set": "mock1",
+  "setName": "ชุดจำลอง 1 (Mock Test 1)",
+  "part": "reading",
+  "order": 3,
+  "title": "Part III: Reading",
+  "titleTh": "การอ่าน",
+  "directions": "Read the passage and choose the most appropriate answer for each question.",
+  "directionsTh": "อ่านบทความแล้วเลือกคำตอบที่เหมาะสมที่สุดสำหรับแต่ละคำถาม",
+  "passages": [
+    {
+      "id": "m1r-p1",
+      "title": "The Paperback Revolution",
+      "shuffleQuestions": true,
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "For most of history, books were costly objects. Before the twentieth century, a newly published novel in Britain was usually sold in a heavy hardback binding, and its price could equal a worker's wages for several days. As a result, serious reading was largely a privilege of the wealthy, while ordinary people depended on lending libraries or on borrowed copies passed from hand to hand.",
+        "Cheap books had existed before, but they had a poor reputation. In the nineteenth century, so-called \"penny dreadfuls\" offered sensational stories of crime and adventure printed on low-quality paper. Respectable publishers looked down on such material, and many of them believed that a low price would inevitably mean low literary value.",
+        "This assumption was challenged in 1935, when the British publisher Allen Lane launched Penguin Books. According to a well-known story, Lane was waiting at a railway station and could find nothing worth reading among the magazines on sale. He decided that good literature should be available for the price of a packet of cigarettes. His first ten titles included works by respected authors such as Ernest Hemingway and Agatha Christie, and they were sold not only in bookshops but also in train stations and chain stores.",
+        "Critics predicted that the venture would fail. Some booksellers feared that cheap editions would destroy their profits, and some authors worried that their work would be devalued. Instead, Penguin sold around three million copies in its first year. This success showed that there was a vast, previously ignored market of readers who wanted quality but could not afford traditional prices. Other publishers soon copied the format, and during the Second World War, paperbacks were sent in large numbers to soldiers, which spread the reading habit even further.",
+        "Today, paperbacks are so common that it is easy to forget how radical they once were. Their real achievement was not technical, since the printing methods they used were not new. It was a change in attitude: the idea that serious books belong to everyone, not only to those who can afford them. In this sense, the humble paperback did as much to democratize reading as public schools and libraries did."
+      ],
+      "questions": [
+        {
+          "id": "m1r01",
+          "prompt": "Which of the following is the best title for the passage?",
+          "choices": [
+            "The Life and Career of Allen Lane",
+            "Why Penny Dreadfuls Disappeared",
+            "How Printing Technology Lowered Book Prices",
+            "How Cheap Books Brought Serious Reading to Everyone"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Best title (ชื่อเรื่องที่เหมาะที่สุด)** — ชื่อเรื่องที่ดีต้องครอบคลุม **ใจความหลัก (Main idea)** ของทั้งบทความ ไม่แคบหรือกว้างเกินไป\n\nไล่ดูแต่ละย่อหน้า:\n• ย่อหน้า 1: หนังสือเคยแพง คนรวยเท่านั้นที่ได้อ่าน\n• ย่อหน้า 2–4: Penguin ทำหนังสือดีราคาถูกและขายได้มาก\n• ย่อหน้า 5 สรุปว่า \"the idea that **serious books belong to everyone**\" = หนังสือดี ๆ เป็นของทุกคน\n\nดังนั้นใจความหลักคือ **หนังสือราคาถูกทำให้ทุกคนเข้าถึงการอ่านหนังสือดีได้** → ตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — แคบเกินไป บทความพูดถึง Allen Lane แค่ย่อหน้า 3 และไม่ได้เล่าประวัติชีวิตเขา",
+            "ผิด — บทความไม่ได้บอกว่า penny dreadfuls หายไปเพราะอะไร",
+            "ผิด — ขัดกับย่อหน้า 5 ที่บอกว่า 'Their real achievement was not technical'",
+            "ถูก — ครอบคลุมทั้งบทความ: จากหนังสือแพงของคนรวย สู่หนังสือดีราคาถูกสำหรับทุกคน"
+          ],
+          "tip": "เห็นคำถาม best title → อ่านประโยคสรุปในย่อหน้าสุดท้าย แล้วตัดตัวเลือกที่พูดถึงแค่ย่อหน้าเดียวทิ้ง"
+        },
+        {
+          "id": "m1r02",
+          "prompt": "The word \"inevitably\" in paragraph 2 is closest in meaning to _____.",
+          "choices": [
+            "occasionally",
+            "unavoidably",
+            "surprisingly",
+            "rarely"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — บริบท (Context) คือข้อความรอบ ๆ คำที่ช่วยบอกความหมาย\n\nย่อหน้า 2: \"many of them believed that a low price would **inevitably** mean low literary value.\"\n= สำนักพิมพ์หลายแห่งเชื่อว่าราคาต่ำ ___ หมายถึงคุณค่าทางวรรณกรรมต่ำ\n\nเบาะแส: ประโยคก่อนหน้าบอกว่าสำนักพิมพ์ **ดูถูก (looked down on)** หนังสือราคาถูก แสดงว่าพวกเขาเชื่ออย่างมั่นใจว่า ราคาถูก = คุณภาพต่ำ **เสมอ / หลีกเลี่ยงไม่ได้**\n\ninevitably = อย่างหลีกเลี่ยงไม่ได้ → **unavoidably**",
+          "choiceNotes": [
+            "ผิด — occasionally = เป็นครั้งคราว อ่อนเกินไป ไม่เข้ากับความเชื่อที่มั่นใจ",
+            "ถูก — unavoidably = อย่างหลีกเลี่ยงไม่ได้ ความหมายเดียวกับ inevitably",
+            "ผิด — surprisingly = อย่างน่าประหลาดใจ ไม่มีอะไรน่าแปลกใจในความเชื่อนี้",
+            "ผิด — rarely = แทบจะไม่ ความหมายกลับขั้ว ขัดกับการที่สำนักพิมพ์ดูถูกหนังสือราคาถูก"
+          ],
+          "tip": "เห็นคำถามศัพท์ → ลองแทนตัวเลือกลงในประโยค แล้วดูว่าเข้ากับทัศนคติในประโยคก่อนหน้าหรือไม่"
+        },
+        {
+          "id": "m1r03",
+          "prompt": "The word \"they\" in paragraph 3 refers to _____.",
+          "choices": [
+            "respected authors",
+            "the magazines on sale",
+            "his first ten titles",
+            "packets of cigarettes"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง)** — ถามว่า **Pronoun (คำสรรพนาม = คำที่ใช้แทนคำนาม)** แทนคำนามตัวไหน\n\nย่อหน้า 3: \"**His first ten titles** included works by respected authors ..., and **they were sold** not only in bookshops but also in train stations and chain stores.\"\n\nวิธีคิด:\n1. they เป็นพหูพจน์ → ต้องแทนคำนามพหูพจน์\n2. ดูกริยา **were sold** (ถูกขาย) → สิ่งที่ถูกขายในร้านหนังสือและสถานีรถไฟคือ **หนังสือ**\n3. ประธานของประโยคแรกคือ **His first ten titles** (หนังสือ 10 เล่มแรกของเขา)\n\nดังนั้น they = **his first ten titles**",
+          "choiceNotes": [
+            "ผิด — นักเขียนไม่ได้ 'ถูกขาย' ในร้านหนังสือ",
+            "ผิด — นิตยสารอยู่คนละประโยค และเป็นสิ่งที่ Lane ไม่พอใจ ไม่ใช่สินค้าของ Penguin",
+            "ถูก — หนังสือ 10 เล่มแรกคือสิ่งที่ถูกขายในร้านหนังสือ สถานีรถไฟ และห้างร้าน",
+            "ผิด — บุหรี่ถูกใช้แค่เปรียบเทียบราคา ไม่ใช่สิ่งที่ Penguin ขาย"
+          ],
+          "tip": "เห็นคำถาม reference → ดูกริยาหลังคำสรรพนาม (were sold) แล้วถามว่า 'อะไรทำ/ถูกทำแบบนี้ได้'"
+        },
+        {
+          "id": "m1r04",
+          "prompt": "According to the passage, all of the following are true about Penguin Books EXCEPT that _____.",
+          "choices": [
+            "it used a new printing technology to reduce costs",
+            "its books were sold in places other than bookshops",
+            "it published works by well-known authors",
+            "some booksellers feared it would harm their profits"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **EXCEPT (ยกเว้น)** — ต้องหาตัวเลือกที่ **ไม่จริง** หรือบทความไม่ได้บอก ส่วนอีก 3 ข้อต้องหาหลักฐานยืนยันได้\n\nตัวเลือก 1 บอกว่า Penguin ใช้ **เทคโนโลยีการพิมพ์ใหม่** เพื่อลดต้นทุน\nแต่ย่อหน้า 5: \"Their real achievement was **not technical**, since the printing methods they used **were not new**.\"\n= ความสำเร็จไม่ได้มาจากเทคนิค เพราะวิธีพิมพ์ที่ใช้ **ไม่ใช่ของใหม่**\n\n→ ตัวเลือก 1 **ขัดกับบทความ** จึงเป็นคำตอบ",
+          "choiceNotes": [
+            "ไม่จริง — ย่อหน้า 5 บอกว่า 'the printing methods they used were not new'",
+            "จริง — ย่อหน้า 3: 'sold not only in bookshops but also in train stations and chain stores'",
+            "จริง — ย่อหน้า 3: 'works by respected authors such as Ernest Hemingway and Agatha Christie'",
+            "จริง — ย่อหน้า 4: 'Some booksellers feared that cheap editions would destroy their profits'"
+          ],
+          "tip": "เห็น EXCEPT → หาหลักฐานติ๊กถูกทีละข้อ ข้อที่หาไม่เจอหรือขัดกับบทความคือคำตอบ"
+        },
+        {
+          "id": "m1r05",
+          "prompt": "What can be inferred about most publishers before 1935?",
+          "choices": [
+            "They did not expect ordinary people to buy high-quality books at low prices.",
+            "They printed mainly sensational stories of crime and adventure.",
+            "They sold most of their books in railway stations.",
+            "They supported Allen Lane's idea from the beginning."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน = สรุปสิ่งที่บทความไม่ได้พูดตรง ๆ แต่มีหลักฐานรองรับ)**\n\nหลักฐาน 2 จุด:\n• ย่อหน้า 2: \"many of them believed that **a low price would inevitably mean low literary value**\" = สำนักพิมพ์เชื่อว่าของถูกต้องคุณภาพต่ำ\n• ย่อหน้า 4: \"a vast, **previously ignored market** of readers who wanted quality but could not afford traditional prices\" = ตลาดผู้อ่านขนาดใหญ่ที่ **เคยถูกมองข้าม**\n\nถ้าตลาดนี้ \"ถูกมองข้าม\" แปลว่าสำนักพิมพ์ส่วนใหญ่ **ไม่คิดว่าคนธรรมดาจะซื้อหนังสือดีราคาถูก** → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — สอดคล้องกับ 'previously ignored market' และความเชื่อว่าราคาต่ำ = คุณภาพต่ำ",
+            "ผิด — ย่อหน้า 2 บอกว่าสำนักพิมพ์ที่น่านับถือ 'looked down on' เรื่องแนวนี้",
+            "ผิด — การขายในสถานีรถไฟเป็นแนวคิดใหม่ของ Penguin ไม่ใช่ของสำนักพิมพ์ก่อนหน้า",
+            "ผิด — ขัดกับย่อหน้า 4: 'Critics predicted that the venture would fail'"
+          ],
+          "tip": "เห็นคำถาม inferred → เลือกข้อที่มีหลักฐานรองรับในบทความ ตัดข้อที่บทความพูดตรงข้ามทิ้ง"
+        }
+      ]
+    },
+    {
+      "id": "m1r-p2",
+      "title": "The Business Logic of Pop-Up Stores",
+      "shuffleQuestions": true,
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "Walk through a busy shopping district today and you may notice a shop that was not there last month and will probably be gone by next month. These temporary outlets, known as pop-up stores, open for a few days or weeks and then disappear. Once seen as a novelty, they have become a serious part of retail strategy for small start-ups and global brands alike.",
+        "The most obvious attraction is cost. A traditional store requires a long lease, expensive fittings, and permanent staff. A pop-up, by contrast, can occupy an empty unit on a short-term contract, often at a reduced rent, because property owners would rather earn some income than leave the space vacant. For a young online business, this offers a low-risk way to test whether customers will buy its products in person before committing to a permanent location.",
+        "Pop-ups are also powerful marketing tools. Because shoppers know the store will close soon, they feel a sense of urgency that encourages them to visit and buy immediately. Brands exploit this feeling by offering limited-edition goods or interactive experiences that cannot be found online. Visitors frequently share photos on social media, which gives the company free publicity far beyond the people who actually enter the shop.",
+        "In addition, temporary stores give companies valuable information. Staff can observe how customers react to products, which items they pick up, and what questions they ask. This direct feedback is difficult to collect through a website, and it can guide decisions about product design, pricing, and where to open future branches.",
+        "However, the model is not without problems. Because each store exists for such a short time, there is little opportunity to recover the costs of design and promotion if visitor numbers are disappointing. Moreover, as pop-ups become more common, the sense of novelty that once made them attractive is beginning to fade. Retail experts therefore advise that a pop-up should be planned around a clear goal, such as launching a product or entering a new city, rather than simply following a trend."
+      ],
+      "questions": [
+        {
+          "id": "m1r06",
+          "prompt": "What is the passage mainly about?",
+          "choices": [
+            "Why online businesses are replacing traditional stores",
+            "How property owners earn income from empty shops",
+            "The advantages and limitations of temporary retail stores",
+            "How to design an attractive shop for social media"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Main idea (ใจความหลัก = เรื่องสำคัญที่ทั้งบทความพูดถึง)**\n\nไล่ดูโครงสร้าง:\n• ย่อหน้า 1: แนะนำ pop-up stores (ร้านค้าชั่วคราว)\n• ย่อหน้า 2–4: ข้อดี — ต้นทุนต่ำ, เป็นเครื่องมือการตลาด, ได้ข้อมูลลูกค้า\n• ย่อหน้า 5: \"**However, the model is not without problems.**\" = แต่รูปแบบนี้ก็มีปัญหา\n\nบทความจึงพูดทั้ง **ข้อดีและข้อจำกัด** ของร้านค้าชั่วคราว → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — บทความไม่ได้บอกว่าธุรกิจออนไลน์กำลังแทนที่ร้านค้าแบบดั้งเดิม",
+            "ผิด — แคบเกินไป เจ้าของพื้นที่ถูกพูดถึงแค่ประโยคเดียวในย่อหน้า 2",
+            "ถูก — ครอบคลุมทั้งข้อดี (ย่อหน้า 2–4) และปัญหา (ย่อหน้า 5)",
+            "ผิด — บทความไม่ได้สอนวิธีออกแบบร้าน social media เป็นแค่รายละเอียดในย่อหน้า 3"
+          ],
+          "tip": "เห็นคำถาม main idea → ดูคำเชื่อมอย่าง However ที่บอกว่าบทความมีกี่ด้าน แล้วเลือกข้อที่ครอบคลุมทุกด้าน"
+        },
+        {
+          "id": "m1r07",
+          "prompt": "The word \"exploit\" in paragraph 3 is closest in meaning to _____.",
+          "choices": [
+            "make use of",
+            "ignore",
+            "reduce",
+            "criticize"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)**\n\nย่อหน้า 3: \"Brands **exploit** this feeling by offering limited-edition goods or interactive experiences...\"\n= แบรนด์ต่าง ๆ ___ ความรู้สึกนี้ (ความรีบเร่งอยากซื้อ) **โดยการ** เสนอสินค้ารุ่นพิเศษหรือประสบการณ์ที่หาออนไลน์ไม่ได้\n\nเบาะแส: สินค้ารุ่นพิเศษทำให้ลูกค้ายิ่งรู้สึก **ต้องรีบซื้อ** มากขึ้น แปลว่าแบรนด์ **นำความรู้สึกนี้มาใช้ให้เกิดประโยชน์**\n\nexploit = ใช้ประโยชน์จาก → **make use of**",
+          "choiceNotes": [
+            "ถูก — make use of = ใช้ประโยชน์จาก แบรนด์ใช้ความรู้สึกรีบเร่งเพื่อเพิ่มยอดขาย",
+            "ผิด — ignore = เพิกเฉย แต่แบรนด์ลงมือทำบางอย่างกับความรู้สึกนี้",
+            "ผิด — reduce = ลดลง สินค้ารุ่นพิเศษยิ่งเพิ่มความรู้สึกรีบเร่ง ไม่ได้ลด",
+            "ผิด — criticize = วิจารณ์ ไม่เข้ากับบริบทธุรกิจที่แบรนด์ได้ประโยชน์"
+          ],
+          "tip": "เห็น 'X ... by + V-ing' → ส่วนหลัง by บอกวิธีทำ ใช้ทายความหมายของ X ได้"
+        },
+        {
+          "id": "m1r08",
+          "prompt": "The word \"its\" in paragraph 2 refers to _____.",
+          "choices": [
+            "a property owner's",
+            "a young online business's",
+            "an empty unit's",
+            "a traditional store's"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง)** — its เป็น **Possessive adjective (คำแสดงความเป็นเจ้าของ = ของมัน)** ที่ใช้แทนคำนามเอกพจน์\n\nย่อหน้า 2: \"For **a young online business**, this offers a low-risk way to test whether customers will buy **its products** in person...\"\n= สำหรับ **ธุรกิจออนไลน์ที่เพิ่งเริ่ม** นี่เป็นวิธีเสี่ยงต่ำในการทดสอบว่าลูกค้าจะซื้อ **สินค้าของมัน** แบบเจอตัวหรือไม่\n\nใครเป็นเจ้าของสินค้าที่ต้องการทดสอบตลาด? → ธุรกิจออนไลน์ที่อยู่ต้นประโยคเดียวกัน\n\nดังนั้น its = **a young online business's**",
+          "choiceNotes": [
+            "ผิด — เจ้าของพื้นที่ให้เช่าพื้นที่ ไม่ได้ขายสินค้า",
+            "ถูก — ธุรกิจออนไลน์เป็นผู้ที่ต้องการทดสอบว่าลูกค้าจะซื้อสินค้าของตนหรือไม่",
+            "ผิด — ห้องว่าง (unit) ไม่มีสินค้าเป็นของตัวเอง",
+            "ผิด — ร้านค้าแบบดั้งเดิมถูกพูดถึงเพื่อเปรียบเทียบต้นทุนเท่านั้น"
+          ],
+          "tip": "เห็น its + คำนาม → ถามว่า 'ใครเป็นเจ้าของสิ่งนั้นได้' แล้วมองหาคำนามเอกพจน์ในประโยคเดียวกันก่อน"
+        },
+        {
+          "id": "m1r09",
+          "prompt": "Which of the following is NOT mentioned as a benefit of pop-up stores?",
+          "choices": [
+            "They allow companies to operate without any staff.",
+            "They can be rented at a lower cost than permanent stores.",
+            "They create a sense of urgency among shoppers.",
+            "They help companies learn how customers behave."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **NOT mentioned (ข้อใดไม่ได้กล่าวถึง)** — หาหลักฐานให้ได้ 3 ข้อ ข้อที่เหลือคือคำตอบ\n\nตัวเลือก 1 บอกว่า pop-up ทำให้บริษัท **ไม่ต้องมีพนักงานเลย**\nแต่ย่อหน้า 4: \"**Staff can observe** how customers react to products...\" = **พนักงาน** สังเกตปฏิกิริยาลูกค้าได้\n→ แสดงว่า pop-up ยังมีพนักงาน ย่อหน้า 2 แค่บอกว่าร้านแบบดั้งเดิมต้องมี **permanent staff (พนักงานประจำ)**\n\nตัวเลือก 1 จึง **ไม่ได้กล่าวถึงและขัดกับบทความ**",
+          "choiceNotes": [
+            "ไม่ได้กล่าวถึง — ย่อหน้า 4 บอกว่า 'Staff can observe...' แสดงว่ายังมีพนักงาน",
+            "จริง — ย่อหน้า 2: 'often at a reduced rent'",
+            "จริง — ย่อหน้า 3: 'they feel a sense of urgency'",
+            "จริง — ย่อหน้า 4: 'Staff can observe how customers react to products'"
+          ],
+          "tip": "เห็นคำเด็ดขาดอย่าง without any / always / never ในตัวเลือก → สงสัยไว้ก่อนว่าเป็นข้อที่บทความไม่ได้บอก"
+        },
+        {
+          "id": "m1r10",
+          "prompt": "Which of the following best describes the author's attitude toward pop-up stores?",
+          "choices": [
+            "Strongly opposed, because they waste money",
+            "Completely enthusiastic, because they always succeed",
+            "Uninterested, because they are only a passing fashion",
+            "Balanced, because they have both benefits and risks"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Author's attitude (ทัศนคติของผู้เขียน = ผู้เขียนรู้สึกอย่างไรต่อเรื่องที่เขียน)**\n\nหลักฐาน:\n• ย่อหน้า 2–4 ผู้เขียนเล่าข้อดี เช่น \"The most obvious attraction is cost\" และ \"Pop-ups are also powerful marketing tools\"\n• ย่อหน้า 5: \"**However, the model is not without problems.**\" แล้วเล่าความเสี่ยง เช่น อาจคืนทุนไม่ได้ และความแปลกใหม่เริ่มจางลง\n\nผู้เขียนนำเสนอ **ทั้งสองด้าน** และแนะนำให้วางแผนอย่างมีเป้าหมาย → ทัศนคติ **เป็นกลาง/สมดุล (Balanced)**",
+          "choiceNotes": [
+            "ผิด — ผู้เขียนไม่ได้ต่อต้าน ย่อหน้า 2–4 กล่าวถึงข้อดีหลายข้อ",
+            "ผิด — ขัดกับย่อหน้า 5 ที่บอกว่าอาจคืนทุนไม่ได้ถ้าคนมาน้อย",
+            "ผิด — ย่อหน้า 1 บอกว่า pop-up เป็น 'a serious part of retail strategy' ไม่ใช่แค่แฟชั่นชั่วคราว",
+            "ถูก — ผู้เขียนเสนอทั้งข้อดี (ย่อหน้า 2–4) และความเสี่ยง (ย่อหน้า 5)"
+          ],
+          "tip": "เห็นคำถาม attitude → ถ้าบทความมี However พลิกจากข้อดีไปข้อเสีย คำตอบมักเป็น balanced / objective"
+        }
+      ]
+    },
+    {
+      "id": "m1r-p3",
+      "title": "The Wood Wide Web",
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "For most of the history of forestry, trees were seen as solitary competitors, each struggling against its neighbours for sunlight, water and nutrients. Beneath the forest floor, however, researchers have found evidence of a far more cooperative arrangement. The roots of most trees are connected to thin threads of fungi, which spread through the soil and link one tree to another. Some scientists have nicknamed this hidden system the \"wood wide web.\"",
+        "The relationship between trees and fungi is known as mycorrhiza, a word that combines the Greek terms for \"fungus\" and \"root.\" In this partnership, each side supplies something the other lacks. The fungal threads, called hyphae, are much finer than roots and can reach into tiny spaces between soil particles. They absorb water and minerals such as phosphorus and pass them on to the tree. In return, the tree, which produces sugars through photosynthesis, sends a portion of these sugars down to the fungus. Because fungi cannot make their own food, this exchange is essential to their survival.",
+        "What makes the network remarkable is that a single fungus can attach to several trees at once, sometimes of different species. In a well-known series of experiments in Canada, a forest ecologist labelled the carbon in the air around young trees and later traced it to neighbouring trees. She found that carbon moved through the fungal links from birch to fir, and that the direction of flow could change with the seasons. In summer, when the fir trees were shaded by the birch leaves, they received carbon; in autumn, after the birch had lost its leaves, carbon flowed back the other way.",
+        "Later studies suggested that the network may carry more than food. When some plants were attacked by insects, their connected neighbours began producing defensive chemicals even before they were attacked themselves. Researchers have also reported that large, old trees, sometimes called \"mother trees,\" appear to be linked to many younger trees around them and may supply seedlings growing in deep shade with extra nutrients. If such findings are confirmed, the loss of these old trees could weaken an entire patch of forest rather than just a single plant.",
+        "Not all scientists accept this picture, however. Critics point out that many of the experiments were carried out in greenhouses or on small seedlings, conditions that may not reflect what happens in a mature forest. They also argue that the amount of carbon transferred is often small, and that it is difficult to prove that the fungi, rather than the soil itself, are responsible for moving it. Furthermore, the fungi may simply be acting in their own interest, sending resources wherever they gain the most benefit rather than deliberately helping trees.",
+        "Despite these disagreements, both sides agree that mycorrhizal fungi play a vital role in forest health. Almost all land plants form some kind of partnership with fungi, and forests that lose their fungal communities through heavy fertiliser use or soil disturbance often recover more slowly. As a result, foresters are beginning to ask how logging and replanting practices could be changed to protect the living network beneath their feet."
+      ],
+      "questions": [
+        {
+          "id": "m1r11",
+          "prompt": "Which of the following is the best title for the passage?",
+          "choices": [
+            "How Trees Compete for Sunlight",
+            "The Dangers of Cutting Down Old Forests",
+            "The Hidden Fungal Networks That Link Trees",
+            "Why Fungi Cannot Produce Their Own Food"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Best title (ชื่อเรื่องที่เหมาะสมที่สุด)** — ชื่อเรื่องที่ดีต้องครอบคลุม **ใจความหลัก (Main idea)** ของทุกย่อหน้า ไม่แคบหรือกว้างเกินไป\n\nไล่ดูทีละย่อหน้า:\n• ย่อหน้า 1: รากต้นไม้เชื่อมกันด้วย 'thin threads of fungi' = **'wood wide web'**\n• ย่อหน้า 2: ต้นไม้กับเชื้อราแลกเปลี่ยนสารอาหารกัน\n• ย่อหน้า 3–4: เครือข่ายส่งคาร์บอนและสัญญาณเตือนระหว่างต้นไม้\n• ย่อหน้า 5: นักวิทยาศาสตร์บางคนโต้แย้ง\n• ย่อหน้า 6: ทุกฝ่ายเห็นตรงกันว่าเชื้อราสำคัญต่อป่า\n\nทุกย่อหน้าพูดถึง **เครือข่ายเชื้อราใต้ดินที่เชื่อมต้นไม้** → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — ย่อหน้า 1 บอกว่าความคิดเรื่องต้นไม้ 'แข่งขัน' เป็นมุมมองเก่า บทความเสนอว่าต้นไม้ 'ร่วมมือ' กัน",
+            "ผิด — การตัดไม้ถูกกล่าวถึงแค่ในย่อหน้า 4 และ 6 เป็นรายละเอียดย่อย ไม่ใช่ใจความหลัก",
+            "ถูก — ครอบคลุมทุกย่อหน้า: เครือข่ายเชื้อรา (hidden system) ที่เชื่อม (link) ต้นไม้",
+            "ผิด — แคบเกินไป เป็นแค่รายละเอียดประโยคเดียวในย่อหน้า 2"
+          ],
+          "tip": "เห็นถาม best title → ตัดตัวเลือกที่พูดถึงแค่ย่อหน้าเดียว (แคบเกิน) หรือขัดกับบทความทิ้ง"
+        },
+        {
+          "id": "m1r12",
+          "prompt": "According to paragraph 2, what does the tree provide to the fungus?",
+          "choices": [
+            "Water",
+            "Phosphorus",
+            "Sugars",
+            "Hyphae"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกตรง ๆ)**\n\nย่อหน้าที่ 2: 'In return, the tree, which produces sugars through photosynthesis, sends **a portion of these sugars** down to the fungus.'\n= ในทางกลับกัน ต้นไม้ซึ่งผลิต **น้ำตาล** ด้วย **photosynthesis (การสังเคราะห์ด้วยแสง)** จะส่งน้ำตาลส่วนหนึ่งลงไปให้เชื้อรา\n\nดังนั้นสิ่งที่ต้นไม้ให้เชื้อราคือ **Sugars (น้ำตาล)**\n\nระวัง: น้ำและฟอสฟอรัสเป็นสิ่งที่ **เชื้อราให้ต้นไม้** (ทิศทางกลับกัน)",
+          "choiceNotes": [
+            "ผิด — น้ำเป็นสิ่งที่เชื้อรา 'absorb ... and pass them on to the tree' (เชื้อราให้ต้นไม้)",
+            "ผิด — ฟอสฟอรัสก็เป็นแร่ธาตุที่เชื้อราส่งให้ต้นไม้ ไม่ใช่ต้นไม้ให้เชื้อรา",
+            "ถูก — 'sends a portion of these sugars down to the fungus'",
+            "ผิด — hyphae คือเส้นใยของเชื้อราเอง ไม่ใช่สิ่งที่ต้นไม้ให้"
+          ],
+          "tip": "เห็นคำถามเรื่องการแลกเปลี่ยน → เช็ก 'ทิศทาง' ให้ดีว่าใครให้อะไรใคร ตัวลวงมักกลับทิศ"
+        },
+        {
+          "id": "m1r13",
+          "prompt": "The word \"solitary\" in paragraph 1 is closest in meaning to _____.",
+          "choices": [
+            "ancient",
+            "isolated",
+            "powerful",
+            "healthy"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — บริบท (Context) คือข้อความรอบ ๆ คำที่ช่วยบอกความหมาย\n\nย่อหน้าที่ 1: 'trees were seen as **solitary** competitors, **each** struggling against its neighbours...'\n= ต้นไม้ถูกมองว่าเป็นคู่แข่งที่ ___ **แต่ละต้น** ต่อสู้กับเพื่อนบ้านของตัวเอง\n\nเบาะแส:\n• 'each ... against its neighbours' = แต่ละต้นอยู่ลำพังและสู้คนเดียว\n• ประโยคถัดไปมีคำว่า **however** แล้วพูดถึง 'cooperative' (ร่วมมือกัน) → solitary ต้องตรงข้ามกับการร่วมมือ\n\nsolitary = อยู่โดดเดี่ยว ลำพัง → **isolated**",
+          "choiceNotes": [
+            "ผิด — ancient = เก่าแก่ บริบทไม่ได้พูดถึงอายุต้นไม้",
+            "ถูก — isolated = โดดเดี่ยว แยกตัว ตรงข้ามกับ cooperative ที่ตามมาหลัง however",
+            "ผิด — powerful = ทรงพลัง ไม่เกี่ยวกับการอยู่ลำพังหรือร่วมมือ",
+            "ผิด — healthy = แข็งแรง ไม่มีเบาะแสในประโยคที่สนับสนุน"
+          ],
+          "tip": "เห็นคำว่า however ตามหลังคำศัพท์ที่ถาม → คำนั้นมักมีความหมายตรงข้ามกับสิ่งที่ตามหลัง however"
+        },
+        {
+          "id": "m1r14",
+          "prompt": "The word \"they\" in paragraph 3 refers to _____.",
+          "choices": [
+            "the fir trees",
+            "the birch leaves",
+            "the seasons",
+            "the fungal links"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (คำอ้างอิง)** — ถามว่า **pronoun (คำสรรพนาม = คำที่ใช้แทนคำนาม)** 'they' แทนอะไร\n\nย่อหน้าที่ 3: 'In summer, when **the fir trees** were shaded by the birch leaves, **they** received carbon...'\n= ในฤดูร้อน เมื่อ **ต้นเฟอร์** ถูกใบเบิร์ชบังแดด **พวกมัน** ได้รับคาร์บอน\n\nวิธีเช็ก: แทนตัวเลือกลงไปแทน they\n• 'the fir trees received carbon' → สมเหตุสมผล เพราะต้นที่ถูกบังแดดสังเคราะห์แสงได้น้อย จึงต้องได้คาร์บอนจากต้นอื่น\n• 'the birch leaves received carbon' → ขัดกับข้อความที่ว่าคาร์บอนไหล 'from birch to fir'",
+          "choiceNotes": [
+            "ถูก — ต้นเฟอร์ที่ถูกบังแดดคือผู้ได้รับคาร์บอนในฤดูร้อน",
+            "ผิด — ใบเบิร์ชเป็นตัวที่บังแดด และคาร์บอนไหล 'from birch to fir' ไม่ใช่เข้าสู่เบิร์ช",
+            "ผิด — ฤดูกาลรับคาร์บอนไม่ได้ ไม่สมเหตุสมผล",
+            "ผิด — fungal links เป็นทางที่คาร์บอนเดินผ่าน ไม่ใช่ผู้รับ"
+          ],
+          "tip": "เห็นคำถาม reference → เอาตัวเลือกแทนลงในประโยคทีละตัว ตัวที่อ่านแล้วสมเหตุสมผลกับบทความคือคำตอบ"
+        },
+        {
+          "id": "m1r15",
+          "prompt": "According to paragraph 3, when did carbon flow from the fir trees to the birch trees?",
+          "choices": [
+            "In summer, when the birch leaves shaded the fir trees",
+            "When the fir trees were attacked by insects",
+            "When the ecologist first labelled the carbon in the air",
+            "In autumn, after the birch trees had lost their leaves"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียด)**\n\nย่อหน้าที่ 3: 'carbon moved through the fungal links **from birch to fir**' (ทิศทางปกติ คือเบิร์ช → เฟอร์)\nแล้วต่อด้วย: '**in autumn, after the birch had lost its leaves, carbon flowed back the other way**'\n= ในฤดูใบไม้ร่วง หลังจากเบิร์ชผลัดใบแล้ว คาร์บอนไหล **ย้อนกลับอีกทาง** (คือ เฟอร์ → เบิร์ช)\n\nคำว่า **the other way (อีกทิศทางหนึ่ง)** คือตรงข้ามกับ 'from birch to fir' → จึงเป็น **จากเฟอร์ไปเบิร์ช** ในฤดูใบไม้ร่วง",
+          "choiceNotes": [
+            "ผิด — ฤดูร้อนคาร์บอนไหลจากเบิร์ชไปเฟอร์ (ต้นเฟอร์เป็นผู้รับ)",
+            "ผิด — เรื่องแมลงอยู่ในย่อหน้า 4 และไม่เกี่ยวกับทิศทางของคาร์บอน",
+            "ผิด — การติดฉลากคาร์บอนเป็นวิธีทดลอง ไม่ได้บอกเวลาที่คาร์บอนไหลกลับ",
+            "ถูก — 'in autumn, after the birch had lost its leaves, carbon flowed back the other way'"
+          ],
+          "tip": "เห็นคำว่า the other way / back → ย้อนไปหาทิศทางแรกที่บทความบอก แล้วกลับด้าน"
+        },
+        {
+          "id": "m1r16",
+          "prompt": "Which of the following is NOT mentioned in paragraph 5 as a criticism of the research?",
+          "choices": [
+            "Many experiments used small seedlings or took place in greenhouses.",
+            "The amount of carbon that moves between trees is often small.",
+            "It is hard to show that the fungi, not the soil, move the carbon.",
+            "The fungi often damage the roots of the trees they connect."
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **NOT / EXCEPT (ข้อใดไม่ได้กล่าวถึง)** — ต้องหาหลักฐานให้ครบ 3 ตัวเลือก ตัวที่เหลือคือคำตอบ\n\nย่อหน้าที่ 5 มีข้อวิจารณ์ (criticism = คำติติง) ดังนี้:\n• 'carried out in **greenhouses** or on **small seedlings**' → ตัวเลือก 1\n• 'the amount of carbon transferred is **often small**' → ตัวเลือก 2\n• 'difficult to prove that the fungi, **rather than the soil itself**, are responsible' → ตัวเลือก 3\n• 'the fungi may simply be acting in **their own interest**' → เชื้อราทำเพื่อตัวเอง แต่ **ไม่ได้บอกว่าทำร้ายราก**\n\nบทความไม่มีตรงไหนบอกว่าเชื้อรา **damage the roots (ทำลายราก)** → ตัวเลือก 4",
+          "choiceNotes": [
+            "จริง — 'carried out in greenhouses or on small seedlings'",
+            "จริง — 'the amount of carbon transferred is often small'",
+            "จริง — 'difficult to prove that the fungi, rather than the soil itself, are responsible'",
+            "ไม่ได้กล่าวถึง — บทความบอกแค่ว่าเชื้อราอาจทำเพื่อประโยชน์ตัวเอง ไม่ได้บอกว่าทำลายรากต้นไม้"
+          ],
+          "tip": "เห็น NOT mentioned → ขีดทิ้งตัวเลือกที่หาประโยคยืนยันเจอ ระวังตัวที่ 'ฟังดูคล้าย' แต่เกินกว่าที่บทความพูด"
+        },
+        {
+          "id": "m1r17",
+          "prompt": "The word \"vital\" in paragraph 6 is closest in meaning to _____.",
+          "choices": [
+            "essential",
+            "minor",
+            "harmful",
+            "recent"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)**\n\nย่อหน้าที่ 6: 'mycorrhizal fungi play a **vital** role in forest health.'\nประโยคถัดมาให้เหตุผลว่า ป่าที่สูญเสียเชื้อรา '**often recover more slowly**' (ฟื้นตัวช้ากว่า)\n\nเบาะแส: ถ้าไม่มีเชื้อรา ป่าจะแย่ลง → เชื้อรามีบทบาท **สำคัญมาก / ขาดไม่ได้**\n\nvital = สำคัญอย่างยิ่ง จำเป็น → **essential**\n(คำนี้มาจาก 'vita' = ชีวิต คือสำคัญถึงขั้นเกี่ยวกับการอยู่รอด)",
+          "choiceNotes": [
+            "ถูก — essential = จำเป็น สำคัญมาก สอดคล้องกับที่ป่าฟื้นตัวช้าเมื่อขาดเชื้อรา",
+            "ผิด — minor = เล็กน้อย ตรงข้ามกับบริบท",
+            "ผิด — harmful = เป็นอันตราย แต่บทความบอกว่าเชื้อราช่วยสุขภาพป่า",
+            "ผิด — recent = เมื่อเร็ว ๆ นี้ ไม่เกี่ยวกับความสำคัญของบทบาท"
+          ],
+          "tip": "เห็นคำศัพท์ + role → อ่านประโยคถัดไปที่ให้เหตุผล จะรู้ว่าบทบาทนั้นสำคัญหรือไม่สำคัญ"
+        },
+        {
+          "id": "m1r18",
+          "prompt": "Which of the following best expresses the meaning of the sentence \"If such findings are confirmed, the loss of these old trees could weaken an entire patch of forest rather than just a single plant.\" in paragraph 4?",
+          "choices": [
+            "Scientists have already proved that old trees weaken the forest around them.",
+            "If the research is correct, removing old trees might harm many surrounding trees, not only one.",
+            "Losing a single plant is more serious than losing a whole area of forest.",
+            "Old trees should be removed so that younger trees can receive more sunlight."
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Sentence simplification (การถอดความประโยค)** — หาตัวเลือกที่ความหมายเหมือนประโยคต้นฉบับมากที่สุด\n\nแยกประโยคเป็นส่วน ๆ:\n• '**If** such findings **are confirmed**' = **ถ้า** ผลการวิจัยนี้ **ได้รับการยืนยัน** (ยังไม่แน่นอน)\n• 'the loss of these old trees' = การสูญเสียต้นไม้แก่ (mother trees)\n• 'could weaken an entire patch of forest' = **อาจ** ทำให้ป่าทั้งผืนอ่อนแอ\n• 'rather than just a single plant' = **ไม่ใช่แค่** ต้นเดียว\n\nรวม: ถ้างานวิจัยถูกต้อง การเสียต้นไม้แก่อาจกระทบต้นไม้รอบ ๆ หลายต้น → ตัวเลือก 2\n\nจุดสำคัญคือต้องรักษาคำว่า **If (ถ้า)** และ **could (อาจ)** ไว้",
+          "choiceNotes": [
+            "ผิด — ต้นฉบับใช้ 'If ... are confirmed' แปลว่ายังไม่ได้พิสูจน์ และต้นไม้แก่ไม่ได้ทำให้ป่าอ่อนแอ แต่การ 'สูญเสีย' มันต่างหาก",
+            "ถูก — รักษาเงื่อนไข (If) ความเป็นไปได้ (might) และการเปรียบเทียบ (many, not only one) ไว้ครบ",
+            "ผิด — กลับความหมาย ต้นฉบับบอกว่าผลกระทบต่อป่าทั้งผืนร้ายแรงกว่า",
+            "ผิด — ต้นฉบับไม่ได้แนะนำให้ตัดต้นไม้แก่ ตรงกันข้ามคือเตือนว่าการสูญเสียมันเป็นอันตราย"
+          ],
+          "tip": "เห็นคำถามถอดความประโยค → เช็กคำเงื่อนไข (if) และคำบอกความเป็นไปได้ (could/may) ว่าตัวเลือกยังเก็บไว้หรือไม่"
+        },
+        {
+          "id": "m1r19",
+          "prompt": "What can be inferred from paragraph 4 about seedlings growing in deep shade?",
+          "choices": [
+            "They may have difficulty producing enough food by themselves.",
+            "They are never connected to fungal networks.",
+            "They grow faster than the mother trees around them.",
+            "They supply older trees with defensive chemicals."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน = สรุปสิ่งที่บทความไม่ได้พูดตรง ๆ แต่บอกเป็นนัย)**\n\nย่อหน้าที่ 4: mother trees 'may supply **seedlings growing in deep shade** with **extra nutrients**'\n= ต้นไม้แม่อาจส่งสารอาหาร **เพิ่มเติม** ให้ต้นกล้าที่โตในที่ร่มทึบ\n\nเชื่อมกับย่อหน้าที่ 2: ต้นไม้ 'produces sugars through **photosynthesis**' (สร้างอาหารด้วยแสง)\n\nต้นกล้าในที่ร่มได้แสงน้อย → สร้างอาหารเองได้ไม่พอ → จึงต้องได้สารอาหารเพิ่มจากต้นไม้แม่\n\nดังนั้นอนุมานได้ว่าต้นกล้าเหล่านี้ **อาจสร้างอาหารเองได้ไม่เพียงพอ** → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — ร่มทึบ = แสงน้อย = สังเคราะห์แสงได้น้อย จึงต้องการ 'extra nutrients' จากต้นไม้แม่",
+            "ผิด — ขัดกับบทความ ต้นกล้าได้รับสารอาหารผ่านเครือข่าย แปลว่าเชื่อมต่ออยู่",
+            "ผิด — บทความไม่ได้เปรียบเทียบความเร็วการเติบโต",
+            "ผิด — สารป้องกันตัว (defensive chemicals) เป็นเรื่องพืชที่ถูกแมลงโจมตี ไม่เกี่ยวกับต้นกล้าให้ต้นแก่"
+          ],
+          "tip": "เห็น inferred → คำตอบต้องมีหลักฐานรองรับในบทความ ตัดตัวเลือกที่ขัดบทความ (never) หรือไม่มีข้อมูลเลยทิ้ง"
+        },
+        {
+          "id": "m1r20",
+          "prompt": "The paragraph following the passage most likely discusses _____.",
+          "choices": [
+            "the history of the Greek word \"mycorrhiza\"",
+            "forestry methods designed to protect underground fungal networks",
+            "more reasons why the Canadian experiments were unreliable",
+            "the types of insects that attack trees in mature forests"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Transition (การเชื่อมไปยังย่อหน้าถัดไป)** — ดูประโยคสุดท้ายของบทความ เพราะมักเป็นตัวนำเรื่องที่จะพูดต่อ\n\nย่อหน้าที่ 6 ประโยคสุดท้าย: 'foresters are beginning to ask **how logging and replanting practices could be changed to protect the living network** beneath their feet.'\n= นักป่าไม้เริ่มตั้งคำถามว่า **จะเปลี่ยนวิธีการตัดไม้และปลูกป่าใหม่อย่างไร เพื่อปกป้องเครือข่ายที่มีชีวิตใต้ดิน**\n\nประโยคจบด้วยคำถามที่ยังไม่ได้ตอบ → ย่อหน้าต่อไปน่าจะตอบคำถามนี้ คือ **วิธีการป่าไม้ที่ช่วยปกป้องเครือข่ายเชื้อรา** → ตัวเลือก 2",
+          "choiceNotes": [
+            "ผิด — ที่มาของคำอธิบายไปแล้วในย่อหน้า 2 ไม่มีเหตุให้ย้อนกลับไปพูดตอนจบ",
+            "ถูก — ต่อจากประโยคสุดท้ายที่ถามว่าจะเปลี่ยนวิธีตัดไม้และปลูกป่าอย่างไร",
+            "ผิด — ย่อหน้า 6 เริ่มด้วย 'Despite these disagreements' แสดงว่าจบเรื่องข้อโต้แย้งแล้ว",
+            "ผิด — เรื่องแมลงเป็นรายละเอียดย่อยในย่อหน้า 4 ไม่เกี่ยวกับประโยคสุดท้าย"
+          ],
+          "tip": "เห็น The paragraph following → อ่านประโยคสุดท้ายของบทความ แล้วเลือกตัวที่ 'ตอบ' หรือ 'ขยาย' ประโยคนั้น"
+        }
+      ],
+      "shuffleQuestions": true
+    },
+    {
+      "id": "m1r-p4",
+      "title": "The Marshmallow Test Revisited",
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "In the late 1960s, the psychologist Walter Mischel and his colleagues at Stanford University designed what seemed to be a simple game for preschool children. A child was seated at a table with one marshmallow and told that she could eat it at any time. However, if she waited until the researcher returned, usually after about fifteen minutes, she would receive two marshmallows instead. Some children ate the treat almost immediately. Others covered their eyes, sang to themselves, or turned their chairs away in an effort to resist temptation.",
+        "The experiment might have been forgotten if Mischel had not contacted the same children years later. His follow-up studies reported that those who had waited longer as four-year-olds tended to earn higher scores on university entrance exams and were rated by their parents as better at handling stress. These results quickly spread beyond academic journals. The \"marshmallow test\" became a popular symbol of the idea that self-control, more than intelligence, is the key to success, and some schools even introduced programs designed to teach young children to delay rewards.",
+        "Yet the original findings rested on a rather narrow foundation. Most of the children were sons and daughters of Stanford professors and graduate students, and fewer than one hundred of them were included in the later analyses. In 2018, a team led by Tyler Watts repeated the study with more than 900 children from a far wider range of ethnic and economic backgrounds. The connection between waiting and later achievement still appeared, but it was only about half as strong as before. More importantly, once the researchers took into account factors such as family income and the mother's level of education, the connection almost disappeared.",
+        "Why should a child's background matter so much? [A] One explanation is that waiting is only reasonable when the future can be trusted. [B] A child who has grown up in a home where food is scarce, or where adults often fail to keep their promises, may have learned that a reward in the hand is worth more than one that is merely promised. [C] Supporting this view, a 2012 experiment at the University of Rochester found that children who had just dealt with an unreliable adult waited, on average, only about three minutes, while those who had dealt with a reliable adult waited around twelve. [D]",
+        "Mischel himself, who died in 2018, had long warned against reading too much into his results. He pointed out that the test measured what a child did on one afternoon, not a fixed trait, and that in his studies children could greatly extend their waiting time when they were taught simple strategies, such as imagining the marshmallow as a fluffy cloud. Some of his defenders argue that the new study does not overturn the original work, since self-control and family circumstances are closely intertwined: a stable home may be precisely what allows self-control to develop.",
+        "Perhaps the most useful lesson of the debate, then, is not that the marshmallow test was worthless but that it was asked to carry too much weight. A child's choice at a table reflects both character and circumstances, and separating the two is far harder than the famous headlines suggested. Before schools and parents draw conclusions about a child's future from a few minutes of waiting, they would do well to ask what that child has learned to expect from the world."
+      ],
+      "questions": [
+        {
+          "id": "m1r21",
+          "prompt": "What is the main purpose of the passage?",
+          "choices": [
+            "To give parents practical advice on teaching children to resist temptation",
+            "To describe a famous psychology experiment and explain how later research has questioned its conclusions",
+            "To prove that family income is more important than intelligence for success at school",
+            "To criticize Walter Mischel for using dishonest research methods"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Main idea / Purpose (ใจความหลัก / จุดประสงค์ของผู้เขียน)** — ต้องดูภาพรวมของทุกย่อหน้า ไม่ใช่รายละเอียดย่อหน้าเดียว\n\nไล่โครงสร้างบทความ:\n• ย่อหน้า 1–2: อธิบาย **marshmallow test** และผลที่โด่งดัง\n• ย่อหน้า 3: \"**Yet** the original findings rested on a rather narrow foundation.\" = **แต่** ผลเดิมตั้งอยู่บนฐานที่แคบ → งานวิจัยปี 2018 พบว่าความสัมพันธ์อ่อนลงมาก\n• ย่อหน้า 4–6: อธิบายเหตุผลและสรุปว่าการทดลองนี้ \"was asked to carry too much weight\" (ถูกตีความเกินจริง)\n\nดังนั้นจุดประสงค์คือ **เล่าการทดลองที่มีชื่อเสียง แล้วอธิบายว่างานวิจัยภายหลังตั้งคำถามกับข้อสรุปเดิมอย่างไร**",
+          "choiceNotes": [
+            "ผิด — บทความไม่ใช่คู่มือสำหรับพ่อแม่ พูดถึงกลยุทธ์ (ร้องเพลง ปิดตา) เพียงเป็นรายละเอียดย่อย",
+            "ถูก — ครอบคลุมทั้งส่วนที่เล่าการทดลอง (ย่อหน้า 1–2) และส่วนที่ถูกโต้แย้ง (ย่อหน้า 3–6)",
+            "ผิด — บทความไม่ได้ 'พิสูจน์' และไม่ได้เทียบรายได้ครอบครัวกับสติปัญญาโดยตรง",
+            "ผิด — ไม่มีตรงไหนบอกว่า Mischel ไม่ซื่อสัตย์ ปัญหาคือกลุ่มตัวอย่างเล็กและแคบ"
+          ],
+          "tip": "เห็นคำถาม main purpose → เลือกตัวเลือกที่ครอบคลุมทุกย่อหน้า ตัดตัวที่พูดแค่ส่วนเดียวหรือใช้คำแรงเกิน เช่น prove, dishonest"
+        },
+        {
+          "id": "m1r22",
+          "prompt": "According to paragraph 1, what did a child have to do in order to receive two marshmallows?",
+          "choices": [
+            "Eat the first marshmallow as quickly as possible",
+            "Wait until the researcher came back into the room",
+            "Cover her eyes and sing to herself",
+            "Turn her chair away from the table"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกตรง ๆ)** — คำตอบอยู่ในบทความเกือบคำต่อคำ\n\nย่อหน้าที่ 1: \"However, **if she waited until the researcher returned**, usually after about fifteen minutes, **she would receive two marshmallows** instead.\"\n= แต่ถ้าเด็ก **รอจนกว่านักวิจัยจะกลับมา** (ปกติประมาณ 15 นาที) เด็กจะ **ได้มาร์ชเมลโลว์สองชิ้น** แทน\n\n**returned** = กลับมา → ตรงกับ **came back**\n\nส่วนการปิดตา ร้องเพลง หรือหันเก้าอี้ เป็นเพียง **วิธีที่เด็กบางคนใช้ช่วยตัวเอง** ไม่ใช่เงื่อนไขในการได้รางวัล",
+          "choiceNotes": [
+            "ผิด — ถ้ากินทันทีจะได้แค่ชิ้นเดียว ตรงข้ามกับเงื่อนไข",
+            "ถูก — 'if she waited until the researcher returned ... she would receive two marshmallows'",
+            "ผิด — เป็นวิธีที่เด็กบางคน (Others) ใช้ต้านความอยาก ไม่ใช่เงื่อนไขที่นักวิจัยกำหนด",
+            "ผิด — เช่นเดียวกัน เป็นกลยุทธ์ของเด็กบางคน ไม่ใช่สิ่งที่ต้องทำเพื่อรับรางวัล"
+          ],
+          "tip": "เห็นคำถาม 'what did ... have to do' → หาประโยคเงื่อนไข if ... would ระวังตัวลวงที่ยกคำจากบทความแต่ตอบคนละคำถาม"
+        },
+        {
+          "id": "m1r23",
+          "prompt": "The word \"narrow\" in paragraph 3 is closest in meaning to _____.",
+          "choices": [
+            "limited",
+            "solid",
+            "recent",
+            "expensive"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — บริบท (context) คือข้อความรอบ ๆ ที่ช่วยบอกความหมาย\n\nประโยค: \"Yet the original findings rested on a rather **narrow** foundation.\" = แต่ผลการวิจัยเดิมตั้งอยู่บนฐานที่ค่อนข้าง ___\n\nประโยคถัดไปอธิบายว่า 'ฐาน' นั้นเป็นอย่างไร:\n• เด็กส่วนใหญ่เป็น **ลูกของอาจารย์และนักศึกษา Stanford** (กลุ่มคนแบบเดียว)\n• มีเด็กใน follow-up **fewer than one hundred** (น้อยกว่า 100 คน)\n\nทั้งสองข้อแสดงว่ากลุ่มตัวอย่าง **จำกัด** ทั้งจำนวนและความหลากหลาย → narrow = **limited** (จำกัด)",
+          "choiceNotes": [
+            "ถูก — limited = จำกัด ตรงกับกลุ่มตัวอย่างที่น้อยและไม่หลากหลาย",
+            "ผิด — solid = มั่นคงแข็งแรง ความหมายเชิงบวก ขัดกับคำว่า Yet ที่บอกจุดอ่อน",
+            "ผิด — recent = เมื่อเร็ว ๆ นี้ แต่การทดลองเดิมทำตั้งแต่ทศวรรษ 1960",
+            "ผิด — expensive = แพง บทความไม่ได้พูดถึงค่าใช้จ่ายเลย"
+          ],
+          "tip": "เห็นคำศัพท์ตามหลัง Yet/However → คำนั้นมักบอกจุดอ่อน แล้วอ่านประโยคถัดไปที่ขยายความ"
+        },
+        {
+          "id": "m1r24",
+          "prompt": "According to paragraph 3, all of the following are true of the 2018 study EXCEPT _____.",
+          "choices": [
+            "it included more than 900 children",
+            "its participants came from a wider range of backgrounds than in the original study",
+            "it found no connection at all between waiting and later achievement",
+            "it took family income and the mother's education into account"
+          ],
+          "answer": 3,
+          "explanation": "คำถามแบบ **EXCEPT (ยกเว้น = หาข้อที่ไม่จริง)** — ต้องหาหลักฐานยืนยันให้ได้ 3 ตัวเลือก ตัวที่เหลือคือคำตอบ\n\nย่อหน้าที่ 3: \"The connection between waiting and later achievement **still appeared**, but it was only about **half as strong** as before.\"\n= ความสัมพันธ์ระหว่างการรอกับความสำเร็จในภายหลัง **ยังปรากฏอยู่** แต่แข็งแรงเพียง **ครึ่งเดียว** ของเดิม\n\nตัวเลือก 3 บอกว่า '**ไม่พบความสัมพันธ์เลย** (no connection at all)' → ขัดกับ still appeared และแม้หลังคำนึงถึงรายได้ บทความก็ใช้คำว่า **almost** disappeared (เกือบหายไป) ไม่ใช่หายไปทั้งหมด → **ไม่จริง**",
+          "choiceNotes": [
+            "จริง — 'with more than 900 children'",
+            "จริง — 'from a far wider range of ethnic and economic backgrounds'",
+            "ไม่จริง — บทความบอกว่าความสัมพันธ์ 'still appeared' และ 'almost disappeared' ไม่ใช่หายไปทั้งหมด",
+            "จริง — 'took into account factors such as family income and the mother's level of education'"
+          ],
+          "tip": "เห็นคำเด็ดขาดในตัวเลือก เช่น no ... at all, never, always → เช็กกับบทความก่อน มักเป็นข้อที่ไม่จริง"
+        },
+        {
+          "id": "m1r25",
+          "prompt": "The word \"those\" in paragraph 2 refers to _____.",
+          "choices": [
+            "children",
+            "follow-up studies",
+            "university entrance exams",
+            "parents"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (คำอ้างอิง — คำที่ใช้แทนคำนามที่พูดถึงไปแล้ว)** วิธีคือหาคำนามก่อนหน้าแล้วลองแทนค่า\n\nประโยค: \"His follow-up studies reported that **those** who had waited longer **as four-year-olds** tended to earn higher scores...\"\n= งานติดตามผลของเขารายงานว่า **___** ที่รอได้นานกว่า **ตอนอายุสี่ขวบ** มักได้คะแนนสอบเข้ามหาวิทยาลัยสูงกว่า\n\nเบาะแส:\n• **who had waited longer** — ผู้ที่ 'รอ' คือคน และในการทดลองคนที่รอคือ **เด็ก**\n• **as four-year-olds** = ตอนเป็นเด็กสี่ขวบ\n• ประโยคก่อนหน้าพูดถึง \"the same **children**\"\n\nแทนค่า: the **children** who had waited longer → ความหมายถูกต้อง",
+          "choiceNotes": [
+            "ถูก — เด็กคือผู้ที่ 'had waited longer as four-year-olds'",
+            "ผิด — งานวิจัยรอไม่ได้ และ follow-up studies เป็นประธานที่ 'reported' เอง",
+            "ผิด — ข้อสอบเป็นสิ่งที่เด็กทำคะแนน ไม่ใช่ผู้ที่รอ",
+            "ผิด — พ่อแม่เป็นผู้ประเมินเด็ก ('rated by their parents') ไม่ใช่ผู้ที่รอตอนอายุสี่ขวบ"
+          ],
+          "tip": "เห็นคำถาม reference → นำแต่ละตัวเลือกไปแทนที่คำนั้นในประโยค ตัวที่อ่านแล้วสมเหตุสมผลคือคำตอบ"
+        },
+        {
+          "id": "m1r26",
+          "prompt": "According to paragraph 4, what did the 2012 experiment at the University of Rochester find?",
+          "choices": [
+            "Children who had dealt with a reliable adult waited only about three minutes.",
+            "Children who had dealt with an unreliable adult waited a much shorter time.",
+            "Children from homes where food was scarce refused to take part.",
+            "Children waited longer when they were promised more marshmallows."
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกตรง ๆ)**\n\nย่อหน้าที่ 4: \"children who had just dealt with an **unreliable** adult waited, on average, **only about three minutes**, while those who had dealt with a **reliable** adult waited **around twelve**.\"\n= เด็กที่เพิ่งเจอผู้ใหญ่ที่ **ไม่น่าเชื่อถือ** รอเฉลี่ย **แค่ประมาณ 3 นาที** ส่วนเด็กที่เจอผู้ใหญ่ที่ **น่าเชื่อถือ** รอประมาณ **12 นาที**\n\n**unreliable** = ไม่น่าเชื่อถือ ไม่รักษาสัญญา\n\n3 นาที น้อยกว่า 12 นาทีมาก → เด็กกลุ่ม unreliable รอ **สั้นกว่ามาก** (a much shorter time)",
+          "choiceNotes": [
+            "ผิด — สลับกลุ่ม เด็กที่เจอผู้ใหญ่ที่น่าเชื่อถือรอประมาณ 12 นาที ไม่ใช่ 3 นาที",
+            "ถูก — unreliable รอประมาณ 3 นาที เทียบกับ 12 นาที",
+            "ผิด — บ้านที่ขาดแคลนอาหารเป็นตัวอย่างสมมติในประโยคก่อนหน้า ไม่ใช่ผลการทดลอง และไม่มีใครปฏิเสธการเข้าร่วม",
+            "ผิด — การทดลองนี้เปรียบเทียบความน่าเชื่อถือของผู้ใหญ่ ไม่ได้เปลี่ยนจำนวนขนม"
+          ],
+          "tip": "เห็นตัวเลขเปรียบเทียบสองกลุ่ม → จับคู่กลุ่มกับตัวเลขให้ถูก ระวังตัวลวงที่สลับกลุ่ม"
+        },
+        {
+          "id": "m1r27",
+          "prompt": "The word \"intertwined\" in paragraph 5 is closest in meaning to _____.",
+          "choices": [
+            "separated",
+            "opposed",
+            "forgotten",
+            "connected"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)**\n\nประโยค: \"...since self-control and family circumstances are closely **intertwined**: a stable home may be precisely what allows self-control to develop.\"\n= เพราะการควบคุมตนเองกับสภาพครอบครัว ___ กันอย่างใกล้ชิด: บ้านที่มั่นคงอาจเป็นสิ่งที่ทำให้การควบคุมตนเองพัฒนาขึ้นได้\n\nเบาะแส:\n• เครื่องหมาย **colon ( : )** บอกว่าส่วนหลังอธิบายส่วนหน้า\n• ส่วนหลังบอกว่า **บ้าน (family) ส่งผลต่อ self-control** → สองสิ่งนี้ **เกี่ยวพันกัน**\n• คำว่า **closely** (อย่างใกล้ชิด) ก็เข้ากับ 'เชื่อมโยง'\n\nintertwined = พันเกี่ยวกัน → **connected** (เชื่อมโยงกัน)",
+          "choiceNotes": [
+            "ผิด — separated = แยกจากกัน ตรงข้ามกับคำอธิบายหลัง colon",
+            "ผิด — opposed = ตรงข้ามกัน แต่บทความบอกว่าบ้านที่มั่นคงช่วยให้ self-control พัฒนา (ไปทางเดียวกัน)",
+            "ผิด — forgotten = ถูกลืม ไม่เกี่ยวกับบริบท",
+            "ถูก — connected = เชื่อมโยงกัน ตรงกับ 'a stable home ... allows self-control to develop'"
+          ],
+          "tip": "เห็นเครื่องหมาย colon ( : ) หลังคำศัพท์ → ส่วนที่ตามมามักเป็นคำอธิบายความหมาย"
+        },
+        {
+          "id": "m1r28",
+          "prompt": "What can be inferred from paragraph 5 about Walter Mischel?",
+          "choices": [
+            "He believed that a child's ability to wait could be improved.",
+            "He thought his test could predict a child's whole future.",
+            "He publicly rejected the results of the 2018 study.",
+            "He believed family income had no effect on self-control."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน — สรุปสิ่งที่บทความไม่ได้บอกตรง ๆ แต่มีหลักฐานรองรับ)**\n\nย่อหน้าที่ 5 มีหลักฐานสองจุด:\n• the test measured what a child did on one afternoon, \"**not a fixed trait**\" = ไม่ใช่ **ลักษณะนิสัยที่ตายตัว**\n• children could \"**greatly extend their waiting time when they were taught simple strategies**\" = เด็กสามารถ **รอได้นานขึ้นมาก เมื่อได้รับการสอนกลยุทธ์ง่าย ๆ**\n\nถ้าความสามารถในการรอ **ไม่ตายตัว** และ **สอนให้ดีขึ้นได้** → อนุมานได้ว่า Mischel เชื่อว่าความสามารถนี้ **พัฒนาได้**",
+          "choiceNotes": [
+            "ถูก — 'not a fixed trait' + เด็กรอนานขึ้นเมื่อถูกสอนกลยุทธ์",
+            "ผิด — ตรงข้าม เขา 'warned against reading too much into his results' (เตือนไม่ให้ตีความเกินจริง)",
+            "ผิด — บทความไม่ได้บอกว่า Mischel ตอบโต้งานปี 2018 ผู้ที่โต้แย้งคือ 'Some of his defenders'",
+            "ผิด — บทความไม่ได้กล่าวถึงความเห็นของ Mischel เรื่องรายได้ครอบครัว"
+          ],
+          "tip": "เห็นคำถาม inference → เลือกข้อที่ต่อยอดจากหลักฐานได้ตรงที่สุด ตัดข้อที่ขัดกับบทความหรือเดาเกินกว่าที่บทความบอก"
+        },
+        {
+          "id": "m1r29",
+          "prompt": "Look at the four positions [A], [B], [C], [D] in paragraph 4. Where would the following sentence best fit? \"For such a child, eating the marshmallow at once is not a failure of willpower but a sensible decision.\"",
+          "choices": [
+            "[A]",
+            "[B]",
+            "[C]",
+            "[D]"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Sentence insertion (การแทรกประโยค)** — หาคำเชื่อมโยงในประโยคที่ต้องแทรก แล้วดูว่าต้องตามหลังอะไร\n\nเบาะแสสำคัญ: \"For **such a child**...\" = สำหรับ **เด็กแบบนั้น** → ต้องมีประโยคก่อนหน้าที่ **บรรยายลักษณะของเด็กคนหนึ่ง (เอกพจน์)** แล้ว\n\nประโยคก่อน [C]: \"**A child who has grown up in a home where food is scarce**, or where adults often fail to keep their promises, may have learned that a reward in the hand is worth more...\"\n= เด็กที่โตมาในบ้านที่ขาดแคลนอาหาร หรือผู้ใหญ่ไม่รักษาสัญญา\n\n→ such a child หมายถึงเด็กคนนี้พอดี และประโยคที่แทรกเป็นข้อสรุปว่า 'การกินทันทีเป็นการตัดสินใจที่มีเหตุผล' จากนั้น \"**Supporting this view**\" ก็ต่อได้ลื่น",
+          "choiceNotes": [
+            "ผิด — ตรง [A] ยังไม่มีการบรรยายลักษณะเด็กคนใด 'such a child' จึงไม่มีสิ่งให้อ้างถึง",
+            "ผิด — ตรง [B] เพิ่งพูดเรื่องอนาคตที่ไว้ใจได้แบบกว้าง ๆ ยังไม่ได้บรรยายเด็กเฉพาะแบบ",
+            "ถูก — ตามหลัง 'A child who has grown up in a home where food is scarce...' ซึ่งเป็นสิ่งที่ 'such a child' อ้างถึง",
+            "ผิด — ตรง [D] อยู่หลังผลการทดลองที่พูดถึงเด็กเป็นพหูพจน์ (children) ในห้องทดลอง ไม่ใช่เด็กจากบ้านที่ขาดแคลน และการสรุปมุมมองควรมาก่อน 'Supporting this view'"
+          ],
+          "tip": "เห็นคำว่า such / this / these ในประโยคที่ต้องแทรก → หาตำแหน่งที่ประโยคก่อนหน้ามีสิ่งที่คำนั้นอ้างถึง"
+        },
+        {
+          "id": "m1r30",
+          "prompt": "Which of the following best describes the author's attitude toward the marshmallow test?",
+          "choices": [
+            "Dismissive — the author believes the test has no value at all.",
+            "Enthusiastic — the author believes the test reliably predicts success.",
+            "Indifferent — the author shows no interest in whether the test is useful.",
+            "Balanced — the author sees some value in the test but warns against relying on it too heavily."
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Author's attitude / tone (ทัศนคติหรือน้ำเสียงของผู้เขียน)** — มักดูจากย่อหน้าสุดท้ายที่ผู้เขียนแสดงความเห็นของตัวเอง\n\nย่อหน้าที่ 6: \"the most useful lesson of the debate, then, is **not that the marshmallow test was worthless but that it was asked to carry too much weight**.\"\n= บทเรียนที่มีประโยชน์ที่สุด **ไม่ใช่ว่าการทดลองนี้ไร้ค่า แต่คือมันถูกคาดหวังให้รับน้ำหนักมากเกินไป** (ถูกใช้สรุปเกินจริง)\n\n• **not ... worthless** → ผู้เขียนยังเห็นคุณค่า\n• **too much weight** → แต่เตือนไม่ให้พึ่งมากเกินไป\n\n→ ทัศนคติแบบ **สมดุล / ระมัดระวัง (Balanced)**",
+          "choiceNotes": [
+            "ผิด — ผู้เขียนพูดชัดว่า 'not that the marshmallow test was worthless'",
+            "ผิด — ผู้เขียนเตือนว่ามันถูก 'asked to carry too much weight' จึงไม่ได้สนับสนุนเต็มที่",
+            "ผิด — ผู้เขียนแสดงความเห็นและให้คำแนะนำกับโรงเรียนและพ่อแม่ จึงไม่ได้เฉยเมย",
+            "ถูก — เห็นคุณค่า (not worthless) แต่เตือนเรื่องการตีความเกินจริง (too much weight)"
+          ],
+          "tip": "เห็นคำถาม attitude → อ่านย่อหน้าสุดท้าย หาโครงสร้าง 'not A but B' ซึ่งมักบอกจุดยืนของผู้เขียน"
+        }
+      ],
+      "shuffleQuestions": true
+    },
+    {
+      "id": "m1r-p5",
+      "title": "Building with Wood",
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "For most of the twentieth century, tall buildings were made almost entirely of steel and concrete. These materials are strong and reliable, but producing them releases enormous amounts of carbon dioxide. The cement industry alone is responsible for roughly eight percent of global emissions. As cities continue to grow, engineers have begun searching for alternatives that can carry heavy loads without causing so much environmental damage. One of the most promising is a material called cross-laminated timber, or CLT.",
+        "CLT is made by stacking layers of wooden boards on top of one another, with each layer turned at a right angle to the one below it. The layers are then glued together under high pressure to form large, solid panels. Because the grain of the wood runs in different directions, the finished panel resists bending and splitting far better than an ordinary piece of lumber. Some panels are more than thirty centimeters thick and as long as a city bus, yet they are light enough to be lifted into place by a standard crane.",
+        "The environmental appeal of CLT comes from the way trees grow. As a tree develops, it absorbs carbon dioxide from the atmosphere and stores the carbon in its wood. When that wood becomes part of a building, the carbon remains locked inside for as long as the structure stands. Steel and concrete, by contrast, release carbon during manufacture and store none. Supporters argue that replacing even a portion of these conventional materials with timber could noticeably reduce the construction industry's contribution to climate change.",
+        "CLT also offers practical advantages on the building site. Panels are cut to exact measurements in a factory, complete with openings for windows, doors, and pipes. They arrive ready to install, so workers simply fit them together like pieces of a giant puzzle. As a result, a timber building can often be finished several months sooner than a similar concrete one. The sites are also quieter and produce less waste, which is a considerable benefit in crowded urban neighborhoods.",
+        "Nevertheless, the material has its critics. The most common concern is fire. Many people assume that a wooden tower would burn easily, but tests have shown that thick CLT panels behave differently from thin boards. When exposed to flames, the outer surface chars, forming a protective layer that slows the spread of heat to the wood inside. Even so, building codes in many countries still limit how tall timber structures may be, and insurance companies often charge higher fees for them.",
+        "A second concern involves the forests themselves. If demand for CLT rises sharply, timber companies might be tempted to cut down trees faster than new ones can grow. In that case, the climate benefits would disappear, since fewer trees would remain to absorb carbon. For this reason, most experts insist that CLT is only truly sustainable when the wood comes from carefully managed forests where every harvested tree is replaced by a new one."
+      ],
+      "questions": [
+        {
+          "id": "m1r31",
+          "prompt": "Which of the following is the best title for the passage?",
+          "choices": [
+            "The Decline of Steel and Concrete in Modern Cities",
+            "Why Wooden Buildings Are Too Dangerous to Build",
+            "Cross-Laminated Timber: The Promise and Challenges of Building with Wood",
+            "How Trees Absorb Carbon from the Atmosphere"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Best title (ชื่อเรื่องที่เหมาะสมที่สุด)** — ชื่อเรื่องที่ดีต้องครอบคลุม **ทุกย่อหน้า** ไม่กว้างหรือแคบเกินไป\n\nไล่ดูทีละย่อหน้า:\n• ย่อหน้า 1: ปัญหาของเหล็กและคอนกรีต → แนะนำ **CLT**\n• ย่อหน้า 2: CLT ทำอย่างไร\n• ย่อหน้า 3–4: **ข้อดี** ด้านสิ่งแวดล้อมและการก่อสร้าง\n• ย่อหน้า 5–6: **ข้อกังวล** เรื่องไฟและป่าไม้ (\"Nevertheless, the material has its critics.\")\n\nเรื่องหลักจึงเป็น CLT ทั้งด้าน **ข้อดี (promise)** และ **ความท้าทาย (challenges)** → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — บทความไม่ได้บอกว่าเหล็กและคอนกรีตกำลังเสื่อมความนิยม แค่บอกว่ามีการหาทางเลือก",
+            "ผิด — เรื่องไฟเป็นแค่ข้อกังวลหนึ่งในย่อหน้า 5 และบทความบอกว่าแผ่น CLT หนา ๆ ทนไฟได้ดีกว่าที่คิด",
+            "ถูก — ครอบคลุมทั้งข้อดี (ย่อหน้า 1–4) และข้อกังวล (ย่อหน้า 5–6)",
+            "ผิด — แคบเกินไป เป็นแค่รายละเอียดในย่อหน้า 3"
+          ],
+          "tip": "เห็นชื่อเรื่องที่พูดถึงแค่ย่อหน้าเดียว → แคบเกินไป ตัดทิ้ง เลือกตัวที่ครอบคลุมทั้งบทความ"
+        },
+        {
+          "id": "m1r32",
+          "prompt": "According to paragraph 2, why does a CLT panel resist bending better than an ordinary piece of lumber?",
+          "choices": [
+            "It is longer than a city bus.",
+            "The grain of the wood in its layers runs in different directions.",
+            "It is made from a stronger kind of tree.",
+            "It is covered with a thin sheet of steel."
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกไว้ตรง ๆ)**\n\nย่อหน้าที่ 2: \"**Because** the grain of the wood runs in different directions, the finished panel resists bending and splitting far better than an ordinary piece of lumber.\"\n= **เพราะ** ลายเสี้ยนไม้ (grain) วิ่งไปคนละทิศทาง แผ่นไม้ที่เสร็จแล้วจึงต้านการโค้งงอและการแตกได้ดีกว่าไม้ทั่วไปมาก\n\nคำว่า **Because** บอกเหตุผลตรง ๆ → ตัวเลือก 2",
+          "choiceNotes": [
+            "ผิด — บทความบอกว่ายาว 'as long as a city bus' (ยาวเท่ารถบัส) ไม่ใช่ยาวกว่า และความยาวไม่ใช่เหตุผลที่ทนการโค้งงอ",
+            "ถูก — 'Because the grain of the wood runs in different directions'",
+            "ผิด — บทความไม่ได้กล่าวถึงชนิดของต้นไม้เลย",
+            "ผิด — บทความไม่ได้พูดถึงการเคลือบเหล็ก CLT ทำจากไม้ล้วนติดกาว"
+          ],
+          "tip": "เห็นคำถาม why → หาคำว่า because / so / as a result ในย่อหน้าที่ระบุ"
+        },
+        {
+          "id": "m1r33",
+          "prompt": "The word \"promising\" in paragraph 1 is closest in meaning to _____.",
+          "choices": [
+            "widely used",
+            "likely to be successful",
+            "inexpensive",
+            "dangerous"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — บริบท คือข้อความรอบ ๆ คำที่ช่วยบอกความหมาย\n\nประโยค: \"engineers have begun searching for alternatives ... One of the most **promising** is a material called cross-laminated timber\"\n= วิศวกร **เริ่ม** หาทางเลือกอื่น ... หนึ่งในทางเลือกที่ ___ ที่สุดคือ CLT\n\nเบาะแส: ทั้งบทความเล่าว่า CLT มีข้อดีหลายอย่าง (ย่อหน้า 3–4) จึงเป็นทางเลือกที่ **มีแนวโน้มจะประสบความสำเร็จ / น่าจับตามอง**\n\npromising = มีอนาคต น่าจะไปได้ดี → **likely to be successful**",
+          "choiceNotes": [
+            "ผิด — engineers 'have begun searching' (เพิ่งเริ่มหา) จึงยังไม่ได้ถูกใช้แพร่หลาย",
+            "ถูก — promising = มีแนวโน้มจะสำเร็จ น่าจับตา",
+            "ผิด — บทความไม่ได้พูดถึงราคาของ CLT เลย",
+            "ผิด — เป็นความหมายเชิงลบ ขัดกับการที่ผู้เขียนเสนอ CLT เป็นทางเลือกที่ดี"
+          ],
+          "tip": "เห็นคำที่ขึ้นต้นด้วย promise → นึกถึง 'คำสัญญาว่าจะดี' = มีอนาคต ตัดตัวเลือกเชิงลบทิ้ง"
+        },
+        {
+          "id": "m1r34",
+          "prompt": "The word \"they\" in paragraph 2 refers to _____.",
+          "choices": [
+            "the CLT panels",
+            "city buses",
+            "standard cranes",
+            "ordinary pieces of lumber"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง)** — ถามว่าคำสรรพนาม (pronoun = คำที่ใช้แทนคำนาม) อย่าง **they** แทนอะไร\n\nประโยค: \"Some **panels** are more than thirty centimeters thick and as long as a city bus, yet **they** are light enough to be lifted into place by a standard crane.\"\n= แผ่นไม้บางแผ่นหนากว่า 30 ซม. และยาวเท่ารถบัส แต่ **มัน** ก็เบาพอที่จะยกเข้าที่ด้วยเครนธรรมดา\n\nวิธีหา: ดูประธานของประโยคก่อนหน้า คือ **Some panels** และ they ต้องเป็นพหูพจน์ (หลายสิ่ง) และต้องเป็นสิ่งที่ 'ถูกยกเข้าที่' → **the CLT panels**",
+          "choiceNotes": [
+            "ถูก — ประธานของประโยคคือ 'Some panels' และแผ่น CLT คือสิ่งที่ถูกเครนยก",
+            "ผิด — a city bus ใช้เป็นแค่การเปรียบเทียบความยาว และเป็นเอกพจน์",
+            "ผิด — เครนเป็นผู้ยก ไม่ใช่สิ่งที่ถูกยก",
+            "ผิด — lumber ถูกพูดถึงในประโยคก่อน แต่ประโยคนี้พูดถึงแผ่น panels"
+          ],
+          "tip": "เห็น they/it → ลองแทนคำตอบกลับเข้าไปในประโยค ถ้าอ่านแล้วความหมายถูกต้อง = คำตอบ"
+        },
+        {
+          "id": "m1r35",
+          "prompt": "According to paragraph 4, all of the following are advantages of CLT on the building site EXCEPT that _____.",
+          "choices": [
+            "the panels arrive with openings for windows and doors already cut",
+            "fewer cranes are needed to lift the materials",
+            "a building can often be finished several months sooner",
+            "the sites are quieter and produce less waste"
+          ],
+          "answer": 2,
+          "explanation": "คำถามแบบ **EXCEPT (ยกเว้น)** — ต้องหาหลักฐานยืนยันให้ได้ 3 ตัวเลือก ตัวที่บทความไม่ได้พูดถึงคือคำตอบ\n\nย่อหน้าที่ 4:\n• \"complete with **openings for windows, doors, and pipes**\" → ตัวเลือก 1 จริง\n• \"finished **several months sooner**\" → ตัวเลือก 3 จริง\n• \"The sites are also **quieter** and produce **less waste**\" → ตัวเลือก 4 จริง\n\nตัวเลือก 2 เรื่อง **จำนวนเครนที่น้อยลง** ไม่ได้อยู่ในย่อหน้าที่ 4 เลย (ย่อหน้า 2 พูดถึงเครนแค่ว่ายกแผ่นไม้ได้ด้วย 'a standard crane' ไม่ได้บอกว่าใช้น้อยลง) → คำตอบคือ 2",
+          "choiceNotes": [
+            "จริง — 'complete with openings for windows, doors, and pipes'",
+            "ไม่ได้กล่าวถึง — บทความไม่ได้บอกว่าใช้เครนน้อยลง",
+            "จริง — 'can often be finished several months sooner'",
+            "จริง — 'quieter and produce less waste'"
+          ],
+          "tip": "ข้อ EXCEPT: ขีดถูกตัวเลือกที่หาหลักฐานเจอทีละข้อ ตัวที่หาไม่เจอคือคำตอบ"
+        },
+        {
+          "id": "m1r36",
+          "prompt": "According to paragraph 5, what happens when a thick CLT panel is exposed to flames?",
+          "choices": [
+            "It burns more quickly than thin wooden boards.",
+            "It immediately releases all the carbon stored inside it.",
+            "It must be replaced with a concrete panel.",
+            "Its outer surface forms a layer that slows heat from reaching the inner wood."
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียด)**\n\nย่อหน้าที่ 5: \"When exposed to flames, the **outer surface chars**, forming a **protective layer** that **slows the spread of heat** to the wood inside.\"\n= เมื่อโดนเปลวไฟ **ผิวด้านนอกจะไหม้เกรียม** กลายเป็น **ชั้นป้องกัน** ที่ **ชะลอความร้อน** ไม่ให้เข้าไปถึงเนื้อไม้ด้านใน\n\n**char** = ไหม้จนดำเป็นถ่านที่ผิว → ตรงกับตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — กลับด้าน บทความบอกว่าแผ่นหนา 'behave differently from thin boards' คือไม่ได้ไหม้ง่ายแบบไม้บาง",
+            "ผิด — บทความไม่ได้พูดถึงการปล่อยคาร์บอนตอนไฟไหม้",
+            "ผิด — ไม่มีการพูดถึงการเปลี่ยนเป็นแผ่นคอนกรีต",
+            "ถูก — 'the outer surface chars, forming a protective layer that slows the spread of heat'"
+          ],
+          "tip": "หาคำสำคัญจากคำถาม (exposed to flames) ในย่อหน้า แล้วอ่านประโยคนั้นให้ครบ"
+        },
+        {
+          "id": "m1r37",
+          "prompt": "The word \"considerable\" in paragraph 4 is closest in meaning to _____.",
+          "choices": [
+            "small",
+            "careful",
+            "significant",
+            "temporary"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)**\n\nประโยค: \"The sites are also quieter and produce less waste, which is a **considerable** benefit in **crowded urban neighborhoods**.\"\n= ไซต์ก่อสร้างเงียบกว่าและมีขยะน้อยกว่า ซึ่งเป็นประโยชน์ ___ ในย่านเมืองที่ **แออัด**\n\nเบาะแส: ในย่านที่คนอยู่หนาแน่น เสียงดังและขยะเป็นปัญหาใหญ่ การลดสิ่งเหล่านี้จึงเป็นประโยชน์ **มาก / สำคัญ**\n\nconsiderable = มาก มีนัยสำคัญ → **significant**",
+          "choiceNotes": [
+            "ผิด — small = เล็กน้อย ตรงข้ามกับความหมาย",
+            "ผิด — careful = ระมัดระวัง เป็นตัวลวงจากคำที่หน้าตาคล้าย considerate (ใส่ใจผู้อื่น)",
+            "ถูก — significant = มาก สำคัญ",
+            "ผิด — temporary = ชั่วคราว ไม่เกี่ยวกับบริบท"
+          ],
+          "tip": "ระวังคำหน้าตาคล้ายกัน: considerable (มาก) ≠ considerate (ใส่ใจ)"
+        },
+        {
+          "id": "m1r38",
+          "prompt": "What can be inferred from paragraph 6?",
+          "choices": [
+            "Timber companies are currently cutting down trees faster than new ones can grow.",
+            "CLT is sustainable no matter where the wood comes from.",
+            "Experts expect demand for CLT to fall in the future.",
+            "The climate benefits of CLT depend on how forests are managed."
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน — สรุปสิ่งที่บทความไม่ได้พูดตรง ๆ แต่มีหลักฐานรองรับ)**\n\nย่อหน้าที่ 6:\n• ถ้าตัดต้นไม้เร็วเกินไป \"the climate benefits **would disappear**\" (ประโยชน์ต่อสภาพอากาศจะหายไป)\n• \"CLT is **only truly sustainable when** the wood comes from **carefully managed forests**\" (CLT จะยั่งยืนจริง **ก็ต่อเมื่อ** ไม้มาจากป่าที่จัดการอย่างดี)\n\nสรุปได้ว่า ประโยชน์ของ CLT **ขึ้นอยู่กับ** การจัดการป่า → ตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — บทความใช้ 'If demand ... rises' และ 'might be tempted' เป็นแค่ความเป็นไปได้ในอนาคต ไม่ได้บอกว่าเกิดขึ้นแล้ว",
+            "ผิด — ขัดกับ 'only truly sustainable when the wood comes from carefully managed forests'",
+            "ผิด — บทความพูดถึงกรณีที่ความต้องการ 'rises sharply' ไม่ได้บอกว่าจะลดลง",
+            "ถูก — สรุปจาก 'would disappear' และ 'only truly sustainable when...'"
+          ],
+          "tip": "เห็นคำว่า if / might / would → เป็นแค่สมมติ อย่าเลือกตัวเลือกที่เขียนว่าเกิดขึ้นจริงแล้ว"
+        },
+        {
+          "id": "m1r39",
+          "prompt": "Which of the following sentences can be added to the end of paragraph 3?",
+          "choices": [
+            "For this reason, some architects describe timber buildings as \"carbon banks\" that keep carbon out of the air for decades.",
+            "Most panels are delivered to the building site by truck early in the morning.",
+            "However, many people worry that a wooden building could catch fire easily.",
+            "The boards are usually glued together with a special type of adhesive."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Sentence addition (เติมประโยคท้ายย่อหน้า)** — ประโยคที่เติมต้องอยู่ใน **หัวข้อเดียวกัน (topic)** กับย่อหน้านั้น และต่อจากประโยคสุดท้ายได้อย่างลื่นไหล\n\nหัวข้อของย่อหน้าที่ 3 คือประโยคแรก: \"The **environmental appeal** of CLT comes from the way trees grow.\" = ข้อดีด้านสิ่งแวดล้อม เพราะไม้ **เก็บคาร์บอน** ไว้ได้ (\"the carbon remains locked inside for as long as the structure stands\")\n\nตัวเลือก 1 บอกว่าอาคารไม้เป็น **'ธนาคารคาร์บอน'** ที่กักคาร์บอนไว้หลายสิบปี → อยู่ในหัวข้อเดียวกันและสรุปย่อหน้าได้พอดี",
+          "choiceNotes": [
+            "ถูก — พูดเรื่องการเก็บคาร์บอน ตรงกับหัวข้อของย่อหน้า 3",
+            "ผิด — เรื่องการขนส่งแผ่นไม้เป็นเรื่องหน้างานก่อสร้าง (ย่อหน้า 4) ไม่ใช่เรื่องสิ่งแวดล้อม",
+            "ผิด — เรื่องไฟเป็นหัวข้อของย่อหน้า 5 ที่เริ่มด้วย 'Nevertheless' ถ้าใส่ท้ายย่อหน้า 3 จะเปลี่ยนเรื่องกะทันหัน",
+            "ผิด — เรื่องการติดกาวเป็นวิธีผลิต CLT (ย่อหน้า 2)"
+          ],
+          "tip": "หา topic sentence (ประโยคแรก) ของย่อหน้าก่อน แล้วตัดตัวเลือกที่เป็นหัวข้อของย่อหน้าอื่นทิ้ง"
+        },
+        {
+          "id": "m1r40",
+          "prompt": "Which of the following best explains the way paragraph 5 is organized?",
+          "choices": [
+            "A concern is introduced, evidence partly answers it, and a remaining limitation is noted.",
+            "A process is described step by step in the order that it happens.",
+            "Two building materials are compared point by point.",
+            "A problem is stated, and several possible solutions are listed."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Organization (การจัดลำดับเนื้อหาในย่อหน้า)** — ดูว่าแต่ละประโยคทำหน้าที่อะไร\n\nย่อหน้าที่ 5:\n1) \"The most common **concern** is fire.\" → **เสนอข้อกังวล**\n2) \"but **tests have shown** that thick CLT panels behave differently...\" → **หลักฐาน** ที่ตอบข้อกังวลได้บางส่วน\n3) \"**Even so**, building codes ... still limit how tall timber structures may be\" → **ข้อจำกัดที่ยังเหลืออยู่** (Even so = ถึงอย่างนั้นก็ตาม)\n\nลำดับ: ข้อกังวล → หลักฐาน → ข้อจำกัดที่เหลือ → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — ข้อกังวลเรื่องไฟ → ผลการทดสอบ → 'Even so' ข้อจำกัดด้านกฎหมายและประกัน",
+            "ผิด — ไม่ได้อธิบายขั้นตอนตามลำดับเวลา (แบบนั้นคือย่อหน้า 2)",
+            "ผิด — ไม่ได้เทียบวัสดุสองชนิดทีละประเด็น เทียบแค่แผ่นหนากับไม้บางในประโยคเดียว",
+            "ผิด — ไม่มีการเสนอวิธีแก้ปัญหาหลายวิธี"
+          ],
+          "tip": "เห็นคำเชื่อม but / even so / however → แสดงการเปลี่ยนทิศทางความคิด ใช้แบ่งโครงสร้างย่อหน้า"
+        }
+      ],
+      "shuffleQuestions": true
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "id": "structure-mock1",
+  "set": "mock1",
+  "setName": "ชุดจำลอง 1 (Mock Test 1)",
+  "part": "structure",
+  "order": 1,
+  "title": "Part I: Structure",
+  "titleTh": "โครงสร้างประโยค (ไวยากรณ์)",
+  "directions": "Choose the most appropriate word or phrase for each blank.",
+  "directionsTh": "เลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่าง",
+  "questions": [
+    {
+      "id": "m1s01",
+      "prompt": "The number of students applying to medical schools in Thailand _____ risen sharply over the past decade.",
+      "choices": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Subject-verb agreement (ความสอดคล้องของประธานกับกริยา)** คือกริยาต้องเปลี่ยนรูปให้ตรงกับประธานว่าเป็นเอกพจน์ (หนึ่ง) หรือพหูพจน์ (หลาย)\n\nขั้นที่ 1 หาประธานตัวจริง: **The number** of students ... วลี of students applying to medical schools เป็นแค่ส่วนขยาย ประธานแท้คือ **the number** (จำนวน) ซึ่งเป็น **เอกพจน์**\n\nขั้นที่ 2 ดูคำบอกเวลา: **over the past decade** (ตลอดสิบปีที่ผ่านมา) และมีกริยา **risen** (ช่องที่ 3) → ต้องใช้ **Present perfect (ปัจจุบันสมบูรณ์ = has/have + V3)**\n\nประธานเอกพจน์ + Present perfect → **has risen** แปลว่า 'จำนวนนักเรียนที่สมัครเรียนแพทย์ได้เพิ่มขึ้นอย่างมาก'\n\nจำคู่นี้ไว้: **the number of + นามพหูพจน์ → กริยาเอกพจน์** แต่ **a number of + นามพหูพจน์ → กริยาพหูพจน์**",
+      "choiceNotes": [
+        "ถูก — ประธานคือ the number (เอกพจน์) + has + V3 เป็น Present perfect",
+        "ผิด — have ใช้กับประธานพหูพจน์ แต่ประธานจริงคือ the number ไม่ใช่ students",
+        "ผิด — are risen ไม่มีในภาษาอังกฤษ เพราะ rise เป็นกริยาที่ไม่ต้องมีกรรม (Intransitive verb) ทำเป็น Passive (ถูกกระทำ) ไม่ได้ และ are ก็เป็นพหูพจน์",
+        "ผิด — were risen ผิดเหมือนกัน rise ทำเป็นรูปถูกกระทำไม่ได้ และ were เป็นพหูพจน์"
+      ],
+      "tip": "เห็น The number of ... → กริยาเอกพจน์ / เห็น A number of ... → กริยาพหูพจน์"
+    },
+    {
+      "id": "m1s02",
+      "prompt": "Marie Curie, _____, was the first person to win Nobel Prizes in two different sciences.",
+      "choices": [
+        "a physicist and chemist of Polish origin",
+        "who a physicist and chemist of Polish origin",
+        "she was a physicist and chemist of Polish origin",
+        "was a physicist and chemist of Polish origin"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Appositive (คำนามซ้อน = นามวลีที่วางต่อจากคำนามเพื่ออธิบายว่าคนนั้น/สิ่งนั้นคือใคร)** มักอยู่ระหว่างเครื่องหมายจุลภาค (,) สองตัว\n\nดูโครงประโยคหลัก: **Marie Curie ... was the first person** → มีประธาน (Marie Curie) และกริยาแท้ (was) ครบแล้ว\n\nดังนั้นส่วนที่อยู่ในช่องว่างระหว่าง , , ต้องเป็นแค่ **นามวลี (กลุ่มคำที่มีคำนามเป็นหลัก)** ที่บอกว่า Marie Curie คือใคร โดย **ห้ามมีประธานหรือกริยาเพิ่ม**\n\n**a physicist and chemist of Polish origin** = 'นักฟิสิกส์และนักเคมีเชื้อสายโปแลนด์' เป็นนามวลีล้วน ๆ จึงถูก",
+      "choiceNotes": [
+        "ถูก — เป็นนามวลีล้วน ๆ อธิบายว่า Marie Curie คือใคร",
+        "ผิด — who ต้องตามด้วยกริยา (who was ...) แต่ตัวเลือกนี้ไม่มีกริยา",
+        "ผิด — she was ... เป็นประโยคสมบูรณ์ ใส่ซ้อนกลางประโยคโดยไม่มีคำเชื่อมไม่ได้",
+        "ผิด — มีกริยา was สองตัวในประโยคเดียวโดยไม่มีคำเชื่อม"
+      ],
+      "tip": "เห็นช่องว่างอยู่ระหว่าง , , และประโยคหลักมีประธาน+กริยาครบแล้ว → เลือกนามวลีที่ไม่มีกริยา"
+    },
+    {
+      "id": "m1s03",
+      "prompt": "Because its budget was cut by half, the laboratory could afford only _____ new equipment this year.",
+      "choices": [
+        "many",
+        "a few",
+        "several",
+        "a little"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Quantifier (คำบอกปริมาณ)** ต้องเลือกให้เข้ากับคำนามว่าเป็น **Countable noun (นามนับได้)** หรือ **Uncountable noun (นามนับไม่ได้)**\n\nขั้นที่ 1 ดูคำนามหลังช่องว่าง: **equipment** (อุปกรณ์) เป็น **นามนับไม่ได้** ไม่มีรูป equipments\n\nขั้นที่ 2 คำบอกปริมาณที่ใช้กับนามนับไม่ได้ คือ much, a little, little\nส่วน many, a few, several ใช้กับนามนับได้พหูพจน์เท่านั้น\n\nความหมาย: 'เพราะงบถูกตัดครึ่งหนึ่ง ห้องแล็บจึงซื้ออุปกรณ์ใหม่ได้เพียง **เล็กน้อย**' → **a little** เข้ากับทั้งไวยากรณ์และความหมาย",
+      "choiceNotes": [
+        "ผิด — many ใช้กับนามนับได้พหูพจน์ แต่ equipment นับไม่ได้",
+        "ผิด — a few ใช้กับนามนับได้พหูพจน์ เช่น a few tools",
+        "ผิด — several (หลายชิ้น) ใช้กับนามนับได้พหูพจน์เท่านั้น",
+        "ถูก — a little ใช้กับนามนับไม่ได้ แปลว่า 'เล็กน้อย'"
+      ],
+      "tip": "เห็น equipment, information, advice, furniture, research → นามนับไม่ได้ ตัด many / a few / several ทิ้งทันที"
+    },
+    {
+      "id": "m1s04",
+      "prompt": "The results of the new vaccine trial sound _____, but scientists say that larger studies are still needed.",
+      "choices": [
+        "promisingly",
+        "promise",
+        "promised",
+        "promising"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Linking verb (กริยาเชื่อม = กริยาที่ไม่ได้แสดงการกระทำ แต่เชื่อมประธานกับคำที่บอกลักษณะของประธาน)** เช่น be, seem, look, sound, feel, become\n\nกฎสำคัญ: หลัง Linking verb ต้องตามด้วย **Adjective (คุณศัพท์ = คำบอกลักษณะ)** ไม่ใช่ Adverb (กริยาวิเศษณ์ ที่มักลงท้ายด้วย -ly)\n\nในประโยค **The results ... sound _____** → sound ในที่นี้แปลว่า 'ฟังดู' จึงต้องตามด้วยคุณศัพท์บอกลักษณะของ the results\n\n**promising** = 'มีแนวโน้มดี น่าพอใจ' → 'ผลการทดลองวัคซีนฟังดู **มีแนวโน้มดี** แต่ยังต้องศึกษาเพิ่ม' ความหมายเข้ากับคำว่า but ด้วย",
+      "choiceNotes": [
+        "ผิด — promisingly เป็น Adverb (มี -ly) วางหลัง Linking verb ไม่ได้",
+        "ผิด — promise เป็นคำนามหรือกริยา ไม่ใช่คำบอกลักษณะ",
+        "ผิด — promised แปลว่า 'ถูกสัญญาไว้' ความหมายไม่เข้ากับผลการทดลอง",
+        "ถูก — promising เป็นคุณศัพท์ แปลว่า 'มีแนวโน้มดี' วางหลัง sound ได้"
+      ],
+      "tip": "เห็น sound / look / seem / feel / become + ช่องว่าง → เลือก Adjective ตัดคำที่ลงท้าย -ly ทิ้ง"
+    },
+    {
+      "id": "m1s05",
+      "prompt": "The land on which the new district hospital is being built _____ to the provincial government.",
+      "choices": [
+        "is belonging",
+        "has been belonged",
+        "belongs",
+        "is belonged"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Stative verb (กริยาแสดงสภาวะ = กริยาที่บอกสภาพ ความรู้สึก หรือความเป็นเจ้าของ ไม่ใช่การกระทำ)** เช่น belong, own, know, contain, seem\n\nกฎสำคัญ: Stative verb **ไม่นิยมใช้รูป -ing** (ไม่ใช้ Continuous tense = กาลที่กำลังเกิดขึ้น) และ belong **ใช้รูป Passive (ถูกกระทำ) ไม่ได้** เพราะไม่มีกรรม\n\nหาประธาน: **The land** (ที่ดิน) เป็นเอกพจน์ ส่วน on which ... is being built เป็นแค่ส่วนขยาย\n\nความหมาย: 'ที่ดินที่กำลังสร้างโรงพยาบาลนี้ **เป็นของ** รัฐบาลจังหวัด' เป็นความจริงในปัจจุบัน → ใช้ Present simple เอกพจน์ **belongs**",
+      "choiceNotes": [
+        "ผิด — belong เป็นกริยาแสดงสภาวะ ไม่ใช้รูป -ing",
+        "ผิด — belong ไม่มีกรรม ทำเป็นรูปถูกกระทำ (been belonged) ไม่ได้",
+        "ถูก — Present simple เอกพจน์ บอกความเป็นเจ้าของในปัจจุบัน",
+        "ผิด — is belonged เป็นรูปถูกกระทำ ซึ่ง belong ใช้ไม่ได้"
+      ],
+      "tip": "เห็น belong / own / know / contain → ตัดตัวเลือกที่เป็น -ing และ be + V3 ทิ้งก่อน"
+    },
+    {
+      "id": "m1s06",
+      "prompt": "Many investors were _____ by the company's sudden decision to close all of its overseas branches.",
+      "choices": [
+        "confusing",
+        "confuse",
+        "confusion",
+        "confused"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Causative emotion verb (กริยาที่ทำให้เกิดอารมณ์)** เช่น confuse (ทำให้งง), surprise, bore, interest ซึ่งมีคุณศัพท์ 2 แบบ\n\n- **-ed** (confused) = **คนที่รู้สึก** อารมณ์นั้น (รู้สึกงง)\n- **-ing** (confusing) = **สิ่งที่ทำให้** เกิดอารมณ์นั้น (น่างง)\n\nในประโยค ประธานคือ **Many investors** (นักลงทุน = คน) และมีคำว่า **by the company's sudden decision** (โดยการตัดสินใจอย่างกะทันหันของบริษัท) บอกว่าใครเป็นตัวทำให้งง\n\nนักลงทุนคือ 'ผู้รู้สึกงง' → **were confused by ...** แปลว่า 'นักลงทุนหลายคน **รู้สึกงง** กับการตัดสินใจของบริษัท'",
+      "choiceNotes": [
+        "ผิด — confusing = 'น่างง' ใช้บรรยายสิ่งที่ทำให้งง แต่ประธานคือคนที่รู้สึก",
+        "ผิด — confuse เป็นกริยารูปธรรมดา วางหลัง were โดยตรงไม่ได้",
+        "ผิด — confusion เป็นคำนาม 'were confusion' ไม่มีความหมาย",
+        "ถูก — confused = 'รู้สึกงง' ใช้กับคนที่รู้สึก และเข้ากับ by ..."
+      ],
+      "tip": "ประธานเป็นคนที่รู้สึก + มี by ... ตามหลัง → เลือก -ed / ประธานเป็นสิ่งที่ทำให้รู้สึก → เลือก -ing"
+    },
+    {
+      "id": "m1s07",
+      "prompt": "By the time the firefighters arrived, the fire _____ most of the old wooden temple.",
+      "choices": [
+        "destroys",
+        "has destroyed",
+        "will have destroyed",
+        "had destroyed"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Tense (กาล = รูปกริยาที่บอกเวลา)** โดยเฉพาะ **Past perfect (อดีตสมบูรณ์ = had + V3)** ใช้กับเหตุการณ์ที่เกิด **ก่อน** อีกเหตุการณ์หนึ่งในอดีต\n\nดูคำสำคัญ: **By the time the firefighters arrived** (กว่าที่นักดับเพลิงจะมาถึง) → arrived เป็น Past simple (อดีตธรรมดา) แสดงว่าเรื่องนี้เกิดในอดีตแล้ว\n\nลำดับเหตุการณ์: ไฟไหม้วัดไปเกือบหมด **เกิดก่อน** → นักดับเพลิงมาถึง **เกิดทีหลัง**\nเหตุการณ์ที่เกิดก่อนในอดีตใช้ **had + V3** → **had destroyed**\n\nแปล: 'กว่านักดับเพลิงจะมาถึง ไฟก็ได้ทำลายวัดไม้เก่าไปเกือบทั้งหลังแล้ว'",
+      "choiceNotes": [
+        "ผิด — destroys เป็นปัจจุบัน แต่เหตุการณ์เกิดในอดีต (arrived)",
+        "ผิด — has destroyed เป็น Present perfect (ปัจจุบันสมบูรณ์) ใช้กับเรื่องที่โยงถึงปัจจุบัน ไม่ใช้กับ by the time + อดีต",
+        "ผิด — will have destroyed ใช้กับอนาคต แต่ arrived เป็นอดีต",
+        "ถูก — had + V3 บอกว่าไฟทำลายวัดก่อนที่นักดับเพลิงจะมาถึง"
+      ],
+      "tip": "เห็น By the time + Past simple → อีกส่วนใช้ had + V3"
+    },
+    {
+      "id": "m1s08",
+      "prompt": "The university strongly recommends that every international student _____ health insurance before arriving on campus.",
+      "choices": [
+        "buy",
+        "will buy",
+        "bought",
+        "to buy"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Subjunctive (ประโยคแสดงความต้องการ/ข้อเสนอ = รูปพิเศษที่กริยาเป็นรูปธรรมดาเสมอ)**\n\nเมื่อมีกริยาแนะนำหรือเรียกร้อง เช่น **recommend, suggest, insist, demand, require** ตามด้วย **that + ประธาน** กริยาในส่วนหลัง that ต้องเป็น **Base form (กริยารูปเดิม ไม่เติม s, ไม่เปลี่ยนเป็นอดีต)** ไม่ว่าประธานจะเป็นเอกพจน์หรือพหูพจน์\n\nในประโยค: **recommends that every international student _____** → แม้ every international student จะเป็นเอกพจน์ ก็ยังใช้ **buy** (ไม่เติม s)\n\nแปล: 'มหาวิทยาลัยแนะนำอย่างยิ่งให้นักศึกษาต่างชาติทุกคน **ซื้อ** ประกันสุขภาพก่อนมาถึง'\n\nหมายเหตุ: ตัวลวงที่พบบ่อยคือ **buys** (เติม s ตามประธานเอกพจน์) หรือ **will buy** ซึ่งผิดทั้งคู่ในโครงสร้างนี้",
+      "choiceNotes": [
+        "ถูก — หลัง recommend that ใช้กริยารูปเดิมเสมอ",
+        "ผิด — หลัง recommend that + ประธาน ห้ามใส่ will ต้องใช้กริยารูปเดิมเฉย ๆ",
+        "ผิด — bought เป็นอดีต แต่นี่เป็นคำแนะนำสำหรับอนาคต",
+        "ผิด — to buy ใช้ในโครงสร้าง recommend + คน + to do ไม่ใช่หลัง that + ประธาน"
+      ],
+      "tip": "เห็น recommend / suggest / insist / demand + that + ประธาน → กริยารูปเดิมเสมอ ไม่เติม s"
+    },
+    {
+      "id": "m1s09",
+      "prompt": "The ground is completely dry this morning, so it _____ last night, even though the weather forecast had predicted heavy rain.",
+      "choices": [
+        "must have rained",
+        "should rain",
+        "can't have rained",
+        "must rain"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Modal perfect (กริยาช่วยคาดคะเนอดีต = modal + have + V3)** ใช้เดาว่าเกิดอะไรขึ้นในอดีตจากหลักฐานที่เห็นตอนนี้\n\n- **must have + V3** = 'ต้อง...แน่ ๆ' (มั่นใจว่าเกิดขึ้น)\n- **can't have + V3** = 'ไม่น่าจะ...แน่ ๆ' (มั่นใจว่าไม่เกิด)\n\nหลักฐาน: **The ground is completely dry** (พื้นแห้งสนิท) → แปลว่าเมื่อคืนฝนไม่ได้ตก\nเวลา: **last night** (เมื่อคืน) → เป็นอดีต ต้องใช้รูป have + V3\n\nคำว่า **even though the weather forecast had predicted heavy rain** (แม้พยากรณ์อากาศจะบอกว่าฝนจะตกหนัก) เป็นตัวหลอกให้เลือก must have rained แต่หลักฐานจริงคือพื้นแห้ง\n\nแปล: 'เช้านี้พื้นแห้งสนิท เมื่อคืนฝน **ไม่น่าจะตก** ถึงแม้พยากรณ์อากาศจะบอกว่าฝนจะตกหนักก็ตาม' → **can't have rained**",
+      "choiceNotes": [
+        "ผิด — must have rained = 'ฝนต้องตกแน่ ๆ' ขัดกับหลักฐานว่าพื้นแห้ง",
+        "ผิด — should rain ใช้กับปัจจุบัน/อนาคต แต่ last night เป็นอดีต",
+        "ถูก — can't have + V3 = 'ไม่น่าจะเกิดขึ้นแน่ ๆ' ตรงกับหลักฐานพื้นแห้ง",
+        "ผิด — must rain ไม่ได้ชี้อดีต และความหมายก็ขัดกับหลักฐาน"
+      ],
+      "tip": "เห็นคำบอกอดีต + การเดาจากหลักฐาน → ใช้ modal + have + V3 แล้วเชื่อหลักฐาน (พื้นแห้ง) มากกว่าคำพยากรณ์"
+    },
+    {
+      "id": "m1s10",
+      "prompt": "The full results of the clinical trial _____ in a leading medical journal next month.",
+      "choices": [
+        "will publish",
+        "are publishing",
+        "have published",
+        "will be published"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Passive voice (ประโยคถูกกระทำ = be + V3 ใช้เมื่อประธานเป็นผู้ถูกกระทำ)**\n\nขั้นที่ 1 ถามว่าประธานทำเองหรือถูกทำ: ประธานคือ **The full results** (ผลการทดลอง) ผลการทดลองตีพิมพ์ตัวเองไม่ได้ ต้อง **ถูก** ตีพิมพ์โดยนักวิจัย → ต้องใช้ Passive\n\nขั้นที่ 2 ดูเวลา: **next month** (เดือนหน้า) → อนาคต\n\nอนาคต + ถูกกระทำ = **will be + V3** → **will be published**\n\nแปล: 'ผลการทดลองทางคลินิกฉบับเต็ม **จะถูกตีพิมพ์** ในวารสารการแพทย์ชั้นนำเดือนหน้า'",
+      "choiceNotes": [
+        "ผิด — will publish เป็นรูปประธานทำเอง (Active) แต่ผลการทดลองตีพิมพ์เองไม่ได้",
+        "ผิด — are publishing เป็นรูปทำเอง และหลังกริยาก็ไม่มีกรรม",
+        "ผิด — have published เป็นรูปทำเอง และไม่เข้ากับ next month",
+        "ถูก — will be + V3 คือรูปถูกกระทำในอนาคต"
+      ],
+      "tip": "ประธานเป็นสิ่งของที่ทำเองไม่ได้ และหลังช่องว่างไม่มีกรรม → เลือกรูป be + V3"
+    },
+    {
+      "id": "m1s11",
+      "prompt": "Health experts advise people with high blood pressure to avoid _____ too much salty food.",
+      "choices": [
+        "to eat",
+        "eating",
+        "eat",
+        "eaten"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Gerund vs Infinitive (กริยาเติม -ing ทำหน้าที่เหมือนคำนาม เทียบกับ to + กริยา)**\n\nกริยาบางตัวต้องตามด้วย **V-ing** เท่านั้น บางตัวต้องตามด้วย **to + V** เท่านั้น ต้องจำเป็นคู่ ๆ\n\nกริยาที่ตามด้วย **V-ing** เช่น **avoid** (หลีกเลี่ยง), enjoy, finish, consider, suggest, mind, deny\n\nในประโยค: **to avoid _____ too much salty food** → avoid ต้องตามด้วย **eating**\n\nแปล: 'ผู้เชี่ยวชาญแนะนำให้ผู้ป่วยความดันสูง **หลีกเลี่ยงการกิน** อาหารเค็มมากเกินไป'\n\n(สังเกตว่า advise ... **to avoid** ใช้ to + V เพราะ advise + คน + to do แต่คำที่ถามคือหลัง avoid)",
+      "choiceNotes": [
+        "ผิด — avoid ไม่ตามด้วย to + V",
+        "ถูก — avoid + V-ing เป็นคู่ที่ถูกต้อง",
+        "ผิด — กริยารูปเดิมวางต่อ avoid โดยตรงไม่ได้",
+        "ผิด — eaten เป็น V3 ใช้ในรูปถูกกระทำหรือ Perfect ไม่ใช่หลัง avoid"
+      ],
+      "tip": "เห็น avoid / enjoy / finish / consider / mind → ตามด้วย V-ing ทันที"
+    },
+    {
+      "id": "m1s12",
+      "prompt": "Before they could begin work, the factory manager made all the new employees _____ a two-day safety course.",
+      "choices": [
+        "attend",
+        "to attend",
+        "attending",
+        "attended"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Bare infinitive after causative verb (กริยารูปเดิมหลังกริยาสั่งให้ทำ)**\n\n**Causative verb (กริยาที่ทำให้/สั่งให้คนอื่นทำ)** ได้แก่ **make, have, let** มีโครงสร้าง:\n**make + คน + กริยารูปเดิม (ไม่มี to)**\n\nในประโยค: **made all the new employees _____** → made (บังคับให้) + all the new employees (คน) + **attend** (กริยารูปเดิม)\n\nแปล: 'ผู้จัดการโรงงาน **บังคับให้** พนักงานใหม่ทุกคน **เข้าอบรม** ความปลอดภัยสองวัน'\n\nเปรียบเทียบ: ถ้าเป็น force หรือ ask จะใช้ to + V เช่น forced them **to attend** แต่ make ไม่ใช้ to",
+      "choiceNotes": [
+        "ถูก — make + คน + กริยารูปเดิม",
+        "ผิด — make ไม่ตามด้วย to (ยกเว้นในรูปถูกกระทำ was made to attend)",
+        "ผิด — make + คน ไม่ตามด้วย V-ing",
+        "ผิด — V3 ใช้กับ make/have เมื่อสิ่งของถูกทำ เช่น had the room cleaned แต่นี่คนเป็นผู้ทำเอง"
+      ],
+      "tip": "เห็น make / let / have + คน + ช่องว่าง → เลือกกริยารูปเดิม ไม่มี to"
+    },
+    {
+      "id": "m1s13",
+      "prompt": "_____ by heavy rain for three days, the main road to the village was closed to all traffic.",
+      "choices": [
+        "Flooding",
+        "Flooded",
+        "Having flooded",
+        "To flood"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Participial clause (อนุประโยคกริยาเติม -ing/-ed = การย่อประโยคโดยตัดประธานออกและใช้ V-ing หรือ V3 นำหน้า)**\n\nกฎ: ประธานของส่วนที่ย่อ ต้องเป็นตัวเดียวกับประธานของประโยคหลัก\n\nประธานประโยคหลักคือ **the main road** (ถนนสายหลัก)\nถามว่าถนน 'ทำให้น้ำท่วม' หรือ 'ถูกน้ำท่วม'? → ถนน **ถูกน้ำท่วม** (และมีคำว่า **by heavy rain** = โดยฝนตกหนัก ยืนยันว่าถูกกระทำ)\n\nความหมายถูกกระทำ → ใช้ **V3: Flooded**\n\nแปล: '**ถูกน้ำท่วม**จากฝนตกหนักสามวัน ถนนสายหลักเข้าหมู่บ้านจึงถูกปิด'",
+      "choiceNotes": [
+        "ผิด — Flooding เป็นรูปทำเอง (ถนนไปท่วมอย่างอื่น) แต่มี by บอกว่าถนนถูกกระทำ",
+        "ถูก — V3 ใช้เมื่อประธานถูกกระทำ ถนนถูกน้ำท่วมโดยฝน",
+        "ผิด — Having flooded เป็นรูปทำเอง แปลว่า 'ได้ไปท่วมอย่างอื่นแล้ว'",
+        "ผิด — To flood บอกจุดประสงค์ 'เพื่อจะท่วม' ไม่เข้ากับความหมาย"
+      ],
+      "tip": "เห็น by ... ในส่วนที่ย่อ หรือประธานหลักเป็นผู้ถูกกระทำ → เลือก V3"
+    },
+    {
+      "id": "m1s14",
+      "prompt": "_____ the high cost of living, Bangkok remains one of the most popular destinations for foreign students.",
+      "choices": [
+        "Although",
+        "Because of",
+        "Despite of",
+        "In spite of"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Prepositional phrase (บุพบทวลี = กลุ่มคำที่ทำหน้าที่เป็นคำบุพบทและต้องตามด้วยคำนาม)**\n\nขั้นที่ 1 ดูความหมาย: ค่าครองชีพสูง (ข้อเสีย) แต่กรุงเทพฯ ยังเป็นที่นิยม (ข้อดี) → ความหมาย **ขัดแย้งกัน** ต้องใช้คำแปลว่า 'ถึงแม้ว่า'\n\nขั้นที่ 2 ดูสิ่งที่ตามหลัง: **the high cost of living** เป็น **คำนาม/นามวลี** (ไม่มีกริยา)\n\nคำแปลว่า 'ถึงแม้' ที่ตามด้วยคำนามได้: **in spite of** หรือ **despite** (ไม่มี of)\nส่วน although ต้องตามด้วยประโยค (ประธาน + กริยา)\n\nแปล: '**ถึงแม้**ค่าครองชีพจะสูง กรุงเทพฯ ก็ยังเป็นเมืองยอดนิยมของนักศึกษาต่างชาติ'",
+      "choiceNotes": [
+        "ผิด — Although เป็นคำเชื่อมประโยค ต้องตามด้วยประธาน + กริยา",
+        "ผิด — Because of ตามด้วยคำนามได้ แต่แปลว่า 'เพราะ' ความหมายไม่ขัดแย้ง",
+        "ผิด — despite ไม่มี of ตามหลัง (Despite of ไม่มีในภาษาอังกฤษ)",
+        "ถูก — In spite of + คำนาม แปลว่า 'ถึงแม้' ตรงความหมายขัดแย้ง"
+      ],
+      "tip": "ความหมายขัดแย้ง + ตามด้วยคำนาม → in spite of / despite; ตามด้วยประโยค → although / even though"
+    },
+    {
+      "id": "m1s15",
+      "prompt": "Archaeologists are still trying to find out _____ the ancient city was suddenly abandoned around 1,000 years ago.",
+      "choices": [
+        "why",
+        "because",
+        "what",
+        "which"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Noun clause (นามานุประโยค = ประโยคย่อยที่ทำหน้าที่เหมือนคำนาม)** ในที่นี้เป็นกรรมของ find out (ค้นหา)\n\nดูประโยคหลังช่องว่าง: **the ancient city was suddenly abandoned** → มีประธาน (the ancient city) และกริยา (was abandoned) **ครบสมบูรณ์** ไม่ขาดอะไร\n\nดังนั้นคำที่เติมต้องเป็นคำนำ Noun clause ที่ไม่ได้ทำหน้าที่ประธานหรือกรรมในประโยคย่อย เช่น why, when, where, how, whether\n\nความหมาย: 'นักโบราณคดียังพยายามค้นหาว่า **ทำไม** เมืองโบราณจึงถูกทิ้งร้างอย่างกะทันหัน' → **why** เข้ากับความหมายของการตามหาสาเหตุ",
+      "choiceNotes": [
+        "ถูก — why นำ Noun clause ที่สมบูรณ์ และสื่อว่ากำลังหาสาเหตุ",
+        "ผิด — because เป็นคำเชื่อมบอกเหตุผล ใช้เป็นกรรมของ find out ไม่ได้",
+        "ผิด — what ต้องทำหน้าที่แทนคำนามที่ขาดในประโยคย่อย แต่ประโยคย่อยนี้สมบูรณ์แล้ว",
+        "ผิด — which ใช้ขยายคำนามหรือเลือกจากตัวเลือก ไม่มีคำนามให้ขยายตรงนี้"
+      ],
+      "tip": "ประโยคหลังช่องว่างครบสมบูรณ์ → ตัด what / which ทิ้ง แล้วเลือก why / how / when / whether ตามความหมาย"
+    },
+    {
+      "id": "m1s16",
+      "prompt": "The laboratory _____ the first dengue vaccine in the region was developed is now open to visitors.",
+      "choices": [
+        "which",
+        "in that",
+        "in which",
+        "where in"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Adjective clause (คุณานุประโยค = ประโยคย่อยที่ขยายคำนาม)** ที่ใช้ **Relative pronoun (คำสรรพนามเชื่อม เช่น who, which, that) ร่วมกับคำบุพบท**\n\nคำนามที่ถูกขยายคือ **The laboratory** (ห้องปฏิบัติการ)\nประโยคย่อย: **the first dengue vaccine ... was developed** → ประธาน + กริยาครบ แต่ขาดคำบอกสถานที่ เดิมคือ 'was developed **in the laboratory**'\n\nเมื่อย้าย in ไปไว้หน้าคำเชื่อม → **in which** (= where)\nกฎ: หลังคำบุพบทใช้ **which** (สิ่งของ) หรือ whom (คน) เท่านั้น **ห้ามใช้ that**\n\nแปล: 'ห้องแล็บ **ที่**วัคซีนไข้เลือดออกตัวแรกของภูมิภาค**ถูกพัฒนาขึ้น** ตอนนี้เปิดให้เข้าชมแล้ว'",
+      "choiceNotes": [
+        "ผิด — which เฉย ๆ ต้องทำหน้าที่ประธานหรือกรรมในประโยคย่อย แต่ประโยคย่อยครบแล้ว ขาดแค่คำบุพบท",
+        "ผิด — หลังคำบุพบทห้ามใช้ that",
+        "ถูก — in which = where ใช้บอกสถานที่ที่เหตุการณ์เกิดขึ้น",
+        "ผิด — where in ไม่ใช่โครงสร้างที่ถูกต้อง where มีความหมายของ in อยู่แล้ว"
+      ],
+      "tip": "ประโยคหลังช่องว่างครบสมบูรณ์ + คำนามข้างหน้าเป็นสถานที่ → เลือก where หรือ in which (ไม่ใช่ which/that เปล่า ๆ)"
+    },
+    {
+      "id": "m1s17",
+      "prompt": "_____ the store offered discounts of up to 50 percent, very few customers came in during the holiday season.",
+      "choices": [
+        "Even though",
+        "Because",
+        "Since",
+        "Despite"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Adverb clause (กริยาวิเศษณานุประโยค = ประโยคย่อยที่บอกเหตุผล เวลา เงื่อนไข หรือความขัดแย้ง)** ต้องเลือกคำเชื่อมให้ตรงความหมาย\n\nขั้นที่ 1 ดูความหมายสองส่วน:\n- ร้านลดราคาถึง 50% (น่าจะมีคนมาเยอะ)\n- ลูกค้ามาน้อยมาก (**very few customers**)\n→ ผลลัพธ์ **ตรงข้าม** กับที่คาดไว้ = ความขัดแย้ง\n\nขั้นที่ 2 ดูสิ่งที่ตามหลังช่องว่าง: **the store offered discounts** → ประธาน + กริยา (เป็นประโยค)\n\nคำเชื่อมขัดแย้งที่ตามด้วยประโยค → **Even though** (ถึงแม้ว่า)\n\nแปล: '**ถึงแม้ว่า**ร้านจะลดราคาถึง 50% ลูกค้าก็มาน้อยมากในช่วงเทศกาล'",
+      "choiceNotes": [
+        "ถูก — Even though + ประโยค แสดงความขัดแย้ง",
+        "ผิด — Because บอกเหตุผล แต่การลดราคาไม่ใช่เหตุที่ทำให้ลูกค้ามาน้อย",
+        "ผิด — Since ในที่นี้แปลว่า 'เพราะ' ความหมายไม่ขัดแย้ง",
+        "ผิด — Despite แปลว่าถึงแม้ แต่ต้องตามด้วยคำนาม ไม่ใช่ประโยค"
+      ],
+      "tip": "อ่านสองส่วนแล้วถามว่า 'สมเหตุสมผล' หรือ 'ขัดกัน' ก่อน แล้วดูว่าหลังช่องว่างเป็นประโยคหรือคำนาม"
+    },
+    {
+      "id": "m1s18",
+      "prompt": "_____ the engineers inspected the bridge more carefully, the collapse could have been prevented.",
+      "choices": [
+        "If",
+        "Had",
+        "Unless",
+        "Were"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Conditional (ประโยคเงื่อนไข)** แบบที่ 3 และการ **Inversion (การสลับที่ = เอากริยาช่วยขึ้นหน้าประธานแทน if)**\n\nดูส่วนหลัก: **could have been prevented** (น่าจะป้องกันได้) → รูป could have + V3 = ประโยคเงื่อนไขแบบที่ 3 (สมมติตรงข้ามกับอดีต)\nส่วน if แบบที่ 3 ต้องเป็น **If + had + V3**\n\nถ้าตัด if ออก ให้ย้าย **had** ขึ้นหน้าประธาน:\nIf the engineers had inspected → **Had the engineers inspected**\n\n(inspected ในที่นี้คือ V3 ของ inspect)\n\nแปล: '**ถ้า**วิศวกร**ได้ตรวจ**สะพานอย่างละเอียดกว่านี้ การถล่มก็น่าจะป้องกันได้' (แต่ความจริงไม่ได้ตรวจ)",
+      "choiceNotes": [
+        "ผิด — If the engineers inspected เป็นแบบที่ 2 (ปัจจุบัน) ไม่เข้ากับ could have been prevented",
+        "ถูก — Had + ประธาน + V3 คือแบบที่ 3 ที่ตัด if แล้วสลับที่",
+        "ผิด — Unless = 'ถ้าไม่' ความหมายกลับกัน และ tense ก็ไม่ตรงแบบที่ 3",
+        "ผิด — Were + ประธาน ใช้แทนแบบที่ 2 และต้องตามด้วยคำนาม/คุณศัพท์ หรือ to + V"
+      ],
+      "tip": "เห็น would/could have + V3 ในส่วนหลัก และช่องว่างอยู่หน้าประธาน → เลือก Had"
+    },
+    {
+      "id": "m1s19",
+      "prompt": "Some students prefer to study in the library, while _____ like to work in quiet cafés near the campus.",
+      "choices": [
+        "another",
+        "others",
+        "the other",
+        "other"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Pronoun reference (การใช้คำสรรพนามแทนคำนาม)** กลุ่ม another / other / others\n\n- **another** = อีกหนึ่ง (เอกพจน์)\n- **the other** = อีกอันที่เหลือ (เอกพจน์ เมื่อมีแค่ 2)\n- **other** = คำคุณศัพท์ ต้องมีคำนามตาม เช่น other students\n- **others** = คนอื่น ๆ / สิ่งอื่น ๆ (พหูพจน์ ยืนเดี่ยวได้ = other students)\n\nในประโยค: ช่องว่างทำหน้าที่ **ประธาน** ของกริยา **like** (ไม่เติม s = พหูพจน์) และคู่กับ **Some students**\n\nโครงสร้างคู่: **Some ... , others ...** = 'บางคน... ขณะที่คนอื่น ๆ...'\n\nแปล: 'นักศึกษาบางคนชอบอ่านหนังสือในห้องสมุด ขณะที่**คนอื่น ๆ** ชอบทำงานในคาเฟ่'",
+      "choiceNotes": [
+        "ผิด — another เป็นเอกพจน์ แต่กริยา like ไม่เติม s แสดงว่าประธานเป็นพหูพจน์",
+        "ถูก — others เป็นสรรพนามพหูพจน์ ยืนเป็นประธานได้ คู่กับ Some",
+        "ผิด — the other เป็นเอกพจน์ ไม่เข้ากับ like",
+        "ผิด — other เป็นคุณศัพท์ ต้องมีคำนามตามหลัง ยืนเดี่ยวไม่ได้"
+      ],
+      "tip": "เห็น Some ... , ___ + กริยาพหูพจน์ → others"
+    },
+    {
+      "id": "m1s20",
+      "prompt": "The hotel offers guests a _____ walking tour of the old city every Saturday morning.",
+      "choices": [
+        "three-hours",
+        "three-hour",
+        "three hours",
+        "three-hour's"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Compound adjective (คุณศัพท์ประสม = คำหลายคำเชื่อมด้วยขีด - ใช้เป็นคำคุณศัพท์ตัวเดียว)**\n\nกฎสำคัญ: เมื่อ **ตัวเลข + คำนาม** ใช้เป็นคุณศัพท์วางหน้าคำนามอื่น ต้อง\n1. ใส่ขีด (-) เชื่อม\n2. คำนามต้องเป็น **เอกพจน์** (ไม่เติม s) เพราะคุณศัพท์ในภาษาอังกฤษไม่มีรูปพหูพจน์\n\nในประโยค: a _____ walking **tour** → ช่องว่างอยู่หน้าคำนาม tour ทำหน้าที่บอกว่าทัวร์ยาวแค่ไหน → **three-hour**\n\nแปล: 'โรงแรมมีทัวร์เดินชมเมืองเก่า**ความยาวสามชั่วโมง**ทุกเช้าวันเสาร์'\n\nเทียบ: The tour lasts **three hours**. (ไม่ได้วางหน้าคำนาม จึงเติม s ได้)",
+      "choiceNotes": [
+        "ผิด — คุณศัพท์ประสมห้ามเติม s",
+        "ถูก — ตัวเลข-คำนามเอกพจน์ ใช้เป็นคุณศัพท์หน้าคำนาม",
+        "ผิด — ไม่มีขีดและเติม s ใช้หน้าคำนามแบบนี้ไม่ได้ (ใช้ได้แค่ตอนเป็นคำนามเฉย ๆ)",
+        "ผิด — ไม่ต้องใช้ 's แสดงความเป็นเจ้าของในคุณศัพท์ประสม"
+      ],
+      "tip": "เห็น a + ตัวเลข + ___ + คำนาม → ใช้ตัวเลข-คำนามเอกพจน์ มีขีด ไม่เติม s"
+    },
+    {
+      "id": "m1s21",
+      "prompt": "The _____ you exercise, the lower your risk of developing heart disease becomes.",
+      "choices": [
+        "much",
+        "more regularly",
+        "most regularly",
+        "regular"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Comparison (การเปรียบเทียบ)** แบบคู่ขนาน **The + ขั้นกว่า ..., the + ขั้นกว่า ...** แปลว่า 'ยิ่ง... ยิ่ง...'\n\nสังเกตส่วนหลัง: **the lower your risk ... becomes** → the + lower (ขั้นกว่าของ low) แสดงว่าส่วนแรกก็ต้องเป็น **the + ขั้นกว่า** เหมือนกัน\n\nคำที่ใส่ขยายกริยา **exercise** (ออกกำลังกาย) จึงต้องเป็น **Adverb (กริยาวิเศษณ์ = คำขยายกริยา)** ในรูปขั้นกว่า → **more regularly** (สม่ำเสมอกว่า)\n\nแปล: '**ยิ่ง**คุณออกกำลังกาย**สม่ำเสมอมากขึ้น** ความเสี่ยงเป็นโรคหัวใจ**ก็ยิ่ง**ลดลง'",
+      "choiceNotes": [
+        "ผิด — much ไม่ใช่ขั้นกว่า (ขั้นกว่าคือ more) จึงไม่เข้าคู่กับ the lower",
+        "ถูก — the + ขั้นกว่า (more regularly) คู่กับ the lower",
+        "ผิด — most เป็นขั้นสุด ไม่ใช้ในโครงสร้าง 'ยิ่ง... ยิ่ง...'",
+        "ผิด — regular เป็นคุณศัพท์ขั้นธรรมดา ไม่ใช่ขั้นกว่า และขยายกริยาไม่ได้"
+      ],
+      "tip": "เห็น The ___ ..., the + ขั้นกว่า → ช่องว่างต้องเป็นขั้นกว่าด้วย (more / -er)"
+    },
+    {
+      "id": "m1s22",
+      "prompt": "The new trade agreement is expected to benefit not only small rice farmers _____ local food-processing companies.",
+      "choices": [
+        "but also",
+        "and also",
+        "or",
+        "nor"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Correlative conjunction (คำเชื่อมที่มาเป็นคู่)** ต้องจำเป็นคู่ตายตัว\n\n- **not only ... but also ...** = ไม่เพียงแต่... แต่ยัง...\n- either ... or ... = ไม่...ก็...\n- neither ... nor ... = ไม่ทั้ง... และไม่ทั้ง...\n- both ... and ... = ทั้ง... และ...\n\nในประโยคมีคำว่า **not only small rice farmers** อยู่แล้ว คู่ของมันคือ **but also**\n\nแปล: 'ข้อตกลงการค้าใหม่คาดว่าจะเป็นประโยชน์**ไม่เพียงแต่**ชาวนารายย่อย **แต่ยัง**รวมถึงบริษัทแปรรูปอาหารในท้องถิ่นด้วย'",
+      "choiceNotes": [
+        "ถูก — not only คู่กับ but also",
+        "ผิด — and also ไม่ใช่คู่ของ not only",
+        "ผิด — or คู่กับ either",
+        "ผิด — nor คู่กับ neither"
+      ],
+      "tip": "เห็นคำแรกของคู่ (not only / either / neither / both) → หาคู่ของมันทันที"
+    },
+    {
+      "id": "m1s23",
+      "prompt": "Seldom _____ such a dramatic drop in global oil prices within a single month.",
+      "choices": [
+        "we have seen",
+        "we saw",
+        "have we seen",
+        "saw we"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Inversion (การสลับที่ = ย้ายกริยาช่วยขึ้นไปไว้หน้าประธาน เหมือนประโยคคำถาม)**\n\nเมื่อขึ้นต้นประโยคด้วยคำที่มีความหมายปฏิเสธหรือ 'แทบไม่' เช่น **Seldom, Rarely, Never, Hardly, Not only** ต้องสลับที่เป็น\n**คำปฏิเสธ + กริยาช่วย + ประธาน + กริยาหลัก**\n\nประโยคปกติ: We have seldom seen such a dramatic drop...\nเมื่อย้าย Seldom ขึ้นหน้า: **Seldom have we seen** such a dramatic drop...\n\nแปล: '**แทบไม่เคย**เห็นราคาน้ำมันโลกลดลงรุนแรงขนาดนี้ภายในเดือนเดียว'",
+      "choiceNotes": [
+        "ผิด — ไม่ได้สลับที่ ประธานยังอยู่หน้ากริยาช่วย",
+        "ผิด — ไม่ได้สลับที่ ต้องใช้ did we see ถ้าเป็นอดีต",
+        "ถูก — กริยาช่วย have ขึ้นหน้าประธาน we",
+        "ผิด — ภาษาอังกฤษปัจจุบันสลับเอากริยาหลัก (saw) ขึ้นหน้าประธานไม่ได้ ต้องใช้กริยาช่วย"
+      ],
+      "tip": "เห็น Seldom / Rarely / Never / Hardly / Not only ขึ้นต้นประโยค → หาตัวเลือกที่เป็น กริยาช่วย + ประธาน"
+    },
+    {
+      "id": "m1s24",
+      "prompt": "Mark didn't enjoy the two-hour history lecture this morning, and _____ did most of his classmates.",
+      "choices": [
+        "so",
+        "either",
+        "neither",
+        "too"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Substitution / Ellipsis (การใช้คำแทน/การละคำเพื่อไม่พูดซ้ำ)** แบบ 'ก็เช่นกัน'\n\n- ประโยคบอกเล่า: **so + กริยาช่วย + ประธาน** (เช่น ..., and so did they)\n- ประโยคปฏิเสธ: **neither + กริยาช่วย + ประธาน** (เช่น ..., and neither did they)\n\nดูประโยคแรก: Mark **didn't enjoy** → เป็น **ปฏิเสธ**\nดูหลังช่องว่าง: **did most of his classmates** → กริยาช่วย (did) อยู่หน้าประธาน\n\nปฏิเสธ + กริยาช่วยหน้าประธาน → **neither**\n\nแปล: 'มาร์คไม่ชอบการบรรยายวิชาประวัติศาสตร์เมื่อเช้า และเพื่อนร่วมชั้นส่วนใหญ่**ก็ไม่ชอบเช่นกัน**'",
+      "choiceNotes": [
+        "ผิด — so ใช้กับประโยคบอกเล่า แต่ประโยคแรกเป็นปฏิเสธ (didn't)",
+        "ผิด — either ใช้ท้ายประโยคปฏิเสธ เช่น his classmates didn't either ไม่วางหน้า did",
+        "ถูก — neither + did + ประธาน ใช้ตามหลังประโยคปฏิเสธ",
+        "ผิด — too ใช้ท้ายประโยคบอกเล่า และไม่วางหน้ากริยาช่วย"
+      ],
+      "tip": "ประโยคแรกปฏิเสธ + ช่องว่างตามด้วยกริยาช่วย + ประธาน → neither"
+    },
+    {
+      "id": "m1s25",
+      "prompt": "The government is planning to _____ a new law to protect endangered sea turtles along the Andaman coast.",
+      "choices": [
+        "make up",
+        "do",
+        "pass",
+        "take"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Collocation (คำที่มักใช้คู่กัน = คำที่เจ้าของภาษาใช้ด้วยกันเป็นธรรมชาติ)** ซึ่งต้องจำเป็นคู่ แปลตรงตัวจากภาษาไทยไม่ได้\n\nคำนามที่ต้องหาคู่คือ **a new law** (กฎหมายใหม่)\nในภาษาอังกฤษ การ 'ออกกฎหมาย/ผ่านกฎหมาย' ใช้คำว่า **pass a law** (หรือ introduce / enact a law)\n\nแปล: 'รัฐบาลกำลังวางแผน**ออกกฎหมาย**ใหม่เพื่อคุ้มครองเต่าทะเลใกล้สูญพันธุ์ตามชายฝั่งอันดามัน'\n\nข้อควรระวัง: คนไทยมักแปลว่า 'ทำกฎหมาย' แล้วเลือก do หรือ make up ซึ่งไม่ใช่คู่คำที่ถูกต้อง",
+      "choiceNotes": [
+        "ผิด — make up เป็น Phrasal verb (กริยาวลี) แปลว่า 'แต่งเรื่องขึ้นมา/คืนดีกัน' ไม่ใช้กับ law",
+        "ผิด — do ไม่ใช้คู่กับ law",
+        "ถูก — pass a law = ออก/ผ่านกฎหมาย เป็นคู่คำมาตรฐาน",
+        "ผิด — take ไม่ใช้คู่กับ law ในความหมายออกกฎหมาย (take legal action = ดำเนินคดี เป็นคนละคำ)"
+      ],
+      "tip": "เห็น law / bill → นึกถึง pass / introduce; ระวังการแปลตรงตัวจากภาษาไทย"
+    }
+  ]
+}

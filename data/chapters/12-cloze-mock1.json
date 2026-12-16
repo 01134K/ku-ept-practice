@@ -1,0 +1,307 @@
+{
+  "id": "cloze-mock1",
+  "set": "mock1",
+  "setName": "ชุดจำลอง 1 (Mock Test 1)",
+  "part": "cloze",
+  "order": 2,
+  "title": "Part II: Cloze Test",
+  "titleTh": "เติมคำในบทความ",
+  "directions": "Choose the most appropriate word or phrase for each blank.",
+  "directionsTh": "อ่านบทความแล้วเลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่างแต่ละช่อง",
+  "passages": [
+    {
+      "id": "m1c-p1",
+      "title": "Cities and Heat",
+      "shuffleQuestions": false,
+      "paragraphs": [
+        "On a hot summer afternoon, the centre of a large city can be several degrees warmer than the farmland around it. Scientists call this the urban heat island effect. The main cause is simple: the dark surfaces of roads, car parks and rooftops, which cover much of any modern city, [[m1c01]] sunlight during the day and release it slowly at night. Trees and soil, by comparison, stay cooler because the water they hold evaporates and carries heat away.",
+        "Dr. Lena Ortiz, [[m1c02]], has spent ten years measuring temperatures in different neighbourhoods of Madrid. Her work shows that extra urban heat is not only uncomfortable but also [[m1c03]] to health. Older people in streets with little shade cannot cool down properly at night, when the body normally recovers from the heat of the day. [[m1c04]], hospitals in these districts admit far more elderly patients with heart and breathing problems during heatwaves.",
+        "Many city governments have now decided to [[m1c05]] action. Paris has promised to plant thousands of new trees, and Singapore has [[m1c06]] a programme that helps building owners cover their roofs with plants. Even [[m1c07]] simple changes, such as painting roofs white, can lower indoor temperatures by several degrees. Young trees, however, need years to provide real shade, so experts urge every city to start planting now. Those that [[m1c08]] today will be far better prepared for the hotter summers ahead."
+      ],
+      "questions": [
+        {
+          "id": "m1c01",
+          "choices": [
+            "absorbs",
+            "is absorbing",
+            "has absorbed",
+            "absorb"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Subject-verb agreement (ความสอดคล้องของประธานกับกริยา — ประธานเอกพจน์ใช้กริยาเอกพจน์ ประธานพหูพจน์ใช้กริยาพหูพจน์)**\n\nขั้นที่ 1 หาประธานจริง: **the dark surfaces** of roads, car parks and rooftops (พื้นผิวสีเข้มของถนน ลานจอดรถ และหลังคา) → surfaces เป็น**พหูพจน์**\n\nขั้นที่ 2 ข้ามส่วนแทรก: \", **which cover much of any modern city**,\" เป็น **Relative clause (อนุประโยคขยายคำนาม)** ที่คั่นระหว่างประธานกับกริยา อย่าหลงไปจับคำว่า city\n\nขั้นที่ 3 ดูกาล: ประโยคบอกความจริงทั่วไป และกริยาคู่ขนานหลัง and คือ **release** (รูปพหูพจน์ปัจจุบัน)\n\n→ ต้องใช้ **absorb** = พื้นผิวสีเข้ม**ดูดซับ**แสงแดดในตอนกลางวันแล้วค่อย ๆ ปล่อยออกมาตอนกลางคืน",
+          "choiceNotes": [
+            "ผิด — absorbs เป็นกริยาเอกพจน์ (เติม -s) แต่ประธาน surfaces เป็นพหูพจน์",
+            "ผิด — is ใช้กับประธานเอกพจน์ และ Present continuous ไม่เข้ากับความจริงทั่วไปที่คู่กับ release",
+            "ผิด — has ใช้กับประธานเอกพจน์ และไม่ขนานกับ release",
+            "ถูก — กริยาพหูพจน์ Present simple เข้ากับประธาน surfaces และขนานกับ release"
+          ],
+          "tip": "เห็นประธานยาวมีส่วนแทรกคั่นด้วย comma → ตัดส่วนแทรกทิ้ง แล้วดูว่าคำนามหลักเติม -s (พหูพจน์) หรือไม่"
+        },
+        {
+          "id": "m1c02",
+          "choices": [
+            "a climate scientist based in Spain",
+            "who a climate scientist based in Spain",
+            "is a climate scientist based in Spain",
+            "she is a climate scientist based in Spain"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Appositive (ส่วนขยายนามที่วางซ้อนต่อท้าย — นามวลีที่อยู่หลังคำนามเพื่อบอกว่าคนหรือสิ่งนั้นคือใคร/อะไร โดยคั่นด้วย comma)**\n\nโครงประโยคหลัก: **Dr. Lena Ortiz** ... **has spent** ten years measuring temperatures...\nประโยคมีประธาน (Dr. Lena Ortiz) และกริยาแท้ (has spent) ครบแล้ว\n\nดังนั้นช่องว่างระหว่าง comma 2 ตัวต้องเป็นแค่ **นามวลี (กลุ่มคำที่มีคำนามเป็นแกน)** ที่อธิบายว่า Dr. Ortiz เป็นใคร **ห้ามมีกริยาแท้เพิ่ม**\n\n→ **a climate scientist based in Spain** = นักวิทยาศาสตร์ด้านภูมิอากาศที่ทำงานอยู่ในสเปน",
+          "choiceNotes": [
+            "ถูก — เป็นนามวลีล้วน ๆ ทำหน้าที่ appositive อธิบาย Dr. Lena Ortiz",
+            "ผิด — who ต้องตามด้วยกริยา (who is ...) ถ้าไม่มีกริยาจะเป็นอนุประโยคที่ไม่สมบูรณ์",
+            "ผิด — มีกริยาแท้ is ซ้อนกับ has spent ทำให้ประโยคมีกริยาแท้ 2 ตัวโดยไม่มีคำเชื่อม",
+            "ผิด — she is ... เป็นประโยคสมบูรณ์อีกประโยคหนึ่ง แทรกกลางประโยคหลักไม่ได้"
+          ],
+          "tip": "เห็นช่องว่างคั่นด้วย comma 2 ข้างหลังชื่อคน และประโยคหลักมีกริยาครบแล้ว → เลือกนามวลีที่ไม่มีกริยาแท้"
+        },
+        {
+          "id": "m1c03",
+          "choices": [
+            "danger",
+            "endanger",
+            "dangerously",
+            "dangerous"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Word form (รูปคำ — การเลือกชนิดของคำให้ถูกตำแหน่ง เช่น คำนาม คำกริยา คำคุณศัพท์)** ร่วมกับ **Parallel structure (โครงสร้างคู่ขนาน — สิ่งที่เชื่อมกันต้องเป็นคำชนิดเดียวกัน)**\n\nดูโครงสร้าง: extra urban heat is **not only uncomfortable but also ___** to health\n\n**not only ... but also** เชื่อมของ 2 ฝั่งที่ต้องเป็นชนิดเดียวกัน ฝั่งแรกคือ **uncomfortable** ซึ่งเป็น **Adjective (คำคุณศัพท์)** ตามหลัง is\n→ ฝั่งที่สองต้องเป็นคำคุณศัพท์ด้วย คือ **dangerous** (อันตราย)\n\nแปล: ความร้อนส่วนเกินในเมืองไม่ได้แค่ทำให้ไม่สบายตัว แต่ยัง**เป็นอันตราย**ต่อสุขภาพด้วย (dangerous to = เป็นอันตรายต่อ)",
+          "choiceNotes": [
+            "ผิด — danger เป็นคำนาม ไม่ขนานกับคำคุณศัพท์ uncomfortable",
+            "ผิด — endanger เป็นคำกริยา (ทำให้ตกอยู่ในอันตราย) วางหลัง is ไม่ได้",
+            "ผิด — dangerously เป็นคำกริยาวิเศษณ์ ใช้ขยายกริยา ไม่ใช่ตามหลัง is",
+            "ถูก — คำคุณศัพท์ ขนานกับ uncomfortable และใช้คู่กับ to health"
+          ],
+          "tip": "เห็น not only A but also ___ → ดูชนิดคำของ A แล้วเลือกคำชนิดเดียวกัน"
+        },
+        {
+          "id": "m1c04",
+          "choices": [
+            "However",
+            "Nevertheless",
+            "As a result",
+            "In contrast"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้วัดเรื่อง **Transition marker (คำเชื่อมระหว่างประโยค — คำที่บอกว่าประโยคหลังสัมพันธ์กับประโยคหน้าอย่างไร)**\n\nประโยคหน้า: Older people in streets with little shade **cannot cool down properly at night** = ผู้สูงอายุในถนนที่มีร่มเงาน้อย**ไม่สามารถลดอุณหภูมิร่างกายได้ดีในตอนกลางคืน**\n\nประโยคหลัง: hospitals in these districts **admit far more elderly patients** = โรงพยาบาลในย่านเหล่านี้**รับผู้ป่วยสูงอายุมากขึ้นมาก**\n\nความสัมพันธ์: ประโยคหน้าเป็น**สาเหตุ** ประโยคหลังเป็น**ผลที่ตามมา** → ใช้คำเชื่อมบอก **เหตุ–ผล (Cause–effect)**\n**As a result** = ผลก็คือ / ด้วยเหตุนี้",
+          "choiceNotes": [
+            "ผิด — However = อย่างไรก็ตาม บอกความขัดแย้ง แต่สองประโยคนี้ไม่ได้ขัดกัน",
+            "ผิด — Nevertheless = ถึงกระนั้น บอกความขัดแย้งเช่นกัน",
+            "ถูก — As a result = ผลก็คือ บอกว่าประโยคหลังเป็นผลของประโยคหน้า",
+            "ผิด — In contrast = ในทางตรงกันข้าม ใช้เปรียบเทียบสองสิ่งที่ต่างกัน"
+          ],
+          "tip": "เห็นช่องว่างหน้าประโยคตามด้วย comma → ถามก่อนว่าสองประโยคเป็น เหตุ–ผล / ขัดแย้ง / เพิ่มเติม แล้วตัดกลุ่มที่ไม่ใช่ทิ้ง"
+        },
+        {
+          "id": "m1c05",
+          "choices": [
+            "make",
+            "take",
+            "do",
+            "give"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้วัดเรื่อง **Collocation (คำที่มักใช้คู่กัน — คำที่เจ้าของภาษาใช้คู่กันเป็นประจำ แปลตรงตัวแล้วอาจเลือกผิด)**\n\nคำนาม **action** (การลงมือทำ) ใช้คู่กับกริยา **take** เสมอ\n**take action** = ลงมือแก้ปัญหา / ดำเนินการ\n\nแปล: Many city governments have now decided to **take action** = รัฐบาลเมืองหลายแห่งตัดสินใจ**ลงมือแก้ปัญหา**แล้ว\n\nประโยคถัดไปยืนยันความหมาย: Paris สัญญาว่าจะปลูกต้นไม้ และ Singapore เริ่มโครงการหลังคาสีเขียว ซึ่งเป็นตัวอย่างของการลงมือทำ\n\nคู่คำคล้ายกัน: take steps, take measures (ดำเนินมาตรการ)",
+          "choiceNotes": [
+            "ผิด — make action ไม่ใช่คู่คำที่เจ้าของภาษาใช้ (แม้ภาษาไทยจะแปลว่า 'ทำ')",
+            "ถูก — take action = ลงมือดำเนินการ เป็นคู่คำมาตรฐาน",
+            "ผิด — do action ไม่ใช่คู่คำที่ถูกต้อง",
+            "ผิด — give action ไม่มีความหมายในภาษาอังกฤษ"
+          ],
+          "tip": "เห็นคำนาม action / steps / measures → นึกถึง take ก่อนเสมอ"
+        },
+        {
+          "id": "m1c06",
+          "choices": [
+            "set off",
+            "called off",
+            "set up",
+            "given up"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้วัดเรื่อง **Phrasal verb (กริยาวลี — กริยาที่มีคำบุพบทหรือคำวิเศษณ์ตามหลัง แล้วความหมายเปลี่ยนไปจากเดิม)**\n\nอ่านประโยค: Singapore has ___ **a programme that helps building owners cover their roofs with plants**\n= สิงคโปร์ ___ โครงการที่**ช่วย**เจ้าของอาคารปลูกพืชคลุมหลังคา\n\nคำว่า **helps** (ปัจจุบัน) บอกว่าโครงการนี้**มีอยู่และกำลังดำเนินการ** และอยู่ในย่อหน้าที่พูดถึงเมืองต่าง ๆ ที่ **take action** (ลงมือทำ)\n→ ต้องใช้คำที่แปลว่า **ก่อตั้ง / จัดตั้ง** คือ **set up**\n\nset up a programme = ตั้งโครงการขึ้นมา",
+          "choiceNotes": [
+            "ผิด — set off = ออกเดินทาง หรือ ทำให้ (สัญญาณเตือน) ดัง ไม่ใช้กับ programme ในความหมายนี้",
+            "ผิด — called off = ยกเลิก ขัดกับ 'take action' และ 'helps' ที่บอกว่าโครงการยังดำเนินอยู่",
+            "ถูก — set up = จัดตั้ง ก่อตั้ง",
+            "ผิด — given up = เลิกล้ม ขัดกับบริบทที่เมืองกำลังลงมือแก้ปัญหา"
+          ],
+          "tip": "เห็น phrasal verb หลายตัว → แปลส่วนท้ายประโยคก่อนว่าสิ่งนั้น 'เกิดขึ้น' หรือ 'หายไป' แล้วเลือกคำที่ทิศทางตรงกัน"
+        },
+        {
+          "id": "m1c07",
+          "choices": [
+            "much",
+            "a few",
+            "a little",
+            "every"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้วัดเรื่อง **Quantifier (คำบอกปริมาณ — คำที่บอกว่ามีมากหรือน้อย และต้องเลือกให้เข้ากับคำนามนับได้/นับไม่ได้)**\n\nขั้นที่ 1 ดูคำนามหลังช่องว่าง: simple **changes** → เติม -s เป็น **คำนามนับได้พหูพจน์ (Countable plural noun)**\n\nขั้นที่ 2 เลือกคำบอกปริมาณที่ใช้กับนามนับได้พหูพจน์ → **a few** (สองสามอย่าง / จำนวนเล็กน้อย)\n\nแปล: Even **a few** simple changes, such as painting roofs white, can lower indoor temperatures = แม้แต่**การเปลี่ยนแปลงง่าย ๆ เพียงไม่กี่อย่าง** เช่น การทาหลังคาเป็นสีขาว ก็ลดอุณหภูมิในบ้านได้",
+          "choiceNotes": [
+            "ผิด — much ใช้กับคำนามนับไม่ได้ (much water) ไม่ใช้กับ changes",
+            "ถูก — a few ใช้กับคำนามนับได้พหูพจน์ และให้ความหมาย 'เพียงไม่กี่อย่าง' เข้ากับ Even",
+            "ผิด — a little ใช้กับคำนามนับไม่ได้ (a little time)",
+            "ผิด — every ต้องตามด้วยคำนามเอกพจน์ (every change) ไม่ใช่ changes"
+          ],
+          "tip": "เห็นคำนามเติม -s หลังช่อง → ตัด much / a little / every ทิ้งได้ทันที เหลือ many / a few / several"
+        },
+        {
+          "id": "m1c08",
+          "choices": [
+            "do so",
+            "make so",
+            "do them",
+            "so do"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Substitution (การใช้คำแทน — ใช้คำสั้น ๆ แทนข้อความที่พูดไปแล้วเพื่อไม่ให้ซ้ำ)**\n\nประโยคหน้า: experts urge every city to **start planting now** = ผู้เชี่ยวชาญเรียกร้องให้ทุกเมือง**เริ่มปลูกต้นไม้ตั้งแต่ตอนนี้**\n\nประโยคหลัง: **Those** (= เมืองเหล่านั้น) that ___ today will be far better prepared...\n\nช่องว่างต้องแทนกริยาวลี **start planting** ที่พูดไปแล้ว → ใช้ **do so** (ทำเช่นนั้น)\nThose that **do so** today = เมืองที่**ลงมือปลูก**ตั้งแต่วันนี้ จะเตรียมพร้อมรับฤดูร้อนที่ร้อนขึ้นได้ดีกว่ามาก",
+          "choiceNotes": [
+            "ถูก — do so ใช้แทนกริยาวลี (start planting) ที่พูดไปแล้ว",
+            "ผิด — make so ไม่มีใช้ในภาษาอังกฤษ",
+            "ผิด — them เป็นสรรพนามแทนคำนามพหูพจน์ ไม่ได้แทนการกระทำ start planting",
+            "ผิด — so do ใช้ในรูป 'and so do they' (ก็เช่นกัน) และต้องสลับประธาน ใช้หลัง that ไม่ได้"
+          ],
+          "tip": "เห็นช่องว่างที่ต้องแทนการกระทำซึ่งพูดไปแล้ว → เลือก do so"
+        }
+      ]
+    },
+    {
+      "id": "m1c-p2",
+      "title": "The Four-Day Working Week",
+      "shuffleQuestions": false,
+      "paragraphs": [
+        "In 2022, more than sixty British companies, from banks to small restaurants, agreed to test a four-day working week for six months. Staff worked about 80 percent of their usual hours but received their full salaries. [[m1c09]] arrangement was based on a simple idea: well-rested employees work more efficiently. Of course, teams had to [[m1c10]] to the new schedule, for example by holding shorter meetings and cutting unnecessary emails.",
+        "Before the trial began, many managers expected output to fall. [[m1c11]], most companies reported that revenue stayed the same or even rose slightly. Employees said they slept better and felt less stressed, and the number of sick days they took [[m1c12]] by about two-thirds. At the end of the six months, most of the firms decided to keep [[m1c13]] new schedule permanently.",
+        "The idea has since spread beyond Britain. Companies in Spain, Portugal and Japan have run similar trials, and governments [[m1c14]] are studying the results closely. Some employers have also discovered that a shorter week helps them attract and keep skilled workers, which is a major advantage in a competitive job market. A shorter week may not suit every business; hospitals and schools, for instance, cannot simply close for an extra day. For many office workers, however, the early results are [[m1c15]]."
+      ],
+      "questions": [
+        {
+          "id": "m1c09",
+          "choices": [
+            "These",
+            "Those",
+            "This",
+            "A"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้วัดเรื่อง **Demonstrative (คำชี้เฉพาะ — this, that, these, those ใช้ชี้กลับไปยังสิ่งที่เพิ่งพูดถึง)**\n\nขั้นที่ 1 ดูคำนามหลังช่องว่าง: **arrangement** (การจัดการ / ข้อตกลง) → **เอกพจน์** และกริยาตามมาคือ **was**\n\nขั้นที่ 2 ดูว่าชี้กลับไปที่อะไร: ประโยคก่อนหน้าบอกว่าพนักงานทำงาน 80% ของชั่วโมงปกติแต่ได้เงินเดือนเต็ม → ช่องว่างชี้กลับไปที่**ข้อตกลงนี้**ที่เพิ่งเล่าไป\n\n→ ใช้ **This** (นี้) ซึ่งเป็นคำชี้เฉพาะเอกพจน์\nแปล: **ข้อตกลงนี้**ตั้งอยู่บนแนวคิดง่าย ๆ คือ พนักงานที่พักผ่อนเพียงพอจะทำงานได้มีประสิทธิภาพกว่า",
+          "choiceNotes": [
+            "ผิด — These ใช้กับคำนามพหูพจน์ แต่ arrangement เป็นเอกพจน์",
+            "ผิด — Those ใช้กับคำนามพหูพจน์เช่นกัน",
+            "ถูก — This ใช้กับคำนามเอกพจน์ และชี้กลับไปยังข้อตกลงที่เพิ่งกล่าวถึง",
+            "ผิด — arrangement ขึ้นต้นด้วยเสียงสระต้องใช้ an และสิ่งที่เพิ่งกล่าวถึงแล้วไม่ใช้ a/an"
+          ],
+          "tip": "เห็นคำชี้เฉพาะหลายตัว → ดูคำนามข้างหลังว่าเอกพจน์ (this/that) หรือพหูพจน์ (these/those)"
+        },
+        {
+          "id": "m1c10",
+          "choices": [
+            "adopt",
+            "adept",
+            "adoption",
+            "adapt"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Confusing words (คำที่สับสนง่าย — คำที่สะกดหรือออกเสียงคล้ายกันแต่ความหมายต่างกัน)**\n\nเปรียบเทียบ:\n**adapt (to)** = ปรับตัว (ให้เข้ากับ)\n**adopt** = นำมาใช้ / รับเลี้ยง (ตามด้วยกรรมตรง ไม่มี to)\n**adept** = เชี่ยวชาญ (คำคุณศัพท์)\n\nประโยค: teams had to ___ **to the new schedule**, for example by holding shorter meetings\n= ทีมงานต้อง___**ให้เข้ากับตารางใหม่** เช่น จัดประชุมให้สั้นลง\n\nหลัง had to ต้องเป็น**กริยารูปเดิม** และมี **to** ตามหลัง + ความหมาย 'ปรับตัว' → **adapt**",
+          "choiceNotes": [
+            "ผิด — adopt = นำมาใช้ เป็นกริยาที่ต้องมีกรรมตรง ไม่ใช้กับ to (adopt a schedule ไม่ใช่ adopt to)",
+            "ผิด — adept เป็นคำคุณศัพท์ วางหลัง had to ไม่ได้",
+            "ผิด — adoption เป็นคำนาม วางหลัง had to ไม่ได้",
+            "ถูก — adapt to = ปรับตัวให้เข้ากับ"
+          ],
+          "tip": "เห็น adapt / adopt / adept → จำ adapt to = ปรับตัว, adopt + กรรม = นำมาใช้, adept = เก่ง (คุณศัพท์)"
+        },
+        {
+          "id": "m1c11",
+          "choices": [
+            "Therefore",
+            "However",
+            "Similarly",
+            "Moreover"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้วัดเรื่อง **Transition marker (คำเชื่อมระหว่างประโยค — คำที่บอกความสัมพันธ์ระหว่างประโยคหน้ากับประโยคหลัง)**\n\nประโยคหน้า: many managers **expected output to fall** = ผู้จัดการหลายคน**คาดว่าผลผลิตจะลดลง**\n\nประโยคหลัง: most companies reported that revenue **stayed the same or even rose slightly** = บริษัทส่วนใหญ่รายงานว่ารายได้**คงเดิมหรือเพิ่มขึ้นเล็กน้อย**\n\nความสัมพันธ์: สิ่งที่เกิดขึ้นจริง**ตรงข้ามกับ**สิ่งที่คาดไว้ → ใช้คำเชื่อมบอก **ความขัดแย้ง (Contrast)**\n**However** = อย่างไรก็ตาม",
+          "choiceNotes": [
+            "ผิด — Therefore = ดังนั้น บอกผลลัพธ์ แต่รายได้ที่ไม่ลดไม่ใช่ผลของการคาดว่าจะลด",
+            "ถูก — However = อย่างไรก็ตาม บอกว่าผลจริงขัดกับที่คาดไว้",
+            "ผิด — Similarly = ในทำนองเดียวกัน ใช้เมื่อสองประโยคไปทางเดียวกัน",
+            "ผิด — Moreover = นอกจากนี้ ใช้เพิ่มข้อมูลที่สนับสนุนเรื่องเดิม"
+          ],
+          "tip": "เห็นคำว่า expected / believed / feared ในประโยคหน้า แล้วประโยคหลังผลออกมาไม่ตรง → เลือกคำเชื่อมกลุ่มขัดแย้ง"
+        },
+        {
+          "id": "m1c12",
+          "choices": [
+            "increased",
+            "remained",
+            "fell",
+            "grew"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้วัดเรื่อง **Word choice (การเลือกใช้คำ — เลือกคำที่ความหมายเข้ากับบริบท)**\n\nบริบทก่อนช่องว่าง: Employees said they **slept better** and **felt less stressed** = พนักงานบอกว่า**นอนหลับดีขึ้น**และ**เครียดน้อยลง**\n\nคำเชื่อม **and** บอกว่าข้อมูลถัดไปไปในทิศทางเดียวกัน (สุขภาพดีขึ้น) → จำนวนวันลาป่วย (the number of sick days) ควร**ลดลง**\n\nนอกจากนี้ **by about two-thirds** (ประมาณสองในสาม) บอกขนาดของการเปลี่ยนแปลง จึงต้องเป็นกริยาที่บอกการเปลี่ยนแปลง\n→ **fell** = ลดลง",
+          "choiceNotes": [
+            "ผิด — increased = เพิ่มขึ้น ขัดกับบริบทที่พนักงานสุขภาพดีขึ้น",
+            "ผิด — remained = คงเดิม ใช้กับ by about two-thirds ไม่ได้ เพราะไม่ได้เปลี่ยนแปลง",
+            "ถูก — fell = ลดลง สอดคล้องกับการนอนดีขึ้นและเครียดน้อยลง",
+            "ผิด — grew = เพิ่มขึ้น ขัดกับบริบทเช่นเดียวกับ increased"
+          ],
+          "tip": "เห็นตัวเลือกเป็นคำบอกทิศทาง (ขึ้น/ลง/คงที่) → อ่านประโยคข้างหน้าว่าเรื่องดีขึ้นหรือแย่ลง แล้วเลือกทิศทางที่สอดคล้อง"
+        },
+        {
+          "id": "m1c13",
+          "choices": [
+            "their",
+            "its",
+            "his",
+            "they're"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Possessive adjective (คำคุณศัพท์แสดงความเป็นเจ้าของ — my, your, his, her, its, our, their ต้องตรงกับเจ้าของ)**\n\nขั้นที่ 1 หาเจ้าของ: **most of the firms** decided to keep ___ new schedule\nเจ้าของตารางงานคือ **the firms** (บริษัททั้งหลาย) → **พหูพจน์**\n\nขั้นที่ 2 เลือกคำแสดงเจ้าของพหูพจน์ → **their** (ของพวกเขา)\n\nแปล: บริษัทส่วนใหญ่ตัดสินใจคงตารางงานใหม่**ของตน**ไว้อย่างถาวร",
+          "choiceNotes": [
+            "ถูก — their ใช้กับเจ้าของพหูพจน์ the firms",
+            "ผิด — its ใช้กับเจ้าของเอกพจน์ (a firm) แต่ the firms เป็นพหูพจน์",
+            "ผิด — his ใช้กับผู้ชายคนเดียว ไม่ใช่บริษัท",
+            "ผิด — they're = they are เป็นประธาน + กริยา ไม่ใช่คำแสดงความเป็นเจ้าของ"
+          ],
+          "tip": "เห็นช่องหน้าคำนาม + ตัวเลือก their/its → ย้อนหาเจ้าของ ถ้าเติม -s (พหูพจน์) ใช้ their"
+        },
+        {
+          "id": "m1c14",
+          "choices": [
+            "their",
+            "there",
+            "they're",
+            "theirs"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้วัดเรื่อง **Adverbial substitution (การใช้คำวิเศษณ์แทนสถานที่ — ใช้ there แทนชื่อสถานที่ที่พูดไปแล้ว)** ร่วมกับ **Confusing words (คำที่ออกเสียงเหมือนกันแต่ความหมายต่างกัน)**\n\nประโยค: Companies **in Spain, Portugal and Japan** have run similar trials, and governments ___ are studying the results closely.\n\nคำที่ช่องว่างต้องบอกว่าเป็นรัฐบาล**ของประเทศไหน** → แทนชื่อประเทศ Spain, Portugal and Japan ที่พูดไปแล้วด้วย **there** (ที่นั่น)\n\ngovernments **there** = รัฐบาลในประเทศเหล่านั้น\nแปล: และรัฐบาลของประเทศเหล่านั้นก็กำลังศึกษาผลการทดลองอย่างใกล้ชิด",
+          "choiceNotes": [
+            "ผิด — their (ของพวกเขา) ต้องวางหน้าคำนาม ไม่ใช่หลัง governments",
+            "ถูก — there แทนสถานที่ Spain, Portugal and Japan ที่กล่าวไปแล้ว",
+            "ผิด — they're = they are จะได้ governments they are are... ซึ่งผิดโครงสร้าง",
+            "ผิด — theirs (ของพวกเขา) เป็นสรรพนามแทนนาม ใช้ต่อท้าย governments ไม่ได้"
+          ],
+          "tip": "เห็น their / there / they're → ถ้าช่องว่างบอก 'ที่ไหน' และแทนสถานที่ที่เพิ่งพูดถึง ใช้ there"
+        },
+        {
+          "id": "m1c15",
+          "choices": [
+            "encouraging",
+            "encouraged",
+            "encourage",
+            "encouragement"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Word form (รูปคำ)** แบบ **-ing / -ed adjective (คำคุณศัพท์ที่ลงท้าย -ing และ -ed)**\n\nหลัก:\n**-ing** = สิ่งนั้น**ทำให้คนอื่น**รู้สึก (ผู้ก่อความรู้สึก)\n**-ed** = **คน**ที่รู้สึกเอง (ผู้รับความรู้สึก)\n\nประโยค: For many office workers, however, the early **results** are ___\nประธานคือ **the results** (ผลการทดลอง) ซึ่งเป็นสิ่งของ รู้สึกเองไม่ได้ แต่**ทำให้**คนรู้สึกมีกำลังใจ → ใช้ **encouraging**\n\nแปล: อย่างไรก็ตาม สำหรับพนักงานออฟฟิศจำนวนมาก ผลการทดลองช่วงแรก**น่าให้กำลังใจ / เป็นสัญญาณที่ดี**",
+          "choiceNotes": [
+            "ถูก — encouraging = น่าให้กำลังใจ ใช้กับสิ่งที่ทำให้คนรู้สึกดี (results)",
+            "ผิด — encouraged = รู้สึกมีกำลังใจ ใช้กับคน ผลการทดลองรู้สึกเองไม่ได้",
+            "ผิด — encourage เป็นคำกริยา วางหลัง are ไม่ได้",
+            "ผิด — encouragement เป็นคำนามนับไม่ได้ ความหมาย 'การให้กำลังใจ' ไม่เข้ากับ the results are"
+          ],
+          "tip": "เห็น -ing / -ed หลัง be → ถ้าประธานเป็นสิ่งของ/เหตุการณ์ ใช้ -ing; ถ้าเป็นคนที่รู้สึก ใช้ -ed"
+        }
+      ]
+    }
+  ]
+}
