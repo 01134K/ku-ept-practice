@@ -199,6 +199,10 @@ No use, copying, modification, distribution or derivative works without written 
 
 ## Disclaimer
 
-โปรเจกต์นี้ทำขึ้นเพื่อการฝึกส่วนตัว ไม่มีส่วนเกี่ยวข้องกับศูนย์ทดสอบทางภาษา มหาวิทยาลัยเกษตรศาสตร์ ข้อสอบตัวอย่างใน `data/chapters/*-sample.json` นำมาจากเอกสารตัวอย่าง KU-EPT ลิขสิทธิ์เป็นของเจ้าของเดิม คำอธิบายเฉลยเขียนขึ้นใหม่
+โปรเจกต์นี้ทำขึ้นเพื่อการศึกษา ไม่แสวงหากำไร และไม่มีส่วนเกี่ยวข้องกับศูนย์ทดสอบทางภาษา มหาวิทยาลัยเกษตรศาสตร์
+ข้อสอบใน `data/chapters/*-sample.json` นำมาจาก **ข้อสอบตัวอย่าง KU-EPT ที่ศูนย์ฯ เผยแพร่ให้ผู้สมัครสอบดาวน์โหลดได้ทั่วไป** ลิขสิทธิ์เป็นของศูนย์ฯ ส่วนคำอธิบายเฉลยเขียนขึ้นใหม่ทั้งหมด
+repo นี้ไม่มีข้อสอบจริงจากการสอบ หากเจ้าของลิขสิทธิ์ต้องการให้นำเนื้อหาออก กรุณาเปิด issue แล้วจะลบให้ทันที
 
-This is an unofficial study tool, not affiliated with the Kasetsart University Language Testing Center. Sample questions are taken from the KU-EPT sample paper and remain the property of their owner; the explanations are original.
+This is a non-commercial, unofficial study tool, not affiliated with the Kasetsart University Language Testing Center.
+Questions in `data/chapters/*-sample.json` come from the **publicly distributed KU-EPT sample paper** and remain the property of the Center; all explanations are original.
+No real exam content is included. If the copyright holder would like any content removed, please open an issue and it will be taken down promptly.
