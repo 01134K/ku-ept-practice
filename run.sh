@@ -2,7 +2,7 @@
 # เปิดเว็บฝึกทำข้อสอบ KU-EPT
 #
 #   ./run.sh            โหมดปกติ (เพิ่มไฟล์ JSON แล้วรีเฟรชหน้าเว็บได้ทันที)
-#   ./run.sh prod       โหมดใช้งานจริง (build ก่อน เร็วกว่า แต่เพิ่ม JSON แล้วต้องรันใหม่)
+#   ./run.sh prod       build เป็นเว็บ static (โฟลเดอร์ out/ แบบเดียวกับที่ขึ้น Cloudflare) แล้วเปิดดู
 #   PORT=4000 ./run.sh  เปลี่ยนพอร์ต (ค่าเริ่มต้น 3000)
 
 set -euo pipefail
@@ -45,7 +45,7 @@ case "$MODE" in
     ;;
   prod)
     npm run build
-    npx next start -p "$PORT"
+    npx --yes serve@14 out -l "$PORT"
     ;;
   *)
     echo "ไม่รู้จักโหมด '$MODE' — ใช้ ./run.sh หรือ ./run.sh prod" >&2

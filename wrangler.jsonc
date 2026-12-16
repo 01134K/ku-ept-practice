@@ -1,0 +1,10 @@
+// Cloudflare Workers (Static Assets) — deploy โฟลเดอร์ out/ ที่ได้จาก `npm run build`
+// ชื่อ "name" ต้องตรงกับชื่อ Worker ที่สร้างใน Cloudflare dashboard
+{
+  "name": "ku-ept-practice",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}

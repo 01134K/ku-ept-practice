@@ -116,7 +116,7 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
       timeLimitMin,
     });
     storage.setCurrent({ plan, answers: {}, startedAt: Date.now() });
-    router.push("/exam");
+    router.push("/exam/");
   }
 
   function exportHistory() {
@@ -209,7 +209,7 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
             </p>
             <div className="mt-2 flex gap-2">
               <Button asChild size="lg">
-                <Link href="/exam" className="no-underline!">
+                <Link href="/exam/" className="no-underline!">
                   ทำต่อ
                 </Link>
               </Button>
@@ -513,7 +513,7 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
                     </div>
                     <div className="col-span-2 flex justify-end gap-1 sm:col-span-1 sm:shrink-0">
                       <Button variant="outline" asChild>
-                        <Link href={`/result?id=${a.plan.id}`}>ดูเฉลย</Link>
+                        <Link href={`/result/?id=${a.plan.id}`}>ดูเฉลย</Link>
                       </Button>
                       <Button
                         variant="ghost"

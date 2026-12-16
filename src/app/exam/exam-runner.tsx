@@ -74,7 +74,7 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
         byChapter,
       });
       storage.setCurrent(null);
-      router.push(`/result?id=${state.plan.id}`);
+      router.push(`/result/?id=${state.plan.id}`);
     },
     [state, sections, router],
   );

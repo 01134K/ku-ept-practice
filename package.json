@@ -1,12 +1,13 @@
 {
-  "name": "exam-web",
+  "name": "ku-ept-practice",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "preview": "npx --yes serve@14 out"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",
@@ -30,5 +31,8 @@
     "eslint-config-next": "16.5.2",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }

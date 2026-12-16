@@ -74,7 +74,7 @@ export function ResultView({ chapters }: { chapters: Chapter[] }) {
       timeLimitMin: attempt!.plan.timeLimitMin,
     });
     storage.setCurrent({ plan, answers: {}, startedAt: Date.now() });
-    router.push("/exam");
+    router.push("/exam/");
   }
 
   return (
