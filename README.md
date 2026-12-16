@@ -192,6 +192,11 @@ Next.js 16 (App Router, static export) · React 19 · TypeScript · Tailwind CSS
 
 ---
 
+## License
+
+**All rights reserved / สงวนลิขสิทธิ์** — ห้ามใช้ คัดลอก ดัดแปลง เผยแพร่ หรือนำไปพัฒนาต่อโดยไม่ได้รับอนุญาต
+No use, copying, modification, distribution or derivative works without written permission. See [LICENSE](LICENSE).
+
 ## Disclaimer
 
 โปรเจกต์นี้ทำขึ้นเพื่อการฝึกส่วนตัว ไม่มีส่วนเกี่ยวข้องกับศูนย์ทดสอบทางภาษา มหาวิทยาลัยเกษตรศาสตร์ ข้อสอบตัวอย่างใน `data/chapters/*-sample.json` นำมาจากเอกสารตัวอย่าง KU-EPT ลิขสิทธิ์เป็นของเจ้าของเดิม คำอธิบายเฉลยเขียนขึ้นใหม่
