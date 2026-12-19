@@ -1,0 +1,488 @@
+{
+  "id": "structure-mock3",
+  "set": "mock3",
+  "setName": "ชุดจำลอง 3 (Mock Test 3)",
+  "part": "structure",
+  "order": 1,
+  "title": "Part I: Structure",
+  "titleTh": "โครงสร้างประโยค (ไวยากรณ์)",
+  "directions": "Choose the most appropriate word or phrase for each blank.",
+  "directionsTh": "เลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่าง",
+  "questions": [
+    {
+      "id": "m3s01",
+      "prompt": "Neither the lead singer nor the drummers _____ able to attend the sound check yesterday because of the storm.",
+      "choices": [
+        "was",
+        "were",
+        "is",
+        "has been"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Subject-verb agreement (ความสอดคล้องของประธานกับกริยา)** คือกริยาต้องเปลี่ยนรูปให้ตรงกับประธานว่าเป็นเอกพจน์ (หนึ่ง) หรือพหูพจน์ (มากกว่าหนึ่ง)\n\nโครงสร้าง **Neither A nor B (ไม่ใช่ทั้ง A และ B)** มีกฎพิเศษ: กริยาต้องตาม **ประธานตัวที่อยู่ใกล้กริยาที่สุด** คือ B\n\nขั้นที่ 1 หาตัว B → **the drummers** (มือกลองหลายคน) = พหูพจน์\nขั้นที่ 2 หาคำบอกเวลา → **yesterday** = อดีต\n\nพหูพจน์ + อดีต จึงต้องใช้ **were**\nแปล: ทั้งนักร้องนำและมือกลองต่างไม่สามารถมาร่วมซ้อมเสียงเมื่อวานได้เพราะพายุ",
+      "choiceNotes": [
+        "ผิด — was ใช้กับประธานเอกพจน์ แต่คำที่อยู่ใกล้กริยาคือ the drummers ซึ่งเป็นพหูพจน์",
+        "ถูก — ตามประธานตัวใกล้ (the drummers = พหูพจน์) และเป็นอดีตเพราะมี yesterday",
+        "ผิด — is เป็นปัจจุบันและเอกพจน์ ผิดทั้งเวลาและจำนวน",
+        "ผิด — has been เป็นเอกพจน์ และ Present perfect (ปัจจุบันสมบูรณ์) ใช้กับ yesterday ไม่ได้"
+      ],
+      "tip": "เห็น Neither ... nor / Either ... or → ดูคำนามตัวหลัง (ใกล้กริยา) แล้วผันกริยาตามตัวนั้น"
+    },
+    {
+      "id": "m3s02",
+      "prompt": "_____, the Sydney Opera House took fourteen years to complete and cost far more than originally planned.",
+      "choices": [
+        "It is a masterpiece of modern architecture",
+        "A masterpiece of modern architecture",
+        "Which is a masterpiece of modern architecture",
+        "As masterpiece of modern architecture"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Appositive (คำนามที่วางขยายคำนามอีกตัว)** คือกลุ่มคำนามที่บอกว่าคำนามข้างเคียง \"คือใคร/คืออะไร\" โดยไม่ต้องมีกริยาหรือคำเชื่อม\n\nประโยคหลักครบแล้ว: ประธาน **the Sydney Opera House** + กริยา **took** ... ช่องว่างหน้าจุลภาคจึงต้องเป็นแค่ **คำนามวลี (Noun phrase = กลุ่มคำที่มีคำนามเป็นแกน)** ที่อธิบายโรงอุปรากรซิดนีย์\n\n**A masterpiece of modern architecture** = ผลงานชิ้นเอกของสถาปัตยกรรมสมัยใหม่ → วางหน้าประธานได้ทันที\nแปล: ผลงานชิ้นเอกของสถาปัตยกรรมสมัยใหม่อย่างโรงอุปรากรซิดนีย์ใช้เวลาสร้างถึง 14 ปี",
+      "choiceNotes": [
+        "ผิด — It is ... เป็นประโยคสมบูรณ์ เอามาต่อกับอีกประโยคด้วยจุลภาคอย่างเดียวไม่ได้ (เกิดประโยคซ้อนผิดหลัก)",
+        "ถูก — เป็นนามวลีล้วน ทำหน้าที่ Appositive ขยาย the Sydney Opera House",
+        "ผิด — Which ใช้ขึ้นต้นประโยคแบบนี้ไม่ได้ ต้องวางหลังคำนามที่มันขยาย",
+        "ผิด — masterpiece เป็นคำนามนับได้เอกพจน์ ต้องมี a นำหน้า (As a masterpiece)"
+      ],
+      "tip": "เห็นช่องว่าง + จุลภาค + ประโยคที่ครบแล้ว → เลือกนามวลีเปล่า ๆ ไม่มีกริยา ไม่มี who/which"
+    },
+    {
+      "id": "m3s03",
+      "prompt": "Because the new budgeting app is extremely complicated, _____ users have managed to set it up without help, and most have asked for refunds.",
+      "choices": [
+        "a few",
+        "little",
+        "a little",
+        "few"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Quantifier (คำบอกปริมาณ)** คือคำที่บอกว่ามีมากหรือน้อย\n\nขั้นที่ 1 ดูคำนาม → **users** (ผู้ใช้) นับได้ พหูพจน์ → ใช้ few / a few เท่านั้น (little / a little ใช้กับนามนับไม่ได้)\nขั้นที่ 2 ดูความหมาย:\n- **few** = มีน้อยมาก แทบไม่มี (ความหมายเชิงลบ)\n- **a few** = มีอยู่บ้าง พอสมควร (ความหมายเชิงบวก)\n\nประโยคบอกว่าแอป **extremely complicated (ซับซ้อนมาก)** และ **most have asked for refunds (ส่วนใหญ่ขอเงินคืน)** = สถานการณ์แย่ จึงต้องใช้ **few**\nแปล: แทบไม่มีผู้ใช้คนไหนติดตั้งได้เองเลย",
+      "choiceNotes": [
+        "ผิด — a few ให้ความหมายบวก (มีบ้าง) ขัดกับบริบทที่แอปยากมากจนคนขอเงินคืน",
+        "ผิด — little ใช้กับนามนับไม่ได้ แต่ users นับได้",
+        "ผิด — a little ใช้กับนามนับไม่ได้ และให้ความหมายบวกด้วย",
+        "ถูก — users นับได้ และบริบทเป็นลบ (แทบไม่มีใครทำได้)"
+      ],
+      "tip": "เห็นนามนับได้ → ตัด little / a little ทิ้ง แล้วดูบริบท: เชิงลบ → few, เชิงบวก → a few"
+    },
+    {
+      "id": "m3s04",
+      "prompt": "Despite the sudden fall in share prices last week, most of the bank's long-term investors remained _____ about the future.",
+      "choices": [
+        "optimistic",
+        "optimistically",
+        "optimism",
+        "optimist"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Linking verb (กริยาเชื่อม)** คือกริยาที่ไม่ได้บอกการกระทำ แต่เชื่อมประธานกับคำที่บอกสภาพของประธาน เช่น be, become, seem, remain, stay\n\nคำว่า **remained** แปลว่า \"ยังคง (อยู่ในสภาพ)...\" ข้างหลังจึงต้องเป็น **Adjective (คำคุณศัพท์ = คำที่บอกลักษณะ)** ไม่ใช่ Adverb (คำกริยาวิเศษณ์ = คำที่ขยายการกระทำ ส่วนใหญ่ลงท้าย -ly)\n\n**optimistic** = มองโลกในแง่ดี เป็นคำคุณศัพท์ บอกสภาพของ investors\nแปล: นักลงทุนระยะยาวส่วนใหญ่ยังคง **มองในแง่ดี** เกี่ยวกับอนาคต",
+      "choiceNotes": [
+        "ถูก — คำคุณศัพท์ ตามหลังกริยาเชื่อม remained ได้",
+        "ผิด — optimistically เป็น Adverb ขยายการกระทำ แต่ remain ไม่ได้บอกการกระทำ",
+        "ผิด — optimism เป็นคำนาม (ความหวัง) ถ้าใส่จะแปลว่า 'นักลงทุนยังคงเป็นความหวัง' ไม่สมเหตุผล",
+        "ผิด — optimist เป็นคำนามนับได้ (คนมองโลกแง่ดี) เอกพจน์ไม่มี a และไม่ตรงกับประธานพหูพจน์ investors"
+      ],
+      "tip": "เห็น remain / become / seem / stay / look / sound → เลือกคำคุณศัพท์ (ไม่มี -ly)"
+    },
+    {
+      "id": "m3s05",
+      "prompt": "At the moment, the university's music library _____ more than 5,000 vinyl records donated by former students.",
+      "choices": [
+        "is consisting of",
+        "has been consisting of",
+        "is consisted of",
+        "consists of"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Stative verb (กริยาบอกสภาพ)** คือกริยาที่บอกสภาพหรือความเป็นอยู่ ไม่ได้บอกการกระทำที่เคลื่อนไหว เช่น consist of, contain, belong, know, own\n\nกฎสำคัญ: Stative verb **ไม่นิยมใช้รูป -ing** (Continuous tense = กาลที่กำลังดำเนินอยู่) แม้จะมีคำว่า **At the moment (ตอนนี้)** ก็ตาม ให้ใช้ **Present simple (ปัจจุบันธรรมดา)** แทน\n\nและ **consist of** ไม่มีรูป **Passive (ประโยคถูกกระทำ)** \n\nประธาน **the music library** เป็นเอกพจน์ → **consists of**\nแปล: ตอนนี้ห้องสมุดดนตรีของมหาวิทยาลัย **ประกอบด้วย** แผ่นเสียงมากกว่า 5,000 แผ่น",
+      "choiceNotes": [
+        "ผิด — consist เป็น Stative verb ไม่ใช้รูป -ing แม้มี at the moment",
+        "ผิด — ใช้รูป -ing เหมือนกัน และไม่มีเหตุผลต้องใช้รูปต่อเนื่องจากอดีต",
+        "ผิด — consist of ใช้รูปถูกกระทำ (be + V3) ไม่ได้",
+        "ถูก — Present simple รูปเอกพจน์ ตรงกับประธาน the music library"
+      ],
+      "tip": "เห็นกริยาบอกสภาพ (consist, contain, belong, own, know) → อย่าเลือกตัวที่เติม -ing"
+    },
+    {
+      "id": "m3s06",
+      "prompt": "The documentary about the migration of humpback whales was so _____ that many viewers watched it twice.",
+      "choices": [
+        "fascinated",
+        "fascinate",
+        "fascinating",
+        "fascination"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Participial adjective (คำคุณศัพท์ที่มาจากกริยา -ing / -ed)** ของกริยาบอกอารมณ์ เช่น fascinate (ทำให้หลงใหล)\n\n- **-ing** = ตัวที่ **ทำให้คนอื่น** เกิดอารมณ์ (ต้นเหตุ)\n- **-ed** = ตัวที่ **รู้สึก** อารมณ์นั้นเอง (ผู้รับ)\n\nประธานคือ **The documentary (สารคดี)** ซึ่งเป็นสิ่งของ ไม่มีความรู้สึก แต่เป็นสิ่งที่ **ทำให้ผู้ชม** หลงใหล → ใช้ **fascinating**\nแปล: สารคดีเรื่องการอพยพของวาฬหลังค่อม **น่าหลงใหล** มากจนผู้ชมหลายคนดูซ้ำสองรอบ",
+      "choiceNotes": [
+        "ผิด — fascinated ใช้กับคนที่รู้สึกหลงใหล แต่ประธานคือสารคดี",
+        "ผิด — fascinate เป็นกริยา วางหลัง was so ไม่ได้",
+        "ถูก — สารคดีเป็นต้นเหตุที่ทำให้คนหลงใหล จึงใช้ -ing",
+        "ผิด — fascination เป็นคำนาม วางหลัง so ไม่ได้ (so ต้องตามด้วยคำคุณศัพท์หรือกริยาวิเศษณ์)"
+      ],
+      "tip": "เห็นประธานเป็นสิ่งของ/เหตุการณ์ → -ing ; ประธานเป็นคนที่รู้สึก → -ed"
+    },
+    {
+      "id": "m3s07",
+      "prompt": "Dr. Kanya _____ the behaviour of reef sharks since 2015, and she still dives in the Andaman Sea several times a year.",
+      "choices": [
+        "studied",
+        "is studying",
+        "had studied",
+        "has been studying"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Tense (กาล = รูปกริยาที่บอกเวลา)** แบบ **Present perfect continuous (ปัจจุบันสมบูรณ์ต่อเนื่อง)** คือ have/has been + V-ing ใช้กับเรื่องที่ **เริ่มในอดีต ทำต่อเนื่องมาจนถึงตอนนี้ และยังทำอยู่**\n\nขั้นที่ 1 หาคำบอกเวลา → **since 2015** (ตั้งแต่ปี 2015) = เริ่มในอดีตแล้วยาวมาถึงปัจจุบัน\nขั้นที่ 2 ดูบริบท → **she still dives** (เธอยังดำน้ำอยู่) = ยังทำต่อ\n\nประธาน Dr. Kanya เอกพจน์ → **has been studying**\nแปล: ดร.กัญญา **ศึกษา** พฤติกรรมฉลามแนวปะการัง **มาตั้งแต่** ปี 2015",
+      "choiceNotes": [
+        "ผิด — Past simple (อดีตธรรมดา) ใช้กับเรื่องที่จบไปแล้ว แต่ since บอกว่ายังต่อเนื่องถึงปัจจุบัน",
+        "ผิด — Present continuous (ปัจจุบันกำลังทำ) ใช้คู่กับ since ไม่ได้",
+        "ผิด — Past perfect (อดีตสมบูรณ์) ใช้เล่าเรื่องในอดีตก่อนอีกเหตุการณ์หนึ่ง แต่ประโยคนี้เชื่อมถึงปัจจุบัน",
+        "ถูก — since + ยังทำอยู่ → has been + V-ing"
+      ],
+      "tip": "เห็น since / for + ยังทำอยู่จนถึงตอนนี้ → has/have been + V-ing"
+    },
+    {
+      "id": "m3s08",
+      "prompt": "I'd rather you _____ your phone during the exam; the proctor in this room is extremely strict.",
+      "choices": [
+        "didn't use",
+        "will not use",
+        "not to use",
+        "haven't used"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Subjunctive (รูปกริยาแสดงความปรารถนา/สิ่งที่ยังไม่จริง)** กับสำนวน **would rather (อยากให้...มากกว่า)**\n\nกฎ: เมื่อ **would rather + คนอื่น** (ผู้พูดอยากให้ **คนอื่น** ทำ/ไม่ทำอะไร) กริยาหลังคนนั้นต้องเป็น **Past simple (รูปอดีต)** แม้ความหมายจะเป็นปัจจุบันหรืออนาคต\n\n**I'd rather you didn't use...** = ฉันอยากให้คุณ **ไม่ใช้** โทรศัพท์ระหว่างสอบ (ตอนนี้/เร็ว ๆ นี้ ไม่ใช่อดีต)\nรูปอดีตตรงนี้ไม่ได้บอกเวลา แต่บอกว่าเป็น \"ความปรารถนา\"",
+      "choiceNotes": [
+        "ถูก — would rather + คน + กริยารูปอดีต (didn't use)",
+        "ผิด — ใช้รูปอนาคต will หลัง would rather + คน ไม่ได้",
+        "ผิด — would rather + คน ไม่ตามด้วย to-infinitive (to + กริยาช่อง 1)",
+        "ผิด — Present perfect ไม่ใช้ในโครงสร้างนี้ และความหมายผิดเวลา"
+      ],
+      "tip": "เห็น would rather + คนอื่น → กริยาตัวถัดไปใช้รูปอดีต"
+    },
+    {
+      "id": "m3s09",
+      "prompt": "The architect _____ the soil more carefully before construction began; now the new library is slowly sinking.",
+      "choices": [
+        "must test",
+        "could test",
+        "should have tested",
+        "will have tested"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Modal perfect (กริยาช่วยแสดงทัศนะ + have + V3)** ใช้พูดถึงเรื่องใน **อดีต**\n\n**should have + V3** = **ควรจะ...แล้ว (แต่ไม่ได้ทำ)** ใช้ตำหนิหรือเสียดายสิ่งที่ผ่านไปแล้ว\n\nขั้นที่ 1 ดูเวลา → **before construction began** (ก่อนเริ่มก่อสร้าง) = อดีต\nขั้นที่ 2 ดูผลลัพธ์ → **now the new library is slowly sinking** (ตอนนี้ห้องสมุดกำลังทรุดตัว) = แสดงว่าตอนนั้น **ไม่ได้ตรวจดินให้ดี**\n\nจึงเป็นการตำหนิ → **should have tested**\nแปล: สถาปนิก **ควรจะตรวจ** ดินให้ละเอียดกว่านี้ก่อนเริ่มก่อสร้าง",
+      "choiceNotes": [
+        "ผิด — must test พูดถึงปัจจุบัน/อนาคต แต่เหตุการณ์อยู่ในอดีต (before construction began)",
+        "ผิด — could test พูดถึงความสามารถ/ความเป็นไปได้ ไม่ได้บอกว่าอดีตทำพลาด",
+        "ถูก — should have + V3 = ควรทำแต่ไม่ได้ทำในอดีต",
+        "ผิด — will have tested คือ Future perfect (อนาคตสมบูรณ์) พูดถึงอนาคต ไม่เข้ากับอดีต"
+      ],
+      "tip": "เห็นเหตุการณ์อดีต + ผลเสียตอนนี้ → should have + V3 (ควรจะทำแต่ไม่ได้ทำ)"
+    },
+    {
+      "id": "m3s10",
+      "prompt": "All laptops _____ to the university's secure Wi-Fi network by the IT team before the online exam begins.",
+      "choices": [
+        "must connect",
+        "must be connecting",
+        "must have connected",
+        "must be connected"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Passive voice (ประโยคถูกกระทำ)** กับ **Modal verb (กริยาช่วยแสดงทัศนะ เช่น must, can, should)**\n\nขั้นที่ 1 ดูท้ายประโยค → มี **by the IT team (โดยทีมไอที)** บอกว่า \"ใครเป็นคนทำ\" แปลว่าแล็ปท็อปเป็นฝ่าย **ถูกกระทำ** ไม่ได้ทำเอง\nขั้นที่ 2 รูป Passive ที่มี modal คือ **modal + be + V3**\n\n→ **must be connected** = ต้อง **ถูกเชื่อมต่อ**\nแปล: แล็ปท็อปทุกเครื่อง **ต้องถูกเชื่อมต่อ** กับ Wi-Fi ที่ปลอดภัยของมหาวิทยาลัย **โดยทีมไอที** ก่อนข้อสอบออนไลน์จะเริ่ม",
+      "choiceNotes": [
+        "ผิด — รูป Active (ประธานทำเอง) แต่มี by the IT team บอกว่าคนอื่นเป็นผู้ทำ จึงต้องใช้ Passive",
+        "ผิด — รูปกำลังทำ (be + V-ing) ยังเป็น Active และความหมายผิด",
+        "ผิด — must have + V3 แปลว่า 'คงจะ...ไปแล้ว' (การคาดเดาเรื่องอดีต) ไม่ใช่กฎที่ต้องทำ",
+        "ถูก — modal + be + V3 = รูปถูกกระทำ"
+      ],
+      "tip": "เห็น by + ผู้กระทำ ท้ายประโยค + modal → เลือก modal + be + V3"
+    },
+    {
+      "id": "m3s11",
+      "prompt": "Please remember _____ the music room door when you leave; several expensive instruments are kept inside.",
+      "choices": [
+        "locking",
+        "lock",
+        "to lock",
+        "to have locked"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Infinitive vs Gerund (to + กริยา กับ กริยาเติม -ing)** หลังคำว่า **remember** ซึ่งความหมายเปลี่ยนตามรูป\n\n- **remember to + V1** = จำไว้ว่า **ต้องทำ** (ยังไม่ได้ทำ เป็นหน้าที่ในอนาคต)\n- **remember + V-ing** = จำได้ว่า **เคยทำไปแล้ว** (ความทรงจำในอดีต)\n\nคำว่า **Please** และ **when you leave (ตอนที่คุณออกไป)** บอกว่าเป็นสิ่งที่ต้องทำในอนาคต → **to lock**\nแปล: กรุณา **อย่าลืมล็อก** ประตูห้องดนตรีตอนออก",
+      "choiceNotes": [
+        "ผิด — remember + V-ing แปลว่าจำได้ว่าเคยล็อกแล้ว ไม่เข้ากับคำขอร้อง Please ... when you leave",
+        "ผิด — remember ไม่ตามด้วยกริยาช่อง 1 เปล่า ๆ",
+        "ถูก — remember to + V1 = อย่าลืมทำ (สิ่งที่ต้องทำในอนาคต)",
+        "ผิด — to have locked พูดถึงสิ่งที่เสร็จไปแล้ว ไม่ใช่คำเตือนให้ทำ"
+      ],
+      "tip": "เห็น remember / forget + สิ่งที่ต้องทำต่อจากนี้ → to + V1 ; ความทรงจำเรื่องที่ทำแล้ว → V-ing"
+    },
+    {
+      "id": "m3s12",
+      "prompt": "After several complaints, the professor finally got the IT department _____ the broken projector in Lecture Hall 3.",
+      "choices": [
+        "to repair",
+        "repair",
+        "to be repaired",
+        "repaired"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Causative (โครงสร้างให้ผู้อื่นทำ)** คือประโยคที่บอกว่าเรา \"ให้/ขอให้\" คนอื่นทำอะไรแทน\n\nรูปของ **get** มี 2 แบบ:\n- **get + คน + to + V1** = ทำให้/โน้มน้าวให้ **คน** ทำ\n- **get + สิ่งของ + V3** = ให้ **สิ่งของ** ถูกทำ\n\nหลัง got คือ **the IT department (แผนกไอที)** = คน/หน่วยงานที่ลงมือซ่อม → ใช้ **to repair**\nแปล: ในที่สุดอาจารย์ก็ **ทำให้แผนกไอทีมาซ่อม** โปรเจกเตอร์ที่เสีย",
+      "choiceNotes": [
+        "ถูก — get + คน + to + V1",
+        "ผิด — กริยาช่อง 1 เปล่า ๆ ใช้กับ have/make/let แต่ get ต้องมี to",
+        "ผิด — to be repaired เป็นรูปถูกกระทำ แปลว่าแผนกไอทีถูกซ่อม ซึ่งไม่สมเหตุผล",
+        "ผิด — get + V3 ใช้เมื่อตามด้วยสิ่งของ (get the projector repaired) ไม่ใช่คน"
+      ],
+      "tip": "เห็น get + คน → to + V1 ; get/have + สิ่งของ → V3"
+    },
+    {
+      "id": "m3s13",
+      "prompt": "_____ the survey responses of 2,000 adults, the psychologists concluded that late-night social media use reduces sleep quality.",
+      "choices": [
+        "Analyzed",
+        "Having been analyzed",
+        "To analyze",
+        "Having analyzed"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Participial clause (อนุประโยคย่อที่ขึ้นต้นด้วยกริยารูป -ing/-ed)** แบบ **Having + V3** ใช้บอกว่า **เหตุการณ์แรกเสร็จก่อน** แล้วจึงเกิดเหตุการณ์ในประโยคหลัก\n\nขั้นที่ 1 หาผู้กระทำ → ประธานของประโยคหลักคือ **the psychologists (นักจิตวิทยา)** ซึ่งเป็นคน **วิเคราะห์** ข้อมูลเอง = Active (ประธานทำเอง)\nขั้นที่ 2 ดูลำดับเวลา → วิเคราะห์ข้อมูล **เสร็จก่อน** แล้วจึงสรุปผล (concluded)\n\n→ **Having analyzed**\nแปล: **หลังจากวิเคราะห์** คำตอบแบบสำรวจของผู้ใหญ่ 2,000 คน **แล้ว** นักจิตวิทยาจึงสรุปว่า...",
+      "choiceNotes": [
+        "ผิด — V3 เปล่า ๆ เป็นความหมายถูกกระทำ แปลว่านักจิตวิทยาถูกวิเคราะห์",
+        "ผิด — Having been + V3 เป็นรูปถูกกระทำ ความหมายผิดเช่นกัน",
+        "ผิด — To analyze บอกจุดประสงค์ (เพื่อจะวิเคราะห์) แต่การสรุปผลต้องเกิดหลังวิเคราะห์เสร็จแล้ว",
+        "ถูก — Having + V3 = ทำเสร็จแล้วจึงทำอย่างต่อไป และประธานเป็นผู้ทำเอง"
+      ],
+      "tip": "เห็นการกระทำสองขั้นตอนที่ประธานทำเอง (ทำ A เสร็จ → ทำ B) → Having + V3"
+    },
+    {
+      "id": "m3s14",
+      "prompt": "_____ a recent study, sea turtles use the Earth's magnetic field to find their way back to the beach where they hatched.",
+      "choices": [
+        "Due to",
+        "According to",
+        "In addition",
+        "Regarding to"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Prepositional phrase (วลีบุพบท = กลุ่มคำที่ทำหน้าที่เหมือนคำบุพบท)** ต้องเลือกให้ตรงความหมาย\n\nช่องว่างตามด้วย **a recent study (งานวิจัยล่าสุด)** และส่วนหลังเป็น **ข้อมูลที่งานวิจัยค้นพบ**\n\n**According to** = **ตามที่ (แหล่งข้อมูล) ระบุ** ใช้อ้างอิงแหล่งข้อมูล เช่น according to the report, according to experts\nแปล: **ตามผลการศึกษาล่าสุด** เต่าทะเลใช้สนามแม่เหล็กโลกในการหาทางกลับไปยังชายหาดที่มันฟักออกมา",
+      "choiceNotes": [
+        "ผิด — Due to แปลว่า 'เพราะ' จะกลายเป็นเต่าใช้สนามแม่เหล็กเพราะงานวิจัย ซึ่งไม่สมเหตุผล",
+        "ถูก — According to ใช้อ้างอิงแหล่งข้อมูล",
+        "ผิด — In addition (นอกจากนี้) เป็นคำเชื่อมความ ต้องตามด้วยจุลภาค และต้องใช้ In addition to ถ้าจะตามด้วยคำนาม",
+        "ผิด — ไม่มีสำนวน Regarding to ที่ถูกต้องคือ Regarding เฉย ๆ และความหมาย (เกี่ยวกับ) ก็ไม่ตรง"
+      ],
+      "tip": "เห็นการอ้างแหล่งข้อมูล (study, report, expert) + ข้อเท็จจริง → According to"
+    },
+    {
+      "id": "m3s15",
+      "prompt": "_____ the new concert hall will be finished on time depends largely on the weather during the rainy season.",
+      "choices": [
+        "Whether",
+        "If",
+        "That",
+        "What"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Noun clause (อนุประโยคที่ทำหน้าที่เป็นคำนาม)** ซึ่งในข้อนี้ทำหน้าที่เป็น **ประธาน (ผู้กระทำในประโยค)** ของกริยา **depends**\n\nขั้นที่ 1 ความหมาย: **depends on the weather (ขึ้นอยู่กับสภาพอากาศ)** แปลว่ายัง **ไม่แน่นอน** ว่าจะเสร็จทันหรือไม่ → ต้องใช้คำที่แปลว่า \"ว่า...หรือไม่\"\nขั้นที่ 2 คำที่แปลว่า \"หรือไม่\" มี whether กับ if แต่ **if ขึ้นต้นประโยคเป็นประธานไม่ได้** ใช้ได้เฉพาะ **Whether**\n\nแปล: **การที่** หอแสดงดนตรีแห่งใหม่จะสร้างเสร็จทันเวลา **หรือไม่** ขึ้นอยู่กับสภาพอากาศเป็นหลัก",
+      "choiceNotes": [
+        "ถูก — Whether = ว่า...หรือไม่ ขึ้นต้นประโยคเป็นประธานได้",
+        "ผิด — If แปลว่า 'หรือไม่' ได้ แต่ใช้เป็นประธานต้นประโยคไม่ได้ (จะถูกอ่านเป็น 'ถ้า')",
+        "ผิด — That บอกข้อเท็จจริงที่แน่นอน ขัดกับ depends ที่แสดงความไม่แน่นอน",
+        "ผิด — What ต้องทำหน้าที่เป็นส่วนหนึ่งของอนุประโยค แต่อนุประโยคนี้ครบแล้ว (ประธาน + กริยา + ส่วนขยาย)"
+      ],
+      "tip": "เห็นอนุประโยคขึ้นต้นประโยค + ความไม่แน่นอน (depends, is unclear) → Whether ไม่ใช่ If"
+    },
+    {
+      "id": "m3s16",
+      "prompt": "The band cancelled its concert only two hours before the show, _____ disappointed thousands of fans who had travelled from other provinces.",
+      "choices": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Adjective clause (อนุประโยคขยายคำนาม)** แบบพิเศษ: **, which** ที่ขยาย **ทั้งประโยคข้างหน้า** ไม่ได้ขยายคำนามตัวเดียว\n\nถามตัวเองว่า \"อะไรทำให้แฟนเพลงผิดหวัง\"? → ไม่ใช่ the show และไม่ใช่ the band แต่เป็น **การที่วงยกเลิกคอนเสิร์ตกระทันหัน** (ทั้งเหตุการณ์)\n\nเมื่อต้องการอ้างถึงทั้งประโยค ให้ใช้ **จุลภาค + which**\nแปล: วงยกเลิกคอนเสิร์ตก่อนแสดงเพียงสองชั่วโมง **ซึ่ง (เรื่องนี้)** ทำให้แฟนเพลงหลายพันคนผิดหวัง",
+      "choiceNotes": [
+        "ผิด — that ใช้หลังจุลภาคไม่ได้ และใช้อ้างถึงทั้งประโยคไม่ได้",
+        "ถูก — , which อ้างถึงเหตุการณ์ทั้งประโยคข้างหน้าได้",
+        "ผิด — what ไม่ใช้ขยายคำหรือประโยคข้างหน้า (what = the thing that)",
+        "ผิด — who ใช้กับคน แต่สิ่งที่ทำให้ผิดหวังคือเหตุการณ์"
+      ],
+      "tip": "เห็นจุลภาค + ช่องว่าง + กริยา และสิ่งที่ถูกอ้างถึงคือทั้งเหตุการณ์ → , which"
+    },
+    {
+      "id": "m3s17",
+      "prompt": "It was _____ a powerful storm that the research vessel had to return to port two days earlier than planned.",
+      "choices": [
+        "such",
+        "so",
+        "too",
+        "very"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Adverb clause of result (อนุประโยคบอกผลลัพธ์)** แบบ **such ... that / so ... that** แปลว่า \"...มากจนกระทั่ง...\"\n\nกฎการเลือก:\n- **such + (a/an) + คำคุณศัพท์ + คำนาม** + that\n- **so + คำคุณศัพท์/กริยาวิเศษณ์** + that (ไม่มีคำนามตามหลัง)\n\nหลังช่องว่างคือ **a powerful storm** = a + คำคุณศัพท์ + คำนาม → ต้องใช้ **such**\nแปล: พายุรุนแรง **มากจน** เรือวิจัยต้องกลับเข้าท่าเร็วกว่ากำหนดสองวัน",
+      "choiceNotes": [
+        "ถูก — such + a + adj + noun + that",
+        "ผิด — so ตามด้วยคำคุณศัพท์เปล่า ๆ (so powerful a storm ต้องเรียงแบบพิเศษ) ไม่ใช่ a + adj + noun",
+        "ผิด — too ใช้กับ to + V1 (too ... to) ไม่ใช่ that และไม่ตามด้วย a + คำนาม",
+        "ผิด — very ใช้กับ that ไม่ได้ และวางหน้า a ไม่ได้"
+      ],
+      "tip": "เห็น ___ a/an + adj + noun + that → such ; เห็น ___ adj + that → so"
+    },
+    {
+      "id": "m3s18",
+      "prompt": "If I had chosen to study finance instead of music, I _____ at an international bank now.",
+      "choices": [
+        "would have worked",
+        "would be working",
+        "will work",
+        "had worked"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Mixed conditional (ประโยคเงื่อนไขแบบผสม)** คือเงื่อนไขเป็น **อดีต** แต่ผลลัพธ์อยู่ใน **ปัจจุบัน**\n\nขั้นที่ 1 ดูส่วน if → **If I had chosen** (ถ้าตอนนั้นฉันเลือก) = สมมติเรื่องในอดีตที่ไม่จริง\nขั้นที่ 2 ดูส่วนผล → มีคำว่า **now (ตอนนี้)** = ผลอยู่ในปัจจุบัน\n\nผลที่ไม่จริงในปัจจุบันใช้ **would + V1** หรือ **would be + V-ing** → **would be working**\nแปล: ถ้าตอนนั้นฉันเลือกเรียนการเงินแทนดนตรี **ตอนนี้ฉันคงกำลังทำงาน** อยู่ที่ธนาคารระหว่างประเทศ",
+      "choiceNotes": [
+        "ผิด — would have + V3 พูดถึงผลในอดีต ขัดกับคำว่า now",
+        "ถูก — ผลในปัจจุบัน (now) ของเงื่อนไขในอดีต → would be + V-ing",
+        "ผิด — will ใช้กับเงื่อนไขที่เป็นไปได้จริง ไม่ใช้กับ if + had + V3",
+        "ผิด — had worked เป็น Past perfect ไม่ใช่ส่วนผลของประโยคเงื่อนไข"
+      ],
+      "tip": "เห็น if + had + V3 แต่ท้ายประโยคมี now / today → would + V1 (ไม่ใช่ would have + V3)"
+    },
+    {
+      "id": "m3s19",
+      "prompt": "The battery life of the new smartphone is much longer than _____ of the previous model.",
+      "choices": [
+        "that",
+        "those",
+        "it",
+        "one"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Pronoun reference (การใช้คำสรรพนามอ้างถึงคำนามข้างหน้า)** ในประโยคเปรียบเทียบ\n\nเราต้องเทียบ **สิ่งเดียวกัน** คือ **อายุแบตเตอรี่** ของรุ่นใหม่ กับ **อายุแบตเตอรี่** ของรุ่นเก่า ไม่ใช่เทียบแบตเตอรี่กับโทรศัพท์\n\nเพื่อไม่พูดคำว่า battery life ซ้ำ ให้ใช้ **that of** (แทนนามเอกพจน์) หรือ **those of** (แทนนามพหูพจน์)\n**The battery life** เป็นเอกพจน์ / นามนับไม่ได้ → **that**\nแปล: อายุแบตเตอรี่ของสมาร์ตโฟนรุ่นใหม่ยาวกว่า **อายุแบตเตอรี่** ของรุ่นก่อนมาก",
+      "choiceNotes": [
+        "ถูก — that of แทน the battery life ซึ่งเป็นเอกพจน์",
+        "ผิด — those ใช้แทนนามพหูพจน์ แต่ battery life เป็นเอกพจน์",
+        "ผิด — it ไม่ใช้กับ of ในโครงสร้างนี้ (it of ไม่มีในภาษาอังกฤษ)",
+        "ผิด — one ใช้แทนนามนับได้ที่ไม่เจาะจง และไม่ใช้ the one of ในความหมายนี้"
+      ],
+      "tip": "เห็นการเปรียบเทียบ + ___ of → นามข้างหน้าเอกพจน์ใช้ that, พหูพจน์ใช้ those"
+    },
+    {
+      "id": "m3s20",
+      "prompt": "The new campus buildings are fitted with _____ lights that have cut electricity costs by 40 percent.",
+      "choices": [
+        "energy-saved",
+        "energy-saves",
+        "energy-saving",
+        "energies-saving"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Compound adjective (คำคุณศัพท์ประสม)** คือคำหลายคำเชื่อมด้วยขีด (-) เพื่อทำหน้าที่เป็นคำคุณศัพท์ตัวเดียว\n\nรูปแบบ **คำนาม + V-ing** ใช้เมื่อสิ่งนั้น **ทำ** การกระทำเอง เช่น time-consuming (กินเวลา), eye-catching (สะดุดตา)\n\nไฟเป็นตัว **ประหยัดพลังงาน** (มันทำหน้าที่ประหยัดเอง) → **energy-saving**\nและคำนามข้างหน้าขีดต้องเป็น **รูปเอกพจน์** เสมอ (energy ไม่ใช่ energies)\nแปล: อาคารใหม่ติดตั้งหลอดไฟ **ประหยัดพลังงาน** ที่ลดค่าไฟได้ 40%",
+      "choiceNotes": [
+        "ผิด — V3 (-ed) ให้ความหมายถูกกระทำ แปลว่า 'พลังงานถูกประหยัด' ไม่ได้บรรยายตัวหลอดไฟ",
+        "ผิด — saves เป็นกริยา ไม่ใช้สร้างคำคุณศัพท์ประสม",
+        "ถูก — คำนาม + V-ing = สิ่งนั้นทำหน้าที่เอง (หลอดไฟประหยัดพลังงาน)",
+        "ผิด — คำนามในคำคุณศัพท์ประสมต้องเป็นเอกพจน์ ใช้ energies ไม่ได้"
+      ],
+      "tip": "เห็นคำคุณศัพท์มีขีด → คำนามหน้าขีดเป็นเอกพจน์เสมอ; สิ่งนั้นทำเอง → -ing"
+    },
+    {
+      "id": "m3s21",
+      "prompt": "Because it runs thousands of powerful servers, the new data centre uses _____ the old one did.",
+      "choices": [
+        "twice electricity as much as",
+        "twice as much electricity as",
+        "as twice much electricity as",
+        "twice as much electricity than"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Comparison (การเปรียบเทียบ)** แบบบอกจำนวนเท่า เช่น \"มากเป็นสองเท่าของ...\"\n\nสูตร: **ตัวเลขเท่า (twice / three times) + as + much/many + คำนาม + as**\n- ตัวเลขเท่า **ต้องอยู่หน้า as ตัวแรก**\n- คำนามอยู่ **หลัง much**\n- ตัวปิดต้องเป็น **as** (ไม่ใช่ than)\n\n**electricity** เป็นนามนับไม่ได้ → ใช้ much → **twice as much electricity as**\nแปล: ศูนย์ข้อมูลแห่งใหม่ใช้ไฟฟ้า **มากเป็นสองเท่า** ของศูนย์เก่า",
+      "choiceNotes": [
+        "ผิด — วางคำนาม electricity ผิดตำแหน่ง ต้องอยู่หลัง much",
+        "ถูก — twice + as much + คำนาม + as ตรงตามสูตร",
+        "ผิด — twice ต้องวางหน้า as ตัวแรก ไม่ใช่ตามหลัง",
+        "ผิด — โครงสร้าง as ... as ต้องปิดด้วย as ใช้ than ไม่ได้"
+      ],
+      "tip": "เห็น twice / three times → ตามด้วย as ... as เสมอ ตัวเลขเท่าอยู่หน้าสุด"
+    },
+    {
+      "id": "m3s22",
+      "prompt": "Share prices rose sharply in the morning; _____, they fell back to their original level by the end of the trading day.",
+      "choices": [
+        "therefore",
+        "moreover",
+        "however",
+        "for example"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Transition marker (คำเชื่อมความระหว่างประโยค)** ต้องเลือกตามความสัมพันธ์ของสองประโยค\n\nประโยคแรก: ราคาหุ้น **rose sharply (พุ่งขึ้นอย่างแรง)** ในช่วงเช้า\nประโยคหลัง: ราคา **fell back (ตกกลับ)** ไปที่ระดับเดิมตอนปิดตลาด\n\nสองประโยค **ขัดแย้งกัน** (ขึ้น ↔ ลง) จึงต้องใช้คำเชื่อมที่แปลว่า \"อย่างไรก็ตาม\" → **however**\nแปล: ราคาหุ้นพุ่งขึ้นในช่วงเช้า **อย่างไรก็ตาม** ก็ตกกลับมาที่ระดับเดิมเมื่อสิ้นวัน",
+      "choiceNotes": [
+        "ผิด — therefore (ดังนั้น) ใช้บอกผลลัพธ์ แต่การขึ้นไม่ได้เป็นสาเหตุให้ลง",
+        "ผิด — moreover (ยิ่งไปกว่านั้น) ใช้เพิ่มข้อมูลไปทางเดียวกัน แต่ประโยคนี้ขัดแย้งกัน",
+        "ถูก — however ใช้เชื่อมความที่ขัดแย้งกัน",
+        "ผิด — for example (ตัวอย่างเช่น) ใช้ยกตัวอย่าง แต่ประโยคหลังไม่ใช่ตัวอย่างของประโยคแรก"
+      ],
+      "tip": "เห็น ; ___ , → อ่านสองประโยคแล้วถามว่า ขัดแย้ง (however) / เพิ่ม (moreover) / ผล (therefore)"
+    },
+    {
+      "id": "m3s23",
+      "prompt": "_____ that the quiet student in the back row would one day become a world-famous composer.",
+      "choices": [
+        "Little the teachers knew",
+        "The teachers little did know",
+        "Little knew the teachers",
+        "Little did the teachers know"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Inversion (การสลับที่ประธานกับกริยาช่วย)** ซึ่งเกิดเมื่อขึ้นต้นประโยคด้วยคำที่มีความหมายเชิงปฏิเสธ เช่น Little, Never, Seldom, Not until\n\n**Little did + ประธาน + V1** = **แทบไม่รู้เลยว่า / ไม่ได้คาดคิดเลยว่า**\n\nเมื่อ Little ขึ้นต้นประโยค ต้องเรียงแบบ **คำถาม**: กริยาช่วย (did) มาก่อนประธาน (the teachers) แล้วตามด้วยกริยาช่อง 1 (know)\n→ **Little did the teachers know**\nแปล: **ครูไม่ได้คาดคิดเลยว่า** นักเรียนเงียบ ๆ ที่นั่งแถวหลังจะกลายเป็นนักแต่งเพลงชื่อดังระดับโลกในวันหนึ่ง",
+      "choiceNotes": [
+        "ผิด — ขึ้นต้นด้วย Little แล้วไม่สลับที่ประธานกับกริยาช่วย",
+        "ผิด — ประธานอยู่หน้าสุด ทำให้ไม่ใช่รูปสลับที่ และลำดับคำผิด",
+        "ผิด — ภาษาอังกฤษปัจจุบันไม่สลับกริยาแท้ (knew) ไปหน้าประธาน ต้องใช้กริยาช่วย did",
+        "ถูก — Little + did + ประธาน + V1"
+      ],
+      "tip": "เห็น Little / Never / Seldom ขึ้นต้นประโยค → เลือกตัวที่เรียงแบบคำถาม (กริยาช่วย + ประธาน)"
+    },
+    {
+      "id": "m3s24",
+      "prompt": "These wireless headphones are too expensive for a student budget. Do you have any cheaper _____?",
+      "choices": [
+        "one",
+        "it",
+        "ones",
+        "them"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Substitution (การใช้คำแทนเพื่อไม่พูดซ้ำ)** ด้วยคำว่า **one / ones**\n\n- **one** แทนคำนามนับได้ **เอกพจน์**\n- **ones** แทนคำนามนับได้ **พหูพจน์**\n- ทั้งสองคำแทนสิ่งที่ **ไม่เจาะจง** (คนละชิ้นกับที่พูดถึง) และวางหลังคำคุณศัพท์ได้\n\nคำที่ถูกแทนคือ **headphones** (หูฟัง) ซึ่งเป็นพหูพจน์ และผู้พูดต้องการหูฟัง **คู่อื่นที่ถูกกว่า** ไม่ใช่คู่เดิม → **ones**\nแปล: คุณมี **(หูฟัง) แบบ** ที่ถูกกว่านี้ไหม",
+      "choiceNotes": [
+        "ผิด — one แทนนามเอกพจน์ แต่ headphones เป็นพหูพจน์ และหลัง any นิยมใช้รูปพหูพจน์",
+        "ผิด — it แทนสิ่งที่เจาะจงชิ้นเดิม และวางหลังคำคุณศัพท์ (cheaper) ไม่ได้",
+        "ถูก — ones แทนนามพหูพจน์ที่ไม่เจาะจง วางหลังคำคุณศัพท์ได้",
+        "ผิด — them หมายถึงหูฟังคู่เดิม และวางหลังคำคุณศัพท์ไม่ได้"
+      ],
+      "tip": "เห็นคำคุณศัพท์ + ช่องว่างแทนคำนามที่พูดไปแล้ว → one (เอกพจน์) / ones (พหูพจน์)"
+    },
+    {
+      "id": "m3s25",
+      "prompt": "Psychologists have found that a lack of sleep can seriously _____ a student's ability to concentrate in class.",
+      "choices": [
+        "effect",
+        "affect",
+        "infect",
+        "effective"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Confusing words (คำที่สับสนง่าย)** คือคำที่หน้าตาหรือเสียงคล้ายกันแต่ความหมาย/ชนิดคำต่างกัน\n\n- **affect** (กริยา) = ส่งผลกระทบต่อ\n- **effect** (คำนาม) = ผลกระทบ\n- **infect** (กริยา) = ทำให้ติดเชื้อ\n\nหลังกริยาช่วย **can** และคำว่า **seriously** ต้องเป็น **กริยา (Verb = คำแสดงการกระทำ)** และความหมายต้องเป็น \"ส่งผลต่อ\" ความสามารถในการจดจ่อ → **affect**\nแปล: การนอนไม่พอสามารถ **ส่งผลกระทบ** อย่างรุนแรงต่อความสามารถในการจดจ่อในชั้นเรียน",
+      "choiceNotes": [
+        "ผิด — effect ส่วนใหญ่เป็นคำนาม (ผลกระทบ) วางหลัง can ไม่ได้",
+        "ถูก — affect เป็นกริยา แปลว่าส่งผลต่อ",
+        "ผิด — infect เป็นกริยาก็จริง แต่แปลว่าทำให้ติดเชื้อ ความหมายไม่เข้ากับความสามารถในการจดจ่อ",
+        "ผิด — effective เป็นคำคุณศัพท์ (มีประสิทธิภาพ) วางหลัง can + seriously ไม่ได้"
+      ],
+      "tip": "จำง่าย ๆ: Affect = Action (กริยา), Effect = End result (คำนาม)"
+    }
+  ]
+}

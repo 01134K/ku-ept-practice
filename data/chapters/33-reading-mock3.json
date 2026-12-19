@@ -1,0 +1,851 @@
+{
+  "id": "reading-mock3",
+  "set": "mock3",
+  "setName": "ชุดจำลอง 3 (Mock Test 3)",
+  "part": "reading",
+  "order": 3,
+  "title": "Part III: Reading",
+  "titleTh": "การอ่าน",
+  "directions": "Read the passage and choose the most appropriate answer for each question.",
+  "directionsTh": "อ่านบทความแล้วเลือกคำตอบที่เหมาะสมที่สุดสำหรับแต่ละคำถาม",
+  "passages": [
+    {
+      "id": "m3r-p1",
+      "title": "Where Jazz Was Born",
+      "shuffleQuestions": true,
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "Jazz is often described as one of the United States' most important contributions to world culture. Yet the music did not appear suddenly, nor was it invented by a single person. It grew slowly in New Orleans, Louisiana, around the end of the nineteenth century, and it was shaped by the city's unusual mixture of peoples and traditions. To understand jazz, therefore, one must first understand the place where it was born.",
+        "In the early 1800s, enslaved people in most of the American South were forbidden to play drums or to gather in large groups. New Orleans, which had been ruled by France and Spain before it became part of the United States, was an exception. On Sunday afternoons, enslaved Africans were permitted to meet in an open space known as Congo Square, where they sang, danced, and played drums. These gatherings helped to preserve African rhythms and the practice of \"call and response,\" in which one voice or instrument answers another. Both features would later become central to jazz.",
+        "The city's population added further ingredients. As a busy port, New Orleans received sailors, traders, and immigrants from Europe and the Caribbean. Among its residents were Creoles of color, people of mixed African and European ancestry, many of whom had studied European classical music and could read written scores. In the 1890s, however, new segregation laws classified Creoles as Black and pushed them out of many white institutions. This injustice had an unexpected musical result: trained Creole players were now forced to work alongside Black musicians who played the blues and spirituals mostly by ear. Each group learned from the other.",
+        "Brass bands also played a key role. New Orleans had a strong tradition of marching bands that performed at parades, picnics, and funerals, and second-hand military instruments were cheap and easy to obtain. Band members gradually began to decorate familiar melodies with their own ideas rather than playing them exactly as written. The cornet player Buddy Bolden, who was popular around 1900, is often remembered as one of the first musicians to play in this looser, improvised style, although no recordings of him survive.",
+        "By the late 1910s, jazz had begun to travel. The first jazz record was released in 1917, and in the years that followed, many New Orleans musicians, including the young trumpeter Louis Armstrong, moved north to cities such as Chicago in search of work. There, the music reached new audiences and continued to change. Its roots, however, remained in the crowded, multicultural streets of New Orleans, where many different musical voices had learned to speak together."
+      ],
+      "questions": [
+        {
+          "id": "m3r01",
+          "prompt": "What is the main idea of the passage?",
+          "choices": [
+            "Jazz developed in New Orleans from a blend of several cultural and musical traditions.",
+            "Buddy Bolden invented jazz in New Orleans around 1900.",
+            "Segregation laws in the 1890s destroyed the musical life of New Orleans.",
+            "Jazz became popular only after its musicians moved to Chicago."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Main idea (ใจความหลัก — เรื่องสำคัญที่สุดที่ทั้งบทความต้องการบอก)** คำตอบต้องครอบคลุมทุกย่อหน้า ไม่แคบหรือกว้างเกินไป\n\nไล่ดูแต่ละย่อหน้า:\n• ย่อหน้า 1: jazz \"was shaped by the city's **unusual mixture of peoples and traditions**\" = ถูกหล่อหลอมจากการผสมผสานของผู้คนและวัฒนธรรม\n• ย่อหน้า 2: จังหวะแอฟริกันที่ Congo Square\n• ย่อหน้า 3: นักดนตรี Creole + นักดนตรีผิวดำ\n• ย่อหน้า 4: วงเครื่องทองเหลือง (brass bands)\n• ย่อหน้า 5 สรุปว่า \"**many different musical voices had learned to speak together**\"\n\nทุกย่อหน้าพูดถึง **หลายแหล่งที่มารวมกันจนเกิด jazz ใน New Orleans** → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — ครอบคลุมทั้งบทความ: jazz เกิดจากการผสมหลายวัฒนธรรมใน New Orleans",
+            "ผิด — ขัดกับย่อหน้า 1 ที่บอกว่า 'nor was it invented by a single person' และ Bolden เป็นแค่ 'one of the first'",
+            "ผิด — กลับด้าน ย่อหน้า 3 บอกว่ากฎหมายแบ่งแยกกลับทำให้เกิด 'an unexpected musical result' ไม่ได้ทำลายดนตรี",
+            "ผิด — แคบเกินไปและไม่ได้กล่าวไว้ ย่อหน้า 5 แค่บอกว่าดนตรีได้ผู้ฟังกลุ่มใหม่ที่ Chicago"
+          ],
+          "tip": "เห็นคำถาม main idea → อ่านประโยคท้ายย่อหน้า 1 และย่อหน้าสุดท้าย แล้วตัดตัวเลือกที่พูดถึงคนเดียวหรือย่อหน้าเดียวทิ้ง"
+        },
+        {
+          "id": "m3r02",
+          "prompt": "The word \"preserve\" in paragraph 2 is closest in meaning to _____.",
+          "choices": [
+            "replace",
+            "change",
+            "maintain",
+            "export"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท — ใช้ข้อความรอบ ๆ คำช่วยบอกความหมาย)**\n\nย่อหน้า 2: \"These gatherings helped to **preserve** African rhythms and the practice of 'call and response'... Both features would later become central to jazz.\"\n= การรวมตัวเหล่านี้ช่วย ___ จังหวะแอฟริกัน... และต่อมาทั้งสองอย่างกลายเป็นหัวใจของ jazz\n\nเบาะแส: ถ้าจังหวะเหล่านี้ \"ต่อมา\" ยังอยู่ใน jazz ได้ แปลว่ามัน **ไม่หายไป ถูกรักษาไว้** ทั้งที่ทางใต้ส่วนใหญ่ห้ามตีกลอง\n\npreserve = รักษาไว้ / ทำให้คงอยู่ → **maintain**",
+          "choiceNotes": [
+            "ผิด — replace = แทนที่ ถ้าถูกแทนที่ จังหวะแอฟริกันจะไม่ได้มาอยู่ใน jazz ภายหลัง",
+            "ผิด — change = เปลี่ยนแปลง ไม่เข้ากับใจความว่าการรวมตัวช่วยให้ประเพณีเดิมคงอยู่",
+            "ถูก — maintain = รักษาไว้ ความหมายเดียวกับ preserve",
+            "ผิด — export = ส่งออก ไม่มีการพูดถึงการส่งจังหวะไปที่อื่น"
+          ],
+          "tip": "เห็นคำถามศัพท์ → แทนตัวเลือกลงในประโยค แล้วเช็กกับประโยคถัดไปว่าความหมายยังต่อเนื่องหรือไม่"
+        },
+        {
+          "id": "m3r03",
+          "prompt": "According to the passage, all of the following contributed to the development of jazz EXCEPT _____.",
+          "choices": [
+            "Sunday gatherings in Congo Square",
+            "Creole musicians trained in European music",
+            "brass bands that played at parades and funerals",
+            "early recordings made by Buddy Bolden"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **NOT/EXCEPT detail (รายละเอียดที่ไม่จริง — หาข้อเดียวที่บทความไม่ได้บอกหรือขัดกับบทความ)**\n\nเช็กทีละข้อ:\n• Congo Square → ย่อหน้า 2 \"helped to preserve African rhythms\" ✓\n• Creole ที่เรียนดนตรีคลาสสิก → ย่อหน้า 3 \"many of whom had studied European classical music\" ✓\n• Brass bands → ย่อหน้า 4 \"Brass bands also played a key role\" ✓\n• แผ่นเสียงของ Buddy Bolden → ย่อหน้า 4 บอกชัดว่า \"**no recordings of him survive**\" = ไม่มีแผ่นเสียงของเขาหลงเหลืออยู่เลย\n\nดังนั้นข้อที่ไม่ได้มีส่วนตามบทความคือ → ตัวเลือก 4",
+          "choiceNotes": [
+            "จริง — ย่อหน้า 2: การรวมตัวที่ Congo Square ช่วยรักษาจังหวะแอฟริกันไว้",
+            "จริง — ย่อหน้า 3: นักดนตรี Creole ที่อ่านโน้ตได้มาเล่นร่วมกับนักดนตรีผิวดำ 'Each group learned from the other'",
+            "จริง — ย่อหน้า 4: 'Brass bands also played a key role'",
+            "ไม่จริง — ย่อหน้า 4: 'no recordings of him survive' ไม่มีแผ่นเสียงของ Bolden หลงเหลือ"
+          ],
+          "tip": "เห็น EXCEPT → หาหลักฐานในบทความให้ครบ 3 ข้อ ข้อที่เหลือ (หรือข้อที่ขัดกับบทความ) คือคำตอบ"
+        },
+        {
+          "id": "m3r04",
+          "prompt": "The word \"them\" in paragraph 3 refers to _____.",
+          "choices": [
+            "new segregation laws",
+            "Creoles of color",
+            "sailors and traders",
+            "Black musicians"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง — หาว่าคำสรรพนาม (Pronoun — คำที่ใช้แทนคำนาม) แทนอะไร)**\n\nย่อหน้า 3: \"new segregation laws classified **Creoles** as Black and pushed **them** out of many white institutions.\"\n= กฎหมายแบ่งแยกฉบับใหม่จัดให้ชาว Creole เป็นคนผิวดำ และผลัก **พวกเขา** ออกจากสถาบันของคนผิวขาว\n\nวิธีหา: ย้อนไปหาคำนาม **พหูพจน์ (Plural — มากกว่าหนึ่ง)** ที่อยู่ใกล้และเข้ากับความหมาย — คนที่ \"ถูกผลักออก\" คือคนที่ \"ถูกจัดเป็นคนผิวดำ\" ก็คือ **Creoles (of color)** ประโยคถัดไปยังยืนยันว่า \"trained Creole players were now forced to work alongside Black musicians\" → ตัวเลือก 2",
+          "choiceNotes": [
+            "ผิด — กฎหมายเป็นผู้กระทำ (ผู้ผลัก) ไม่ใช่สิ่งที่ถูกผลักออก",
+            "ถูก — Creoles ถูกจัดเป็นคนผิวดำและถูกผลักออกจากสถาบันของคนผิวขาว",
+            "ผิด — sailors and traders อยู่ประโยคก่อนหน้า ไม่เกี่ยวกับกฎหมายแบ่งแยก",
+            "ผิด — Black musicians ปรากฏหลังคำว่า them และเป็นกลุ่มที่ Creole ต้องไปเล่นด้วย ไม่ใช่กลุ่มที่ถูกผลักออก"
+          ],
+          "tip": "เห็นคำถาม reference → แทนตัวเลือกลงในตำแหน่งของ them แล้วอ่านประโยคใหม่ว่าความหมายสมเหตุสมผลหรือไม่"
+        },
+        {
+          "id": "m3r05",
+          "prompt": "What can be inferred about early New Orleans band musicians from paragraph 4?",
+          "choices": [
+            "They always followed written music very closely.",
+            "They could not afford to buy instruments of any kind.",
+            "They valued adding their own ideas over repeating a tune exactly.",
+            "They performed mainly in concert halls for wealthy audiences."
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน — สรุปสิ่งที่บทความไม่ได้พูดตรง ๆ แต่มีหลักฐานรองรับ)**\n\nย่อหน้า 4: \"Band members gradually began to **decorate familiar melodies with their own ideas rather than playing them exactly as written**.\"\n= สมาชิกวงเริ่มตกแต่งทำนองที่คุ้นเคยด้วยไอเดียของตัวเอง แทนที่จะเล่นตามโน้ตเป๊ะ ๆ\n\nและ Bolden เล่นใน \"**looser, improvised style**\" (สไตล์อิสระ ด้นสด)\n\nแปลว่านักดนตรีกลุ่มนี้ **ให้ความสำคัญกับการใส่ความคิดของตัวเองมากกว่าการเล่นซ้ำทำนองเดิมเป๊ะ ๆ** → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — ขัดกับย่อหน้า 4 ที่บอกว่า 'rather than playing them exactly as written'",
+            "ผิด — ขัดกับย่อหน้า 4: 'second-hand military instruments were cheap and easy to obtain'",
+            "ถูก — สรุปได้จากการ 'decorate familiar melodies with their own ideas'",
+            "ผิด — ย่อหน้า 4 บอกว่าเล่นที่ 'parades, picnics, and funerals' ไม่ใช่ห้องแสดงคอนเสิร์ตของคนรวย"
+          ],
+          "tip": "เห็นคำถาม inference → คำตอบต้องมีหลักฐานในย่อหน้า ตัดตัวเลือกที่มีคำเด็ดขาด เช่น always / any kind ซึ่งมักขัดกับบทความ"
+        }
+      ]
+    },
+    {
+      "id": "m3r-p2",
+      "title": "Dark Patterns: Designed to Deceive",
+      "shuffleQuestions": true,
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "Anyone who has tried to cancel an online subscription may have had a frustrating experience. Signing up took only one click, but leaving required searching through several menus, answering a survey, and finally making a phone call during office hours. Such a design is not an accident. Designers call it a \"dark pattern\": a feature of a website or app that is deliberately built to push users into decisions they would not otherwise make.",
+        "The term was introduced in 2010 by Harry Brignull, a British user-experience designer, who began collecting examples in order to draw public attention to these practices. Since then, researchers have identified many types. In \"confirmshaming,\" the button for refusing an offer is written in a way that makes the user feel guilty, such as \"No thanks, I don't care about saving money.\" In \"sneak into basket,\" an extra item, such as travel insurance, is added to an online order unless the customer notices it and removes it. Other designs show fake countdown timers or false messages claiming that only two items are left in stock.",
+        "Dark patterns succeed by exploiting ordinary habits of the human mind. Most people scan web pages quickly instead of reading every word, and they tend to accept whatever option has already been selected for them. A design that hides important information in small grey text, or that pre-ticks a box agreeing to marketing emails, relies on this tendency. Messages that create a sense of urgency, meanwhile, make users less likely to stop and compare prices.",
+        "For businesses, the short-term benefits can be considerable: more sales, more sign-ups, and fewer cancellations. However, critics argue that these gains come at a cost. Customers who feel tricked may lose trust in a brand and leave as soon as they can. Governments have also started to respond. The European Union's Digital Services Act, for example, forbids online platforms from designing their interfaces in ways that deceive or manipulate users, and regulators in the United States have taken action against companies that made cancellation unreasonably difficult.",
+        "Ultimately, the problem is an ethical one for the design profession. The same skills that make a website easy to use can also be used to confuse and mislead. Many designers now argue that good design should be judged not only by how much it increases sales but also by whether it respects the user's right to make a free and informed choice."
+      ],
+      "questions": [
+        {
+          "id": "m3r06",
+          "prompt": "What is the author's main purpose in the passage?",
+          "choices": [
+            "To explain what dark patterns are, how they work, and why they raise concerns",
+            "To teach designers how to build more effective dark patterns",
+            "To describe the career of the designer Harry Brignull",
+            "To compare consumer protection laws in Europe and the United States"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Author's purpose (จุดประสงค์ของผู้เขียน — ผู้เขียนเขียนเรื่องนี้เพื่ออะไร)** ต้องดูภาพรวมทุกย่อหน้า\n\n• ย่อหน้า 1: **นิยาม** dark pattern = \"deliberately built to push users into decisions they would not otherwise make\"\n• ย่อหน้า 2: **ตัวอย่างประเภทต่าง ๆ** (confirmshaming, sneak into basket)\n• ย่อหน้า 3: **ทำไมได้ผล** — \"exploiting ordinary habits of the human mind\"\n• ย่อหน้า 4–5: **ผลเสียและปัญหาจริยธรรม** — ลูกค้าหมดความเชื่อใจ รัฐบาลออกกฎหมาย\n\nรวมกันคือ อธิบายว่าคืออะไร ทำงานอย่างไร และทำไมจึงน่ากังวล → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — ครอบคลุมทั้งนิยาม (ย่อหน้า 1–2) กลไก (ย่อหน้า 3) และข้อกังวล (ย่อหน้า 4–5)",
+            "ผิด — กลับด้าน ผู้เขียนวิจารณ์ dark patterns ไม่ได้สอนวิธีสร้าง",
+            "ผิด — แคบเกินไป Brignull ถูกกล่าวถึงแค่ประโยคเดียวในย่อหน้า 2",
+            "ผิด — แคบเกินไป กฎหมายถูกยกเป็นตัวอย่างสั้น ๆ ในย่อหน้า 4 และไม่ได้เปรียบเทียบกัน"
+          ],
+          "tip": "เห็นคำถาม purpose → สรุปหน้าที่ของแต่ละย่อหน้าสั้น ๆ แล้วเลือกตัวเลือกที่รวมทุกหน้าที่ไว้"
+        },
+        {
+          "id": "m3r07",
+          "prompt": "According to paragraph 2, what happens in a \"sneak into basket\" design?",
+          "choices": [
+            "The button for refusing an offer makes users feel guilty.",
+            "A timer warns users that an offer will end very soon.",
+            "An additional product is placed in the customer's order without a clear request.",
+            "A message claims that only a few items remain in stock."
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียด — คำตอบเขียนไว้ตรง ๆ ในบทความ)**\n\nย่อหน้า 2: \"In 'sneak into basket,' **an extra item**, such as travel insurance, **is added to an online order unless the customer notices it and removes it**.\"\n= ใน 'sneak into basket' สินค้าเพิ่มเติม เช่น ประกันการเดินทาง จะถูกใส่ลงในคำสั่งซื้อ เว้นแต่ลูกค้าจะสังเกตเห็นแล้วเอาออกเอง\n\nคือ ลูกค้าไม่ได้ขอ แต่ระบบใส่ให้เอง → ตัวเลือก 3\n\nระวัง: ตัวเลือกอื่นก็มาจากย่อหน้า 2 เหมือนกัน แต่เป็นคนละประเภท",
+          "choiceNotes": [
+            "ผิด — นี่คือ 'confirmshaming' ไม่ใช่ sneak into basket",
+            "ผิด — นี่คือ 'fake countdown timers' ซึ่งเป็นอีกประเภทหนึ่ง",
+            "ถูก — ตรงกับ 'an extra item... is added to an online order unless the customer notices it'",
+            "ผิด — นี่คือ 'false messages claiming that only two items are left' ซึ่งเป็นอีกประเภทหนึ่ง"
+          ],
+          "tip": "เห็นคำถาม detail ที่มีชื่อเฉพาะ → หาชื่อนั้นในย่อหน้า แล้วอ่านเฉพาะประโยคนั้น อย่าสับสนกับตัวอย่างข้างเคียง"
+        },
+        {
+          "id": "m3r08",
+          "prompt": "The word \"exploiting\" in paragraph 3 is closest in meaning to _____.",
+          "choices": [
+            "taking unfair advantage of",
+            "studying carefully",
+            "correcting",
+            "ignoring"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท — ใช้ข้อความรอบ ๆ คำช่วยบอกความหมาย)**\n\nย่อหน้า 3: \"Dark patterns succeed by **exploiting** ordinary habits of the human mind.\"\n= dark patterns ได้ผลโดยการ ___ นิสัยธรรมดาของจิตใจมนุษย์\n\nเบาะแส: ประโยคต่อมาบอกว่าคนมักอ่านเร็วและยอมรับตัวเลือกที่ถูกเลือกไว้แล้ว และ dark pattern \"**relies on this tendency**\" (อาศัยนิสัยนี้) เพื่อหลอกผู้ใช้ — การใช้จุดอ่อนของคนอื่นเพื่อประโยชน์ตัวเองอย่างไม่เป็นธรรม\n\nexploit = เอาเปรียบ / ใช้ประโยชน์อย่างไม่เป็นธรรม → **taking unfair advantage of**",
+          "choiceNotes": [
+            "ถูก — taking unfair advantage of = เอาเปรียบ ตรงกับการใช้นิสัยของคนเพื่อหลอก",
+            "ผิด — studying carefully = ศึกษาอย่างละเอียด บทความไม่ได้บอกว่า dark patterns ศึกษาอะไร แต่ใช้นิสัยคนเพื่อหลอก",
+            "ผิด — correcting = แก้ไข ความหมายกลับขั้ว dark patterns ไม่ได้แก้นิสัยคน แต่ใช้มัน",
+            "ผิด — ignoring = เพิกเฉย ขัดกับ 'relies on this tendency' ที่บอกว่าอาศัยนิสัยนี้"
+          ],
+          "tip": "เห็นคำถามศัพท์ → อ่านประโยคถัดไปซึ่งมักอธิบายหรือยกตัวอย่างคำนั้น แล้วเลือกคำที่สอดคล้องกับน้ำเสียงของตัวอย่าง"
+        },
+        {
+          "id": "m3r09",
+          "prompt": "The word \"they\" in paragraph 3 refers to _____.",
+          "choices": [
+            "dark patterns",
+            "web pages",
+            "most people",
+            "ordinary habits"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง — หาว่าคำสรรพนาม (Pronoun — คำที่ใช้แทนคำนาม) แทนอะไร)**\n\nย่อหน้า 3: \"**Most people** scan web pages quickly instead of reading every word, and **they** tend to accept whatever option has already been selected for them.\"\n= คนส่วนใหญ่กวาดตาอ่านหน้าเว็บเร็ว ๆ และ **พวกเขา** มักยอมรับตัวเลือกที่ถูกเลือกไว้ให้แล้ว\n\nวิธีหา: they อยู่หลัง \"and\" ซึ่งเชื่อมสองส่วนที่มี **ประธาน (Subject — ผู้ทำกริยา)** เดียวกัน ประธานของส่วนแรกคือ **Most people** และสิ่งที่ \"ยอมรับตัวเลือก\" ได้ต้องเป็นคน → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — dark patterns เป็นผู้หลอก ไม่ใช่ผู้ที่ 'accept whatever option' ที่ถูกเลือกไว้ให้",
+            "ผิด — web pages เป็นสิ่งของ ยอมรับตัวเลือกเองไม่ได้",
+            "ถูก — Most people เป็นประธานของประโยคเดียวกันและเป็นผู้ยอมรับตัวเลือก",
+            "ผิด — ordinary habits อยู่ประโยคก่อนหน้า และนิสัยไม่สามารถ 'accept' ตัวเลือกได้"
+          ],
+          "tip": "เห็นคำถาม reference → ลองแทนตัวเลือกลงในตำแหน่ง they แล้วดูว่าทำกริยานั้นได้จริงหรือไม่"
+        },
+        {
+          "id": "m3r10",
+          "prompt": "Which of the following best describes the author's attitude toward dark patterns?",
+          "choices": [
+            "Admiring, because they are a clever way to increase sales",
+            "Neutral, because they have no real effect on users' choices",
+            "Indifferent, because government action has already solved the problem",
+            "Critical, because they undermine users' ability to make free and informed choices"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Tone / Attitude (น้ำเสียงหรือทัศนคติของผู้เขียน — ผู้เขียนรู้สึกอย่างไรต่อเรื่องที่เขียน)**\n\nดูคำที่ผู้เขียนเลือกใช้:\n• ย่อหน้า 1: \"**deliberately built to push users** into decisions they would not otherwise make\"\n• ย่อหน้า 4: \"these gains **come at a cost**\" และลูกค้า \"**feel tricked**\"\n• ย่อหน้า 5: \"the problem is an **ethical** one\" และทักษะเดียวกันถูกใช้ \"to **confuse and mislead**\"\n\nคำเหล่านี้เป็นเชิงลบทั้งหมด ผู้เขียนมองว่า dark patterns ไม่เคารพ \"**the user's right to make a free and informed choice**\" = สิทธิ์ในการตัดสินใจอย่างอิสระและรู้ข้อมูลครบ → **Critical (วิจารณ์ / ไม่เห็นด้วย)** → ตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — ผู้เขียนยอมรับว่ามี 'short-term benefits' แต่ตามด้วย 'these gains come at a cost' ไม่ได้ชื่นชม",
+            "ผิด — ขัดกับย่อหน้า 3 ที่อธิบายว่ามันได้ผลกับผู้ใช้จริง ('Dark patterns succeed')",
+            "ผิด — ย่อหน้า 4 บอกแค่ว่ารัฐบาล 'started to respond' และย่อหน้า 5 ยังเรียกว่า 'the problem' แปลว่ายังไม่ได้แก้เสร็จ",
+            "ถูก — ตรงกับย่อหน้า 5 เรื่อง 'the user's right to make a free and informed choice'"
+          ],
+          "tip": "เห็นคำถาม attitude → รวบรวมคำคุณศัพท์/คำกริยาเชิงบวก-ลบที่ผู้เขียนใช้ โดยเฉพาะในย่อหน้าสุดท้าย"
+        }
+      ]
+    },
+    {
+      "id": "m3r-p3",
+      "title": "The Language of the Honeybee",
+      "shuffleQuestions": true,
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "Every day, thousands of worker bees may leave a single hive to collect nectar and pollen, sometimes from flowers several kilometers away. Only a small number of these bees, known as scouts, actually search for new food sources. Beekeepers had long noticed that once a scout found a rich patch of flowers, many other bees soon arrived at the same spot. How the scout passed on this information, however, remained a mystery until the twentieth century.",
+        "The puzzle was largely solved by the Austrian biologist Karl von Frisch. Beginning in the 1910s, he built glass-walled hives to watch the bees inside, and he marked individual workers with small dots of paint in order to follow them. He saw that a returning scout often performed a strange series of movements on the honeycomb while other bees crowded around her. Von Frisch called these movements dances. At first, he believed that one type of dance announced nectar and another announced pollen. It was not until the 1940s that he realized his early interpretation was mistaken: the form of the dance depended mainly on how far away the food was.",
+        "The most informative of these movements is the waggle dance, which bees use for food more than about 100 meters from the hive. The dancer runs forward in a straight line while shaking her body from side to side, then circles back and repeats the run, turning left and right in turn so that her path resembles a figure eight. The direction of the straight run carries the key message. If the bee runs straight up the comb, the food lies in the same direction as the sun; if she runs 40 degrees to the right of vertical, the food lies 40 degrees to the right of the sun. Distance is coded in time: the longer the waggle run lasts, the farther away the flowers are. Inside the dark hive, the followers detect her movements through touch and vibration, and they also pick up the scent of the flowers on her body.",
+        "Not every scientist accepted this explanation. In the 1960s, the American researcher Adrian Wenner argued that recruited bees found food mainly by following its smell and that the dance carried little useful information. The debate continued for decades. Strong support for von Frisch finally came from new technology. In the early 1990s, Danish and German researchers built a small robotic bee that could perform the dance inside a real hive, and living bees flew in the direction it indicated. Later, scientists attached tiny radar devices to recruited bees and tracked their flights. The bees headed almost directly toward the area the dancer had described.",
+        "In 1973, von Frisch shared the Nobel Prize in Physiology or Medicine with Konrad Lorenz and Nikolaas Tinbergen, two other experts on animal behavior. The honor reflected how unusual his discovery was. The waggle dance is a form of symbolic communication: it refers to a place that neither the dancer nor her audience can see at that moment. Such abstract signaling had once been thought to belong to humans alone, and finding it in an insect with a brain smaller than a grain of rice forced scientists to reconsider what simple animals are capable of.",
+        "Today, the dance has also become a practical tool. By filming dances and decoding them, researchers can produce maps of where a colony collects its food without following a single bee into the field. These maps reveal which habitats matter most to bees, information that can help farmers and planners protect these important pollinators."
+      ],
+      "questions": [
+        {
+          "id": "m3r11",
+          "prompt": "What is the passage mainly about?",
+          "choices": [
+            "Why honeybee colonies depend on a small number of scouts to find food",
+            "The long scientific debate between Karl von Frisch and Adrian Wenner",
+            "How honeybees use a dance to share the location of food, and how scientists discovered and confirmed this",
+            "How modern technology is being used to protect honeybee populations"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Main idea (ใจความหลัก — เรื่องที่ทั้งบทความต้องการบอก)** คำตอบต้องครอบคลุมทุกย่อหน้า ไม่แคบเกินไป\n\nไล่ดูแต่ละย่อหน้า:\n• ย่อหน้า 1: ผึ้งสำรวจ (scout) บอกตำแหน่งดอกไม้ให้ผึ้งตัวอื่นได้อย่างไร ยังเป็นปริศนา\n• ย่อหน้า 2: **von Frisch ค้นพบ** การเต้นของผึ้ง\n• ย่อหน้า 3: อธิบายว่า **waggle dance (การเต้นส่ายตัว)** บอกทิศทางและระยะทางอย่างไร\n• ย่อหน้า 4: มีคนแย้ง แต่เทคโนโลยีใหม่ **ยืนยัน** ว่าถูกต้อง\n• ย่อหน้า 5–6: ความสำคัญของการค้นพบและการนำไปใช้\n\nสรุปคือ ผึ้งใช้การเต้นบอกตำแหน่งอาหาร + การค้นพบและการยืนยัน → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — แคบเกินไป เรื่อง scout อยู่แค่ในย่อหน้า 1 เป็นแค่บทนำ",
+            "ผิด — แคบเกินไป ข้อถกเถียงกับ Wenner อยู่แค่ในย่อหน้า 4",
+            "ถูก — ครอบคลุมทั้งกลไกการเต้น (ย่อหน้า 3) การค้นพบ (ย่อหน้า 2) และการยืนยัน (ย่อหน้า 4)",
+            "ผิด — การอนุรักษ์ผึ้งพูดถึงเพียงประโยคเดียวในย่อหน้า 6"
+          ],
+          "tip": "เห็นคำถาม main idea → ตัดตัวเลือกที่พูดถึงแค่ย่อหน้าเดียวทิ้ง เลือกข้อที่คลุมทุกย่อหน้า"
+        },
+        {
+          "id": "m3r12",
+          "prompt": "The word \"interpretation\" in paragraph 2 is closest in meaning to",
+          "choices": [
+            "observation",
+            "explanation",
+            "experiment",
+            "prediction"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (ความหมายของคำศัพท์ตามบริบท)** — ดูประโยครอบ ๆ คำนั้น\n\nย่อหน้า 2: \"At first, he **believed that** one type of dance announced nectar and another announced pollen. It was not until the 1940s that he realized his early **interpretation** was mistaken\"\n\nสิ่งที่ \"ผิด\" คือ **ความเชื่อว่าการเต้นแต่ละแบบหมายถึงอะไร** (เต้นแบบหนึ่ง = น้ำหวาน อีกแบบ = เกสร) ไม่ใช่สิ่งที่เขามองเห็น\n\nดังนั้น interpretation = **การตีความ / คำอธิบายความหมาย** = **explanation** → ตัวเลือก 2",
+          "choiceNotes": [
+            "ผิด — observation (การสังเกต) คือสิ่งที่เห็น ซึ่งไม่ได้ผิด เขาเห็นการเต้นจริง ที่ผิดคือการตีความ",
+            "ถูก — explanation (คำอธิบาย) ตรงกับการที่เขาอธิบายความหมายของการเต้นผิดไป",
+            "ผิด — experiment (การทดลอง) ย่อหน้าไม่ได้บอกว่าการทดลองผิดพลาด",
+            "ผิด — prediction (การทำนาย) เป็นการคาดเดาสิ่งที่จะเกิดในอนาคต ไม่เกี่ยวกับบริบท"
+          ],
+          "tip": "เห็นคำถามคำศัพท์ → ดูว่าคำนั้นหมายถึงอะไรในประโยคก่อนหน้า (ที่นี่คือ \"he believed that...\")"
+        },
+        {
+          "id": "m3r13",
+          "prompt": "According to paragraph 3, how does a dancing bee show the distance to the food?",
+          "choices": [
+            "By the angle of her straight run on the comb",
+            "By the number of times she turns to the left",
+            "By how long her waggle run lasts",
+            "By how strong the flower scent on her body is"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกไว้ตรง ๆ)** — หาคำสำคัญ **distance (ระยะทาง)** ในย่อหน้า 3\n\nย่อหน้า 3: \"**Distance is coded in time**: the longer the waggle run lasts, the farther away the flowers are.\"\n\nแปล: ระยะทางถูกบอกด้วย **เวลา** — ยิ่งช่วงวิ่งส่ายตัวนานเท่าไร ดอกไม้ก็ยิ่งอยู่ไกลเท่านั้น → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — มุมของการวิ่งตรงบอก **ทิศทาง (direction)** ไม่ใช่ระยะทาง",
+            "ผิด — การเลี้ยวซ้ายขวาสลับกันแค่ทำให้เส้นทางเป็นเลข 8 ไม่ได้บอกระยะทาง",
+            "ถูก — \"the longer the waggle run lasts, the farther away the flowers are\"",
+            "ผิด — กลิ่นดอกไม้ช่วยผึ้งตัวอื่น แต่บทความไม่ได้บอกว่าความแรงของกลิ่นบอกระยะทาง"
+          ],
+          "tip": "เห็นคำถาม detail → สแกนหาคำสำคัญจากคำถาม (distance) แล้วอ่านประโยคนั้นให้ละเอียด"
+        },
+        {
+          "id": "m3r14",
+          "prompt": "The word \"it\" in the phrase \"flew in the direction it indicated\" in paragraph 4 refers to",
+          "choices": [
+            "the robotic bee",
+            "the real hive",
+            "Adrian Wenner",
+            "the smell of the food"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (คำอ้างอิง — คำสรรพนามแทนคำนามที่กล่าวมาก่อน)** ให้หาคำนามเอกพจน์ที่อยู่ก่อนหน้า และแทนแล้วได้ความหมาย\n\nย่อหน้า 4: \"researchers built **a small robotic bee** that could perform the dance inside a real hive, and living bees flew in the direction **it** indicated.\"\n\nสิ่งที่ \"indicate (ชี้บอก)\" ทิศทางได้ด้วยการเต้น คือ **หุ่นยนต์ผึ้ง** → แปล: ผึ้งจริงบินไปในทิศทางที่ **หุ่นยนต์ผึ้ง** ชี้บอก → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — หุ่นยนต์ผึ้งเป็นตัวที่เต้นเพื่อบอกทิศทาง",
+            "ผิด — รังผึ้งเป็นแค่สถานที่ ไม่ได้ชี้บอกทิศทาง",
+            "ผิด — Wenner เป็นคน (ต้องใช้ he) และไม่ได้อยู่ในการทดลองนี้",
+            "ผิด — กลิ่นอาหารอยู่ในประโยคเรื่องความเห็นของ Wenner ไม่ได้เป็นสิ่งที่ชี้ทิศในการทดลองหุ่นยนต์"
+          ],
+          "tip": "เห็นคำถาม reference → ลองเอาแต่ละตัวเลือกไปแทนคำว่า it แล้วอ่านดูว่าข้อไหนได้ความหมายที่สมเหตุสมผล"
+        },
+        {
+          "id": "m3r15",
+          "prompt": "According to paragraph 2, all of the following are true about von Frisch's research EXCEPT:",
+          "choices": [
+            "He watched bees through hives with glass walls.",
+            "He discovered in the 1910s that the dance depended on distance.",
+            "He marked individual bees with paint.",
+            "His first explanation of the dances was wrong."
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **NOT/EXCEPT (หาข้อที่ไม่จริง)** — ข้อที่จริง 3 ข้อจะมีอยู่ในย่อหน้า ข้อที่ต้องตอบคือข้อที่ผิดหรือไม่ได้กล่าวถึง\n\nย่อหน้า 2 บอกว่า \"Beginning in the **1910s**, he built glass-walled hives...\" แต่ \"It was **not until the 1940s** that he realized ... the form of the dance depended mainly on **how far away the food was**.\"\n\nnot until the 1940s = **จนกระทั่งทศวรรษ 1940 จึง**รู้ ดังนั้นปี 1910s คือปีที่ **เริ่มวิจัย** ไม่ใช่ปีที่ค้นพบเรื่องระยะทาง → ตัวเลือก 2 ไม่จริง",
+          "choiceNotes": [
+            "จริง — \"he built glass-walled hives to watch the bees inside\"",
+            "ไม่จริง — เขาเพิ่งรู้เรื่องระยะทางในทศวรรษ 1940 (\"not until the 1940s\") ไม่ใช่ 1910s",
+            "จริง — \"he marked individual workers with small dots of paint\"",
+            "จริง — \"he realized his early interpretation was mistaken\""
+          ],
+          "tip": "เห็น EXCEPT → เช็กทีละข้อกับบทความ ระวังตัวเลข/ปีที่ถูกสลับกัน"
+        },
+        {
+          "id": "m3r16",
+          "prompt": "The word \"detect\" in paragraph 3 is closest in meaning to",
+          "choices": [
+            "avoid",
+            "notice",
+            "produce",
+            "interrupt"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (ความหมายของคำศัพท์ตามบริบท)**\n\nย่อหน้า 3: \"Inside the **dark** hive, the followers **detect** her movements **through touch and vibration**\"\n\nในรังมืด ผึ้งที่ตามมามองไม่เห็น จึงต้อง **รับรู้** การเคลื่อนไหวผ่านการสัมผัสและแรงสั่นสะเทือนแทน\n\ndetect = **รับรู้ / สังเกตได้** = **notice** → ตัวเลือก 2",
+          "choiceNotes": [
+            "ผิด — avoid (หลีกเลี่ยง) ขัดกับบริบท ผึ้งตามมาเพื่อรับข้อมูล ไม่ได้หลบ",
+            "ถูก — notice (รับรู้ สังเกตเห็น) ตรงกับการรับรู้ผ่าน touch and vibration",
+            "ผิด — produce (สร้าง) ผึ้งที่เต้นเป็นคนสร้างการเคลื่อนไหว ไม่ใช่ผึ้งที่ตาม",
+            "ผิด — interrupt (ขัดจังหวะ) ไม่มีข้อความบอกว่าผึ้งไปขัดการเต้น"
+          ],
+          "tip": "เห็นคำถามคำศัพท์ → ดูคำที่ช่วยในประโยค (through touch and vibration) แล้วแทนตัวเลือกลงไปดู"
+        },
+        {
+          "id": "m3r17",
+          "prompt": "Which of the following best expresses the meaning of the sentence \"Such abstract signaling had once been thought to belong to humans alone, and finding it in an insect with a brain smaller than a grain of rice forced scientists to reconsider what simple animals are capable of.\" in paragraph 5?",
+          "choices": [
+            "Because scientists had believed that only humans could communicate in this abstract way, finding it in a tiny-brained insect made them rethink the abilities of simple animals.",
+            "Scientists proved that insects with very small brains are better than humans at using abstract signals.",
+            "Humans learned how to use abstract signals by studying insects whose brains are smaller than a grain of rice.",
+            "Scientists still believe that only humans can use abstract signals, even though some insects can communicate."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Sentence simplification (การเลือกประโยคที่สรุปความหมายเดิมได้ถูกต้อง)** — ต้องครบใจความสำคัญและไม่เปลี่ยนความหมาย\n\nแยกประโยคเป็น 2 ส่วน:\n1) \"had **once been thought** to belong to **humans alone**\" = **เคยเชื่อกัน**ว่ามีแต่มนุษย์เท่านั้นที่ทำได้\n2) \"finding it in an insect ... **forced scientists to reconsider** what simple animals are capable of\" = การพบในแมลงสมองเล็ก ทำให้นักวิทยาศาสตร์ต้อง **คิดใหม่** ว่าสัตว์เรียบง่ายทำอะไรได้บ้าง\n\nตัวเลือก 1 มีครบทั้งสองส่วน → ตอบ 1",
+          "choiceNotes": [
+            "ถูก — ครบทั้ง 'เคยเชื่อว่าเฉพาะมนุษย์' และ 'ต้องคิดใหม่เรื่องความสามารถของสัตว์'",
+            "ผิด — ประโยคเดิมไม่ได้บอกว่าแมลงเก่งกว่ามนุษย์",
+            "ผิด — ไม่ได้บอกว่ามนุษย์เรียนการใช้สัญลักษณ์จากแมลง",
+            "ผิด — ขัดกับ 'had once been thought' (เคยเชื่อ = ตอนนี้ไม่เชื่อแล้ว)"
+          ],
+          "tip": "เห็น sentence simplification → แบ่งประโยคเป็นส่วน ๆ แล้วตัดตัวเลือกที่ขาดส่วนสำคัญหรือเพิ่มข้อมูลที่ไม่มีในต้นฉบับ"
+        },
+        {
+          "id": "m3r18",
+          "prompt": "It can be inferred from paragraph 3 that if a bee performs her waggle run straight down the comb, the food is located",
+          "choices": [
+            "in the same direction as the sun",
+            "less than 100 meters from the hive",
+            "in the opposite direction from the sun",
+            "directly underneath the hive"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน — สรุปสิ่งที่บทความไม่ได้พูดตรง ๆ แต่สรุปได้จากข้อมูล)**\n\nย่อหน้า 3: \"If the bee runs **straight up** the comb, the food lies in the **same direction as the sun**; if she runs 40 degrees to the right of vertical, the food lies 40 degrees to the right of the sun.\"\n\nกฎคือ **มุมที่วิ่งเทียบกับแนวตั้งขึ้นข้างบน = มุมของอาหารเทียบกับดวงอาทิตย์**\nวิ่งขึ้นตรง ๆ = 0 องศา → ทิศเดียวกับดวงอาทิตย์\nวิ่ง **ลงตรง ๆ** = 180 องศา → **ทิศตรงข้ามกับดวงอาทิตย์** → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — นั่นคือกรณีวิ่งขึ้น (straight up) ไม่ใช่วิ่งลง",
+            "ผิด — waggle dance ใช้กับอาหารที่ไกลกว่า 100 เมตร และทิศการวิ่งไม่ได้บอกระยะทาง",
+            "ถูก — วิ่งลงคือกลับทิศจากการวิ่งขึ้น จึงเป็นทิศตรงข้ามดวงอาทิตย์",
+            "ผิด — แนว 'ลง' บนรังเป็นแค่การแทนมุม ไม่ได้หมายถึงอาหารอยู่ใต้รังจริง ๆ"
+          ],
+          "tip": "เห็น inferred → หากฎจากตัวอย่างในบทความ แล้วนำกฎนั้นไปใช้กับกรณีใหม่ในคำถาม"
+        },
+        {
+          "id": "m3r19",
+          "prompt": "Why does the author mention \"a small robotic bee\" in paragraph 4?",
+          "choices": [
+            "To show that machines can now replace real bees in collecting food",
+            "To give an example of evidence that supported von Frisch's explanation",
+            "To explain why Wenner believed that smell was more important than the dance",
+            "To describe how von Frisch first discovered the waggle dance"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Rhetorical purpose (จุดประสงค์ของผู้เขียน — ทำไมผู้เขียนจึงยกสิ่งนี้ขึ้นมา)** — ดูว่าสิ่งนั้นอยู่ในบริบทอะไร\n\nย่อหน้า 4: \"**Strong support for von Frisch** finally came from new technology. In the early 1990s, ... researchers built **a small robotic bee** ... and living bees flew in the direction it indicated.\"\n\nประโยคก่อนหน้าบอกว่า **มีหลักฐานสนับสนุน von Frisch** แล้วตามด้วยหุ่นยนต์ผึ้ง ดังนั้นหุ่นยนต์ผึ้งคือ **ตัวอย่างของหลักฐาน** ที่ยืนยันว่าการเต้นสื่อข้อมูลได้จริง → ตัวเลือก 2",
+          "choiceNotes": [
+            "ผิด — หุ่นยนต์ใช้ในการทดลองเท่านั้น ไม่ได้ไปเก็บอาหารแทนผึ้ง",
+            "ถูก — ตามหลัง 'Strong support for von Frisch' จึงเป็นตัวอย่างหลักฐานสนับสนุน",
+            "ผิด — การทดลองหุ่นยนต์ช่วยหักล้างความเห็นของ Wenner ไม่ได้อธิบายเหตุผลของเขา",
+            "ผิด — von Frisch ค้นพบการเต้นจากรังกระจกตั้งแต่ทศวรรษ 1910 (ย่อหน้า 2) ก่อนมีหุ่นยนต์"
+          ],
+          "tip": "เห็น Why does the author mention → อ่านประโยคก่อนหน้าสิ่งนั้น มักบอกหน้าที่ของตัวอย่าง (เช่น support, for example)"
+        },
+        {
+          "id": "m3r20",
+          "prompt": "According to paragraph 6, how do researchers use the waggle dance today?",
+          "choices": [
+            "To train bees to visit certain crops",
+            "To learn where a colony collects food without following bees into the field",
+            "To measure the size of a bee's brain",
+            "To show farmers how to build hives with glass walls"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกไว้ตรง ๆ)** — หาคำสำคัญ **today** ในย่อหน้า 6\n\nย่อหน้า 6: \"By filming dances and decoding them, researchers can **produce maps of where a colony collects its food without following a single bee into the field**.\"\n\nแปล: ด้วยการถ่ายวิดีโอและถอดรหัสการเต้น นักวิจัยสามารถทำแผนที่ว่าผึ้งไปหาอาหารที่ไหน โดย **ไม่ต้องตามผึ้งออกไปภาคสนามเลยสักตัว** → ตัวเลือก 2",
+          "choiceNotes": [
+            "ผิด — ไม่ได้บอกว่าใช้การเต้นเพื่อฝึกผึ้ง",
+            "ถูก — ตรงกับ 'produce maps of where a colony collects its food without following a single bee'",
+            "ผิด — ขนาดสมองผึ้งถูกพูดถึงในย่อหน้า 5 และไม่เกี่ยวกับการใช้การเต้น",
+            "ผิด — รังกระจกเป็นเครื่องมือของ von Frisch ในย่อหน้า 2 ไม่ใช่การใช้งานในปัจจุบัน"
+          ],
+          "tip": "เห็น According to paragraph X → อ่านเฉพาะย่อหน้านั้น แล้วจับคู่ตัวเลือกกับประโยคที่ถอดความได้ตรงกัน"
+        }
+      ]
+    },
+    {
+      "id": "m3r-p4",
+      "title": "Does Speaking Two Languages Make You Smarter?",
+      "numberedParagraphs": true,
+      "shuffleQuestions": true,
+      "paragraphs": [
+        "For most of the twentieth century, many parents and teachers believed that raising a child with two languages was risky. Some early studies reported that bilingual children scored lower on intelligence tests, and experts warned that learning two languages at once would confuse young minds. These studies, however, often compared children from poor immigrant families with wealthier monolingual classmates, and many tested the bilingual children in a language they had not yet fully mastered.",
+        "Opinion began to shift in the 1960s and later turned sharply in the opposite direction. From the early 2000s, the psychologist Ellen Bialystok and her colleagues in Toronto published a series of studies suggesting that bilinguals actually think more efficiently. Their explanation was simple and appealing. A bilingual person's two languages are always active, so every time she speaks, her brain must select one language and hold back the other. This constant practice, the argument went, strengthens \"executive function,\" the set of mental skills that allow us to focus attention, ignore distractions, and switch between tasks. In laboratory tests, bilingual children and adults often responded faster than monolinguals when they had to ignore misleading information on a screen.",
+        "The most striking claims concerned old age. [A] In a 2007 study of patients at a memory clinic, Bialystok's team reported that lifelong bilinguals had shown the first symptoms of dementia about four years later than monolinguals. [B] The finding was widely reported in newspapers, and the idea that a second language could protect the aging brain soon appeared in popular books and language-school advertisements. [C] Few scientific results have traveled so quickly from the laboratory to the public. [D]",
+        "Over the past decade, however, many researchers have challenged the bilingual advantage. Kenneth Paap and his colleagues ran large experiments using the same kinds of tasks and found no reliable difference between bilinguals and monolinguals. A 2019 analysis of more than 4,000 American children reached a similar conclusion once factors such as family income were taken into account. Critics also pointed to a problem in the way science is published. When Angela de Bruin and her co-authors traced conference presentations on the subject, they found that studies supporting the advantage were far more likely to end up in journals than studies that did not. If disappointing results stay in desk drawers, the published record can make an effect look much stronger than it really is.",
+        "Supporters of the advantage have not abandoned it. They argue that \"bilingual\" is not a single category: a person who has spoken two languages every day since birth differs greatly from a student who took language classes at school, and lumping them together may hide real effects. They also note that young adults, who are already near their mental peak, may have little room to improve, so any benefit may appear only in children or older people. These points are reasonable, but they also make the original claim harder to test, since almost any negative result can be explained away.",
+        "Where does this leave us? The current evidence suggests that if bilingualism sharpens general thinking skills at all, the effect is smaller and less consistent than early headlines claimed. Yet this should not discourage anyone from learning a language. The genuine rewards of bilingualism, such as the ability to talk with more people, to read other literatures, and to move between cultures, never depended on faster reaction times in a laboratory. In the end, the debate is less a story about language than a reminder of how easily an attractive idea can run ahead of its evidence."
+      ],
+      "questions": [
+        {
+          "id": "m3r21",
+          "prompt": "What is the main purpose of the passage?",
+          "choices": [
+            "To persuade parents to raise their children with two languages",
+            "To explain how learning a second language prevents dementia",
+            "To argue that bilingual children perform worse on intelligence tests than monolingual children",
+            "To trace how the idea of a bilingual thinking advantage developed and why it is now disputed"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Main idea / Purpose (ใจความหลัก / จุดประสงค์ของผู้เขียน)** — ต้องดูภาพรวมของทุกย่อหน้า ไม่ใช่แค่ย่อหน้าเดียว\n\nไล่โครงสร้างบทความ:\n• ย่อหน้า 1: สมัยก่อนคนเชื่อว่าการพูดสองภาษา **เป็นผลเสีย**\n• ย่อหน้า 2–3: ช่วงหลังมีงานวิจัยอ้างว่าคนสองภาษา **คิดได้ดีกว่า** (bilingual advantage = ข้อได้เปรียบของคนสองภาษา)\n• ย่อหน้า 4: \"many researchers have **challenged** the bilingual advantage\" = นักวิจัยหลายคน **โต้แย้ง** ข้อได้เปรียบนี้\n• ย่อหน้า 5–6: ฝ่ายสนับสนุนตอบโต้ และผู้เขียนสรุปว่าผลน่าจะ \"smaller and less consistent\" (เล็กกว่าและไม่สม่ำเสมอ)\n\nดังนั้นจุดประสงค์คือ **เล่าว่าแนวคิดเรื่องข้อได้เปรียบทางความคิดของคนสองภาษาเกิดขึ้นอย่างไร และทำไมตอนนี้จึงถูกโต้แย้ง**",
+          "choiceNotes": [
+            "ผิด — ย่อหน้า 6 บอกแค่ว่าไม่ควรท้อที่จะเรียนภาษา แต่บทความทั้งเรื่องไม่ได้มุ่งชักชวนพ่อแม่",
+            "ผิด — เรื่องสมองเสื่อมอยู่แค่ย่อหน้า 3 และบทความไม่ได้ยืนยันว่า 'ป้องกัน' ได้จริง",
+            "ผิด — ย่อหน้า 1 บอกว่างานวิจัยเก่าที่อ้างแบบนี้ไม่น่าเชื่อถือ ผู้เขียนไม่ได้เห็นด้วย",
+            "ถูก — ครอบคลุมทั้งช่วงที่แนวคิดเกิดขึ้น (ย่อหน้า 2–3) และช่วงที่ถูกโต้แย้ง (ย่อหน้า 4–6)"
+          ],
+          "tip": "เห็นคำถาม main purpose → เลือกตัวเลือกที่ครอบคลุมทุกย่อหน้า ตัดตัวที่พูดถึงแค่ย่อหน้าเดียวหรือขัดกับบทความ"
+        },
+        {
+          "id": "m3r22",
+          "prompt": "According to paragraph 1, why were many early studies of bilingual children unreliable?",
+          "choices": [
+            "They included too few children to produce meaningful results.",
+            "They were carried out by researchers who opposed immigration.",
+            "They compared children from different economic backgrounds and tested some in a language they did not know well.",
+            "They measured only reaction times rather than intelligence."
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกไว้ตรง ๆ)** — หาประโยคในย่อหน้า 1 ที่ชี้จุดอ่อนของงานวิจัยเก่า\n\nย่อหน้าที่ 1: \"These studies, **however**, often **compared children from poor immigrant families with wealthier monolingual classmates**, and many **tested the bilingual children in a language they had not yet fully mastered**.\"\n= แต่งานวิจัยเหล่านี้มักเอา **เด็กจากครอบครัวผู้อพยพที่ยากจน** ไปเทียบกับ **เพื่อนที่พูดภาษาเดียวซึ่งร่ำรวยกว่า** และหลายงาน **ทดสอบเด็กสองภาษาด้วยภาษาที่เด็กยังไม่เก่ง**\n\npoor / wealthier = ฐานะทางเศรษฐกิจต่างกัน → ตรงกับ **different economic backgrounds**\nnot yet fully mastered = ยังไม่เชี่ยวชาญ → ตรงกับ **did not know well**",
+          "choiceNotes": [
+            "ผิด — ย่อหน้า 1 ไม่ได้พูดถึงจำนวนเด็กในงานวิจัยเลย",
+            "ผิด — ไม่มีตรงไหนบอกว่านักวิจัยต่อต้านผู้อพยพ",
+            "ถูก — ตรงกับ 'compared children from poor immigrant families with wealthier monolingual classmates' และ 'a language they had not yet fully mastered'",
+            "ผิด — งานวิจัยเก่าใช้ intelligence tests (แบบทดสอบเชาวน์ปัญญา) ส่วน reaction times เป็นเรื่องของงานวิจัยยุคหลังในย่อหน้า 2"
+          ],
+          "tip": "เห็นคำถาม why ... unreliable → มองหาคำเปลี่ยนทิศ เช่น however ในย่อหน้านั้น เหตุผลมักตามหลังคำนี้"
+        },
+        {
+          "id": "m3r23",
+          "prompt": "The word \"striking\" in paragraph 3 is closest in meaning to",
+          "choices": [
+            "violent",
+            "remarkable",
+            "doubtful",
+            "recent"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (ความหมายของคำตามบริบท)** — ต้องดูว่าคำนี้ใช้ในประโยคแบบไหน\n\nย่อหน้าที่ 3: \"The **most striking** claims concerned old age.\"\nแล้วประโยคต่อมาเล่าผลที่น่าตื่นเต้นมาก คือคนสองภาษาเริ่มมีอาการสมองเสื่อม **ช้ากว่า** ประมาณ 4 ปี และข่าวนี้ \"was widely reported in newspapers\" (ถูกรายงานในหนังสือพิมพ์อย่างกว้างขวาง)\n\nแม้ strike จะแปลว่า 'ตี' แต่ **striking** ในบริบทนี้เป็น adjective (คำคุณศัพท์ — คำที่ขยายคำนาม) แปลว่า **โดดเด่น น่าทึ่ง สะดุดตา** = **remarkable**\n\nประโยคแปลว่า: ข้อกล่าวอ้างที่ **น่าทึ่งที่สุด** เกี่ยวข้องกับวัยชรา",
+          "choiceNotes": [
+            "ผิด — violent (รุนแรง ใช้กำลัง) มาจากความหมาย 'ตี' แต่ข้อกล่าวอ้างทางวิทยาศาสตร์ไม่ได้รุนแรง",
+            "ถูก — remarkable (น่าทึ่ง โดดเด่น) เข้ากับผลที่ทำให้ข่าวแพร่ไปอย่างรวดเร็ว",
+            "ผิด — doubtful (น่าสงสัย) ผู้เขียนไม่ได้ตั้งข้อสงสัยในย่อหน้า 3 แต่บรรยายว่าข้อค้นพบนี้ดังมาก",
+            "ผิด — recent (เมื่อไม่นานนี้) ไม่เกี่ยวกับความหมายของ striking"
+          ],
+          "tip": "เห็นคำศัพท์ที่มีความหมายพื้นฐานชัด ๆ (strike = ตี) → ระวังตัวเลือกกับดักที่ใช้ความหมายพื้นฐาน ให้แทนคำลงในประโยคแล้วดูว่าเข้ากับบริบทไหม"
+        },
+        {
+          "id": "m3r24",
+          "prompt": "The word \"them\" in paragraph 5 refers to",
+          "choices": [
+            "supporters of the advantage",
+            "real effects",
+            "young adults",
+            "different types of bilingual people"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง — คำสรรพนามแทนอะไร)** — ต้องย้อนไปหาคำนามพหูพจน์ที่อยู่ก่อนหน้า\n\nย่อหน้าที่ 5: \"...**a person who has spoken two languages every day since birth** differs greatly from **a student who took language classes at school**, and lumping **them** together may hide real effects.\"\n\nlump ... together = เอามารวมกันเป็นกลุ่มเดียว\nสิ่งที่ถูก 'เอามารวมกัน' คือ **คนสองประเภท**: คนที่พูดสองภาษามาตั้งแต่เกิด กับนักเรียนที่เรียนภาษาในโรงเรียน → ทั้งคู่ถูกเรียกว่า 'bilingual' แต่ต่างกันมาก\n\nดังนั้น **them = คนสองภาษาประเภทต่าง ๆ (different types of bilingual people)**",
+          "choiceNotes": [
+            "ผิด — supporters เป็นผู้ 'โต้แย้ง' ไม่ใช่สิ่งที่ถูกเอามารวมกลุ่ม",
+            "ผิด — real effects อยู่หลัง them และเป็นสิ่งที่ 'อาจถูกซ่อน' ไม่ใช่สิ่งที่ถูกรวม",
+            "ผิด — young adults อยู่ในประโยคถัดไป them จึงอ้างถึงไม่ได้",
+            "ถูก — them แทน 'a person who has spoken two languages every day since birth' และ 'a student who took language classes at school'"
+          ],
+          "tip": "เห็นคำถาม reference → ย้อนไปหาคำนามที่อยู่ก่อนสรรพนาม แล้วแทนกลับเข้าไปในประโยคเพื่อเช็กว่าความหมายเข้ากัน"
+        },
+        {
+          "id": "m3r25",
+          "prompt": "According to paragraph 2, which of the following is NOT mentioned as part of executive function?",
+          "choices": [
+            "Focusing attention",
+            "Ignoring distractions",
+            "Remembering new vocabulary",
+            "Switching between tasks"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **NOT / EXCEPT (หาข้อที่บทความไม่ได้กล่าวถึง)** — ต้องเช็กทีละตัวเลือกกับบทความ\n\nย่อหน้าที่ 2: \"...'**executive function**,' the set of mental skills that allow us to **focus attention**, **ignore distractions**, and **switch between tasks**.\"\n= executive function (หน้าที่บริหารจัดการของสมอง) คือชุดทักษะทางความคิดที่ช่วยให้เรา **จดจ่อความสนใจ**, **ไม่สนใจสิ่งรบกวน** และ **สลับไปมาระหว่างงาน**\n\nมีครบ 3 อย่างตรงกับตัวเลือก 1, 2, 4 ส่วน **การจำคำศัพท์ใหม่** ไม่ได้อยู่ในรายการนี้เลย",
+          "choiceNotes": [
+            "จริง — 'focus attention' อยู่ในนิยามของ executive function",
+            "จริง — 'ignore distractions' อยู่ในนิยาม",
+            "ไม่ได้กล่าวถึง — บทความไม่ได้บอกว่าการจำคำศัพท์เป็นส่วนหนึ่งของ executive function",
+            "จริง — 'switch between tasks' อยู่ในนิยาม"
+          ],
+          "tip": "เห็น NOT → หาประโยคที่เป็นรายการ (A, B, and C) แล้วขีดฆ่าตัวเลือกที่ตรงกับรายการ ตัวที่เหลือคือคำตอบ"
+        },
+        {
+          "id": "m3r26",
+          "prompt": "According to paragraph 4, what did Angela de Bruin and her co-authors find?",
+          "choices": [
+            "Bilingual children reacted more slowly than monolingual children.",
+            "Most conference presentations on the subject rejected the bilingual advantage.",
+            "Studies that supported the bilingual advantage were more likely to be published.",
+            "Journals refused to publish any studies on bilingualism."
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกไว้ตรง ๆ)** — scan หาชื่อ **de Bruin** ในย่อหน้า 4\n\nย่อหน้าที่ 4: \"When Angela de Bruin and her co-authors traced conference presentations on the subject, they found that **studies supporting the advantage were far more likely to end up in journals** than studies that did not.\"\n= เมื่อติดตามงานที่นำเสนอในงานประชุมวิชาการ พบว่า **งานที่สนับสนุนข้อได้เปรียบ มีโอกาสได้ตีพิมพ์ในวารสารมากกว่า** งานที่ไม่สนับสนุนมาก\n\nend up in journals = ไปลงเอยในวารสาร = **ได้รับการตีพิมพ์ (published)**\n\nประโยคถัดมายังอธิบายผลเสียว่าถ้าผลที่ไม่น่าตื่นเต้น \"stay in desk drawers\" (ถูกเก็บไว้ในลิ้นชัก) งานที่ตีพิมพ์จะทำให้ผลดูแรงเกินจริง",
+          "choiceNotes": [
+            "ผิด — de Bruin ไม่ได้ทดลองเรื่องความเร็ว และไม่มีตรงไหนบอกว่าเด็กสองภาษาช้ากว่า",
+            "ผิด — บทความไม่ได้บอกว่างานส่วนใหญ่ปฏิเสธข้อได้เปรียบ บอกเพียงว่างานแต่ละแบบได้ตีพิมพ์ไม่เท่ากัน",
+            "ถูก — ตรงกับ 'studies supporting the advantage were far more likely to end up in journals'",
+            "ผิด — ใช้คำแรงเกิน (refused ... any) บทความบอกว่ามีงานได้ตีพิมพ์ แค่ไม่สมดุล"
+          ],
+          "tip": "เห็นชื่อคนในคำถาม → scan หาชื่อนั้นในย่อหน้า แล้วอ่านประโยคนั้นกับประโยคถัดไปให้ละเอียด"
+        },
+        {
+          "id": "m3r27",
+          "prompt": "What can be inferred from paragraph 5 about the arguments made by supporters of the bilingual advantage?",
+          "choices": [
+            "They may allow supporters to dismiss evidence that goes against the advantage.",
+            "They have been confirmed by the large experiments described in paragraph 4.",
+            "They show that young adults gain the greatest benefit from being bilingual.",
+            "The author considers them completely unreasonable."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน — สรุปสิ่งที่บทความไม่ได้พูดตรง ๆ แต่สื่อเป็นนัย)**\n\nย่อหน้าที่ 5 ประโยคสุดท้าย: \"These points are reasonable, **but** they also make the original claim harder to test, since **almost any negative result can be explained away**.\"\n= ข้อโต้แย้งเหล่านี้มีเหตุผล **แต่** ก็ทำให้ทดสอบได้ยากขึ้น เพราะ **ผลที่ไม่สนับสนุนเกือบทุกผลสามารถถูกอธิบายให้หายไปได้**\n\nexplain away = หาข้ออ้างมาอธิบายเพื่อไม่ต้องยอมรับ\n\nเช่น ถ้าการทดลองไม่พบผล ฝ่ายสนับสนุนก็พูดได้ว่า 'กลุ่มตัวอย่างไม่ใช่คนสองภาษาแท้' หรือ 'ผู้ร่วมทดลองเป็นวัยหนุ่มสาว' → จึงอนุมานได้ว่าข้อโต้แย้งเหล่านี้ **อาจทำให้ฝ่ายสนับสนุนปัดตกหลักฐานที่ค้านได้**",
+          "choiceNotes": [
+            "ถูก — ตรงกับนัยของ 'almost any negative result can be explained away'",
+            "ผิด — การทดลองในย่อหน้า 4 'found no reliable difference' จึงไม่ได้ยืนยันข้อโต้แย้งของฝ่ายสนับสนุน",
+            "ผิด — ขัดกับบทความ ซึ่งบอกว่าวัยหนุ่มสาว 'may have little room to improve' (แทบไม่มีช่องให้พัฒนา)",
+            "ผิด — ผู้เขียนบอกชัดว่า 'These points are reasonable' (มีเหตุผล)"
+          ],
+          "tip": "เห็นคำถาม inference → หาประโยคที่มี but / since ซึ่งผู้เขียนแสดงความเห็น แล้วเลือกตัวเลือกที่สรุปต่อจากประโยคนั้นได้โดยไม่เกินบทความ"
+        },
+        {
+          "id": "m3r28",
+          "prompt": "The word \"abandoned\" in paragraph 5 is closest in meaning to",
+          "choices": [
+            "given up",
+            "proven",
+            "criticized",
+            "explained"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (ความหมายของคำตามบริบท)**\n\nย่อหน้าที่ 5: \"Supporters of the advantage have **not abandoned** it. They argue that...\"\n= ผู้สนับสนุนข้อได้เปรียบ **ยังไม่ได้ละทิ้ง** แนวคิดนี้ — พวกเขาโต้แย้งว่า...\n\nบริบทคือ ย่อหน้า 4 มีคนคัดค้านมากมาย แต่ย่อหน้า 5 บอกว่าฝ่ายสนับสนุน **ยังคงยึดแนวคิดเดิม** และออกมาโต้แย้งกลับ\n\n**abandon** = ทิ้ง ละทิ้ง เลิก = **give up**\n\nแทนลงในประโยค: Supporters have not **given up** it (the idea) → ยังไม่เลิกเชื่อ ความหมายเข้ากันพอดี",
+          "choiceNotes": [
+            "ถูก — given up (เลิก ละทิ้ง) แทนได้ และเข้ากับการที่ฝ่ายสนับสนุนยังโต้แย้งต่อ",
+            "ผิด — proven (พิสูจน์แล้ว) แทนลงไปได้ความว่า 'ยังไม่ได้พิสูจน์' ซึ่งไม่เข้ากับประโยคถัดไปที่บอกว่าพวกเขาออกมาปกป้องแนวคิด",
+            "ผิด — criticized (วิจารณ์) ฝ่ายสนับสนุนย่อมไม่วิจารณ์แนวคิดของตัวเอง ความหมายไม่ใช่ abandon",
+            "ผิด — explained (อธิบาย) ไม่ใช่ความหมายของ abandon และประโยคถัดไปแสดงว่าพวกเขากำลังอธิบายอยู่จริง"
+          ],
+          "tip": "เห็นคำถามคำศัพท์ → อ่านประโยคถัดไปด้วย ถ้าประโยคถัดไปบอกว่า 'พวกเขายังโต้แย้ง' แปลว่า not abandoned = ยังไม่เลิก"
+        },
+        {
+          "id": "m3r29",
+          "prompt": "Look at the four positions [A], [B], [C], [D] in paragraph 3. Where would the following sentence best fit? \"If managing two languages trains the brain throughout life, some researchers reasoned, its benefits should be most visible at the end of life, when mental abilities naturally decline.\"",
+          "choices": [
+            "[A]",
+            "[B]",
+            "[C]",
+            "[D]"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Sentence insertion (การแทรกประโยค)** — หาว่าประโยคที่ต้องแทรกทำหน้าที่อะไร แล้วดูว่าต้องอยู่ก่อนหรือหลังอะไร\n\nประโยคที่ต้องแทรกเป็น **เหตุผล / สมมติฐาน (hypothesis — สิ่งที่คาดไว้ก่อนทดลอง)**: 'ถ้าการใช้สองภาษาฝึกสมองตลอดชีวิต ประโยชน์ก็ควรเห็นชัดที่สุด **ตอนบั้นปลายชีวิต**'\n\n• ประโยคก่อน [A]: \"The most striking claims concerned **old age**.\" = ข้อกล่าวอ้างที่น่าทึ่งที่สุดเกี่ยวกับ **วัยชรา** → ประโยคที่แทรกอธิบายว่า **ทำไม** ถึงสนใจวัยชรา (end of life = old age)\n• ประโยคหลัง [A]: \"In a 2007 study...\" = **ผลการศึกษา** ที่มาทดสอบสมมติฐานนั้น\n\nลำดับ: หัวข้อ → สมมติฐาน → หลักฐาน จึงลื่นไหลที่สุด",
+          "choiceNotes": [
+            "ถูก — อยู่ระหว่างหัวข้อ 'old age' กับผลการศึกษาปี 2007 เป็นการให้เหตุผลก่อนเสนอหลักฐาน",
+            "ผิด — ตรง [B] จะคั่นกลางระหว่างผลการศึกษากับ 'The finding was widely reported' ทำให้ 'The finding' อยู่ห่างจากการศึกษาที่มันอ้างถึง และเสนอสมมติฐานหลังผลออกมาแล้ว",
+            "ผิด — ตรง [C] กำลังพูดเรื่องข่าวและโฆษณาที่แพร่ไปสู่สาธารณะ การย้อนกลับไปพูดเหตุผลของนักวิจัยไม่ต่อเนื่อง",
+            "ผิด — ตรง [D] เป็นท้ายย่อหน้าหลังประโยคสรุปว่าผลแพร่ไปเร็วมาก การเสนอสมมติฐานตอนนี้ผิดลำดับ"
+          ],
+          "tip": "เห็นประโยคที่เป็นเหตุผล/สมมติฐาน (If ... should ...) → มักวางก่อนประโยคที่เสนอผลการศึกษา (In a study ...) และหลังประโยคที่บอกหัวข้อ"
+        },
+        {
+          "id": "m3r30",
+          "prompt": "Which of the following best describes the author's attitude toward the claimed bilingual advantage in thinking?",
+          "choices": [
+            "Enthusiastic and fully convinced by it",
+            "Angry and dismissive of anyone who believes in it",
+            "Cautious and doubtful, while still valuing bilingualism for other reasons",
+            "Confused and unable to reach any conclusion about it"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Author's attitude / Tone (ทัศนคติ / น้ำเสียงของผู้เขียน)** — ดูคำที่ผู้เขียนเลือกใช้ โดยเฉพาะย่อหน้าสรุป\n\nย่อหน้าที่ 6:\n• \"**if** bilingualism sharpens general thinking skills **at all**, the effect is **smaller and less consistent** than early headlines claimed\" = **ถ้า** มีผลจริง ก็เล็กกว่าและไม่สม่ำเสมอเท่าที่ข่าวอ้าง → **ระมัดระวัง สงสัย** (cautious, doubtful)\n• \"Yet this should **not discourage anyone from learning a language**. The **genuine rewards** of bilingualism...\" = แต่ไม่ควรท้อที่จะเรียนภาษา เพราะ **ประโยชน์ที่แท้จริง** คือได้คุยกับคนมากขึ้น อ่านวรรณกรรมอื่น ๆ → **ยังเห็นคุณค่าของการพูดสองภาษา**\n\nนอกจากนี้ย่อหน้า 5 ผู้เขียนยังบอกว่าข้อโต้แย้งของอีกฝ่าย \"reasonable\" → ไม่ได้โกรธหรือดูถูก",
+          "choiceNotes": [
+            "ผิด — ผู้เขียนบอกว่าผล 'smaller and less consistent' จึงไม่ได้เชื่อเต็มที่",
+            "ผิด — ผู้เขียนใช้ภาษาสุภาพ และยอมรับว่าข้อโต้แย้งของฝ่ายสนับสนุน 'reasonable'",
+            "ถูก — สงสัยข้อได้เปรียบทางความคิด แต่ยืนยันว่าการพูดสองภาษามี 'genuine rewards'",
+            "ผิด — ผู้เขียนสรุปชัดเจนในย่อหน้า 6 ไม่ได้สับสน"
+          ],
+          "tip": "เห็นคำถาม attitude → อ่านย่อหน้าสุดท้าย ตัดตัวเลือกที่ใช้อารมณ์สุดโต่ง (angry, fully convinced) ก่อน"
+        }
+      ]
+    },
+    {
+      "id": "m3r-p5",
+      "title": "The Secrets of Roman Concrete",
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "In the center of Rome stands the Pantheon, a temple whose enormous concrete dome has survived for nearly two thousand years. Across the Mediterranean, Roman harbor walls that have been battered by waves for just as long remain largely intact. By contrast, many modern concrete structures begin to crack and crumble within fifty years. This contrast has puzzled engineers for generations, and only recently have scientists begun to understand why the ancient material has proved so durable.",
+        "Roman concrete was made by mixing lime with volcanic ash and chunks of rock. The best ash came from the area around the town of Pozzuoli, near the Bay of Naples, and was therefore called pozzolana. When this ash reacts with lime and water, it forms a strong binding material that holds the rock pieces together. Roman builders did not understand the chemistry behind this process, but they recorded careful recipes based on long experience. The architect Vitruvius, for example, described in detail how much ash and lime should be used for different kinds of construction.",
+        "One surprising discovery concerns Roman structures in the sea. Modern concrete is usually damaged by seawater, which slowly attacks it. In Roman harbor concrete, however, seawater appears to have had the opposite effect. In 2017, a team led by the geologist Marie Jackson reported that water seeping through the concrete had dissolved parts of the volcanic ash, allowing rare minerals to grow in the gaps. These crystals filled tiny cracks and actually made the material stronger over time. In other words, the ocean that destroys modern piers helped to reinforce Roman ones.",
+        "Another clue lies in small white lumps found throughout Roman concrete. For many years, researchers assumed that these lime clasts were simply evidence of careless mixing. However, a 2023 study at the Massachusetts Institute of Technology suggested that they were deliberate. The researchers concluded that the Romans used \"hot mixing,\" adding quicklime, a form of lime that heats up when it meets water. When cracks later form in the concrete, rainwater reaches the lumps and dissolves some of the lime, which then hardens again and seals the crack. The material, in effect, can heal itself.",
+        "Modern concrete is made with Portland cement, which was patented in 1824. It hardens quickly and is extremely strong, which makes it ideal for tall buildings and highways. Yet it is usually reinforced with steel bars, and when water reaches the steel, it rusts and expands, cracking the concrete from inside. Producing Portland cement also requires very high temperatures, and the cement industry is responsible for roughly eight percent of global carbon dioxide emissions. Roman concrete, which contains no steel and was produced at lower temperatures, avoids both problems.",
+        "None of this means that engineers should simply copy the Romans. Roman concrete is weaker under heavy loads and takes much longer to harden, so it would be unsuitable for a skyscraper. Instead, researchers hope to borrow its principles. Several companies are now testing mixes that include volcanic ash or lime clasts in order to create concrete that lasts longer and needs less repair. If they succeed, the buildings of the future may owe a considerable debt to builders who lived two thousand years ago."
+      ],
+      "questions": [
+        {
+          "id": "m3r31",
+          "prompt": "Which of the following is the best title for the passage?",
+          "choices": [
+            "The Architecture of the Pantheon",
+            "Why Modern Concrete Should Be Abandoned",
+            "The Life and Writings of Vitruvius",
+            "Lessons from the Long Life of Roman Concrete"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Best title (ชื่อเรื่องที่เหมาะสมที่สุด)** — ชื่อเรื่องที่ดีต้องครอบคลุม **ทุกย่อหน้า** ไม่กว้างหรือแคบเกินไป\n\nไล่ดูทีละย่อหน้า:\n• ย่อหน้า 1: คอนกรีตโรมันอยู่ได้ 2,000 ปี แต่คอนกรีตสมัยใหม่พังใน 50 ปี\n• ย่อหน้า 2: ส่วนผสมของคอนกรีตโรมัน (ปูนขาว + เถ้าภูเขาไฟ)\n• ย่อหน้า 3–4: เหตุผลที่ทนทาน — ผลึกแร่จากน้ำทะเล และก้อนปูนที่ **ซ่อมรอยร้าวได้เอง**\n• ย่อหน้า 5: จุดอ่อนของคอนกรีตสมัยใหม่\n• ย่อหน้า 6: วิศวกรปัจจุบัน \"hope to **borrow its principles**\" (หวังจะนำหลักการมาใช้)\n\nเรื่องหลักจึงเป็น **ความทนทานของคอนกรีตโรมัน และบทเรียนที่วิศวกรได้จากมัน** → ตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — Pantheon ถูกพูดถึงแค่เป็นตัวอย่างในย่อหน้า 1 แคบเกินไป",
+            "ผิด — ย่อหน้า 6 บอกว่า 'None of this means that engineers should simply copy the Romans' และคอนกรีตสมัยใหม่ยังเหมาะกับตึกสูง",
+            "ผิด — Vitruvius เป็นแค่ตัวอย่างหนึ่งประโยคในย่อหน้า 2",
+            "ถูก — ครอบคลุมทั้งเหตุผลที่คอนกรีตโรมันทนทาน (ย่อหน้า 1–4) และสิ่งที่วิศวกรเรียนรู้ (ย่อหน้า 5–6)"
+          ],
+          "tip": "เห็นชื่อเรื่องที่เป็นชื่อคน/สิ่งที่โผล่แค่ประโยคเดียว → แคบเกินไป ตัดทิ้ง"
+        },
+        {
+          "id": "m3r32",
+          "prompt": "According to paragraph 3, what happened when seawater seeped through Roman harbor concrete?",
+          "choices": [
+            "It slowly weakened the concrete, just as it weakens modern concrete.",
+            "It washed the white lime clasts out of the concrete.",
+            "It dissolved all of the volcanic ash and left empty holes.",
+            "It allowed minerals to grow in tiny cracks and strengthen the material."
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกไว้ตรง ๆ)**\n\nย่อหน้าที่ 3: \"water seeping through the concrete had dissolved parts of the volcanic ash, allowing **rare minerals to grow in the gaps**. These crystals **filled tiny cracks** and actually made the material **stronger** over time.\"\n= น้ำที่ซึมผ่านคอนกรีตละลายเถ้าภูเขาไฟ **บางส่วน** ทำให้แร่หายาก **งอกขึ้นในช่องว่าง** ผลึกเหล่านี้ **อุดรอยร้าวเล็ก ๆ** และทำให้วัสดุ **แข็งแรงขึ้น** เมื่อเวลาผ่านไป\n\nตรงกับตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — บทความบอกว่าน้ำทะเลมี 'the opposite effect' (ผลตรงกันข้าม) กับคอนกรีตโรมัน",
+            "ผิด — ก้อนปูน (lime clasts) อยู่ในย่อหน้า 4 และเกี่ยวกับน้ำฝน ไม่ใช่น้ำทะเล",
+            "ผิด — บทความบอกว่าละลายแค่ 'parts of' (บางส่วน) และช่องว่างถูกผลึกแร่เติมเต็ม",
+            "ถูก — 'allowing rare minerals to grow in the gaps ... filled tiny cracks ... made the material stronger'"
+          ],
+          "tip": "เห็นคำว่า all / completely ในตัวเลือก → เทียบกับบทความ ถ้าบทความใช้ parts of / some → ตัดทิ้ง"
+        },
+        {
+          "id": "m3r33",
+          "prompt": "The word \"durable\" in paragraph 1 is closest in meaning to _____.",
+          "choices": [
+            "heavy",
+            "attractive",
+            "long-lasting",
+            "expensive"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — บริบท คือข้อความรอบ ๆ คำที่ช่วยบอกความหมาย\n\nประโยค: \"only recently have scientists begun to understand why the ancient material has proved so **durable**.\"\n\nเบาะแส: ประโยคก่อนหน้าบอกว่าโดม Pantheon \"has **survived for nearly two thousand years**\" (อยู่รอดมาเกือบ 2,000 ปี) ขณะที่คอนกรีตสมัยใหม่ \"begin to **crack and crumble** within fifty years\" (เริ่มแตกร้าวและพังภายใน 50 ปี)\n\nสิ่งที่ทำให้นักวิทยาศาสตร์สงสัยคือ **ทำไมมันอยู่ได้นาน** → durable = ทนทาน **long-lasting**",
+          "choiceNotes": [
+            "ผิด — ย่อหน้าไม่ได้พูดถึงน้ำหนักของคอนกรีต",
+            "ผิด — ย่อหน้าไม่ได้พูดถึงความสวยงาม แต่เน้นเรื่องอายุการใช้งาน",
+            "ถูก — durable = ทนทาน ใช้ได้นาน สอดคล้องกับ 'survived for nearly two thousand years'",
+            "ผิด — บทความไม่ได้พูดถึงราคาเลย"
+          ],
+          "tip": "เห็นคำศัพท์ท้ายย่อหน้าที่สรุปความ → ย้อนดูประโยคก่อนหน้าว่าย่อหน้ากำลังเปรียบเทียบเรื่องอะไร"
+        },
+        {
+          "id": "m3r34",
+          "prompt": "The word \"it\" in \"it rusts and expands\" in paragraph 5 refers to _____.",
+          "choices": [
+            "water",
+            "the steel",
+            "the concrete",
+            "Portland cement"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง)** — ถามว่าคำสรรพนาม (pronoun = คำที่ใช้แทนคำนาม) **it** แทนอะไร\n\nประโยค: \"when water reaches **the steel**, **it** rusts and expands, cracking the concrete from inside.\"\n= เมื่อน้ำไปถึง **เหล็ก** **มัน** ก็ขึ้นสนิมและขยายตัว ทำให้คอนกรีตแตกจากข้างใน\n\nวิธีหา: ลองแทนแต่ละตัวเลือกเข้าไป สิ่งที่ \"rusts\" (เป็นสนิม) ได้ต้องเป็นโลหะ → **the steel** ส่วน concrete คือสิ่งที่ถูกทำให้แตก (cracking the concrete) จึงไม่ใช่ it",
+          "choiceNotes": [
+            "ผิด — น้ำไม่สามารถ 'rust' (ขึ้นสนิม) ได้ น้ำเป็นตัวที่ทำให้เหล็กเป็นสนิม",
+            "ถูก — เหล็กคือสิ่งที่ขึ้นสนิมและขยายตัว",
+            "ผิด — คอนกรีตคือสิ่งที่ถูกทำให้แตก ('cracking the concrete from inside')",
+            "ผิด — ปูนซีเมนต์ไม่ขึ้นสนิม และเป็นประธานของประโยคก่อนหน้า ไม่ใช่ประโยคนี้"
+          ],
+          "tip": "เห็น it → ดูกริยาที่ตามมา (rusts) แล้วถามว่า 'อะไรทำสิ่งนี้ได้' ตัดตัวที่ทำไม่ได้ทิ้ง"
+        },
+        {
+          "id": "m3r35",
+          "prompt": "According to the passage, all of the following are true of Roman concrete EXCEPT that _____.",
+          "choices": [
+            "it contained volcanic ash",
+            "it was reinforced with steel bars",
+            "it takes longer to harden than modern concrete",
+            "it could seal some of its own cracks"
+          ],
+          "answer": 2,
+          "explanation": "คำถามแบบ **EXCEPT (ยกเว้น)** — ต้องหาหลักฐานยืนยันให้ได้ 3 ตัวเลือก ตัวที่ไม่จริงคือคำตอบ\n\n• ย่อหน้า 2: \"mixing lime with **volcanic ash**\" → ตัวเลือก 1 จริง\n• ย่อหน้า 6: \"takes **much longer to harden**\" → ตัวเลือก 3 จริง\n• ย่อหน้า 4: \"seals the crack. The material, in effect, **can heal itself**\" → ตัวเลือก 4 จริง\n• ย่อหน้า 5: \"Roman concrete, which **contains no steel**\" (ไม่มีเหล็กเลย) → ตัวเลือก 2 **ไม่จริง**\n\nการเสริมเหล็กเป็นลักษณะของ **คอนกรีตสมัยใหม่** ไม่ใช่คอนกรีตโรมัน → ตัวเลือก 2",
+          "choiceNotes": [
+            "จริง — ย่อหน้า 2 'mixing lime with volcanic ash and chunks of rock'",
+            "ไม่จริง — ย่อหน้า 5 บอกว่า 'Roman concrete, which contains no steel'",
+            "จริง — ย่อหน้า 6 'takes much longer to harden'",
+            "จริง — ย่อหน้า 4 'seals the crack ... can heal itself'"
+          ],
+          "tip": "เห็น EXCEPT → ระวังตัวเลือกที่เป็นลักษณะของอีกฝ่ายในการเปรียบเทียบ (ของสมัยใหม่ ถูกเอามาใส่ให้ของโรมัน)"
+        },
+        {
+          "id": "m3r36",
+          "prompt": "According to paragraph 4, what did researchers believe about the white lumps for many years?",
+          "choices": [
+            "They were added on purpose to repair cracks.",
+            "They were formed by seawater over many centuries.",
+            "They made the concrete stronger under heavy loads.",
+            "They showed that the Romans had mixed the concrete carelessly."
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกไว้ตรง ๆ)** — ต้องระวังว่าคำถามถามความเชื่อ **เดิม** (for many years) ไม่ใช่ข้อค้นพบใหม่\n\nย่อหน้าที่ 4: \"**For many years**, researchers **assumed** that these lime clasts were simply evidence of **careless mixing**.\"\n= เป็นเวลาหลายปี นักวิจัย **เคยเชื่อ** ว่าก้อนปูนขาวนี้เป็นแค่หลักฐานของ **การผสมแบบไม่ระมัดระวัง**\n\nคำว่า **However** ในประโยคถัดไปบอกว่าความเชื่อเปลี่ยนในปี 2023 → ความเชื่อเดิมคือ ตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — นี่คือข้อสรุปใหม่จากงานวิจัยปี 2023 ที่มาหลังคำว่า 'However' ไม่ใช่ความเชื่อเดิม",
+            "ผิด — น้ำทะเลอยู่ในย่อหน้า 3 และไม่เกี่ยวกับก้อนปูนขาว",
+            "ผิด — บทความไม่ได้กล่าวเช่นนั้น และย่อหน้า 6 บอกว่าคอนกรีตโรมัน 'weaker under heavy loads'",
+            "ถูก — 'researchers assumed that these lime clasts were simply evidence of careless mixing'"
+          ],
+          "tip": "เห็น for many years / once / used to → คำตอบคือความเชื่อเก่า ก่อนคำว่า However"
+        },
+        {
+          "id": "m3r37",
+          "prompt": "The word \"deliberate\" in paragraph 4 is closest in meaning to _____.",
+          "choices": [
+            "intentional",
+            "accidental",
+            "harmful",
+            "uncommon"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)**\n\nประโยค: \"For many years, researchers assumed that these lime clasts were simply evidence of **careless mixing**. **However**, a 2023 study ... suggested that they were **deliberate**.\"\n\nเบาะแส: **However** (อย่างไรก็ตาม) บอกว่าความหมายต้อง **ตรงข้าม** กับ \"careless mixing\" (ผสมแบบสะเพร่า/บังเอิญ) และประโยคต่อมาบอกว่าชาวโรมัน **ใช้วิธี hot mixing** โดยเจตนา\n\ndeliberate = ตั้งใจ จงใจ → **intentional**",
+          "choiceNotes": [
+            "ถูก — deliberate = ตั้งใจทำ ตรงข้ามกับ careless mixing",
+            "ผิด — accidental (บังเอิญ) คือความเชื่อเดิมที่ถูก However หักล้าง",
+            "ผิด — ย่อหน้าบอกว่าก้อนปูนช่วยซ่อมรอยร้าว จึงมีประโยชน์ ไม่ใช่เป็นอันตราย",
+            "ผิด — บทความบอกว่าพบ 'throughout Roman concrete' (ทั่วทั้งเนื้อคอนกรีต) จึงไม่ใช่ของหายาก"
+          ],
+          "tip": "เห็น However อยู่ระหว่างสองความคิด → คำศัพท์ที่ถามมีความหมายตรงข้ามกับความคิดก่อน However"
+        },
+        {
+          "id": "m3r38",
+          "prompt": "It can be inferred from paragraph 2 that Roman builders _____.",
+          "choices": [
+            "imported their volcanic ash from outside Italy",
+            "used the same amount of ash for every type of structure",
+            "relied on practical experience rather than scientific knowledge",
+            "understood the chemical reactions in their concrete"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน = สรุปสิ่งที่บทความไม่ได้พูดตรง ๆ แต่มีหลักฐานรองรับ)**\n\nย่อหน้าที่ 2: \"Roman builders **did not understand the chemistry** behind this process, but they recorded careful recipes **based on long experience**.\"\n= ช่างก่อสร้างโรมัน **ไม่เข้าใจเคมี** ของกระบวนการนี้ แต่พวกเขาจดสูตรอย่างละเอียด **จากประสบการณ์ที่ยาวนาน**\n\nแปลว่าพวกเขาอาศัย **ประสบการณ์ภาคปฏิบัติ** ไม่ใช่ **ความรู้ทางวิทยาศาสตร์** → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — เถ้ามาจาก Pozzuoli 'near the Bay of Naples' ซึ่งอยู่ในอิตาลี",
+            "ผิด — Vitruvius บอกปริมาณเถ้า 'for different kinds of construction' (ต่างกันตามประเภทงาน)",
+            "ถูก — 'did not understand the chemistry ... recipes based on long experience'",
+            "ผิด — ขัดกับ 'did not understand the chemistry behind this process' โดยตรง"
+          ],
+          "tip": "เห็นคำถาม inferred → หาประโยคที่มี but / however แล้วสรุปความหมายรวมของทั้งสองฝั่ง ตัดตัวเลือกที่ขัดกับบทความทิ้ง"
+        },
+        {
+          "id": "m3r39",
+          "prompt": "Which of the following sentences can be added to the end of paragraph 4?",
+          "choices": [
+            "Vitruvius was a famous Roman architect who wrote about building methods.",
+            "Modern skyscrapers should therefore be built entirely from Roman concrete.",
+            "Seawater, however, is the main reason that Roman harbors have collapsed.",
+            "In laboratory tests, cracked samples made in this way closed up within about two weeks."
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Sentence addition (การเติมประโยค)** — ประโยคที่เติมท้ายย่อหน้าต้อง **ต่อเนื่อง** กับประโยคสุดท้าย และ **ไม่ขัด** กับเนื้อหาส่วนอื่น\n\nย่อหน้าที่ 4 จบด้วย: \"The material, in effect, **can heal itself**.\" (วัสดุนี้ซ่อมตัวเองได้)\n\nประโยคที่เหมาะสมควร **ขยายความ/ให้หลักฐาน** ว่าซ่อมตัวเองได้จริง → ตัวเลือก 4 \"ในการทดสอบในห้องปฏิบัติการ ตัวอย่างที่มีรอยร้าวซึ่งทำด้วยวิธีนี้ ปิดรอยร้าวได้ภายในราว 2 สัปดาห์\" — คำว่า **in this way** อ้างกลับไปที่วิธี hot mixing พอดี",
+          "choiceNotes": [
+            "ผิด — เรื่อง Vitruvius อยู่ในย่อหน้า 2 ไม่เกี่ยวกับก้อนปูนในย่อหน้า 4",
+            "ผิด — ขัดกับย่อหน้า 6 ที่บอกว่าคอนกรีตโรมัน 'would be unsuitable for a skyscraper'",
+            "ผิด — ขัดกับย่อหน้า 3 ที่บอกว่ากำแพงท่าเรือ 'remain largely intact' และน้ำทะเลทำให้แข็งแรงขึ้น",
+            "ถูก — ให้หลักฐานสนับสนุนประโยคสุดท้าย 'can heal itself' โดยตรง"
+          ],
+          "tip": "เห็นคำถามเติมประโยค → อ่านประโยคสุดท้ายของย่อหน้า แล้วเลือกตัวที่ขยายความเรื่องเดียวกัน ตัดตัวที่ขัดกับย่อหน้าอื่น"
+        },
+        {
+          "id": "m3r40",
+          "prompt": "Which of the following best explains the way paragraph 5 is organized?",
+          "choices": [
+            "It tells the history of Portland cement in time order from 1824 to the present.",
+            "It presents a problem and then describes how several companies are solving it.",
+            "It compares the prices of modern concrete and Roman concrete.",
+            "It describes the strengths of modern concrete, then its weaknesses, and finally contrasts it with Roman concrete."
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Organization (การจัดลำดับเนื้อหาของย่อหน้า)**\n\nไล่ดูย่อหน้าที่ 5 ทีละส่วน:\n• **ข้อดี**: \"It hardens quickly and is **extremely strong**\" (แข็งตัวเร็ว แข็งแรงมาก)\n• **ข้อเสีย** (เริ่มด้วย **Yet** = แต่): เหล็กเป็นสนิมทำให้คอนกรีตแตก + ผลิตใช้ความร้อนสูง ปล่อย CO2 ราว 8%\n• **เปรียบเทียบ**: \"Roman concrete, which contains no steel ... **avoids both problems**.\"\n\nลำดับคือ ข้อดี → ข้อเสีย → เทียบกับคอนกรีตโรมัน → ตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — มีปี 1824 แค่ครั้งเดียว ย่อหน้าไม่ได้เล่าประวัติตามลำดับเวลา",
+            "ผิด — เรื่องบริษัทที่ทดลองสูตรใหม่อยู่ในย่อหน้า 6 ไม่ใช่ย่อหน้า 5",
+            "ผิด — ย่อหน้านี้ไม่ได้พูดถึงราคาเลย",
+            "ถูก — ข้อดี (strong) → ข้อเสีย (Yet ... rusts, CO2) → เทียบกับโรมัน (avoids both problems)"
+          ],
+          "tip": "เห็นคำถาม organized → มองหาคำเชื่อม (Yet, also, by contrast) แล้วแบ่งย่อหน้าเป็นช่วง ๆ ก่อนเทียบกับตัวเลือก"
+        }
+      ],
+      "shuffleQuestions": true
+    }
+  ]
+}

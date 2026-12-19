@@ -1,0 +1,307 @@
+{
+  "id": "cloze-mock3",
+  "set": "mock3",
+  "setName": "ชุดจำลอง 3 (Mock Test 3)",
+  "part": "cloze",
+  "order": 2,
+  "title": "Part II: Cloze Test",
+  "titleTh": "เติมคำในบทความ",
+  "directions": "Choose the most appropriate word or phrase for each blank.",
+  "directionsTh": "อ่านบทความแล้วเลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่างแต่ละช่อง",
+  "passages": [
+    {
+      "id": "m3c-p1",
+      "title": "Plastic in the Food Chain",
+      "shuffleQuestions": false,
+      "paragraphs": [
+        "Every year, millions of tonnes of plastic waste [[m3c01]] their way into the world's oceans. Once there, the plastic does not simply disappear. Sunlight, wind and waves slowly break bottles and bags into smaller and smaller pieces. Microplastics, [[m3c02]], are now found in almost every part of the sea, from the surface to the deepest ocean floor. Because they are so small and so widespread, these particles are almost [[m3c03]] to remove from seawater.",
+        "The problem does not stay in the water. Tiny sea creatures such as plankton and small fish often mistake microplastics for food and [[m3c04]] swallowing them. When larger fish eat these smaller animals, the plastic moves up the food chain. [[m3c05]], people who regularly eat seafood may also be taking plastic into their own bodies.",
+        "Researchers have found microplastics far beyond the ocean, too. One recent study discovered plastic particles in [[m3c06]] brand of sea salt that it tested. Scientists do not yet fully understand the [[m3c07]] of these particles on human health, but many worry that chemicals in the plastic could cause long-term harm. Some countries have already banned tiny plastic beads in face washes and toothpaste, and environmental groups are urging other governments to [[m3c08]]. Reducing the amount of plastic that enters the sea in the first place, they argue, is the only real solution."
+      ],
+      "questions": [
+        {
+          "id": "m3c01",
+          "choices": [
+            "finds",
+            "has found",
+            "find",
+            "is finding"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้วัดเรื่อง **Subject-verb agreement (ความสอดคล้องของประธานกับกริยา — ประธานเอกพจน์ใช้กริยาเอกพจน์ ประธานพหูพจน์ใช้กริยาพหูพจน์)**\n\nขั้นที่ 1 หาประธานจริง: **millions of tonnes** of plastic waste (ขยะพลาสติกหลายล้านตัน) → คำนามหลักคือ **tonnes** ซึ่งเป็น**พหูพจน์** อย่าหลงไปจับคำว่า waste ที่อยู่หลัง of\n\nขั้นที่ 2 ดูคำบอกเวลา: **Every year** (ทุกปี) บอกเหตุการณ์ที่เกิดซ้ำเป็นประจำ → ใช้ **Present simple (ปัจจุบันกาลธรรมดา)**\n\nขั้นที่ 3 สังเกตคำว่า **their** way ซึ่งเป็นพหูพจน์ ยืนยันว่าประธานเป็นพหูพจน์\n\n→ **find their way into** = ขยะพลาสติกหลายล้านตัน**หลุดรอดเข้าไป**ในมหาสมุทรทุกปี",
+          "choiceNotes": [
+            "ผิด — finds เติม -s เป็นกริยาเอกพจน์ แต่ประธาน tonnes เป็นพหูพจน์",
+            "ผิด — has ใช้กับประธานเอกพจน์ และ Present perfect ไม่เข้ากับ Every year ที่บอกกิจวัตร",
+            "ถูก — กริยาพหูพจน์ Present simple เข้ากับประธาน tonnes และ Every year",
+            "ผิด — is ใช้กับประธานเอกพจน์ และ Present continuous ไม่ใช้บอกสิ่งที่เกิดทุกปี"
+          ],
+          "tip": "เห็น millions of / a lot of + คำนาม → ดูคำนามหลังสุด (tonnes) ว่าเติม -s ไหม และเห็น Every year → ใช้ Present simple"
+        },
+        {
+          "id": "m3c02",
+          "choices": [
+            "they are tiny pieces of plastic smaller than five millimetres",
+            "which tiny pieces of plastic smaller than five millimetres",
+            "are tiny pieces of plastic smaller than five millimetres",
+            "tiny pieces of plastic smaller than five millimetres"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Appositive (คำนามซ้อน — กลุ่มคำนามที่วางต่อจากคำนามอีกตัวเพื่ออธิบายว่าสิ่งนั้นคืออะไร)**\n\nโครงสร้างประโยค: **Microplastics**, ___ , **are now found** in almost every part of the sea.\n→ ประธานคือ Microplastics และกริยาแท้คือ **are found** อยู่แล้ว\n\nดังนั้นส่วนที่อยู่ระหว่าง comma สองตัวต้องเป็น**ส่วนขยาย**ที่ไม่มีกริยาแท้ของตัวเอง → ใช้ **กลุ่มคำนาม** อย่างเดียว\n\n**tiny pieces of plastic smaller than five millimetres** = ชิ้นพลาสติกเล็ก ๆ ที่เล็กกว่าห้ามิลลิเมตร → อธิบายว่าไมโครพลาสติกคืออะไร",
+          "choiceNotes": [
+            "ผิด — มีประธานและกริยา (they are) ครบ กลายเป็นประโยคซ้อนในประโยคโดยไม่มีคำเชื่อม",
+            "ผิด — which ต้องตามด้วยกริยา (which are ...) แต่ตัวเลือกนี้ไม่มีกริยา",
+            "ผิด — ขึ้นต้นด้วยกริยา are ทำให้ประโยคมีกริยาแท้ซ้อนกันสองตัว",
+            "ถูก — เป็นกลุ่มคำนามล้วน ใช้เป็น appositive อธิบาย Microplastics ได้"
+          ],
+          "tip": "เห็นคำนาม + comma ___ comma + กริยาแท้ → ช่องว่างคือ appositive เลือกตัวเลือกที่เป็นกลุ่มคำนามล้วน ไม่มีกริยา"
+        },
+        {
+          "id": "m3c03",
+          "choices": [
+            "impossibility",
+            "impossibly",
+            "possibly",
+            "impossible"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Word form (รูปคำ — เลือกชนิดของคำให้ถูกตำแหน่ง เช่น คำนาม คำคุณศัพท์ คำวิเศษณ์)**\n\nโครงสร้าง: these particles **are almost ___ to remove** from seawater.\n→ หลัง **verb to be (are)** และคำว่า almost (เกือบจะ) ต้องการ **Adjective (คำคุณศัพท์ — คำที่บอกลักษณะของคำนาม)** ตามรูปแบบ **be + adjective + to + V** (เช่น It is hard to ...)\n\nด้านความหมาย: Because they are so small and so widespread (เพราะมันเล็กมากและกระจายไปทั่ว) → จึง**แทบเป็นไปไม่ได้**ที่จะเอาออกจากน้ำทะเล\n\n→ **impossible** ถูกทั้งชนิดคำและความหมาย",
+          "choiceNotes": [
+            "ผิด — impossibility เป็นคำนาม (ความเป็นไปไม่ได้) วางหลัง are almost + to remove ไม่ได้",
+            "ผิด — impossibly เป็นคำวิเศษณ์ ต้องขยายคำคุณศัพท์ ไม่ได้ตามหลัง are เดี่ยว ๆ",
+            "ผิด — possibly เป็นคำวิเศษณ์ และความหมาย 'อาจจะ' ไม่ต่อกับ to remove",
+            "ถูก — คำคุณศัพท์ตามโครงสร้าง be + adj + to V และความหมายเข้ากับเหตุผลว่ามันเล็กมาก"
+          ],
+          "tip": "เห็น be + (almost/very) ___ + to V → ช่องว่างต้องเป็นคำคุณศัพท์ ตัดคำที่ลงท้าย -ly และ -ity ทิ้ง"
+        },
+        {
+          "id": "m3c04",
+          "choices": [
+            "end up",
+            "give up",
+            "take up",
+            "put up"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Phrasal verb (กริยาวลี — กริยาที่มีคำบุพบท/คำวิเศษณ์ตามหลังแล้วเกิดความหมายใหม่)**\n\nประโยค: Tiny sea creatures ... often **mistake microplastics for food** and ___ **swallowing** them.\n= สัตว์ทะเลตัวเล็ก ๆ มักเข้าใจผิดว่าไมโครพลาสติกเป็นอาหาร แล้ว ___ กลืนมันเข้าไป\n\nความสัมพันธ์: การเข้าใจผิดเป็นเหตุ และการกลืนพลาสติกเป็น**ผลที่ตามมาโดยไม่ได้ตั้งใจ**\n\n**end up + V-ing** = ลงเอยด้วยการ... / สุดท้ายก็... → สุดท้ายก็**กลืน**มันเข้าไป ตรงความหมายที่สุด",
+          "choiceNotes": [
+            "ถูก — end up + V-ing = สุดท้ายลงเอยด้วยการกลืนพลาสติก",
+            "ผิด — give up swallowing = เลิกกลืน ขัดกับการที่พลาสติกไหลขึ้นไปในห่วงโซ่อาหารในประโยคถัดไป",
+            "ผิด — take up = เริ่มทำเป็นงานอดิเรก ไม่เข้ากับการกลืนโดยไม่ตั้งใจ",
+            "ผิด — put up swallowing ไม่มีความหมายในบริบทนี้ (put up with = ทนกับ)"
+          ],
+          "tip": "เห็นเหตุ (เข้าใจผิด) + and ___ + V-ing ที่เป็นผลไม่ตั้งใจ → นึกถึง end up + V-ing"
+        },
+        {
+          "id": "m3c05",
+          "choices": [
+            "Nevertheless",
+            "As a result",
+            "In contrast",
+            "Otherwise"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้วัดเรื่อง **Connecting words (คำเชื่อม — คำที่บอกความสัมพันธ์ระหว่างสองประโยค)**\n\nประโยคก่อนหน้า: When larger fish eat these smaller animals, **the plastic moves up the food chain.** = พลาสติกเคลื่อนขึ้นไปตามห่วงโซ่อาหาร\nประโยคหลังช่องว่าง: people who regularly eat seafood **may also be taking plastic into their own bodies.** = คนที่กินอาหารทะเลเป็นประจำก็อาจได้รับพลาสติกเข้าร่างกายด้วย\n\nความสัมพันธ์: ประโยคแรกเป็น**เหตุ** ประโยคหลังเป็น**ผล** (เพราะพลาสติกขึ้นไปตามห่วงโซ่อาหาร คนที่อยู่ปลายห่วงโซ่จึงได้รับด้วย)\n\n→ ใช้คำเชื่อมแสดง**ผลลัพธ์** = **As a result** (ผลก็คือ / ด้วยเหตุนี้)",
+          "choiceNotes": [
+            "ผิด — Nevertheless = อย่างไรก็ตาม ใช้กับความขัดแย้ง แต่สองประโยคนี้ไม่ได้ขัดกัน",
+            "ถูก — As a result บอกว่าประโยคหลังเป็นผลของประโยคแรก",
+            "ผิด — In contrast = ในทางตรงกันข้าม ใช้เปรียบเทียบสองสิ่งที่ต่างกัน",
+            "ผิด — Otherwise = มิฉะนั้น ใช้บอกผลถ้าไม่ทำตามเงื่อนไข ไม่เข้ากับบริบท"
+          ],
+          "tip": "เห็นประโยคแรกเป็นเหตุ ประโยคหลังเป็นผลที่ตามมา → เลือกคำเชื่อมกลุ่มผลลัพธ์ (As a result, Therefore, Consequently)"
+        },
+        {
+          "id": "m3c06",
+          "choices": [
+            "every",
+            "all",
+            "both",
+            "many"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Quantifier (คำบอกปริมาณ — คำที่วางหน้าคำนามเพื่อบอกจำนวน)**\n\nดูคำนามหลังช่องว่าง: ___ **brand** of sea salt → brand ไม่มี -s เป็น**คำนามเอกพจน์**\nและดูกริยาใน clause หลัง: that **it tested** (ที่งานวิจัยนั้นทดสอบ)\n\nคำบอกปริมาณที่วางหน้า**คำนามนับได้เอกพจน์**ได้คือ **every** (ทุก ๆ ... แต่ละอัน)\n\nแปล: งานวิจัยพบอนุภาคพลาสติกใน**ทุกยี่ห้อ**ของเกลือทะเลที่นำมาทดสอบ → แสดงว่าไมโครพลาสติกแพร่ไปไกลเกินมหาสมุทร ตรงกับประโยคก่อนหน้า",
+          "choiceNotes": [
+            "ถูก — every + คำนามเอกพจน์ (every brand)",
+            "ผิด — all ต้องตามด้วยคำนามพหูพจน์ (all brands)",
+            "ผิด — both ใช้กับของสองสิ่งและต้องตามด้วยพหูพจน์ (both brands)",
+            "ผิด — many ต้องตามด้วยคำนามพหูพจน์ (many brands)"
+          ],
+          "tip": "เห็นคำนามนับได้ไม่เติม -s หลังช่องว่าง → เลือก every / each ตัด all, both, many ทิ้ง"
+        },
+        {
+          "id": "m3c07",
+          "choices": [
+            "affect",
+            "effect",
+            "effort",
+            "affection"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้วัดเรื่อง **Confusing words (คำที่มักสับสน — คำที่สะกดหรือออกเสียงคล้ายกันแต่ต่างความหมาย/ชนิดคำ)**\n\nโครงสร้าง: understand **the ___ of** these particles **on** human health\n→ หลัง **the** และก่อน **of** ต้องเป็น**คำนาม** และคำนามที่ใช้คู่กับ **on** ในความหมาย 'ผลต่อ...' คือ **effect** (the effect of X on Y = ผลกระทบของ X ต่อ Y)\n\nแปล: นักวิทยาศาสตร์ยังไม่เข้าใจอย่างถ่องแท้ถึง**ผลกระทบ**ของอนุภาคเหล่านี้**ต่อ**สุขภาพของมนุษย์\n\nจำ: **affect** = กริยา (ส่งผลต่อ) / **effect** = คำนาม (ผลกระทบ)",
+          "choiceNotes": [
+            "ผิด — affect เป็นกริยา (ส่งผลต่อ) วางหลัง the ในตำแหน่งคำนามไม่ได้",
+            "ถูก — effect เป็นคำนาม ใช้ในรูป the effect of ... on ...",
+            "ผิด — effort = ความพยายาม เป็นคำนามแต่ความหมายไม่เข้า (ความพยายามของอนุภาค)",
+            "ผิด — affection = ความรักใคร่ ไม่เกี่ยวกับสุขภาพ"
+          ],
+          "tip": "เห็น the ___ of X on Y → คำตอบคือ effect (คำนาม) ส่วน affect เป็นกริยา"
+        },
+        {
+          "id": "m3c08",
+          "choices": [
+            "do them",
+            "do so",
+            "so do",
+            "do such"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้วัดเรื่อง **Substitution (การใช้คำแทน — ใช้คำสั้น ๆ แทนส่วนที่พูดไปแล้วเพื่อไม่ต้องพูดซ้ำ)**\n\nประโยค: Some countries **have already banned tiny plastic beads** ... and environmental groups are urging other governments **to ___**.\n= บางประเทศได้**ห้ามใช้เม็ดพลาสติกเล็ก ๆ** แล้ว และกลุ่มสิ่งแวดล้อมกำลังเรียกร้องให้รัฐบาลอื่น ___\n\nสิ่งที่ต้องการแทนคือ**การกระทำทั้งก้อน** = ban tiny plastic beads → ภาษาอังกฤษใช้ **do so** แทนกริยาวลีที่กล่าวไปแล้ว\n\n→ urging other governments **to do so** = เรียกร้องให้รัฐบาลอื่น**ทำแบบเดียวกัน** (คือห้ามใช้เม็ดพลาสติก)",
+          "choiceNotes": [
+            "ผิด — them เป็นสรรพนามแทนคำนามพหูพจน์ (เช่น beads) ทำให้แปลว่า 'ทำเม็ดพลาสติก' ไม่ได้แทนการกระทำ ban",
+            "ถูก — do so แทนกริยาวลี ban tiny plastic beads ที่กล่าวไปแล้ว",
+            "ผิด — so do + ประธาน ใช้เป็นประโยคตอบรับ (So do I) ไม่ใช้หลัง to",
+            "ผิด — do such ต้องตามด้วยคำนาม (do such things) ใช้ลอย ๆ ไม่ได้"
+          ],
+          "tip": "เห็น to ___ ท้ายประโยคและต้องการแทนการกระทำที่เพิ่งพูดไป → เลือก do so"
+        }
+      ]
+    },
+    {
+      "id": "m3c-p2",
+      "title": "Working for an App",
+      "shuffleQuestions": false,
+      "paragraphs": [
+        "Millions of people around the world now [[m3c09]] a living through smartphone apps that connect them with customers. They deliver food, drive passengers, clean homes or design websites, and they are paid for each task rather than receiving a monthly salary. This way of working is known as the gig economy, and the number of people involved in it [[m3c10]] grown rapidly over the past decade.",
+        "For many workers, the biggest attraction is flexibility: they can decide when, where and how much to work. [[m3c11]], a university student can deliver meals in the evening and attend classes during the day. However, gig work also has serious disadvantages. Most app companies treat their drivers and riders as independent contractors, not employees. This means the companies are not required to pay for [[m3c12]] health insurance, sick leave or holidays. Income can also be highly [[m3c13]]: a rider may earn good money one week and very little the next, depending on demand.",
+        "In response, some workers have [[m3c14]] their own unions to demand fairer pay and better protection, and courts in several countries have ruled that certain drivers should be treated as employees. Lawmakers now face an important question: how can workers enjoy both flexibility and security at the same time? It is a difficult [[m3c15]], and governments around the world are only beginning to answer it."
+      ],
+      "questions": [
+        {
+          "id": "m3c09",
+          "choices": [
+            "earn",
+            "win",
+            "gain",
+            "take"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Collocation (คำที่มักใช้คู่กัน — คำที่เจ้าของภาษาใช้ด้วยกันเป็นประจำ)**\n\nช่องว่างอยู่หน้าคำว่า **a living** (การเลี้ยงชีพ / รายได้สำหรับใช้ชีวิต)\nคำกริยาที่ใช้คู่กับ a living คือ **earn a living** (หรือ make a living) = หาเลี้ยงชีพ\n\nแปล: ผู้คนหลายล้านคนทั่วโลกตอนนี้**หาเลี้ยงชีพ**ผ่านแอปบนสมาร์ทโฟนที่เชื่อมพวกเขากับลูกค้า\n\nแม้ win, gain, take จะแปลว่า 'ได้' เหมือนกัน แต่ไม่ใช้คู่กับ a living",
+          "choiceNotes": [
+            "ถูก — earn a living = หาเลี้ยงชีพ เป็นคู่คำมาตรฐาน",
+            "ผิด — win ใช้กับการแข่งขัน (win a prize/a game) ไม่ใช้กับ a living",
+            "ผิด — gain ใช้กับ experience, weight, access ไม่ใช้คู่กับ a living",
+            "ผิด — take a living ไม่ใช่คู่คำในภาษาอังกฤษ"
+          ],
+          "tip": "เห็น ___ a living → จำคู่คำ earn / make a living ทันที"
+        },
+        {
+          "id": "m3c10",
+          "choices": [
+            "have",
+            "are",
+            "were",
+            "has"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Subject-verb agreement (ความสอดคล้องของประธานกับกริยา — ประธานเอกพจน์ใช้กริยาเอกพจน์ ประธานพหูพจน์ใช้กริยาพหูพจน์)**\n\nขั้นที่ 1 หาประธาน: **the number of** people involved in it → ประธานหลักคือ **the number** (จำนวน) ซึ่งเป็น**เอกพจน์** ส่วน people เป็นแค่ส่วนขยายหลัง of\n\nขั้นที่ 2 ดูคำหลังช่องว่าง: ___ **grown** (V3) และคำบอกเวลา **over the past decade** (ตลอดทศวรรษที่ผ่านมา) → ต้องใช้ **Present perfect (have/has + V3 — เหตุการณ์ที่เริ่มในอดีตต่อเนื่องถึงปัจจุบัน)**\n\nรวมกัน: ประธานเอกพจน์ + Present perfect = **has grown** (จำนวนคน**ได้เพิ่มขึ้น**อย่างรวดเร็ว)",
+          "choiceNotes": [
+            "ผิด — have ใช้กับประธานพหูพจน์ แต่ the number เป็นเอกพจน์",
+            "ผิด — are + grown ทำให้เป็นประโยคถูกกระทำ และ are ใช้กับพหูพจน์",
+            "ผิด — were เป็นอดีตพหูพจน์ ไม่เข้ากับ over the past decade และประธานเอกพจน์",
+            "ถูก — has + grown = Present perfect กับประธานเอกพจน์ the number"
+          ],
+          "tip": "เห็น the number of → กริยาเอกพจน์ (has/is) แต่ a number of → กริยาพหูพจน์ (have/are)"
+        },
+        {
+          "id": "m3c11",
+          "choices": [
+            "However",
+            "In contrast",
+            "Nevertheless",
+            "For example"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Connecting words (คำเชื่อม — คำที่บอกความสัมพันธ์ระหว่างสองประโยค)**\n\nประโยคก่อนหน้า: the biggest attraction is **flexibility**: they can decide **when, where and how much to work.** = ข้อดีใหญ่ที่สุดคือความยืดหยุ่น เลือกได้ว่าจะทำงานเมื่อไร ที่ไหน และมากแค่ไหน\nประโยคหลังช่องว่าง: **a university student can deliver meals in the evening and attend classes during the day.** = นักศึกษามหาวิทยาลัยส่งอาหารตอนเย็นและเข้าเรียนตอนกลางวันได้\n\nความสัมพันธ์: ประโยคหลังเป็น**ตัวอย่างที่เป็นรูปธรรม**ของความยืดหยุ่นที่กล่าวในประโยคแรก ไม่ได้ขัดแย้งกัน\n\n→ ใช้ **For example** (ตัวอย่างเช่น)",
+          "choiceNotes": [
+            "ผิด — However = อย่างไรก็ตาม ใช้กับความขัดแย้ง แต่ประโยคหลังสนับสนุนประโยคแรก",
+            "ผิด — In contrast = ในทางตรงกันข้าม ใช้เปรียบเทียบสิ่งที่ต่างกัน",
+            "ผิด — Nevertheless = ถึงกระนั้น ใช้กับความขัดแย้งเช่นเดียวกับ However",
+            "ถูก — For example นำตัวอย่างของนักศึกษามาอธิบายความยืดหยุ่น"
+          ],
+          "tip": "เห็นประโยคแรกพูดกว้าง ๆ แล้วประโยคหลังยกกรณีเฉพาะ (a student...) → เลือก For example / For instance"
+        },
+        {
+          "id": "m3c12",
+          "choices": [
+            "their",
+            "its",
+            "there",
+            "they're"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Possessive adjective (คำแสดงความเป็นเจ้าของ — คำที่วางหน้าคำนามบอกว่าเป็นของใคร)**\n\nประโยค: the companies are not required to pay for ___ **health insurance, sick leave or holidays.**\n= บริษัทไม่จำเป็นต้องจ่ายค่าประกันสุขภาพ ลาป่วย หรือวันหยุด ___\n\nช่องว่างอยู่หน้าคำนาม health insurance → ต้องการคำแสดงความเป็นเจ้าของ และเจ้าของคือ **drivers and riders** (คนขับและไรเดอร์ — พหูพจน์) ที่กล่าวในประโยคก่อน\n\n→ **their** = ของพวกเขา (ประกันสุขภาพ**ของคนขับ**)",
+          "choiceNotes": [
+            "ถูก — their เป็นคำแสดงความเป็นเจ้าของพหูพจน์ แทน drivers and riders",
+            "ผิด — its ใช้กับเจ้าของเอกพจน์ที่เป็นสิ่งของ แต่เจ้าของเป็นคนพหูพจน์",
+            "ผิด — there = ที่นั่น / มี เป็นคำบอกสถานที่ ไม่ใช่คำแสดงความเป็นเจ้าของ",
+            "ผิด — they're = they are วางหน้าคำนามแบบนี้ไม่ได้"
+          ],
+          "tip": "เห็นช่องว่างหน้าคำนามและเจ้าของเป็นพหูพจน์ → their (ระวังคำเสียงพ้อง there / they're)"
+        },
+        {
+          "id": "m3c13",
+          "choices": [
+            "unpredictably",
+            "unpredictability",
+            "predict",
+            "unpredictable"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Word form (รูปคำ — เลือกชนิดของคำให้ถูกตำแหน่ง)**\n\nโครงสร้าง: Income **can also be highly ___ :**\n→ หลัง **be** และคำวิเศษณ์ **highly** (อย่างมาก) ต้องการ **Adjective (คำคุณศัพท์ — คำบอกลักษณะ)** เพราะ highly ทำหน้าที่ขยายคำคุณศัพท์ (highly + adj เช่น highly successful)\n\nด้านความหมาย: ส่วนหลัง colon อธิบายว่า a rider may earn **good money one week and very little the next** (สัปดาห์หนึ่งได้เงินดี อีกสัปดาห์ได้น้อยมาก) → รายได้**คาดเดาไม่ได้**\n\n→ **unpredictable** ถูกทั้งชนิดคำและความหมาย",
+          "choiceNotes": [
+            "ผิด — unpredictably เป็นคำวิเศษณ์ ใช้หลัง be + highly ไม่ได้",
+            "ผิด — unpredictability เป็นคำนาม (ความไม่แน่นอน) highly ไม่ขยายคำนาม",
+            "ผิด — predict เป็นกริยา (ทำนาย) วางหลัง be highly ไม่ได้",
+            "ถูก — คำคุณศัพท์ ตรงโครงสร้าง be + highly + adj และตรงความหมายรายได้ไม่แน่นอน"
+          ],
+          "tip": "เห็น be + highly/very ___ → ช่องว่างเป็นคำคุณศัพท์ มองหาคำลงท้าย -able / -ful / -ive"
+        },
+        {
+          "id": "m3c14",
+          "choices": [
+            "put up",
+            "set up",
+            "take up",
+            "give up"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้วัดเรื่อง **Phrasal verb (กริยาวลี — กริยา + คำเล็ก ๆ ตามหลังที่ให้ความหมายใหม่)**\n\nประโยค: some workers have ___ **their own unions to demand fairer pay** and better protection.\n= คนทำงานบางส่วนได้ ___ สหภาพแรงงานของตัวเอง**เพื่อเรียกร้อง**ค่าจ้างที่เป็นธรรมขึ้น\n\nคำว่า **In response** (เพื่อตอบสนองต่อปัญหา) และ **to demand** (เพื่อเรียกร้อง) บอกว่าคนงาน**สร้าง**องค์กรขึ้นมาเพื่อต่อสู้\n\n**set up** = ก่อตั้ง / จัดตั้ง (องค์กร บริษัท กลุ่ม) → **set up their own unions** = ก่อตั้งสหภาพของตัวเอง",
+          "choiceNotes": [
+            "ผิด — put up = ติดตั้ง/สร้าง (ป้าย อาคาร) หรือให้ที่พัก ไม่ใช้กับการก่อตั้งองค์กร",
+            "ถูก — set up = ก่อตั้ง ใช้กับองค์กรอย่าง union ได้พอดี",
+            "ผิด — take up = เริ่มทำงานอดิเรก/ใช้พื้นที่ ไม่ใช้กับ union",
+            "ผิด — give up = เลิก/ยอมแพ้ ขัดกับเป้าหมาย to demand fairer pay"
+          ],
+          "tip": "เห็นกรรมเป็นองค์กร (union, company, group) และต้องการความหมาย 'ตั้งขึ้นใหม่' → set up"
+        },
+        {
+          "id": "m3c15",
+          "choices": [
+            "one",
+            "ones",
+            "it",
+            "that"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Substitution (การใช้คำแทน — ใช้คำแทนคำนามที่พูดไปแล้วเพื่อไม่ต้องพูดซ้ำ)**\n\nประโยคก่อนหน้า: Lawmakers now face **an important question**: how can workers enjoy both flexibility and security...?\nประโยคที่มีช่องว่าง: It is **a difficult ___** = มันเป็น ___ ที่ยาก\n\nสิ่งที่ต้องการแทนคือ **question** (คำนามนับได้ เอกพจน์) และหน้าช่องว่างมี **a + คำคุณศัพท์ (difficult)**\n\n→ ภาษาอังกฤษใช้ **one** แทนคำนามนับได้เอกพจน์ในโครงสร้าง **a + adj + one** = a difficult **one** (คำถามที่ยาก)",
+          "choiceNotes": [
+            "ถูก — one แทนคำนามเอกพจน์ question ในรูป a difficult one",
+            "ผิด — ones ใช้แทนคำนามพหูพจน์ และใช้กับ a ไม่ได้",
+            "ผิด — it เป็นสรรพนาม วางหลัง a + adjective ไม่ได้",
+            "ผิด — that ใช้แทนคำนามในรูป that of ... ไม่ใช้หลัง a + adjective"
+          ],
+          "tip": "เห็น a + adjective + ___ และต้องการแทนคำนามเอกพจน์ที่พูดไปแล้ว → one (พหูพจน์ใช้ ones)"
+        }
+      ]
+    }
+  ]
+}

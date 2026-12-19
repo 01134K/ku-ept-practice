@@ -1,0 +1,488 @@
+{
+  "id": "structure-mock2",
+  "set": "mock2",
+  "setName": "ชุดจำลอง 2 (Mock Test 2)",
+  "part": "structure",
+  "order": 1,
+  "title": "Part I: Structure",
+  "titleTh": "โครงสร้างประโยค (ไวยากรณ์)",
+  "directions": "Choose the most appropriate word or phrase for each blank.",
+  "directionsTh": "เลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่าง",
+  "questions": [
+    {
+      "id": "m2s01",
+      "prompt": "Each of the rice farmers in the new cooperative _____ given a solar-powered water pump by the provincial government last year.",
+      "choices": [
+        "were",
+        "was",
+        "are",
+        "have been"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Subject-verb agreement (ความสอดคล้องของประธานกับกริยา)** คือกริยาต้องเปลี่ยนรูปให้ตรงกับประธานว่าเป็นเอกพจน์ (หนึ่ง) หรือพหูพจน์ (หลาย)\n\nขั้นที่ 1 หาประธานตัวจริง: **Each of the rice farmers** ... คำว่า **each** (แต่ละคน) คือประธานแท้ ส่วน of the rice farmers เป็นแค่ส่วนขยาย ดังนั้นประธานเป็น **เอกพจน์** แม้ farmers จะเติม -s ก็ตาม\n\nขั้นที่ 2 ดูคำบอกเวลา: **last year** (ปีที่แล้ว) → ใช้ **Past simple (อดีตธรรมดา = เหตุการณ์จบแล้วในอดีต)**\n\nขั้นที่ 3 ชาวนา **ถูกมอบ** เครื่องสูบน้ำ จึงเป็น **Passive voice (ประโยคถูกกระทำ = be + V3)**\n\nเอกพจน์ + อดีต + ถูกกระทำ → **was given** แปลว่า 'ชาวนาแต่ละคน...ได้รับเครื่องสูบน้ำเมื่อปีที่แล้ว'",
+      "choiceNotes": [
+        "ผิด — were ใช้กับประธานพหูพจน์ แต่ประธานจริงคือ each (เอกพจน์) ไม่ใช่ farmers",
+        "ถูก — each เป็นเอกพจน์ + last year เป็นอดีต → was given",
+        "ผิด — are เป็นพหูพจน์และเป็นปัจจุบัน ไม่เข้ากับ last year",
+        "ผิด — have been เป็นพหูพจน์ และ Present perfect (ปัจจุบันสมบูรณ์) ใช้กับ last year ซึ่งเป็นเวลาที่จบแล้วไม่ได้"
+      ],
+      "tip": "เห็น Each of / Every one of / One of + นามพหูพจน์ → กริยาเอกพจน์เสมอ"
+    },
+    {
+      "id": "m2s02",
+      "prompt": "A team of young Thai engineers will spend six months at Star City, _____ just outside Moscow.",
+      "choices": [
+        "it is a famous training centre for astronauts",
+        "which a famous training centre for astronauts",
+        "a famous training centre for astronauts",
+        "is a famous training centre for astronauts"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Appositive (คำนามซ้อน = นามวลีที่วางต่อจากคำนามเพื่ออธิบายว่าสิ่งนั้นคืออะไร)** ข้อนี้ appositive อยู่ **ท้ายประโยค** หลังเครื่องหมายจุลภาค (,)\n\nดูโครงประโยคหลัก: **A team ... will spend six months at Star City** → มีประธาน (A team) และกริยาแท้ (will spend) ครบแล้ว\n\nส่วนหลัง Star City, จึงต้องเป็นแค่ **นามวลี (กลุ่มคำที่มีคำนามเป็นหลัก)** อธิบายว่า Star City คืออะไร โดย **ห้ามมีประธานหรือกริยาเพิ่ม**\n\n**a famous training centre for astronauts** = 'ศูนย์ฝึกนักบินอวกาศที่มีชื่อเสียง' เป็นนามวลีล้วน ๆ จึงถูก",
+      "choiceNotes": [
+        "ผิด — it is ... เป็นประโยคสมบูรณ์ ต่อท้ายด้วยจุลภาคเฉย ๆ โดยไม่มีคำเชื่อมไม่ได้ (เกิด comma splice = ประโยคชนกัน)",
+        "ผิด — which ต้องตามด้วยกริยา (which is ...) แต่ตัวเลือกนี้ไม่มีกริยา",
+        "ถูก — เป็นนามวลีล้วน ๆ อธิบายว่า Star City คืออะไร",
+        "ผิด — มี is ลอย ๆ ไม่มีประธานและไม่มีคำเชื่อม ทำให้มีกริยาแท้สองตัวในประโยคเดียว"
+      ],
+      "tip": "เห็นช่องว่างตามหลังคำนาม + จุลภาค และประโยคหลักครบแล้ว → เลือกนามวลีที่ไม่มีกริยา"
+    },
+    {
+      "id": "m2s03",
+      "prompt": "Under the new food safety rules, inspectors must visit _____ restaurant in the district at least twice a year.",
+      "choices": [
+        "all",
+        "many",
+        "every",
+        "a few"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Quantifier (คำบอกปริมาณ = คำที่วางหน้านามเพื่อบอกว่ามีมากน้อยแค่ไหน)**\n\nขั้นที่ 1 ดูคำนามหลังช่องว่าง: **restaurant** ไม่มี -s → เป็น **นามนับได้เอกพจน์ (Singular countable noun = นามที่นับได้และมีแค่หนึ่ง)**\n\nขั้นที่ 2 หาคำบอกปริมาณที่ตามด้วยนามเอกพจน์ได้: **every** (ทุก ๆ ... แต่ละอัน) ใช้กับนามเอกพจน์เสมอ เช่น every student, every day\n\nส่วน all, many, a few ต้องตามด้วย **นามพหูพจน์** (restaurants)\n\n**every restaurant** แปลว่า 'ผู้ตรวจต้องไปตรวจร้านอาหารทุกร้านในเขต อย่างน้อยปีละสองครั้ง'",
+      "choiceNotes": [
+        "ผิด — all + นามนับได้ต้องเป็นพหูพจน์ (all restaurants) จะใช้กับ restaurant เอกพจน์ไม่ได้",
+        "ผิด — many ต้องตามด้วยนามพหูพจน์ (many restaurants)",
+        "ถูก — every + นามนับได้เอกพจน์ = ทุก ๆ ร้าน",
+        "ผิด — a few ต้องตามด้วยนามพหูพจน์ และความหมาย 'ไม่กี่ร้าน' ไม่เข้ากับกฎที่บังคับตรวจทุกร้าน"
+      ],
+      "tip": "เห็นนามเอกพจน์ไม่มี -s หลังช่องว่าง → เลือก every/each ตัด all/many/a few ทิ้ง"
+    },
+    {
+      "id": "m2s04",
+      "prompt": "The fans in the stadium fell _____ when their star player was carried off the field with a serious knee injury.",
+      "choices": [
+        "silently",
+        "silence",
+        "silenced",
+        "silent"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Linking verb (กริยาเชื่อม = กริยาที่ไม่ได้บอกการกระทำ แต่บอกสภาพของประธาน)** ซึ่งต้องตามด้วย **Adjective (คำคุณศัพท์ = คำบอกลักษณะ)** ไม่ใช่ Adverb (คำกริยาวิเศษณ์ = คำขยายกริยา มักลงท้าย -ly)\n\nกริยา **fall** ปกติแปลว่า 'ตก/ล้ม' แต่ในสำนวน **fall + adjective** เช่น fall silent, fall asleep, fall ill จะแปลว่า **'กลายเป็น'** จึงเป็นกริยาเชื่อม\n\nดังนั้น **fell silent** = 'แฟนบอลในสนามเงียบกริบลงทันที' คำว่า silent (เงียบ) บอกสภาพของ the fans\n\nอีกสำนวนที่ควรจำ: become, get, grow, go, turn ก็ใช้แบบเดียวกัน เช่น grow old, go bad",
+      "choiceNotes": [
+        "ผิด — silently เป็น Adverb (คำขยายกริยา) แต่หลัง fall ในความหมาย 'กลายเป็น' ต้องใช้ Adjective",
+        "ผิด — silence เป็นคำนาม (ความเงียบ) ไม่ได้บอกสภาพของแฟนบอล",
+        "ผิด — silenced เป็นรูป V3 แปลว่า 'ถูกทำให้เงียบ' ไม่ใช้กับ fall และไม่มีผู้กระทำในประโยค",
+        "ถูก — fall silent = เงียบลง ใช้ Adjective หลังกริยาเชื่อม"
+      ],
+      "tip": "เห็น fall / become / grow / turn / go + ช่องว่าง (บอกสภาพของประธาน) → เลือก Adjective ไม่ใช่ -ly"
+    },
+    {
+      "id": "m2s05",
+      "prompt": "At the moment, the National Gallery's new exhibition _____ more than 200 paintings and sculptures by young Thai artists.",
+      "choices": [
+        "is containing",
+        "has been contained",
+        "contains",
+        "are containing"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Stative verb (กริยาบอกสภาพ = กริยาที่บอกความเป็น ความมี ความรู้สึก ไม่ใช่การกระทำที่เคลื่อนไหว)** เช่น contain, belong, own, know, consist\n\nขั้นที่ 1 แม้จะมีคำว่า **At the moment** (ขณะนี้) แต่กริยา **contain** (บรรจุ/มี...อยู่ข้างใน) เป็น Stative verb จึง **ไม่นิยมใช้รูป -ing** (Continuous tense = กาลที่กำลังดำเนินอยู่)\n\nขั้นที่ 2 ประธานคือ **the exhibition** (นิทรรศการ) เป็น **เอกพจน์** → ใช้ **contains**\n\nแปลว่า 'ขณะนี้นิทรรศการใหม่ของหอศิลป์แห่งชาติมีภาพวาดและประติมากรรมมากกว่า 200 ชิ้น'",
+      "choiceNotes": [
+        "ผิด — contain เป็น Stative verb ไม่ใช้รูปกำลังทำ (-ing) แม้จะมี at the moment",
+        "ผิด — has been contained เป็นรูปถูกกระทำ แปลว่า 'ถูกควบคุม/ถูกบรรจุ' ความหมายผิด เพราะนิทรรศการเป็นผู้ 'มี' ผลงาน",
+        "ถูก — contain เป็น Stative verb ใช้ Present simple และประธานเอกพจน์ → contains",
+        "ผิด — are ใช้กับประธานพหูพจน์ และ contain ไม่ใช้รูป -ing"
+      ],
+      "tip": "เห็นกริยาบอกสภาพ (contain, belong, own, know, need) → ไม่ใช้ -ing แม้มี now / at the moment"
+    },
+    {
+      "id": "m2s06",
+      "prompt": "The live video call from the International Space Station was truly _____ for the schoolchildren who watched it in the school hall.",
+      "choices": [
+        "fascinated",
+        "fascinate",
+        "fascination",
+        "fascinating"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Participial adjective (คุณศัพท์ที่มาจากกริยา -ed / -ing)** ใช้กับกริยาบอกอารมณ์ เช่น fascinate (ทำให้หลงใหล), bore, interest\n\nหลักจำ:\n- **-ing** = สิ่งที่ **ทำให้** เกิดความรู้สึก (ตัวต้นเหตุ)\n- **-ed** = คนที่ **รู้สึก** แบบนั้น (ผู้รับความรู้สึก)\n\nประธานคือ **The live video call** (การวิดีโอคอลสด) เป็น **ต้นเหตุ** ที่ทำให้เด็ก ๆ หลงใหล ไม่ใช่ผู้รู้สึกเอง → ใช้ **fascinating**\n\nแปลว่า 'การวิดีโอคอลสดจากสถานีอวกาศน่าตื่นตาตื่นใจจริง ๆ สำหรับเด็กนักเรียน'\n\nถ้าประธานเป็น the schoolchildren จึงจะใช้ were fascinated",
+      "choiceNotes": [
+        "ผิด — fascinated ใช้กับคนที่รู้สึกหลงใหล แต่ประธานคือวิดีโอคอลซึ่งเป็นต้นเหตุ",
+        "ผิด — fascinate เป็นกริยาแท้ วางหลัง was ไม่ได้",
+        "ผิด — fascination เป็นคำนาม (ความหลงใหล) ความหมายไม่เข้ากับ 'was truly ...'",
+        "ถูก — -ing ใช้กับสิ่งที่ทำให้เกิดความรู้สึก → การวิดีโอคอลน่าหลงใหล"
+      ],
+      "tip": "ถามตัวเองว่าประธาน 'ทำให้รู้สึก' (-ing) หรือ 'รู้สึกเอง' (-ed) — สิ่งของมักใช้ -ing"
+    },
+    {
+      "id": "m2s07",
+      "prompt": "By the end of this year, the national space agency _____ three small weather satellites into orbit.",
+      "choices": [
+        "launches",
+        "has launched",
+        "will have launched",
+        "had launched"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Future perfect tense (อนาคตสมบูรณ์ = will have + V3)** ใช้บอกว่า **เมื่อถึงจุดหนึ่งในอนาคต** การกระทำนั้นจะ **เสร็จสิ้นไปแล้ว**\n\nขั้นที่ 1 หาคำบอกเวลา: **By the end of this year** (ภายในสิ้นปีนี้) → **By + เวลาในอนาคต** เป็นสัญญาณของ Future perfect\n\nขั้นที่ 2 ความหมาย: เมื่อถึงสิ้นปี การส่งดาวเทียมทั้งสามดวงจะ 'ทำเสร็จไปแล้ว' → **will have launched**\n\nแปลว่า 'ภายในสิ้นปีนี้ หน่วยงานอวกาศแห่งชาติจะได้ส่งดาวเทียมตรวจอากาศขนาดเล็กสามดวงขึ้นสู่วงโคจรแล้ว'\n\nเทียบกัน: By + อดีต (By 2020) → had + V3 / By + อนาคต → will have + V3",
+      "choiceNotes": [
+        "ผิด — Present simple (ปัจจุบันธรรมดา) ใช้กับความจริงหรือนิสัย ไม่ได้บอกว่าจะเสร็จภายในเวลาในอนาคต",
+        "ผิด — Present perfect มองจากปัจจุบัน แต่ By the end of this year เป็นจุดในอนาคต",
+        "ถูก — By + เวลาในอนาคต → will have + V3 (จะทำเสร็จแล้ว)",
+        "ผิด — Past perfect (อดีตสมบูรณ์) ใช้กับ By + เวลาในอดีต ไม่ใช่สิ้นปีนี้ที่ยังมาไม่ถึง"
+      ],
+      "tip": "เห็น By + เวลาในอนาคต (by next year, by the end of this year) → will have + V3"
+    },
+    {
+      "id": "m2s08",
+      "prompt": "It is essential that every batch of chicken from the factory _____ for salmonella before it is sent to supermarkets.",
+      "choices": [
+        "tests",
+        "testing",
+        "be tested",
+        "to be tested"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Subjunctive (มาลาสมมติ = รูปกริยาที่ใช้หลังคำแสดงความจำเป็นหรือการเรียกร้อง โดยใช้กริยารูปเดิมเสมอ)**\n\nขั้นที่ 1 สังเกตโครงสร้าง: **It is essential that ...** (เป็นสิ่งจำเป็นที่...) คำคุณศัพท์อย่าง essential, vital, necessary, important + that → ประโยคหลัง that ใช้ **กริยารูปเดิม (V1 ไม่เติม s)** ทุกประธาน\n\nขั้นที่ 2 ประธานคือ **every batch of chicken** (ไก่ทุกล็อต) ไก่ **ถูกตรวจ** ไม่ได้ตรวจเอง → ต้องเป็น **Passive (ถูกกระทำ)** = **be + V3**\n\nรวมกัน → **be tested** แปลว่า 'จำเป็นที่ไก่ทุกล็อตต้องถูกตรวจหาเชื้อซัลโมเนลลา'",
+      "choiceNotes": [
+        "ผิด — tests เป็นรูปกระทำ แปลว่าไก่ 'ตรวจ' เอง ความหมายผิด และหลัง essential that ไม่เติม s",
+        "ผิด — testing ไม่ใช่กริยาแท้ ประโยคหลัง that จึงไม่มีกริยาแท้",
+        "ถูก — Subjunctive ใช้กริยารูปเดิม + ถูกกระทำ → be tested",
+        "ผิด — to be tested เป็น infinitive ไม่ใช่กริยาแท้ ใช้หลัง that + ประธานไม่ได้"
+      ],
+      "tip": "เห็น It is essential / vital / necessary that + ประธาน → กริยารูปเดิม (ถ้าถูกกระทำใช้ be + V3)"
+    },
+    {
+      "id": "m2s09",
+      "prompt": "We _____ to the stadium so early. The match was delayed by two hours because of heavy rain.",
+      "choices": [
+        "mustn't have hurried",
+        "can't have hurried",
+        "needn't have hurried",
+        "won't hurry"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Modal perfect (กริยาช่วยแสดงทัศนะ + have + V3 = ใช้พูดถึงเหตุการณ์ในอดีต)**\n\nขั้นที่ 1 ดูสถานการณ์: เรา **รีบไปแล้ว** แต่ปรากฏว่าการแข่งขัน **เลื่อนไปสองชั่วโมง** → การรีบจึง **ไม่จำเป็นเลย**\n\nขั้นที่ 2 โครงสร้างที่บอก 'ทำไปแล้ว แต่จริง ๆ ไม่ต้องทำก็ได้' คือ **needn't have + V3**\n\n**needn't have hurried** แปลว่า 'เราไม่จำเป็นต้องรีบไปสนามแต่เช้าขนาดนั้นเลย (แต่ก็รีบไปแล้ว)'\n\nเทียบ: can't have + V3 = 'เป็นไปไม่ได้ที่จะ...' (เดาว่าไม่เกิดขึ้น) ซึ่งขัดกับความจริงที่ว่าเรารีบไปจริง",
+      "choiceNotes": [
+        "ผิด — mustn't have + V3 ไม่ใช้บอกความไม่จำเป็นในอดีต (mustn't = ห้าม)",
+        "ผิด — can't have hurried = 'ไม่น่าจะรีบไปแน่ ๆ' เป็นการเดา แต่ผู้พูดรู้ว่าตัวเองรีบไปจริง",
+        "ถูก — needn't have + V3 = ทำไปแล้วแต่ไม่จำเป็นต้องทำ",
+        "ผิด — won't hurry เป็นอนาคต แต่เหตุการณ์เกิดขึ้นไปแล้ว (was delayed)"
+      ],
+      "tip": "เห็นสถานการณ์ 'ทำไปแล้วแต่สุดท้ายไม่จำเป็น' → needn't have + V3"
+    },
+    {
+      "id": "m2s10",
+      "prompt": "Since 2020, more than 300 rice fields in the province _____ by long periods of drought.",
+      "choices": [
+        "have been damaged",
+        "have damaged",
+        "were damaging",
+        "has been damaged"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Passive voice (ประโยคถูกกระทำ = be + V3)** ร่วมกับ **Present perfect (ปัจจุบันสมบูรณ์ = has/have + V3)**\n\nขั้นที่ 1 คำบอกเวลา: **Since 2020** (ตั้งแต่ปี 2020) → ใช้ Present perfect\n\nขั้นที่ 2 ผู้กระทำคือ **by long periods of drought** (โดยภัยแล้งที่ยาวนาน) นาข้าวจึง **ถูกทำลาย** → Passive = **have/has been + V3**\n\nขั้นที่ 3 ประธานคือ **more than 300 rice fields** (นาข้าวกว่า 300 แปลง) เป็น **พหูพจน์** → ใช้ **have**\n\nรวมกัน → **have been damaged** แปลว่า 'นาข้าวกว่า 300 แปลงได้รับความเสียหายจากภัยแล้ง'",
+      "choiceNotes": [
+        "ถูก — since → Present perfect, มี by + ผู้กระทำ → ถูกกระทำ, ประธานพหูพจน์ → have been damaged",
+        "ผิด — have damaged เป็นรูปกระทำ แปลว่านาข้าวไปทำลายสิ่งอื่น และไม่มีกรรมตามหลัง",
+        "ผิด — were damaging เป็นรูปกระทำแบบอดีตกำลังทำ ไม่เข้ากับ since และ by drought",
+        "ผิด — has ใช้กับประธานเอกพจน์ แต่ rice fields (นาข้าวหลายแปลง) เป็นพหูพจน์"
+      ],
+      "tip": "เห็น by + ผู้กระทำ หลังช่องว่าง → เลือกรูป be + V3 แล้วเช็กเอกพจน์/พหูพจน์และ tense อีกที"
+    },
+    {
+      "id": "m2s11",
+      "prompt": "The new traffic law requires all motorcycle passengers _____ helmets, even on short trips.",
+      "choices": [
+        "wearing",
+        "to wear",
+        "wear",
+        "worn"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Infinitive vs Gerund (to + V1 หรือ V-ing)** คือกริยาบางตัวต้องตามด้วย to + V1 บางตัวต้องตามด้วย V-ing\n\nขั้นที่ 1 ดูกริยาหลัก: **requires** (กำหนดให้/บังคับให้)\n\nขั้นที่ 2 โครงสร้าง: **require + คน + to + V1** = 'บังคับให้ใครทำอะไร' เหมือนกับ ask, tell, allow, force + คน + to V1\n\nในประโยคนี้ คน = **all motorcycle passengers** ดังนั้นตามด้วย **to wear**\n\nแปลว่า 'กฎหมายจราจรฉบับใหม่บังคับให้ผู้ซ้อนท้ายรถจักรยานยนต์ทุกคนสวมหมวกกันน็อก แม้เป็นการเดินทางระยะสั้น'",
+      "choiceNotes": [
+        "ผิด — require + คน ไม่ตามด้วย V-ing",
+        "ถูก — require + คน + to V1 = บังคับให้ใครทำ",
+        "ผิด — กริยารูปเดิมไม่มี to ใช้หลัง make/let/have เท่านั้น ไม่ใช่ require",
+        "ผิด — worn เป็น V3 ใช้ในรูปถูกกระทำ แต่ผู้โดยสารเป็นคนสวมเอง"
+      ],
+      "tip": "เห็น require / ask / allow / force + คน + ช่องว่าง → to + V1"
+    },
+    {
+      "id": "m2s12",
+      "prompt": "Thousands of spectators watched the young sprinter _____ the finish line just a fraction of a second ahead of the world champion.",
+      "choices": [
+        "cross",
+        "to cross",
+        "crossed",
+        "was crossing"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Bare infinitive (กริยารูปเดิมไม่มี to)** หลัง **Perception verb (กริยาการรับรู้ = กริยาเกี่ยวกับการเห็น การได้ยิน)** เช่น see, watch, hear, notice\n\nโครงสร้าง: **watch + คน + V1** = 'ดูใครทำอะไร (ตั้งแต่ต้นจนจบ)'\n\nในประโยคนี้: watched + **the young sprinter** (นักวิ่งระยะสั้นหนุ่ม) + **cross** the finish line\n\nแปลว่า 'ผู้ชมหลายพันคนได้ดูนักวิ่งหนุ่มวิ่งข้ามเส้นชัยนำหน้าแชมป์โลกเพียงเสี้ยววินาที'\n\nหมายเหตุ: watch + คน + V-ing ก็ใช้ได้ (ดูขณะกำลังทำ) แต่ **ห้ามใช้ to + V1** หลังกริยากลุ่มนี้",
+      "choiceNotes": [
+        "ถูก — watch + คน + V1 (ไม่มี to)",
+        "ผิด — หลัง watch + คน ไม่ใช้ to + V1",
+        "ผิด — crossed ทำให้มีกริยาแท้สองตัว (watched, crossed) โดยไม่มีคำเชื่อม",
+        "ผิด — was crossing เป็นกริยาแท้อีกตัว ซ้อนในประโยคโดยไม่มีคำเชื่อมไม่ได้"
+      ],
+      "tip": "เห็น see / watch / hear / notice / make / let + คน + ช่องว่าง → กริยารูปเดิม ตัด to ทิ้ง"
+    },
+    {
+      "id": "m2s13",
+      "prompt": "_____ all the evidence carefully, the jury decided that the company was not responsible for the factory fire.",
+      "choices": [
+        "Having examined",
+        "Examined",
+        "Being examined",
+        "To have examined"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Participial clause (อนุประโยคแบบย่อ = ตัดประธานและคำเชื่อมออก เหลือแค่กริยารูป -ing หรือ V3)**\n\nขั้นที่ 1 หาประธานของประโยคหลัก: **the jury** (คณะลูกขุน) ซึ่งเป็นผู้ **ตรวจสอบ** หลักฐานเอง → ใช้รูปกระทำ\n\nขั้นที่ 2 ลำดับเวลา: ตรวจหลักฐาน **เสร็จก่อน** แล้วจึง **ตัดสิน** → ใช้ **Perfect participle (Having + V3 = ทำสิ่งหนึ่งเสร็จก่อนอีกสิ่ง)**\n\nประโยคเต็มคือ After the jury had examined all the evidence, ... ย่อเป็น **Having examined all the evidence, ...**\n\nแปลว่า 'หลังจากตรวจสอบหลักฐานทั้งหมดอย่างละเอียดแล้ว คณะลูกขุนตัดสินว่าบริษัทไม่ต้องรับผิดชอบต่อเหตุไฟไหม้โรงงาน'",
+      "choiceNotes": [
+        "ถูก — Having + V3 = คณะลูกขุนตรวจหลักฐานเสร็จก่อนแล้วจึงตัดสิน",
+        "ผิด — Examined (V3) มีความหมายถูกกระทำ = คณะลูกขุน 'ถูกตรวจสอบ' ความหมายผิด",
+        "ผิด — Being examined เป็นรูปถูกกระทำเช่นกัน แต่คณะลูกขุนเป็นผู้ตรวจ",
+        "ผิด — To have examined ขึ้นต้นประโยคแบบนี้ไม่ได้ และไม่สื่อความหมายลำดับเวลา 'หลังจาก'"
+      ],
+      "tip": "เห็นช่องว่างหน้าประโยคและประธานหลักเป็นผู้ทำเรื่องนั้นเสร็จก่อน → Having + V3"
+    },
+    {
+      "id": "m2s14",
+      "prompt": "The opening of the new airport rail link has been postponed _____ a serious shortage of trained train drivers.",
+      "choices": [
+        "because",
+        "although",
+        "due to",
+        "despite"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Prepositional phrase (บุพบทวลี = คำบุพบทที่ตามด้วยคำนาม)** เทียบกับ **Conjunction (คำสันธาน = คำเชื่อมที่ต้องตามด้วยประโยค)**\n\nขั้นที่ 1 ดูสิ่งที่ตามหลังช่องว่าง: **a serious shortage of trained train drivers** (การขาดแคลนพนักงานขับรถไฟอย่างรุนแรง) เป็น **นามวลี** ไม่มีกริยา → ต้องใช้คำบุพบท\n\nขั้นที่ 2 ดูความหมาย: การเปิดใช้ **ถูกเลื่อน** เพราะ **ขาดพนักงาน** = เหตุและผล → ใช้ **due to** (เนื่องจาก)\n\nแปลว่า 'การเปิดรถไฟเชื่อมสนามบินถูกเลื่อนออกไป เนื่องจากขาดแคลนพนักงานขับรถไฟที่ผ่านการฝึกอบรม'",
+      "choiceNotes": [
+        "ผิด — because เป็นคำสันธาน ต้องตามด้วยประโยค (because there is ...) ถ้าตามด้วยคำนามต้องเป็น because of",
+        "ผิด — although เป็นคำสันธาน ต้องตามด้วยประโยค และความหมาย 'แม้ว่า' ไม่ใช่เหตุผล",
+        "ถูก — due to + คำนาม = เนื่องจาก บอกสาเหตุ",
+        "ผิด — despite + คำนามถูกโครงสร้าง แต่ความหมาย 'แม้ว่า' ขัดแย้งกัน ไม่ใช่เหตุผล"
+      ],
+      "tip": "ดูหลังช่องว่าง: ถ้าเป็นคำนาม → บุพบท (due to, because of, despite) ถ้าเป็นประโยค → สันธาน แล้วค่อยเช็กความหมาย"
+    },
+    {
+      "id": "m2s15",
+      "prompt": "Health officials are still trying to find out _____ caused the sudden outbreak of food poisoning at the boarding school.",
+      "choices": [
+        "that",
+        "which",
+        "whether",
+        "what"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Noun clause (นามานุประโยค = ประโยคย่อยที่ทำหน้าที่เหมือนคำนาม)** ในที่นี้เป็นกรรมของ find out\n\nขั้นที่ 1 ดูหลังช่องว่าง: **_____ caused the sudden outbreak** → มีแค่กริยา **caused** แต่ **ไม่มีประธาน** ดังนั้นคำที่เติมต้องทำหน้าที่ **เป็นประธานเอง**\n\nขั้นที่ 2 ความหมาย: เจ้าหน้าที่กำลังหาว่า **'อะไร'** เป็นสาเหตุ → ใช้ **what** (สิ่งที่/อะไร)\n\nแปลว่า 'เจ้าหน้าที่สาธารณสุขยังคงพยายามหาว่าอะไรเป็นสาเหตุของอาหารเป็นพิษที่เกิดขึ้นอย่างกะทันหันในโรงเรียนประจำ'",
+      "choiceNotes": [
+        "ผิด — that ในนามานุประโยคไม่ทำหน้าที่ประธาน ต้องตามด้วยประโยคครบ (that + ประธาน + กริยา)",
+        "ผิด — which ต้องมีคำนามที่ถูกขยายอยู่ข้างหน้า หรือตามด้วยคำนาม (which food) แต่ที่นี่ไม่มี",
+        "ผิด — whether (ว่า...หรือไม่) ต้องตามด้วยประโยคที่มีประธานครบ แต่หลังช่องว่างไม่มีประธาน",
+        "ถูก — what ทำหน้าที่เป็นประธานของ caused = 'อะไรที่ทำให้เกิด'"
+      ],
+      "tip": "เห็นช่องว่างตามด้วยกริยาเลยโดยไม่มีประธาน และไม่มีคำนามข้างหน้าให้ขยาย → what"
+    },
+    {
+      "id": "m2s16",
+      "prompt": "The farmer _____ durian orchard won first prize at this year's fruit festival has been invited to give a talk at Kasetsart University.",
+      "choices": [
+        "whose",
+        "who",
+        "which",
+        "that his"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Adjective clause (คุณานุประโยค = ประโยคย่อยที่ขยายคำนาม)** และ **Relative pronoun (ประพันธสรรพนาม = คำเชื่อมอย่าง who, which, whose)**\n\nขั้นที่ 1 คำนามที่ถูกขยายคือ **The farmer** (ชาวสวน)\n\nขั้นที่ 2 ดูหลังช่องว่าง: **_____ durian orchard** (สวนทุเรียน) → สวนนั้น **เป็นของ** ชาวสวน แสดง **ความเป็นเจ้าของ**\n\nขั้นที่ 3 คำเชื่อมที่บอกความเป็นเจ้าของคือ **whose + คำนาม** (ซึ่ง...ของเขา)\n\n**whose durian orchard** แปลว่า 'ชาวสวนที่สวนทุเรียนของเขาชนะรางวัลที่หนึ่ง ได้รับเชิญไปบรรยายที่มหาวิทยาลัยเกษตรศาสตร์'",
+      "choiceNotes": [
+        "ถูก — whose + คำนาม แสดงความเป็นเจ้าของ (สวนทุเรียนของชาวสวน)",
+        "ผิด — who ต้องตามด้วยกริยา (who owns ...) ตามด้วยคำนามทันทีไม่ได้",
+        "ผิด — which ใช้กับสิ่งของ ไม่ใช้กับคน (the farmer) และไม่บอกความเป็นเจ้าของ",
+        "ผิด — that his ทำให้เกิดคำแสดงความเป็นเจ้าของซ้ำซ้อน ไม่มีโครงสร้างแบบนี้"
+      ],
+      "tip": "เห็นช่องว่างระหว่าง คำนาม + คำนาม และคำนามหลังเป็น 'ของ' คำนามหน้า → whose"
+    },
+    {
+      "id": "m2s17",
+      "prompt": "_____ the new skytrain line has opened, commuters from the eastern suburbs can reach the city centre in under 30 minutes.",
+      "choices": [
+        "Unless",
+        "Even if",
+        "Now that",
+        "So that"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Adverb clause (กริยาวิเศษณานุประโยค = ประโยคย่อยบอกเหตุผล เงื่อนไข เวลา หรือความขัดแย้ง)** ต้องเลือกคำเชื่อมให้ตรงความหมาย\n\nขั้นที่ 1 ประโยคย่อย: **the new skytrain line has opened** (รถไฟฟ้าสายใหม่ **เปิดแล้ว**) = เป็นความจริงที่เกิดขึ้นแล้ว\n\nขั้นที่ 2 ประโยคหลัก: commuters **can reach** the city centre in under 30 minutes (ผู้เดินทางไปถึงใจกลางเมืองได้ในเวลาไม่ถึง 30 นาที) = **ผลลัพธ์**\n\nความสัมพันธ์คือ 'เพราะตอนนี้...แล้ว' → ใช้ **Now that** (เนื่องจากตอนนี้)\n\nแปลว่า 'เนื่องจากตอนนี้รถไฟฟ้าสายใหม่เปิดแล้ว ผู้เดินทางจากชานเมืองฝั่งตะวันออกจึงไปถึงใจกลางเมืองได้ในเวลาไม่ถึง 30 นาที'",
+      "choiceNotes": [
+        "ผิด — Unless = 'ถ้าไม่' เป็นเงื่อนไข แต่การเปิดรถไฟฟ้าเกิดขึ้นจริงแล้ว และความหมายกลับกัน",
+        "ผิด — Even if = 'แม้ว่าถ้า' แสดงความขัดแย้ง แต่สองส่วนนี้เป็นเหตุและผลกัน",
+        "ถูก — Now that = เนื่องจากตอนนี้ (บอกเหตุผลที่เป็นสถานการณ์ใหม่)",
+        "ผิด — So that = 'เพื่อที่จะ' บอกจุดประสงค์ ต้องวางหน้าประโยคที่เป็นเป้าหมาย ไม่ใช่สาเหตุ"
+      ],
+      "tip": "แปลความสัมพันธ์ของสองประโยคก่อน: เหตุ→ผล (because/now that), ขัดแย้ง (although), เงื่อนไข (if/unless), จุดประสงค์ (so that)"
+    },
+    {
+      "id": "m2s18",
+      "prompt": "_____ any further information about the free vaccination programme, please contact your local health centre.",
+      "choices": [
+        "If you will need",
+        "Unless you need",
+        "Had you needed",
+        "Should you need"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Conditional (ประโยคเงื่อนไข)** แบบ **Inversion (การสลับที่ = เอากริยาช่วยขึ้นหน้าประธาน แทนการใช้ if)**\n\nขั้นที่ 1 ดูประโยคหลัก: **please contact ...** (กรุณาติดต่อ...) เป็นคำขอร้องเกี่ยวกับ **ปัจจุบัน/อนาคต** ที่อาจเกิดขึ้นได้\n\nขั้นที่ 2 ในภาษาทางการ **If you should need ...** (ถ้าเผื่อว่าคุณต้องการ...) ย่อโดยตัด if แล้วเอา should ขึ้นหน้า → **Should you need ...**\n\nแปลว่า 'หากท่านต้องการข้อมูลเพิ่มเติมเกี่ยวกับโครงการฉีดวัคซีนฟรี กรุณาติดต่อศูนย์สุขภาพใกล้บ้าน'\n\nเทียบ: Had you needed ... ใช้กับเรื่องสมมติในอดีตที่ไม่ได้เกิดขึ้นจริง",
+      "choiceNotes": [
+        "ผิด — หลัง if ในประโยคเงื่อนไขปกติไม่ใช้ will ต้องเป็น If you need",
+        "ผิด — Unless = 'ถ้าไม่' ความหมายกลับกัน (ถ้าไม่ต้องการข้อมูล ให้ติดต่อ) ไม่สมเหตุสมผล",
+        "ผิด — Had you needed เป็นเงื่อนไขอดีตที่ไม่เกิดจริง ไม่เข้ากับคำขอร้อง please contact ในปัจจุบัน",
+        "ถูก — Should + ประธาน + V1 = If you should need ใช้กับเงื่อนไขที่อาจเกิดขึ้นในอนาคต"
+      ],
+      "tip": "เห็นช่องว่างหน้าประโยคไม่มี if และประโยคหลักเป็น please / will → Should + ประธาน + V1"
+    },
+    {
+      "id": "m2s19",
+      "prompt": "The museum owns only two sculptures by the artist: one is displayed in the main hall, and _____ is kept in the sculpture garden.",
+      "choices": [
+        "another",
+        "other",
+        "the other",
+        "others"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Pronoun reference (การอ้างถึงด้วยคำสรรพนาม)** กลุ่ม another / other / the other / others\n\nขั้นที่ 1 ดูจำนวน: พิพิธภัณฑ์มีประติมากรรม **only two** (แค่สองชิ้น) ชิ้นแรกพูดถึงไปแล้วด้วย **one**\n\nขั้นที่ 2 เหลืออีก **ชิ้นเดียวที่เจาะจง** (ชิ้นสุดท้ายที่เหลือ) → ใช้ **the other** (อีกอันหนึ่งที่เหลือ)\n\nหลักจำ:\n- **another** = อีกอันหนึ่ง (ไม่เจาะจง ยังมีอีกหลายอัน)\n- **the other** = อีกอันที่เหลืออยู่ (มีแค่สอง)\n- **others** = อันอื่น ๆ (พหูพจน์)\n\nแปลว่า 'ชิ้นหนึ่งจัดแสดงในห้องโถงใหญ่ และอีกชิ้นหนึ่งเก็บไว้ในสวนประติมากรรม'",
+      "choiceNotes": [
+        "ผิด — another ใช้เมื่อยังมีอีกหลายชิ้น แต่ที่นี่มีแค่สองชิ้น ชิ้นที่เหลือจึงเจาะจง",
+        "ผิด — other เป็นคุณศัพท์ ต้องมีคำนามตาม (other sculptures) ใช้ลอย ๆ เป็นประธานไม่ได้",
+        "ถูก — one ... the other ใช้กับของที่มีสองชิ้นพอดี",
+        "ผิด — others เป็นพหูพจน์ แต่เหลือแค่ชิ้นเดียว และกริยาคือ is (เอกพจน์)"
+      ],
+      "tip": "เห็นของมีสองชิ้น และ one ... → อีกชิ้นใช้ the other เสมอ"
+    },
+    {
+      "id": "m2s20",
+      "prompt": "Fans cheered loudly for several minutes after the athlete's _____ jump of 8.95 metres in the long-jump final.",
+      "choices": [
+        "record-breaks",
+        "record-breaking",
+        "record-broken",
+        "records-breaking"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Compound adjective (คำคุณศัพท์ประสม = คำสองคำขึ้นไปเชื่อมด้วยขีด - ทำหน้าที่เป็นคำคุณศัพท์ตัวเดียว)**\n\nขั้นที่ 1 ตำแหน่ง: ช่องว่างอยู่หน้าคำนาม **jump** (การกระโดด) → ต้องเป็นคำคุณศัพท์\n\nขั้นที่ 2 ความหมาย: การกระโดดนั้น **ทำลายสถิติ** เอง (เป็นผู้กระทำ) → ใช้รูป **คำนาม + V-ing** = **record-breaking** (ที่ทำลายสถิติ)\n\nขั้นที่ 3 คำนามที่อยู่หน้าในคำประสม **ไม่เติม -s** (record ไม่ใช่ records)\n\nแปลว่า 'แฟน ๆ ส่งเสียงเชียร์ดังอยู่หลายนาทีหลังจากการกระโดดทำลายสถิติระยะ 8.95 เมตรของนักกีฬา'",
+      "choiceNotes": [
+        "ผิด — breaks เป็นกริยาแท้ ใช้เป็นส่วนของคำคุณศัพท์หน้าคำนามไม่ได้",
+        "ถูก — คำนาม + V-ing = การกระโดดที่ทำลายสถิติ (เป็นผู้กระทำ)",
+        "ผิด — record-broken (V3) มีความหมายถูกกระทำ = 'ถูกสถิติทำลาย' ความหมายผิด",
+        "ผิด — คำนามในคำคุณศัพท์ประสมต้องเป็นเอกพจน์ ไม่เติม -s (record ไม่ใช่ records)"
+      ],
+      "tip": "เห็นคำคุณศัพท์ประสมหน้าคำนาม → คำนามตัวหน้าไม่เติม -s และเลือก -ing ถ้าคำนามที่ถูกขยายเป็นผู้ทำ"
+    },
+    {
+      "id": "m2s21",
+      "prompt": "At the local market, fresh durian now costs almost twice _____ frozen durian imported from abroad.",
+      "choices": [
+        "as more as",
+        "as much than",
+        "the more",
+        "as much as"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Comparison (การเปรียบเทียบ)** แบบ **บอกจำนวนเท่า** เช่น twice (สองเท่า), three times (สามเท่า)\n\nโครงสร้าง: **twice / three times + as + adj./adv. + as** หรือ **twice as much as** (มากเป็นสองเท่าของ)\n\nขั้นที่ 1 ดูคำหน้าช่องว่าง: **twice** → ต้องตามด้วย **as ... as**\n\nขั้นที่ 2 กริยา **costs** (มีราคา) ใช้คู่กับ **much** → **costs twice as much as**\n\nแปลว่า 'ที่ตลาดท้องถิ่น ทุเรียนสดตอนนี้ราคาแพงเกือบสองเท่าของทุเรียนแช่แข็งที่นำเข้าจากต่างประเทศ'\n\nจำไว้: **as ... as** ต้องเป็นคู่กันเสมอ ห้ามใช้ as ... than",
+      "choiceNotes": [
+        "ผิด — หลัง as ... as ต้องใช้ much (ปริมาณ) ไม่ใช่ more ซึ่งเป็นรูปขั้นกว่า (comparative) ใช้คู่กับ than",
+        "ผิด — as ต้องคู่กับ as ไม่ใช่ than",
+        "ผิด — the more ใช้ในโครงสร้าง the more ..., the more ... ซึ่งไม่ใช่กรณีนี้",
+        "ถูก — twice as much as = มากเป็นสองเท่าของ"
+      ],
+      "tip": "เห็น twice / three times + ช่องว่าง → as ... as (ห้ามใช้ than)"
+    },
+    {
+      "id": "m2s22",
+      "prompt": "The new space telescope cost almost three times more than originally planned; _____, most astronomers believe it was worth every dollar.",
+      "choices": [
+        "therefore",
+        "moreover",
+        "otherwise",
+        "nevertheless"
+      ],
+      "answer": 4,
+      "explanation": "ข้อนี้วัดเรื่อง **Transition marker (คำเชื่อมความ = คำที่บอกความสัมพันธ์ระหว่างสองประโยค)** มักอยู่หลังเครื่องหมาย ; (semicolon = อัฒภาค) และตามด้วย ,\n\nขั้นที่ 1 ประโยคแรก: กล้องโทรทรรศน์อวกาศ **ราคาแพงกว่าที่วางแผนไว้เกือบสามเท่า** (ข้อเสีย)\n\nขั้นที่ 2 ประโยคหลัง: นักดาราศาสตร์ส่วนใหญ่เชื่อว่า **คุ้มค่าทุกดอลลาร์** (ข้อดี)\n\nสองประโยค **ขัดแย้งกัน** → ใช้คำเชื่อมแสดงความขัดแย้ง **nevertheless** (อย่างไรก็ตาม/ถึงกระนั้น)\n\nแปลว่า 'กล้องโทรทรรศน์อวกาศตัวใหม่แพงกว่าแผนเกือบสามเท่า ถึงกระนั้น นักดาราศาสตร์ส่วนใหญ่ก็เชื่อว่ามันคุ้มค่าทุกดอลลาร์'",
+      "choiceNotes": [
+        "ผิด — therefore = 'ดังนั้น' บอกผลลัพธ์ แต่การแพงเกินแผนไม่ใช่เหตุที่ทำให้คุ้มค่า",
+        "ผิด — moreover = 'ยิ่งไปกว่านั้น' ใช้เพิ่มข้อมูลไปทางเดียวกัน แต่สองประโยคนี้ขัดแย้งกัน",
+        "ผิด — otherwise = 'มิฉะนั้น' ใช้บอกผลถ้าไม่ทำตามประโยคแรก ความหมายไม่เข้ากัน",
+        "ถูก — nevertheless = ถึงกระนั้น ใช้เชื่อมสองความคิดที่ขัดแย้งกัน"
+      ],
+      "tip": "แปลสองประโยคก่อน: ขัดแย้ง → however / nevertheless, ผลลัพธ์ → therefore, เพิ่มเติม → moreover"
+    },
+    {
+      "id": "m2s23",
+      "prompt": "Under no circumstances _____ to record or photograph any part of the trial inside the courtroom.",
+      "choices": [
+        "visitors are allowed",
+        "visitors allowed",
+        "are visitors allowed",
+        "allowed visitors are"
+      ],
+      "answer": 3,
+      "explanation": "ข้อนี้วัดเรื่อง **Inversion (การสลับที่ประธานกับกริยาช่วย)** หลังวลีปฏิเสธที่ขึ้นต้นประโยค\n\nขั้นที่ 1 สังเกตคำขึ้นต้น: **Under no circumstances** (ไม่ว่ากรณีใด ๆ ก็ตาม...ไม่) เป็น **Negative expression (วลีที่มีความหมายปฏิเสธ)** เหมือน Never, Rarely, Not until\n\nขั้นที่ 2 เมื่อวลีปฏิเสธขึ้นต้นประโยค ต้อง **สลับเอากริยาช่วยไว้หน้าประธาน** เหมือนประโยคคำถาม\n\nประโยคปกติ: Visitors **are** allowed ... → สลับเป็น **are visitors allowed**\n\nแปลว่า 'ไม่ว่ากรณีใด ๆ ผู้เข้าฟังไม่ได้รับอนุญาตให้บันทึกเสียงหรือถ่ายภาพส่วนใดของการพิจารณาคดีภายในห้องพิจารณาคดีเลย'",
+      "choiceNotes": [
+        "ผิด — เรียงแบบประโยคบอกเล่าปกติ แต่หลังวลีปฏิเสธขึ้นต้นต้องสลับที่",
+        "ผิด — ขาดกริยาช่วย are จึงไม่มีกริยาแท้ และไม่ได้สลับที่",
+        "ถูก — กริยาช่วย (are) + ประธาน (visitors) + V3 = รูปสลับที่ถูกต้อง",
+        "ผิด — ลำดับคำผิด เอา V3 ขึ้นก่อนประธาน ซึ่งไม่มีโครงสร้างแบบนี้"
+      ],
+      "tip": "เห็นวลีปฏิเสธขึ้นต้นประโยค (Under no circumstances, Never, Rarely, Only after) → กริยาช่วย + ประธาน"
+    },
+    {
+      "id": "m2s24",
+      "prompt": "Will this year's rice harvest be bigger than last year's? Most farmers in the region expect _____, as the rainy season started on time.",
+      "choices": [
+        "it",
+        "so",
+        "that so",
+        "such"
+      ],
+      "answer": 2,
+      "explanation": "ข้อนี้วัดเรื่อง **Substitution (การใช้คำแทน = ใช้คำสั้น ๆ แทนประโยคที่พูดไปแล้ว เพื่อไม่ต้องพูดซ้ำ)**\n\nขั้นที่ 1 คำถามคือ 'ผลผลิตข้าวปีนี้จะมากกว่าปีที่แล้วไหม?'\n\nขั้นที่ 2 คำตอบ: ชาวนาส่วนใหญ่ **คาดว่า (ใช่) ผลผลิตจะมากกว่า** แทนที่จะพูดซ้ำว่า expect that this year's harvest will be bigger เราใช้ **so** แทนทั้งประโยค\n\nกริยาที่ใช้กับ so แบบนี้: **think so, hope so, expect so, believe so, suppose so** (ปฏิเสธใช้ I hope not / I don't think so)\n\nแปลว่า 'ชาวนาส่วนใหญ่ในภูมิภาคคาดว่าอย่างนั้น เพราะฤดูฝนมาตรงเวลา'",
+      "choiceNotes": [
+        "ผิด — it แทนคำนามหนึ่งคำ ไม่ใช้แทนทั้งประโยคหลัง expect",
+        "ถูก — expect so = คาดว่าเป็นอย่างนั้น (so แทนประโยคที่พูดไปแล้ว)",
+        "ผิด — that so ไม่มีในภาษาอังกฤษ ใช้ that หรือ so อย่างใดอย่างหนึ่ง",
+        "ผิด — such ต้องตามด้วยคำนาม (such a harvest) ใช้แทนประโยคไม่ได้"
+      ],
+      "tip": "เห็น think / hope / expect / believe + ช่องว่าง เพื่อตอบคำถามแบบไม่พูดซ้ำ → so (ปฏิเสธ → not)"
+    },
+    {
+      "id": "m2s25",
+      "prompt": "The outdoor concert in Lumphini Park was _____ at the last minute because the lead singer had suddenly lost her voice.",
+      "choices": [
+        "called off",
+        "called up",
+        "put out",
+        "turned in"
+      ],
+      "answer": 1,
+      "explanation": "ข้อนี้วัดเรื่อง **Phrasal verb (กริยาวลี = กริยา + คำบุพบท/คำกริยาวิเศษณ์ ที่รวมกันแล้วได้ความหมายใหม่)**\n\nขั้นที่ 1 ดูความหมายของประโยค: นักร้องนำ **เสียงหายกะทันหัน** (had suddenly lost her voice) → คอนเสิร์ตจึงต้อง **ถูกยกเลิก** at the last minute (ในนาทีสุดท้าย)\n\nขั้นที่ 2 Phrasal verb ที่แปลว่า 'ยกเลิก' คือ **call off** (= cancel) และประโยคนี้เป็น Passive (ถูกกระทำ) → **was called off**\n\nแปลว่า 'คอนเสิร์ตกลางแจ้งในสวนลุมพินีถูกยกเลิกในนาทีสุดท้าย เพราะนักร้องนำเสียงหายกะทันหัน'",
+      "choiceNotes": [
+        "ถูก — call off = ยกเลิก (cancel) เหมาะกับเหตุการณ์ที่นักร้องเสียงหาย",
+        "ผิด — call up = โทรหา หรือเรียกตัวเข้าประจำการ ใช้กับคอนเสิร์ตไม่ได้",
+        "ผิด — put out = ดับ (ไฟ) หรือเผยแพร่ ไม่ได้แปลว่ายกเลิก",
+        "ผิด — turn in = ส่ง (งาน) หรือเข้านอน ไม่เข้ากับความหมายของประโยค"
+      ],
+      "tip": "แปลเหตุผลในประโยคก่อน (เสียงหาย → ต้องยกเลิก) แล้วจับคู่กับ phrasal verb: call off = cancel"
+    }
+  ]
+}

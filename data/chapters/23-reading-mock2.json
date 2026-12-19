@@ -1,0 +1,851 @@
+{
+  "id": "reading-mock2",
+  "set": "mock2",
+  "setName": "ชุดจำลอง 2 (Mock Test 2)",
+  "part": "reading",
+  "order": 3,
+  "title": "Part III: Reading",
+  "titleTh": "การอ่าน",
+  "directions": "Read the passage and choose the most appropriate answer for each question.",
+  "directionsTh": "อ่านบทความแล้วเลือกคำตอบที่เหมาะสมที่สุดสำหรับแต่ละคำถาม",
+  "passages": [
+    {
+      "id": "m2r-p1",
+      "title": "Why 42.195 Kilometres?",
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "Today, anyone who runs a marathon knows that the race covers exactly 42.195 kilometres. Such an oddly precise number seems to suggest careful scientific planning. In fact, the distance is the result of an ancient legend, the revival of the Olympic Games in the 1890s, and a decision made partly for the convenience of a royal family.",
+        "The name of the race comes from Marathon, a plain in Greece where Athenian soldiers defeated a Persian army in 490 BCE. According to a popular story, a messenger named Pheidippides ran about 40 kilometres from the battlefield to Athens, announced the victory, and then collapsed and died. Historians, however, treat this tale with caution. The Greek historian Herodotus, who wrote about the battle within a few decades, does not describe such a run to Athens; the dramatic version appears in writers who lived several centuries later.",
+        "Whether true or not, the legend proved powerful. When the first modern Olympic Games were organized in Athens in 1896, the French scholar Michel Bréal proposed a long-distance race from Marathon to the city to honour the ancient messenger. The idea was enthusiastically accepted, and the race was won by a Greek runner, Spyridon Louis, who became a national hero. At that time, the route was roughly 40 kilometres, and for the next few Olympics the length was not fixed; it simply depended on the course each host city chose.",
+        "The famous figure of 42.195 kilometres was established at the 1908 Olympics in London. Organizers planned a course that began at Windsor Castle and ended inside the Olympic stadium. A widely repeated explanation is that the start was placed there so that young members of the royal family could watch, and the finish line was arranged in front of the royal box. The resulting distance was 26 miles and 385 yards. That race also became unforgettable for its drama: the Italian runner Dorando Pietri entered the stadium first but fell several times, and officials helped him across the line. He was later disqualified because of this assistance, yet his struggle attracted enormous public sympathy.",
+        "Partly because of the attention the 1908 race received, the London distance gradually became the reference point for later competitions, and in 1921 the international athletics federation adopted it as the official standard. Thus, every marathon runner today repeats not an ancient Greek journey but a route designed in early twentieth-century England. The number may look scientific, but the figure is really a product of history, legend, and chance."
+      ],
+      "questions": [
+        {
+          "id": "m2r01",
+          "prompt": "What is the passage mainly about?",
+          "choices": [
+            "How a legend and later historical events produced the marathon's unusual distance",
+            "Why the messenger Pheidippides died after the Battle of Marathon",
+            "The scientific methods used to calculate the length of the marathon",
+            "The tragic experience of Dorando Pietri at the 1908 Olympics"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Main idea (ใจความหลัก = เรื่องสำคัญที่สุดที่ทั้งบทความพูดถึง)** — คำตอบต้องครอบคลุมทุกย่อหน้า ไม่แคบเกินไป\n\nไล่ดูแต่ละย่อหน้า:\n• ย่อหน้า 1: ตั้งคำถามว่าทำไมระยะทางถึงเป็น 42.195 กม.\n• ย่อหน้า 2: ตำนาน Pheidippides\n• ย่อหน้า 3: โอลิมปิก 1896 ระยะยังไม่คงที่\n• ย่อหน้า 4: โอลิมปิกลอนดอน 1908 ได้ระยะ 42.195 กม.\n• ย่อหน้า 5 สรุปว่า \"the figure is really **a product of history, legend, and chance**\" = ตัวเลขนี้เกิดจาก **ประวัติศาสตร์ ตำนาน และความบังเอิญ**\n\nดังนั้นใจความหลักคือ **ตำนานและเหตุการณ์ทางประวัติศาสตร์ทำให้เกิดระยะทางแปลก ๆ นี้** → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — ครอบคลุมทั้งบทความ ตั้งแต่ตำนานโบราณจนถึงการกำหนดระยะมาตรฐานในปี 1921",
+            "ผิด — แคบเกินไป Pheidippides อยู่แค่ย่อหน้า 2 และบทความไม่ได้อธิบายว่าเขาตายเพราะอะไร",
+            "ผิด — ขัดกับย่อหน้า 1 และ 5 ที่บอกว่าตัวเลขแค่ 'look scientific' แต่จริง ๆ มาจากประวัติศาสตร์และความบังเอิญ",
+            "ผิด — แคบเกินไป เรื่องของ Dorando Pietri อยู่แค่ครึ่งหลังของย่อหน้า 4"
+          ],
+          "tip": "เห็นคำถาม mainly about → อ่านย่อหน้าแรกกับประโยคสรุปท้ายบทความ แล้วตัดข้อที่พูดถึงแค่ย่อหน้าเดียวทิ้ง"
+        },
+        {
+          "id": "m2r02",
+          "prompt": "The word \"caution\" in paragraph 2 is closest in meaning to _____.",
+          "choices": [
+            "enthusiasm",
+            "certainty",
+            "amusement",
+            "care"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท = ใช้ข้อความรอบ ๆ คำช่วยเดาความหมาย)**\n\nย่อหน้า 2: \"Historians, **however**, treat this tale with **caution**.\"\n= อย่างไรก็ตาม นักประวัติศาสตร์มองเรื่องเล่านี้ด้วย ___\n\nเบาะแส:\n1. คำว่า **however** (อย่างไรก็ตาม) บอกว่ากำลังจะพูดตรงข้ามกับ \"เรื่องเล่ายอดนิยม\" ก่อนหน้า\n2. ประโยคถัดไปบอกว่า Herodotus **does not describe such a run** = ไม่ได้เล่าถึงการวิ่งนี้เลย\n\nแสดงว่านักประวัติศาสตร์ **ไม่เชื่อทันที ต้องระวัง** → caution = ความระมัดระวัง → **care**",
+          "choiceNotes": [
+            "ผิด — enthusiasm = ความกระตือรือร้น ขัดกับ however ที่บอกว่านักประวัติศาสตร์ไม่ค่อยเชื่อ",
+            "ผิด — certainty = ความมั่นใจแน่นอน ตรงข้ามกับความหมาย เพราะหลักฐานยังไม่ชัด",
+            "ผิด — amusement = ความขบขัน ไม่มีเบาะแสว่านักประวัติศาสตร์มองว่าเรื่องนี้ตลก",
+            "ถูก — care = ความระมัดระวัง ตรงกับการไม่เชื่อเรื่องเล่าทันทีเพราะหลักฐานไม่พอ"
+          ],
+          "tip": "เห็นคำว่า however ก่อนศัพท์ที่ถาม → ความหมายต้องสวนทางกับประโยคก่อนหน้า"
+        },
+        {
+          "id": "m2r03",
+          "prompt": "According to the passage, all of the following are true about the 1908 Olympic marathon EXCEPT that _____.",
+          "choices": [
+            "it started at Windsor Castle",
+            "it ended inside the Olympic stadium",
+            "the first runner to enter the stadium was disqualified",
+            "its distance was chosen to match the ancient route from Marathon to Athens"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **EXCEPT (ยกเว้น)** — ต้องหาตัวเลือกที่ **ไม่จริง** หรือบทความไม่ได้บอก ส่วนอีก 3 ข้อต้องมีหลักฐานยืนยัน\n\nตัวเลือก 4 บอกว่าระยะทางปี 1908 ถูกเลือกให้ **ตรงกับเส้นทางโบราณจาก Marathon ไป Athens**\nแต่ย่อหน้า 5: \"every marathon runner today repeats **not an ancient Greek journey but a route designed in early twentieth-century England**.\"\n= นักวิ่งทุกวันนี้วิ่งตาม **ไม่ใช่เส้นทางกรีกโบราณ แต่เป็นเส้นทางที่ออกแบบในอังกฤษ**\n\nและย่อหน้า 4 บอกว่าระยะได้มาจากจุดเริ่มที่ปราสาท Windsor ถึงหน้าที่นั่งราชวงศ์ ไม่ใช่จากเส้นทางโบราณ → ตัวเลือก 4 **ขัดกับบทความ**",
+          "choiceNotes": [
+            "จริง — ย่อหน้า 4: 'a course that began at Windsor Castle'",
+            "จริง — ย่อหน้า 4: 'a course that began at Windsor Castle and ended inside the Olympic stadium'",
+            "จริง — ย่อหน้า 4: Dorando Pietri 'entered the stadium first' และ 'was later disqualified'",
+            "ไม่จริง — ย่อหน้า 5: 'not an ancient Greek journey but a route designed in early twentieth-century England'"
+          ],
+          "tip": "เห็น EXCEPT → หาหลักฐานติ๊กถูกทีละข้อ ข้อที่ขัดกับบทความหรือหาไม่เจอคือคำตอบ"
+        },
+        {
+          "id": "m2r04",
+          "prompt": "The word \"it\" in paragraph 5 refers to _____.",
+          "choices": [
+            "the London distance",
+            "the attention",
+            "the international athletics federation",
+            "Dorando Pietri's struggle"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง)** — ถามว่า **Pronoun (คำสรรพนาม = คำที่ใช้แทนคำนาม)** \"it\" แทนคำนามตัวไหน\n\nย่อหน้า 5: \"**the London distance** gradually became the reference point for later competitions, and in 1921 the international athletics federation **adopted it as the official standard**.\"\n\nวิธีคิด:\n1. ดูกริยา **adopted ... as the official standard** = รับมาใช้เป็น **ระยะมาตรฐานอย่างเป็นทางการ**\n2. ถามว่า \"อะไรถูกนำมาเป็นมาตรฐานได้\" → ต้องเป็น **ระยะทาง**\n3. คำนามที่เป็นระยะทางในประโยคนี้คือ **the London distance** (ระยะทางของลอนดอน)\n\nดังนั้น it = **the London distance**",
+          "choiceNotes": [
+            "ถูก — ระยะทางลอนดอนคือสิ่งที่ถูกนำมาใช้เป็นมาตรฐานในปี 1921",
+            "ผิด — ความสนใจ (attention) ไม่ใช่สิ่งที่จะถูกตั้งเป็นมาตรฐานการแข่งขัน",
+            "ผิด — สหพันธ์กรีฑาเป็นผู้ 'adopted' (ผู้ทำ) ไม่ใช่สิ่งที่ถูกรับมาใช้",
+            "ผิด — การดิ้นรนของ Pietri อยู่ในย่อหน้า 4 และไม่ใช่สิ่งที่ถูกตั้งเป็นมาตรฐาน"
+          ],
+          "tip": "เห็นคำถาม reference → ดูกริยาที่ใช้กับ it (adopted as the standard) แล้วถามว่า 'อะไรถูกทำแบบนี้ได้'"
+        },
+        {
+          "id": "m2r05",
+          "prompt": "What can be inferred about the Olympic marathons held between 1896 and 1908?",
+          "choices": [
+            "They were all exactly 40 kilometres long.",
+            "Their lengths were not identical from one Games to the next.",
+            "They all followed the original route from Marathon to Athens.",
+            "Their distance was set by the international athletics federation."
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน = สรุปสิ่งที่บทความไม่ได้พูดตรง ๆ แต่มีหลักฐานรองรับ)**\n\nหลักฐานในย่อหน้า 3: \"for the next few Olympics **the length was not fixed**; it simply **depended on the course each host city chose**.\"\n= ในโอลิมปิกครั้งต่อ ๆ มา ระยะทาง **ไม่คงที่** ขึ้นอยู่กับเส้นทางที่ **แต่ละเมืองเจ้าภาพเลือก**\n\nถ้าแต่ละเมืองเลือกเส้นทางเอง ระยะทางย่อมไม่เท่ากันในแต่ละครั้ง → ตัวเลือก 2\n\nบทความไม่ได้พูดว่า \"ระยะต่างกัน\" ตรง ๆ แต่สรุปได้จาก **not fixed** และ **each host city chose**",
+          "choiceNotes": [
+            "ผิด — ขัดกับ 'the length was not fixed' (ปี 1896 แค่ 'roughly 40 kilometres' ไม่ใช่ทุกครั้ง)",
+            "ถูก — สรุปได้จาก 'not fixed' และ 'depended on the course each host city chose'",
+            "ผิด — แต่ละเมืองเจ้าภาพเลือกเส้นทางเอง เช่น ปี 1908 เริ่มที่ Windsor Castle ในอังกฤษ",
+            "ผิด — สหพันธ์กรีฑากำหนดระยะมาตรฐานในปี 1921 ซึ่งเป็นหลังช่วงนั้น (ย่อหน้า 5)"
+          ],
+          "tip": "เห็นคำถาม inferred → หาประโยคที่เกี่ยวข้อง แล้วเลือกข้อที่เป็นผลตามมาอย่างมีเหตุผล ตัดข้อที่ขัดกับบทความทิ้ง"
+        }
+      ],
+      "shuffleQuestions": true
+    },
+    {
+      "id": "m2r-p2",
+      "title": "The Subscription Economy",
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "For most of the twentieth century, buying something usually meant paying once and owning it. A customer bought a music album, a software package, or a set of encyclopedias, and the transaction was complete. In recent decades, however, a growing number of companies have adopted a different approach: instead of selling a product once, they charge customers a regular fee, usually monthly or yearly, for continued access. This arrangement is known as the subscription business model.",
+        "The idea itself is not new. Newspapers and magazines have relied on subscribers for centuries, and in many countries milk was once delivered to homes on a regular schedule. What has changed is the range of products sold this way. Today, people subscribe to films and music through streaming services, to software that is updated online, and even to razors, meal kits, and clothing that arrive at their doors.",
+        "For businesses, the main attraction is predictable income. A company that sells a product once must constantly find new buyers, but a subscription company can estimate how much money will arrive each month from existing customers. This stability makes it easier to plan investments and hire staff. Subscriptions also give firms a continuous relationship with their customers. Because companies can see which features subscribers use and which they ignore, they can improve their services and recommend new ones.",
+        "Customers can benefit too. A subscription often lowers the initial cost: rather than paying a large sum for software, a user pays a small amount each month. Subscribers may also receive updates automatically and enjoy a huge library of content that they could never afford to buy outright. Nevertheless, the model has drawbacks. Small monthly payments can add up, and many people keep paying for services they rarely use simply because they forget to cancel. Some critics also point out that subscribers never truly own what they pay for; if they stop paying, they lose access to everything.",
+        "For this reason, the greatest challenge for subscription companies is not attracting customers but keeping them. Businesses use the term \"churn\" for the rate at which subscribers leave, and they work hard to reduce it through discounts, new content, and personalized offers. In the long run, the model rewards companies that keep delivering real value, while those that depend on customers' forgetfulness may find that loyalty disappears as soon as a cheaper alternative appears."
+      ],
+      "questions": [
+        {
+          "id": "m2r06",
+          "prompt": "Which of the following is the best title for the passage?",
+          "choices": [
+            "Paying for Access: The Benefits and Challenges of Subscriptions",
+            "The History of Home Milk Delivery",
+            "Why Customers Should Avoid Subscription Services",
+            "How Streaming Services Changed the Film Industry"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Best title (ชื่อเรื่องที่เหมาะที่สุด)** — ชื่อเรื่องที่ดีต้องครอบคลุม **Main idea (ใจความหลัก)** ของทั้งบทความ ไม่แคบหรือกว้างเกินไป\n\nไล่ดูแต่ละย่อหน้า:\n• ย่อหน้า 1: นิยาม subscription = จ่ายค่าธรรมเนียมประจำเพื่อ **continued access** (ได้ใช้ต่อเนื่อง)\n• ย่อหน้า 2: ไอเดียนี้มีมานาน แต่ตอนนี้ใช้กับสินค้าหลากหลายขึ้น\n• ย่อหน้า 3–4: ข้อดีต่อธุรกิจและลูกค้า และ **drawbacks** (ข้อเสีย)\n• ย่อหน้า 5: ความท้าทายคือการรักษาลูกค้า\n\nบทความพูดทั้ง **ข้อดีและความท้าทาย** ของการจ่ายเพื่อสิทธิ์ใช้งาน → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — ครอบคลุมทั้งนิยาม ข้อดี ข้อเสีย และความท้าทายในการรักษาลูกค้า",
+            "ผิด — แคบเกินไป การส่งนมเป็นแค่ตัวอย่างเดียวในย่อหน้า 2",
+            "ผิด — เอียงข้างเดียวเกินไป บทความบอกทั้งข้อดี ('Customers can benefit too') และข้อเสีย ไม่ได้แนะนำให้เลี่ยง",
+            "ผิด — แคบเกินไป streaming ถูกพูดถึงแค่สั้น ๆ และบทความไม่ได้พูดถึงอุตสาหกรรมภาพยนตร์"
+          ],
+          "tip": "เห็นคำถาม best title → ตัดข้อที่เป็นแค่ตัวอย่างในย่อหน้าเดียว และข้อที่เอียงข้างเดียวทั้งที่บทความพูดสองด้าน"
+        },
+        {
+          "id": "m2r07",
+          "prompt": "According to paragraph 3, why is predictable income useful for businesses?",
+          "choices": [
+            "It allows them to charge higher prices than their competitors.",
+            "It makes it easier for them to plan investments and hire staff.",
+            "It removes the need for them to improve their services.",
+            "It guarantees that customers will never cancel."
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียด = ข้อมูลที่บทความบอกไว้ตรง ๆ)** — ให้กลับไปหาคำตอบในย่อหน้า 3 ตามที่โจทย์บอก\n\nย่อหน้า 3: \"For businesses, the main attraction is **predictable income**. ... **This stability makes it easier to plan investments and hire staff**.\"\n= รายได้ที่คาดการณ์ได้ทำให้ **วางแผนการลงทุนและจ้างพนักงานได้ง่ายขึ้น**\n\nคำว่า **This stability** (ความมั่นคงนี้) ชี้กลับไปที่รายได้ที่คาดการณ์ได้ → ตัวเลือก 2 ตรงกับบทความเกือบคำต่อคำ",
+          "choiceNotes": [
+            "ผิด — บทความไม่ได้พูดถึงการตั้งราคาสูงกว่าคู่แข่งเลย",
+            "ถูก — ย่อหน้า 3: 'This stability makes it easier to plan investments and hire staff'",
+            "ผิด — ขัดกับย่อหน้า 3 ที่บอกว่าบริษัท 'can improve their services' จากข้อมูลลูกค้า",
+            "ผิด — ขัดกับย่อหน้า 4–5 ที่บอกว่าลูกค้ายกเลิกได้และบริษัทต้องพยายามลด 'churn'"
+          ],
+          "tip": "เห็นคำถาม according to paragraph N → กลับไปอ่านย่อหน้านั้น หาคำในโจทย์ (predictable income) แล้วอ่านประโยคถัดไป"
+        },
+        {
+          "id": "m2r08",
+          "prompt": "The word \"outright\" in paragraph 4 is closest in meaning to _____.",
+          "choices": [
+            "completely, with one full payment",
+            "secretly, without permission",
+            "gradually, in small amounts",
+            "from another country"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท = ใช้ข้อความรอบ ๆ คำช่วยเดาความหมาย)**\n\nย่อหน้า 4: \"enjoy a huge library of content that they could never afford to **buy outright**.\"\n= ได้ใช้คลังเนื้อหาขนาดใหญ่ที่ไม่มีทางมีเงินพอจะซื้อ ___\n\nเบาะแส: ย่อหน้านี้เปรียบเทียบ **paying a large sum** (จ่ายเงินก้อนใหญ่) กับ **a small amount each month** (จ่ายทีละน้อยทุกเดือน) แบบสมาชิก\n\nดังนั้น buy outright = ซื้อขาด **จ่ายเต็มจำนวนครั้งเดียวแล้วเป็นเจ้าของ** ซึ่งตรงข้ามกับการจ่ายรายเดือน → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — buy outright = ซื้อขาดด้วยการจ่ายเต็มครั้งเดียว ตรงข้ามกับการจ่ายรายเดือนในย่อหน้าเดียวกัน",
+            "ผิด — บริบทไม่ได้พูดถึงการซื้อแบบลับ ๆ หรือผิดกฎหมาย",
+            "ผิด — ตรงข้ามกับความหมาย การจ่ายทีละน้อยคือแบบสมาชิก ไม่ใช่การซื้อขาด",
+            "ผิด — บริบทไม่ได้พูดถึงการซื้อจากต่างประเทศเลย"
+          ],
+          "tip": "เห็นศัพท์ที่ไม่รู้จัก → หาคู่เปรียบเทียบในย่อหน้า (large sum vs. small amount each month) แล้วดูว่าศัพท์อยู่ฝั่งไหน"
+        },
+        {
+          "id": "m2r09",
+          "prompt": "The word \"it\" in paragraph 5 refers to _____.",
+          "choices": [
+            "the greatest challenge",
+            "the rate at which subscribers leave",
+            "new content",
+            "the subscription model"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง)** — ถามว่า **Pronoun (คำสรรพนาม = คำที่ใช้แทนคำนาม)** \"it\" แทนคำนามตัวไหน\n\nย่อหน้า 5: \"Businesses use the term \"churn\" for **the rate at which subscribers leave**, and they work hard to **reduce it** through discounts, new content, and personalized offers.\"\n\nวิธีคิด:\n1. ดูกริยา **reduce it** = ลดมันลง\n2. ถามว่า \"บริษัทอยากลดอะไร\" → ต้องเป็นสิ่งที่ไม่ดีต่อธุรกิจ\n3. คำนามในประโยคเดียวกันคือ **the rate at which subscribers leave** (อัตราที่สมาชิกเลิกใช้ = churn)\n\nดังนั้น it = **the rate at which subscribers leave**",
+          "choiceNotes": [
+            "ผิด — 'the greatest challenge' อยู่คนละประโยค และบริษัทไม่ได้ 'ลดความท้าทาย' ด้วยส่วนลด",
+            "ถูก — บริษัทพยายามลดอัตราที่สมาชิกเลิกใช้ (churn) ด้วยส่วนลดและข้อเสนอพิเศษ",
+            "ผิด — new content เป็นวิธีที่ใช้ลด it ไม่ใช่สิ่งที่ถูกลด",
+            "ผิด — บริษัทไม่ได้ต้องการลดโมเดลธุรกิจของตัวเอง"
+          ],
+          "tip": "เห็นคำถาม reference → ดูกริยาหน้า it (reduce) แล้วถามว่า 'บริษัทอยากลดอะไร' คำตอบมักอยู่ในประโยคเดียวกัน"
+        },
+        {
+          "id": "m2r10",
+          "prompt": "Why does the author mention newspapers, magazines, and milk delivery in paragraph 2?",
+          "choices": [
+            "To argue that traditional businesses are more reliable than digital ones",
+            "To explain why newspapers are losing subscribers today",
+            "To list the most profitable subscription services of the present day",
+            "To show that the subscription idea existed long before it became widespread"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Author's purpose (จุดประสงค์ของผู้เขียน = ผู้เขียนใส่ข้อมูลนี้มาเพื่ออะไร)**\n\nย่อหน้า 2 เริ่มด้วย **topic sentence (ประโยคใจความ = ประโยคที่บอกเรื่องหลักของย่อหน้า)**: \"**The idea itself is not new.**\" = ไอเดียนี้ไม่ใช่ของใหม่\n\nจากนั้นยกตัวอย่าง: \"Newspapers and magazines have relied on subscribers **for centuries**, and ... milk **was once** delivered...\"\nแล้วต่อด้วย \"**What has changed is the range of products**\" = สิ่งที่เปลี่ยนคือ **ความหลากหลายของสินค้า**\n\nดังนั้นตัวอย่างเหล่านี้มีไว้เพื่อ **แสดงว่าระบบสมาชิกมีมานานแล้ว ก่อนจะแพร่หลายอย่างทุกวันนี้** → ตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — บทความไม่ได้เปรียบเทียบว่าธุรกิจแบบดั้งเดิมน่าเชื่อถือกว่าธุรกิจดิจิทัล",
+            "ผิด — บทความไม่ได้พูดว่าหนังสือพิมพ์กำลังเสียสมาชิก",
+            "ผิด — หนังสือพิมพ์และการส่งนมเป็นตัวอย่างในอดีต ('for centuries', 'was once') ไม่ใช่บริการทำกำไรสูงสุดในปัจจุบัน",
+            "ถูก — สนับสนุน topic sentence 'The idea itself is not new' ก่อนบอกว่าปัจจุบันขยายไปสู่สินค้าหลากหลาย"
+          ],
+          "tip": "เห็นคำถาม why does the author mention → กลับไปหาประโยคใจความ (topic sentence) ของย่อหน้านั้น ตัวอย่างมีไว้สนับสนุนประโยคนั้นเสมอ"
+        }
+      ],
+      "shuffleQuestions": true
+    },
+    {
+      "id": "m2r-p3",
+      "title": "When Reefs Turn White",
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all known marine species. Over the past few decades, however, divers have increasingly reported a disturbing sight: large areas of reef that have turned a ghostly white. This phenomenon, known as coral bleaching, has become one of the clearest signs that ocean ecosystems are under serious stress.",
+        "To understand bleaching, it helps to know that a coral is not a single organism working alone. Inside the tissues of most reef-building corals live microscopic algae called zooxanthellae. The algae use sunlight to produce sugars through photosynthesis, and they pass most of this food to their host. In return, the coral provides the algae with a protected home and with nutrients from its own waste. The algae also give corals much of their brown, green, or golden color. This partnership is so efficient that it allows reefs to thrive in clear tropical waters, which are naturally poor in nutrients.",
+        "The partnership, however, is fragile. When water temperatures stay just one degree Celsius above the usual summer maximum for several weeks, the algae's photosynthetic system begins to break down and release harmful chemicals. To protect itself, the coral expels the algae from its tissues. Without them, the coral's tissue becomes almost transparent, and the white limestone skeleton underneath shows through. Other stresses, such as polluted runoff from the land and unusually low tides that leave corals exposed to the air, can trigger the same response, but heat is by far the most common cause.",
+        "A bleached coral is not dead. It is, however, starving, since it has lost its main source of food. If the water cools within a few weeks, the coral can take in new algae from the surrounding water and gradually regain its color. If the heat continues, the coral is likely to die, and its bare skeleton is soon covered by seaweed. Even corals that survive often grow more slowly and produce fewer offspring for several years afterward.",
+        "Whether a whole reef recovers depends on several factors. New corals usually arrive as tiny larvae that drift in from healthy reefs nearby, and these larvae can only settle on clean, hard surfaces. Fish that graze on seaweed play an important role here, because their constant feeding keeps such surfaces clear. Under favorable conditions, a damaged reef can regain much of its coral cover within ten to fifteen years. Some corals also seem to tolerate heat better after earlier exposure, or they may take in types of algae that are more heat-resistant.",
+        "The difficulty is that recovery takes time, and time is becoming scarce. In the early 1980s, a typical reef experienced a severe bleaching event perhaps once every twenty-five or thirty years. Today, the gap between such events has shortened to about six years in many regions. As a result, many reefs are being struck again before they have fully healed. Scientists therefore stress that local protection, while valuable, cannot replace a reduction in the greenhouse gas emissions that are warming the oceans."
+      ],
+      "questions": [
+        {
+          "id": "m2r11",
+          "prompt": "Which of the following is the best title for the passage?",
+          "choices": [
+            "The Colorful Algae That Live Inside Corals",
+            "How Pollution From the Land Is Destroying Reefs",
+            "Coral Bleaching: Its Causes and the Challenge of Recovery",
+            "Why Coral Reefs Support So Many Marine Species"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Best title (ชื่อเรื่องที่เหมาะที่สุด)** — ชื่อเรื่องที่ดีต้องครอบคลุม **ใจความหลัก (Main idea = ประเด็นสำคัญของทั้งเรื่อง)** ไม่แคบหรือกว้างเกินไป\n\nไล่ดูแต่ละย่อหน้า:\n• ย่อหน้า 1: แนะนำปรากฏการณ์ **coral bleaching** (ปะการังฟอกขาว)\n• ย่อหน้า 2–3: ปะการังอยู่ร่วมกับสาหร่าย และ **ความร้อน** ทำให้ปะการังขับสาหร่ายออก = **สาเหตุ**\n• ย่อหน้า 4–5: ปะการังและแนวปะการัง **ฟื้นตัว (recover)** ได้อย่างไร\n• ย่อหน้า 6: \"**recovery takes time, and time is becoming scarce**\" = การฟื้นตัวใช้เวลา แต่เวลาเหลือน้อยลง\n\nดังนั้นใจความหลักคือ **สาเหตุของการฟอกขาว และความยากของการฟื้นตัว** → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — แคบเกินไป สาหร่ายเป็นแค่เนื้อหาย่อหน้า 2 ส่วนหนึ่งของคำอธิบาย",
+            "ผิด — ย่อหน้า 3 บอกว่ามลพิษเป็นแค่สาเหตุรอง 'heat is by far the most common cause'",
+            "ถูก — ครอบคลุมทั้งสาเหตุ (ย่อหน้า 2–3) และการฟื้นตัวกับปัญหาเรื่องเวลา (ย่อหน้า 4–6)",
+            "ผิด — พูดถึงแค่ประโยคแรกของย่อหน้า 1 ไม่ใช่ใจความหลัก"
+          ],
+          "tip": "เห็นคำถาม best title → สรุปทุกย่อหน้าสั้น ๆ แล้วตัดตัวเลือกที่พูดถึงแค่ย่อหน้าเดียวหรือขัดกับบทความทิ้ง"
+        },
+        {
+          "id": "m2r12",
+          "prompt": "According to paragraph 2, what does the coral give to the algae?",
+          "choices": [
+            "Sugars produced through photosynthesis",
+            "A protected home and nutrients from its waste",
+            "Its brown, green, or golden color",
+            "Sunlight from clear tropical waters"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่ระบุในบทความ)** — คำตอบอยู่ในบทความโดยตรง แค่ต้องหาให้เจอ\n\nย่อหน้า 2: \"In return, **the coral provides the algae with a protected home and with nutrients from its own waste**.\"\n= ในทางกลับกัน ปะการังให้ **ที่อยู่ที่ปลอดภัย** และ **สารอาหารจากของเสียของมัน** แก่สาหร่าย\n\nระวังทิศทาง: provide A with B = ให้ B แก่ A → ผู้ให้คือ **coral** ผู้รับคือ **algae** → ตัวเลือก 2",
+          "choiceNotes": [
+            "ผิด — กลับทิศ: สาหร่ายเป็นผู้สร้างน้ำตาลแล้วส่งให้ปะการัง 'they pass most of this food to their host'",
+            "ถูก — ตรงกับ 'the coral provides the algae with a protected home and with nutrients from its own waste'",
+            "ผิด — กลับทิศ: 'The algae also give corals much of their ... color' สาหร่ายให้สีแก่ปะการัง",
+            "ผิด — แสงแดดมาจากธรรมชาติ ไม่ใช่สิ่งที่ปะการังให้"
+          ],
+          "tip": "เห็นคำถามว่า 'ใครให้อะไรแก่ใคร' → หาประโยคที่มี provide / give แล้วเช็กให้แน่ว่าใครเป็นผู้ให้ ใครเป็นผู้รับ"
+        },
+        {
+          "id": "m2r13",
+          "prompt": "The word \"expels\" in paragraph 3 is closest in meaning to _____.",
+          "choices": [
+            "feeds",
+            "forces out",
+            "protects",
+            "attracts"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — บริบท (Context) คือข้อความรอบ ๆ คำที่ช่วยบอกความหมาย\n\nย่อหน้า 3: \"To protect itself, the coral **expels** the algae from its tissues. **Without them**, the coral's tissue becomes almost transparent...\"\n= เพื่อปกป้องตัวเอง ปะการัง ___ สาหร่ายออกจากเนื้อเยื่อ **เมื่อไม่มีสาหร่ายแล้ว** เนื้อเยื่อก็เกือบใส\n\nเบาะแส: คำว่า **from its tissues** (ออกจากเนื้อเยื่อ) และ **Without them** (ไม่มีสาหร่ายแล้ว) แสดงว่าสาหร่ายถูกทำให้ออกไป\n\nexpel = ขับออก ไล่ออก → **forces out**",
+          "choiceNotes": [
+            "ผิด — feeds = ให้อาหาร ขัดกับ 'Without them' ที่บอกว่าสาหร่ายไม่อยู่แล้ว",
+            "ถูก — forces out = บังคับให้ออกไป ตรงกับ 'from its tissues' และ 'Without them'",
+            "ผิด — protects = ปกป้อง ปะการังปกป้องตัวเอง (itself) ไม่ใช่ปกป้องสาหร่าย",
+            "ผิด — attracts = ดึงดูดเข้ามา ความหมายตรงข้าม"
+          ],
+          "tip": "เห็นคำถามศัพท์ → แทนตัวเลือกลงในประโยคแล้วอ่านประโยคถัดไป ('Without them') ว่าสอดคล้องกันหรือไม่"
+        },
+        {
+          "id": "m2r14",
+          "prompt": "The word \"they\" in paragraph 2 refers to _____.",
+          "choices": [
+            "the reef-building corals",
+            "the algae",
+            "the tissues",
+            "the sugars"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง)** — ถามว่าคำสรรพนาม (Pronoun = คำที่ใช้แทนคำนาม) อย่าง **they** แทนอะไร\n\nประโยค: \"**The algae** use sunlight to produce sugars through photosynthesis, and **they** pass most of this food to their host.\"\n= สาหร่ายใช้แสงแดดสร้างน้ำตาลด้วยการสังเคราะห์แสง และ **พวกมัน** ส่งอาหารส่วนใหญ่ให้ **host (ผู้ให้ที่อาศัย)** ของพวกมัน\n\nวิธีหา: they อยู่ในประโยคเดียวกับ **The algae** ซึ่งเป็นประธานของส่วนแรก และผู้ที่ 'ส่งอาหารให้ host' ต้องเป็นผู้ที่สร้างอาหาร คือ **สาหร่าย** (host = ปะการัง) → ตัวเลือก 2",
+          "choiceNotes": [
+            "ผิด — ปะการังคือ 'host' ผู้รับอาหาร ไม่ใช่ผู้ส่งอาหาร",
+            "ถูก — สาหร่ายเป็นผู้สร้างน้ำตาลและส่งอาหารให้ปะการัง",
+            "ผิด — เนื้อเยื่อเป็นที่อยู่ของสาหร่าย สร้างอาหารเองไม่ได้",
+            "ผิด — sugars คือ 'this food' เอง จะส่งตัวเองไม่ได้"
+          ],
+          "tip": "เห็น they/it → ลองแทนคำตอบกลับเข้าไปในประโยค ถ้าอ่านแล้วความหมายถูกต้อง = คำตอบ"
+        },
+        {
+          "id": "m2r15",
+          "prompt": "According to paragraph 4, what happens if the water cools within a few weeks after bleaching?",
+          "choices": [
+            "The coral's skeleton is covered by seaweed.",
+            "The coral dies but leaves its skeleton behind.",
+            "The coral immediately produces more offspring than before.",
+            "The coral can take in new algae and slowly regain its color."
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่ระบุในบทความ)**\n\nย่อหน้า 4: \"**If the water cools within a few weeks**, the coral can **take in new algae** from the surrounding water and **gradually regain its color**.\"\n= ถ้าน้ำเย็นลงภายในไม่กี่สัปดาห์ ปะการังสามารถ **รับสาหร่ายใหม่** จากน้ำรอบ ๆ และ **ค่อย ๆ กลับมามีสี**\n\ngradually = ค่อย ๆ ≈ **slowly** → ตัวเลือก 4\n\nระวัง: ย่อหน้าเดียวกันมีเงื่อนไข **If the heat continues** (ถ้ายังร้อนต่อ) ซึ่งเป็นอีกกรณีหนึ่ง",
+          "choiceNotes": [
+            "ผิด — นี่คือผลของกรณี 'If the heat continues' (ร้อนต่อไป) ไม่ใช่กรณีน้ำเย็นลง",
+            "ผิด — ปะการังตายเกิดในกรณี 'If the heat continues' เช่นกัน",
+            "ผิด — ขัดกับบทความ ที่บอกว่าแม้รอดก็ 'produce fewer offspring' (มีลูกน้อยลง)",
+            "ถูก — ตรงกับ 'take in new algae ... and gradually regain its color'"
+          ],
+          "tip": "เห็นคำถามที่มีเงื่อนไข (if ...) → หาประโยคที่ขึ้นต้นด้วยเงื่อนไขเดียวกันเป๊ะ อย่าสับสนกับเงื่อนไขอื่นในย่อหน้าเดียวกัน"
+        },
+        {
+          "id": "m2r16",
+          "prompt": "According to paragraph 3, all of the following can cause corals to bleach EXCEPT _____.",
+          "choices": [
+            "water that stays warmer than normal for several weeks",
+            "polluted runoff from the land",
+            "fish that graze on seaweed",
+            "unusually low tides"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **NOT/EXCEPT (หาข้อที่ไม่จริงหรือไม่ได้กล่าวถึง)** — ตัวเลือก 3 ข้อจะอยู่ในบทความ อีก 1 ข้อไม่ใช่\n\nย่อหน้า 3 ระบุสาเหตุไว้:\n• \"When **water temperatures stay just one degree Celsius above the usual summer maximum for several weeks**\" → ตัวเลือก 1\n• \"**polluted runoff from the land**\" → ตัวเลือก 2\n• \"**unusually low tides** that leave corals exposed to the air\" → ตัวเลือก 4\n\nส่วน **fish that graze on seaweed** (ปลาที่กินสาหร่ายทะเล) อยู่ในย่อหน้า 5 และเป็นสิ่งที่ **ช่วย** การฟื้นตัว ไม่ใช่สาเหตุของการฟอกขาว → ตัวเลือก 3",
+          "choiceNotes": [
+            "จริง — ย่อหน้า 3 บอกว่าน้ำอุ่นกว่าปกติ 1 องศาหลายสัปดาห์ทำให้ฟอกขาว",
+            "จริง — 'polluted runoff from the land' เป็นหนึ่งใน 'Other stresses'",
+            "ไม่จริง — ปลากินสาหร่ายอยู่ในย่อหน้า 5 และช่วยให้แนวปะการังฟื้นตัว ไม่ได้ทำให้ฟอกขาว",
+            "จริง — 'unusually low tides that leave corals exposed to the air'"
+          ],
+          "tip": "เห็น EXCEPT → ติ๊กถูกตัวเลือกที่เจอในย่อหน้าที่โจทย์ระบุทีละข้อ ข้อที่มาจากย่อหน้าอื่นหรือมีบทบาทตรงข้าม = คำตอบ"
+        },
+        {
+          "id": "m2r17",
+          "prompt": "The word \"scarce\" in paragraph 6 is closest in meaning to _____.",
+          "choices": [
+            "valuable",
+            "limited",
+            "wasted",
+            "predictable"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)**\n\nย่อหน้า 6: \"recovery takes time, and time is becoming **scarce**.\" ประโยคต่อมาบอกว่า ช่วงห่างระหว่างการฟอกขาวรุนแรง **หดสั้นลง (has shortened)** จาก 25–30 ปีเหลือ **about six years**\n= การฟื้นตัวต้องใช้เวลา แต่เวลา ___ ลงเรื่อย ๆ\n\nเบาะแส: เวลาระหว่างแต่ละครั้ง **สั้นลง** → เวลาที่มีให้ฟื้นตัว **มีน้อย / ไม่พอ**\n\nscarce = ขาดแคลน มีน้อย → **limited**",
+          "choiceNotes": [
+            "ผิด — valuable = มีค่า แม้เวลาจะมีค่า แต่บริบทเน้นว่าเวลา 'สั้นลง' ไม่ใช่ 'มีค่ามากขึ้น'",
+            "ถูก — limited = มีจำกัด ตรงกับเวลาที่หดจาก 25–30 ปีเหลือ 6 ปี",
+            "ผิด — wasted = สูญเปล่า บทความไม่ได้บอกว่ามีใครทำให้เวลาเสียเปล่า",
+            "ผิด — predictable = คาดเดาได้ ไม่เกี่ยวกับการที่เวลาน้อยลง"
+          ],
+          "tip": "เห็นคำถามศัพท์ → อ่านประโยคถัดไปที่ให้ตัวอย่าง/ตัวเลข (shortened ... six years) จะบอกทิศทางความหมาย"
+        },
+        {
+          "id": "m2r18",
+          "prompt": "Which of the following best expresses the meaning of the sentence \"This partnership is so efficient that it allows reefs to thrive in clear tropical waters, which are naturally poor in nutrients.\" in paragraph 2?",
+          "choices": [
+            "Because the coral and algae work together so well, reefs can grow well even in tropical waters that have little food.",
+            "Clear tropical waters are rich in nutrients, so corals do not need help from algae.",
+            "Reefs are found only in tropical waters because the algae cannot live anywhere else.",
+            "The partnership between coral and algae makes tropical waters clearer and richer in nutrients."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Sentence simplification (การถอดความประโยค = เลือกประโยคที่ความหมายเหมือนเดิมแต่ง่ายกว่า)**\n\nแยกประโยคเป็นส่วน:\n• \"This partnership is **so efficient that** ...\" = ความร่วมมือนี้ **มีประสิทธิภาพมากจน** ... (so ... that = มากจน... เป็นเหตุและผล)\n• \"it allows reefs to **thrive** in clear tropical waters\" = ทำให้แนวปะการัง **เจริญเติบโตได้ดี** ในน้ำเขตร้อนที่ใส\n• \"which are **naturally poor in nutrients**\" = ซึ่งโดยธรรมชาติ **มีสารอาหารน้อย**\n\nสรุป: เพราะปะการังกับสาหร่ายร่วมมือกันดีมาก แนวปะการังจึงเติบโตได้ดีแม้ในน้ำที่มีอาหารน้อย → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — คงครบทั้งเหตุ (ร่วมมือกันดี) และผล (เติบโตได้แม้น้ำมีอาหารน้อย)",
+            "ผิด — ขัดกับประโยคเดิมที่บอกว่า 'poor in nutrients' (มีสารอาหารน้อย)",
+            "ผิด — ประโยคเดิมไม่ได้บอกว่าแนวปะการังพบได้ 'เฉพาะ' ในเขตร้อน หรือสาหร่ายอยู่ที่อื่นไม่ได้",
+            "ผิด — ความร่วมมือไม่ได้ทำให้น้ำมีสารอาหารมากขึ้น น้ำยังคง 'poor in nutrients'"
+          ],
+          "tip": "เห็นคำถามถอดความประโยค → หาเหตุและผล (so ... that / because) ในประโยคเดิม แล้วตัดตัวเลือกที่กลับความหมายหรือเพิ่มข้อมูลใหม่ เช่น 'only'"
+        },
+        {
+          "id": "m2r19",
+          "prompt": "What can be inferred from paragraphs 5 and 6 about many reefs today?",
+          "choices": [
+            "They are likely to bleach again before they regain much of their coral cover.",
+            "They no longer need fish that graze on seaweed in order to recover.",
+            "They recover faster now than they did in the early 1980s.",
+            "They will be fully protected if local protection is increased."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน = สรุปสิ่งที่บทความไม่ได้พูดตรง ๆ แต่เข้าใจได้จากข้อมูล)**\n\nนำสองข้อมูลมาต่อกัน:\n• ย่อหน้า 5: \"a damaged reef can regain much of its coral cover within **ten to fifteen years**\" = ต้องใช้เวลา **10–15 ปี** จึงฟื้นตัว\n• ย่อหน้า 6: \"the gap between such events has shortened to **about six years**\" = การฟอกขาวรุนแรงเกิดซ้ำทุก **ประมาณ 6 ปี**\n\n6 ปี < 10–15 ปี → แนวปะการังจะถูกฟอกขาวอีกครั้ง **ก่อน** ที่จะฟื้นตัวเสร็จ (ย่อหน้า 6 ก็บอกว่า \"being struck again before they have fully healed\") → ตัวเลือก 1",
+          "choiceNotes": [
+            "ถูก — เวลาฟื้นตัว 10–15 ปี นานกว่าช่วงห่างการฟอกขาว 6 ปี",
+            "ผิด — ย่อหน้า 5 บอกว่าปลากินสาหร่าย 'play an important role' ในการฟื้นตัว",
+            "ผิด — บทความไม่ได้บอกว่าฟื้นตัวเร็วขึ้น บอกแค่ว่าการฟอกขาวเกิดถี่ขึ้น",
+            "ผิด — ขัดกับย่อหน้า 6 'local protection ... cannot replace a reduction in the greenhouse gas emissions'"
+          ],
+          "tip": "เห็นคำถาม infer จากสองย่อหน้า → หาตัวเลขในแต่ละย่อหน้าแล้วเปรียบเทียบกัน คำตอบมักมาจากการต่อข้อมูลสองจุดเข้าด้วยกัน"
+        },
+        {
+          "id": "m2r20",
+          "prompt": "Why does the author mention fish that graze on seaweed in paragraph 5?",
+          "choices": [
+            "To give an example of animals that are harmed by coral bleaching",
+            "To explain why seaweed is a major cause of coral bleaching",
+            "To show that fish depend on algae for their color",
+            "To show how they help create conditions that allow new corals to settle"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Rhetorical purpose (จุดประสงค์ของผู้เขียน = ผู้เขียนพูดถึงสิ่งนี้เพื่ออะไร)**\n\nย่อหน้า 5: \"these larvae can only settle on **clean, hard surfaces**. Fish that graze on seaweed play an important role here, **because their constant feeding keeps such surfaces clear**.\"\n= ตัวอ่อนปะการังเกาะได้เฉพาะพื้นผิวแข็งที่ **สะอาด** ปลาที่กินสาหร่ายทะเลมีบทบาทสำคัญ **เพราะการกินอย่างต่อเนื่องทำให้พื้นผิวสะอาด**\n\nดังนั้นผู้เขียนพูดถึงปลาเพื่อ **อธิบายว่าปลาช่วยเตรียมพื้นที่ให้ปะการังใหม่มาเกาะได้** → ตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — บทความไม่ได้บอกว่าปลาได้รับผลกระทบจากการฟอกขาว",
+            "ผิด — สาหร่ายทะเล (seaweed) ขึ้นคลุม 'หลัง' ปะการังตาย ไม่ใช่สาเหตุของการฟอกขาว",
+            "ผิด — สีมาจากสาหร่ายในปะการัง (ย่อหน้า 2) ไม่เกี่ยวกับปลา",
+            "ถูก — ตรงกับ 'their constant feeding keeps such surfaces clear' ซึ่งตัวอ่อนต้องใช้เกาะ"
+          ],
+          "tip": "เห็น 'Why does the author mention X?' → อ่านประโยคที่มี X และประโยครอบ ๆ แล้วหาคำเชื่อม because / for example ที่บอกหน้าที่ของ X"
+        }
+      ],
+      "shuffleQuestions": true
+    },
+    {
+      "id": "m2r-p4",
+      "title": "Rethinking the Bystander Effect",
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "On a March night in 1964, a young woman named Kitty Genovese was attacked and killed outside her apartment building in Queens, New York. Two weeks later, The New York Times reported that thirty-eight respectable neighbors had watched or heard the attack and that not one of them had called the police until it was over. The story shocked the nation. Commentators blamed big-city life, which, they claimed, had made people cold and indifferent to the suffering of strangers.",
+        "Two young psychologists, John Darley and Bibb Latané, suspected a different explanation. In a 1968 experiment, students talked with other participants over an intercom, believing that each person was in a separate room. Suddenly one voice, which was actually a recording, appeared to suffer a seizure. When students believed they were the only listener, about 85 percent went for help before the seizure ended. When they thought four others could also hear, only 31 percent did. Darley and Latané called this pattern the bystander effect and argued that it arises from a \"diffusion of responsibility\": the more people present, the less each one feels personally obliged to act.",
+        "[A] A second process seemed to make matters worse. [B] In one study, participants were filling out questionnaires when smoke began to pour into the room through a wall vent. [C] Three-quarters of those who were alone reported the smoke within a few minutes, but when two calm strangers, secretly working with the researchers, simply kept on writing, only one participant in ten did so. [D] Many of the others later explained that they had decided the smoke must be harmless.",
+        "For decades, the bystander effect was taught as one of the best-established findings in social psychology. In recent years, however, researchers have begun to qualify it. A 2007 review of the historical records concluded that the Genovese story had been greatly exaggerated: far fewer than thirty-eight people had actually seen the attack, most had only heard noises, and some of them did try to help. In addition, a 2011 analysis that combined the results of more than one hundred studies found that the effect becomes considerably weaker when an emergency is clearly dangerous, perhaps because an obvious threat removes the uncertainty that leads people to hold back.",
+        "The most striking challenge came in 2020, when a team led by Richard Philpot examined security camera footage of real public conflicts, such as fights and heated arguments, in three cities: Lancaster in Britain, Amsterdam, and Cape Town. In about nine out of ten incidents, at least one bystander stepped in, for instance by calming an aggressor or pulling people apart. Rather than reducing the chance of help, a larger crowd actually increased the likelihood that someone would intervene. Bystanders, it seems, are not so passive after all.",
+        "None of this means that Darley and Latané were wrong. Their experiments showed that a single individual in a group is less likely to act than a person who is alone, and that finding has largely held up. What the newer studies reveal is that a group as a whole may still provide help, since it takes only one person to step forward. The real lesson, then, is not that crowds are cold but that responsibility can easily drift away. Anyone who needs help in an emergency can resist that drift simply by pointing to one particular person and asking him or her directly to call for assistance."
+      ],
+      "questions": [
+        {
+          "id": "m2r21",
+          "prompt": "What is the main purpose of the passage?",
+          "choices": [
+            "To argue that people in large cities are less helpful than people in small towns",
+            "To describe how a well-known finding in psychology developed and how later research has refined it",
+            "To prove that the newspaper report about Kitty Genovese was completely invented",
+            "To teach readers how to give first aid during a medical emergency"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Main idea / Purpose (ใจความหลัก / จุดประสงค์ของผู้เขียน)** — ต้องมองภาพรวมทุกย่อหน้า ไม่ใช่ย่อหน้าเดียว\n\nไล่โครงสร้างบทความ:\n• ย่อหน้า 1–3: เหตุการณ์ Kitty Genovese และการทดลองของ Darley กับ Latané ที่ทำให้เกิดแนวคิด **bystander effect** (ปรากฏการณ์ผู้เห็นเหตุการณ์ = ยิ่งคนเยอะ ยิ่งไม่มีใครช่วย)\n• ย่อหน้า 4: \"researchers have begun to **qualify** it\" = นักวิจัยเริ่ม **ปรับแก้/จำกัดขอบเขต** แนวคิดนี้\n• ย่อหน้า 5–6: งานวิจัยปี 2020 และข้อสรุปว่า \"None of this means that Darley and Latané were wrong\"\n\nดังนั้นจุดประสงค์คือ **เล่าว่าแนวคิดนี้เกิดขึ้นอย่างไร และงานวิจัยภายหลังปรับแก้ให้ละเอียดขึ้นอย่างไร**",
+          "choiceNotes": [
+            "ผิด — ความเห็นเรื่องชีวิตในเมืองใหญ่เป็นของ 'Commentators' ในย่อหน้า 1 ซึ่ง Darley และ Latané ไม่เห็นด้วย ('a different explanation')",
+            "ถูก — ครอบคลุมทั้งส่วนที่เล่าที่มาของแนวคิด (ย่อหน้า 1–3) และงานวิจัยที่ปรับแก้ (ย่อหน้า 4–6)",
+            "ผิด — บทความบอกว่าข่าว 'greatly exaggerated' (เกินจริงมาก) ไม่ใช่แต่งขึ้นทั้งหมด และไม่ได้มีจุดประสงค์หลักเพื่อพิสูจน์เรื่องนี้",
+            "ผิด — บทความไม่ได้สอนการปฐมพยาบาล มีแค่คำแนะนำสั้น ๆ ในประโยคสุดท้าย"
+          ],
+          "tip": "เห็นคำถาม main purpose → เลือกตัวที่ครอบคลุมทุกย่อหน้า ตัดตัวที่ใช้คำแรงเกิน เช่น prove, completely"
+        },
+        {
+          "id": "m2r22",
+          "prompt": "According to paragraph 1, how did commentators explain the neighbors' failure to act?",
+          "choices": [
+            "They blamed the effects of living in a big city.",
+            "They blamed the police for arriving too slowly.",
+            "They claimed that the neighbors had not heard the attack.",
+            "They claimed that the newspaper had exaggerated the story."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกตรง ๆ)**\n\nย่อหน้าที่ 1: \"Commentators **blamed big-city life**, which, they claimed, had made people **cold and indifferent** to the suffering of strangers.\"\n= นักวิจารณ์ **โทษชีวิตในเมืองใหญ่** ซึ่งพวกเขาอ้างว่าทำให้ผู้คน **เย็นชาและไม่แยแส** ต่อความทุกข์ของคนแปลกหน้า\n\n**big-city life** = ชีวิตในเมืองใหญ่ → ตรงกับ **living in a big city**",
+          "choiceNotes": [
+            "ถูก — 'Commentators blamed big-city life'",
+            "ผิด — บทความไม่ได้กล่าวโทษตำรวจเลย พูดแค่ว่าไม่มีใครโทรแจ้งตำรวจ",
+            "ผิด — ข่าวในย่อหน้า 1 บอกว่าเพื่อนบ้าน 'had watched or heard the attack' (เห็นหรือได้ยิน)",
+            "ผิด — ข้อมูลว่าข่าวเกินจริงมาจาก 'A 2007 review' ในย่อหน้า 4 ไม่ใช่จากนักวิจารณ์ในปี 1964"
+          ],
+          "tip": "เห็นคำถามระบุผู้พูด (commentators) → หาประโยคที่มีผู้พูดคนนั้นเป็นประธาน ระวังตัวลวงที่ยกข้อมูลจากย่อหน้าอื่น"
+        },
+        {
+          "id": "m2r23",
+          "prompt": "The word \"obliged\" in paragraph 2 is closest in meaning to _____.",
+          "choices": [
+            "tempted",
+            "required",
+            "surprised",
+            "permitted"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — บริบท (context) คือข้อความรอบ ๆ ที่ช่วยบอกความหมาย\n\nประโยค: \"...it arises from a \"**diffusion of responsibility**\": the more people present, the less each one feels personally **obliged** to act.\"\n= มันเกิดจาก 'การกระจายความรับผิดชอบ' — ยิ่งมีคนอยู่มาก แต่ละคนก็ยิ่งรู้สึกว่าตัวเอง ___ ต้องลงมือทำน้อยลง\n\nเบาะแส: เครื่องหมาย **colon ( : )** บอกว่าส่วนหลังอธิบาย **responsibility (ความรับผิดชอบ)** ที่ถูกแบ่งไป → คนรู้สึกว่า '**มีหน้าที่ / จำเป็นต้อง**' ทำน้อยลง\n\nobliged = มีพันธะ ต้องทำ → **required** (ถูกกำหนดให้ต้องทำ)",
+          "choiceNotes": [
+            "ผิด — tempted = อยากทำ ถูกล่อใจ เป็นเรื่องความต้องการ ไม่ใช่ความรับผิดชอบ",
+            "ถูก — required = ต้องทำ ตรงกับแนวคิด 'responsibility' ก่อนหน้า",
+            "ผิด — surprised = ประหลาดใจ ใส่แทนแล้วประโยคไม่มีความหมาย ('feels surprised to act')",
+            "ผิด — permitted = ได้รับอนุญาต เป็นเรื่องสิทธิ์ ไม่ใช่หน้าที่ ไม่มีใครห้ามผู้เข้าร่วมไม่ให้ช่วย"
+          ],
+          "tip": "เห็นศัพท์อยู่หลัง colon ( : ) → ย้อนดูคำก่อน colon (responsibility) ซึ่งมักบอกทิศทางความหมาย"
+        },
+        {
+          "id": "m2r24",
+          "prompt": "According to paragraph 2, all of the following are true of the 1968 intercom experiment EXCEPT _____.",
+          "choices": [
+            "the participants communicated with one another through an intercom",
+            "the person having the seizure was sitting in the same room as the participants",
+            "fewer participants went for help when they believed others could also hear",
+            "the voice of the person having the seizure had been recorded in advance"
+          ],
+          "answer": 2,
+          "explanation": "คำถามแบบ **EXCEPT (ยกเว้น = หาข้อที่ไม่จริง)** — หาหลักฐานยืนยันให้ได้ 3 ตัวเลือก ตัวที่เหลือคือคำตอบ\n\nย่อหน้าที่ 2:\n• \"students talked with other participants **over an intercom**, believing that each person was **in a separate room**\" = คุยกันผ่านอินเตอร์คอม โดยเชื่อว่าแต่ละคนอยู่ **คนละห้อง**\n• \"one voice, which was **actually a recording**\" = เสียงนั้น **จริง ๆ แล้วเป็นเสียงที่อัดไว้**\n\nตัวเลือก 2 บอกว่าคนที่ชักอยู่ **ห้องเดียวกัน** กับผู้เข้าร่วม → ขัดกับ 'separate room' และขัดกับการที่มันเป็นแค่เสียงอัด → **ไม่จริง**",
+          "choiceNotes": [
+            "จริง — 'students talked with other participants over an intercom'",
+            "ไม่จริง — ผู้เข้าร่วมเชื่อว่าทุกคนอยู่ 'in a separate room' และเสียงนั้นเป็นเพียง 'a recording'",
+            "จริง — อยู่คนเดียวช่วย 85% แต่เมื่อคิดว่ามีอีก 4 คนได้ยิน ช่วยเพียง 31%",
+            "จริง — 'one voice, which was actually a recording'"
+          ],
+          "tip": "เห็น EXCEPT → ติ๊กตัวเลือกที่มีหลักฐานในบทความทีละข้อ ตัวที่ขัดกับคำในบทความ (separate ↔ same) คือคำตอบ"
+        },
+        {
+          "id": "m2r25",
+          "prompt": "The word \"those\" in paragraph 3 refers to _____.",
+          "choices": [
+            "strangers",
+            "participants",
+            "questionnaires",
+            "researchers"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (คำอ้างอิง — คำที่ใช้แทนคำนามที่พูดถึงไปแล้ว)** วิธีคือหาคำนามก่อนหน้า แล้วลองแทนค่า\n\nประโยค: \"Three-quarters of **those** who were **alone** reported the smoke within a few minutes...\"\n= สามในสี่ของ **___** ที่อยู่ **คนเดียว** รายงานเรื่องควันภายในไม่กี่นาที\n\nเบาะแส:\n• ประโยคก่อนหน้า: \"**participants** were filling out questionnaires when smoke began to pour into the room\"\n• คนที่ 'อยู่คนเดียว' และ 'รายงานควัน' ต้องเป็น **ผู้เข้าร่วมการทดลอง**\n• ท้ายประโยคเดียวกันยังเปรียบเทียบกับ \"only one **participant** in ten\"\n\nแทนค่า: the **participants** who were alone → ความหมายถูกต้อง",
+          "choiceNotes": [
+            "ผิด — strangers คือหน้าม้าที่ทำงานให้นักวิจัย ซึ่งตั้งใจ 'kept on writing' ไม่ได้รายงานควัน",
+            "ถูก — ผู้เข้าร่วมคือคนที่อาจอยู่คนเดียวในห้องและเป็นผู้รายงานควัน",
+            "ผิด — แบบสอบถามเป็นสิ่งของ ไม่สามารถ 'อยู่คนเดียว' หรือรายงานควันได้",
+            "ผิด — นักวิจัยเป็นผู้จัดการทดลอง ไม่ได้อยู่ในห้องที่มีควัน"
+          ],
+          "tip": "เห็นคำถาม reference → นำแต่ละตัวเลือกไปแทนที่คำนั้นในประโยค ตัวที่ทำ 'กริยา' ในประโยคได้จริงคือคำตอบ"
+        },
+        {
+          "id": "m2r26",
+          "prompt": "According to paragraph 5, what did Richard Philpot's team find?",
+          "choices": [
+            "Bystanders stepped in during only about one in ten conflicts.",
+            "Larger crowds made it less likely that anyone would help.",
+            "Someone helped in most incidents, and help was more likely when more people were present.",
+            "The results were very different in each of the three cities."
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกตรง ๆ)**\n\nย่อหน้าที่ 5 มีผลการวิจัยสองจุด:\n• \"In about **nine out of ten** incidents, at least one bystander **stepped in**\" = ประมาณ **9 ใน 10** เหตุการณ์ มีผู้เห็นเหตุการณ์อย่างน้อยหนึ่งคน **เข้าไปช่วย** → 'most incidents'\n• \"a **larger crowd** actually **increased the likelihood** that someone would intervene\" = ฝูงชนที่ **ใหญ่ขึ้น** กลับ **เพิ่มโอกาส** ที่จะมีคนเข้าไปช่วย\n\n**intervene** = เข้าไปแทรกแซง/ช่วย → ตัวเลือก 3 รวมทั้งสองจุดไว้ถูกต้อง",
+          "choiceNotes": [
+            "ผิด — สลับตัวเลข บทความบอก 'nine out of ten' ไม่ใช่ one in ten (one in ten มาจากการทดลองเรื่องควันในย่อหน้า 3)",
+            "ผิด — ตรงข้ามกับ 'a larger crowd actually increased the likelihood'",
+            "ถูก — 'nine out of ten incidents' + 'a larger crowd ... increased the likelihood'",
+            "ผิด — บทความไม่ได้กล่าวถึงความแตกต่างระหว่างสามเมือง"
+          ],
+          "tip": "เห็นตัวเลขในตัวเลือก → ตรวจว่าเป็นตัวเลขจากย่อหน้าที่ถามจริง ระวังตัวลวงที่ยกตัวเลขจากย่อหน้าอื่นมา"
+        },
+        {
+          "id": "m2r27",
+          "prompt": "The word \"qualify\" in paragraph 4 is closest in meaning to _____.",
+          "choices": [
+            "praise",
+            "repeat",
+            "modify",
+            "abandon"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — ระวัง! qualify ที่คุ้นเคยแปลว่า 'มีคุณสมบัติ/ผ่านเกณฑ์' แต่ในบริบทนี้ความหมายต่างออกไป\n\nประโยค: \"For decades, the bystander effect was taught as one of the best-established findings... **In recent years, however,** researchers have begun to **qualify** it.\"\n= หลายสิบปีมันถูกสอนว่าเป็นข้อค้นพบที่มั่นคงที่สุด... **แต่** ช่วงหลังนักวิจัยเริ่ม ___ มัน\n\nประโยคถัดไปบอกว่าทำอะไร:\n• ข่าว Genovese \"greatly exaggerated\" (เกินจริง)\n• ผลจะ \"**considerably weaker**\" (อ่อนลงมาก) **เมื่อ** เหตุฉุกเฉินอันตรายชัดเจน\n\nคือ **จำกัดขอบเขต/ปรับแก้** ไม่ใช่ล้มทั้งหมด (ย่อหน้า 6: \"None of this means that Darley and Latané were wrong\") → qualify = **modify** (ปรับแก้)",
+          "choiceNotes": [
+            "ผิด — praise = ชื่นชม ขัดกับคำว่า however ที่บอกการเปลี่ยนทิศทาง",
+            "ผิด — repeat = ทำซ้ำ บทความไม่ได้เล่าว่าทำการทดลองเดิมซ้ำ แต่บอกข้อจำกัดใหม่",
+            "ถูก — modify = ปรับแก้ ตรงกับการพบว่าผล 'considerably weaker' ในบางสถานการณ์",
+            "ผิด — abandon = ทิ้งไปเลย แรงเกิน ย่อหน้า 6 ยืนยันว่า 'that finding has largely held up'"
+          ],
+          "tip": "เห็นศัพท์คุ้นตาในคำถาม vocabulary → อย่าตอบตามความหมายที่จำได้ ให้อ่านประโยคถัดไปที่ขยายความ แล้วตัดตัวที่แรงเกิน (abandon)"
+        },
+        {
+          "id": "m2r28",
+          "prompt": "What can be inferred from paragraph 4 about people who witness an obviously dangerous emergency?",
+          "choices": [
+            "They usually run away from the scene as quickly as possible.",
+            "They always wait for someone else to act before they help.",
+            "They are less likely to tell themselves that nothing serious is happening.",
+            "They are usually people who have received medical training."
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน — สรุปสิ่งที่บทความไม่ได้บอกตรง ๆ แต่มีหลักฐานรองรับ)**\n\nย่อหน้าที่ 4: \"...the effect becomes considerably weaker when an emergency is **clearly dangerous**, perhaps because an **obvious threat removes the uncertainty** that leads people to hold back.\"\n= ผลนี้จะอ่อนลงมากเมื่อเหตุฉุกเฉิน **อันตรายอย่างชัดเจน** อาจเพราะ **ภัยที่เห็นชัดขจัดความไม่แน่ใจ** ที่ทำให้คนลังเล\n\nเชื่อมกับย่อหน้า 3: คนที่ไม่แน่ใจจะ \"decided the smoke must be harmless\" (สรุปเองว่าไม่มีอันตราย)\n\nถ้าความไม่แน่ใจ **หายไป** → คนก็ **มีแนวโน้มน้อยลง** ที่จะบอกตัวเองว่า 'ไม่มีอะไรร้ายแรง'",
+          "choiceNotes": [
+            "ผิด — บทความไม่ได้พูดถึงการหนีออกจากที่เกิดเหตุ",
+            "ผิด — ตรงข้าม ผลของ bystander effect 'considerably weaker' และคำว่า always แรงเกิน",
+            "ถูก — 'an obvious threat removes the uncertainty' → ไม่สรุปว่าไม่มีอะไรเกิดขึ้น",
+            "ผิด — ไม่มีการกล่าวถึงการฝึกด้านการแพทย์เลย"
+          ],
+          "tip": "เห็นคำถาม inference → หาคำว่า because/perhaps because ในย่อหน้า แล้วต่อยอดเพียงหนึ่งขั้น ตัดข้อที่มี always หรือข้อมูลที่บทความไม่ได้พูดถึง"
+        },
+        {
+          "id": "m2r29",
+          "prompt": "Look at the four positions [A], [B], [C], [D] in paragraph 3. Where would the following sentence best fit? \"Known as 'pluralistic ignorance,' it occurs when people who are unsure whether an emergency is real look to others for clues and conclude from their calm faces that nothing is wrong.\"",
+          "choices": [
+            "[A]",
+            "[B]",
+            "[C]",
+            "[D]"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Sentence insertion (การแทรกประโยค)** — หาคำเชื่อมโยงในประโยคที่ต้องแทรก แล้วดูว่าต้องตามหลังอะไร\n\nเบาะแสสำคัญ: \"Known as 'pluralistic ignorance,' **it** occurs when...\" = **มัน** ถูกเรียกว่า 'ความไม่รู้ร่วมของกลุ่ม' และเกิดขึ้นเมื่อ...\n→ **it** ต้องอ้างถึง 'กระบวนการ' บางอย่างที่เพิ่งพูดถึงในประโยคก่อนหน้า\n\nประโยคก่อน [B]: \"**A second process** seemed to make matters worse.\" = **กระบวนการที่สอง** ดูเหมือนทำให้เรื่องแย่ลง\n→ it = a second process พอดี ประโยคที่แทรกจึง **ตั้งชื่อและอธิบาย** กระบวนการนี้\n\nจากนั้น \"**In one study**...\" (การทดลองเรื่องควัน) ก็เป็นตัวอย่างประกอบที่ต่อได้ลื่น",
+          "choiceNotes": [
+            "ผิด — ตรง [A] ยังไม่มีอะไรให้ it อ้างถึง และ 'A second process' ต้องถูกเอ่ยถึงก่อนจะอธิบายมัน",
+            "ถูก — ตามหลัง 'A second process' ซึ่งเป็นสิ่งที่ it อ้างถึง และนำเข้าสู่ตัวอย่าง 'In one study'",
+            "ผิด — ตรง [C] it จะอ้างถึง 'smoke' หรือ 'wall vent' ซึ่งไม่ใช่สิ่งที่ 'is known as pluralistic ignorance' และจะตัดเรื่องเล่าการทดลองกลางคัน",
+            "ผิด — ตรง [D] it จะอ้างถึงผลการทดลอง ไม่ใช่กระบวนการ และการตั้งชื่อแนวคิดหลังจบตัวอย่างไปแล้วทำให้ 'A second process' ค้างไม่มีคำอธิบาย"
+          ],
+          "tip": "เห็นคำว่า it / this / such ในประโยคที่ต้องแทรก → หาตำแหน่งที่ประโยคก่อนหน้ามีคำนามที่คำนั้นอ้างถึงได้พอดี"
+        },
+        {
+          "id": "m2r30",
+          "prompt": "Which of the following best describes the author's attitude toward Darley and Latané's research?",
+          "choices": [
+            "Dismissive — the author believes newer studies have proved their work worthless.",
+            "Uncritical — the author believes their work explains all bystander behavior.",
+            "Uncertain — the author cannot decide whether their work has any value.",
+            "Respectful but measured — the author accepts their main finding while showing that the full picture is more complex."
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Author's attitude / tone (ทัศนคติหรือน้ำเสียงของผู้เขียน)** — มักดูจากย่อหน้าสุดท้ายที่ผู้เขียนแสดงความเห็นของตัวเอง\n\nย่อหน้าที่ 6:\n• \"**None of this means that Darley and Latané were wrong**... that finding has **largely held up**.\" = ไม่ได้แปลว่าพวกเขาผิด ข้อค้นพบนั้น **ยังคงยืนอยู่เป็นส่วนใหญ่** → ผู้เขียน **ยอมรับ**\n• \"What the newer studies reveal is that a group as a whole **may still provide help**\" = งานใหม่ชี้ว่ากลุ่มโดยรวมยังอาจช่วยได้ → ภาพจริง **ซับซ้อนกว่า**\n\n→ ทัศนคติแบบ **เคารพแต่มีความพอดี (Respectful but measured)**",
+          "choiceNotes": [
+            "ผิด — ผู้เขียนพูดชัดว่า 'None of this means that Darley and Latané were wrong'",
+            "ผิด — ผู้เขียนยกงานวิจัยปี 2007, 2011, 2020 ที่ปรับแก้แนวคิดนี้ จึงไม่ได้เชื่อแบบไม่วิจารณ์",
+            "ผิด — ผู้เขียนแสดงจุดยืนชัดเจนและให้คำแนะนำในตอนท้าย ไม่ได้ลังเล",
+            "ถูก — ยอมรับ ('largely held up') แต่ชี้ว่างานใหม่ทำให้ภาพรวมซับซ้อนขึ้น"
+          ],
+          "tip": "เห็นคำถาม attitude → อ่านย่อหน้าสุดท้าย หาประโยคแบบ 'None of this means... / not A but B' ซึ่งบอกจุดยืนของผู้เขียน"
+        }
+      ],
+      "shuffleQuestions": true
+    },
+    {
+      "id": "m2r-p5",
+      "title": "The Spice Trade and the Making of a Global Economy",
+      "shuffleQuestions": true,
+      "numberedParagraphs": true,
+      "paragraphs": [
+        "In medieval Europe, a small bag of pepper or nutmeg could be worth more than its weight in silver. Spices such as pepper, cinnamon, cloves, and nutmeg did not grow in Europe at all. Pepper came mainly from the Malabar Coast of southern India, cinnamon from Sri Lanka, and cloves and nutmeg from a few tiny islands in what is now eastern Indonesia, often called the Spice Islands. Because they were rare and came from far away, these products were treated as luxuries, and wealthy families displayed them at feasts as a sign of status.",
+        "A popular belief holds that Europeans needed spices to hide the taste of rotting meat. Most historians now reject this explanation. Anyone who could afford expensive spices could also afford fresh meat, and salt was a far cheaper way to preserve food. Instead, spices were valued for several other reasons. Doctors prescribed them as medicines, churches burned them as incense, and cooks used them to create the strong, complex flavors that fashionable diners admired.",
+        "Before reaching a European kitchen, a spice passed through many hands. Malay, Indian, Arab, and Persian merchants carried it across the Indian Ocean to ports on the Red Sea and the Persian Gulf. From there, it traveled overland or by river to Alexandria and other Mediterranean ports, where traders from Venice bought it and sold it throughout Europe. Each of these intermediaries added a profit, and rulers along the route collected taxes, so the final price was many times the original cost. Venice grew extremely rich from this business, but other European states resented paying such high prices to a single city.",
+        "This resentment helped to inspire the great voyages of exploration in the late fifteenth century. Portugal, a small kingdom on the Atlantic, spent decades sending ships down the coast of Africa in search of a sea route to Asia. In 1498, Vasco da Gama finally sailed around the southern tip of Africa and reached Calicut in India. Six years earlier, Christopher Columbus, sailing for Spain, had headed west in the hope of reaching the same Asian markets; instead, he arrived in the Americas. In both cases, the desire to obtain spices directly, without paying intermediaries, was a major motive.",
+        "Direct access did not bring peaceful trade. The Portuguese used armed ships to seize key ports, and in the seventeenth century the Dutch pushed them aside. The Dutch East India Company, founded in 1602, was one of the first companies to sell shares to the public, allowing ordinary investors to share both the risks and the profits of long voyages. The company was also brutal. In 1621, its forces conquered the Banda Islands, then the world's only source of nutmeg, killing or enslaving much of the local population in order to control production.",
+        "Ironically, the success of the spice trade eventually reduced its value. As European companies shipped larger quantities, prices gradually fell. In the eighteenth century, a French official smuggled clove and nutmeg plants out of the Spice Islands and grew them in French colonies, ending the Dutch monopoly. By then, however, the spice trade had already changed the world. It had drawn Europeans into Asian and American waters, created new kinds of business organizations, and linked distant economies into an early form of global trade."
+      ],
+      "questions": [
+        {
+          "id": "m2r31",
+          "prompt": "Which of the following is the best title for the passage?",
+          "choices": [
+            "The Life and Voyages of Vasco da Gama",
+            "Why Medieval Europeans Used Spices to Preserve Meat",
+            "The Rise and Fall of the City of Venice",
+            "How the Search for Spices Shaped Early Global Trade"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Best title (ชื่อเรื่องที่เหมาะที่สุด)** — ชื่อเรื่องที่ดีต้องครอบคลุม **ใจความหลัก (Main idea = เรื่องสำคัญที่สุดที่ทั้งบทความพูดถึง)** ไม่แคบหรือกว้างเกินไป\n\nไล่ดูแต่ละย่อหน้า:\n• ย่อหน้า 1–2: เครื่องเทศมีค่าสูงและใช้ทำอะไร\n• ย่อหน้า 3: เส้นทางการค้าผ่านพ่อค้าคนกลางหลายทอด ทำให้ราคาแพง\n• ย่อหน้า 4–5: การแสวงหาเครื่องเทศนำไปสู่การสำรวจทางทะเลและบริษัทการค้า\n• ย่อหน้า 6 สรุปว่า \"linked distant economies into **an early form of global trade**\" = เชื่อมเศรษฐกิจที่ห่างไกลกันเป็นการค้าโลกยุคแรก\n\nดังนั้นใจความหลักคือ **การแสวงหาเครื่องเทศหล่อหลอมการค้าโลกยุคแรก** → ตัวเลือก 4",
+          "choiceNotes": [
+            "ผิด — แคบเกินไป Vasco da Gama ถูกพูดถึงแค่ประโยคเดียวในย่อหน้า 4",
+            "ผิด — ขัดกับย่อหน้า 2 ที่บอกว่า 'Most historians now reject this explanation'",
+            "ผิด — แคบเกินไป Venice ปรากฏแค่ในย่อหน้า 3 และไม่ได้เล่าเรื่องการล่มสลาย",
+            "ถูก — ครอบคลุมทั้งบทความ ตั้งแต่คุณค่าของเครื่องเทศ เส้นทางการค้า การสำรวจ จนถึงการค้าโลก"
+          ],
+          "tip": "เห็นคำถาม best title → อ่านประโยคสรุปในย่อหน้าสุดท้าย แล้วตัดตัวเลือกที่พูดถึงแค่ย่อหน้าเดียวหรือขัดกับบทความทิ้ง"
+        },
+        {
+          "id": "m2r32",
+          "prompt": "According to paragraph 2, why do most historians reject the idea that spices were used to hide the taste of rotting meat?",
+          "choices": [
+            "Spices were too rare to be used in cooking at all.",
+            "Most Europeans did not eat meat during the Middle Ages.",
+            "People who could afford spices could also afford fresh meat.",
+            "Doctors warned that spices were harmful when eaten with meat."
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกไว้ตรง ๆ)** — ต้องหาประโยคในย่อหน้าที่ 2 ที่ให้เหตุผล\n\nย่อหน้า 2: \"Most historians now reject this explanation. **Anyone who could afford expensive spices could also afford fresh meat**, and salt was a far cheaper way to preserve food.\"\n= นักประวัติศาสตร์ส่วนใหญ่ปฏิเสธคำอธิบายนี้ เพราะ **ใครที่มีเงินซื้อเครื่องเทศราคาแพงได้ ก็มีเงินซื้อเนื้อสดได้เช่นกัน** และเกลือเป็นวิธีถนอมอาหารที่ถูกกว่ามาก\n\nตัวเลือก 3 ถอดความ (paraphrase = เขียนความหมายเดิมด้วยคำใหม่) จากประโยคนี้ตรง ๆ → คำตอบคือ 3",
+          "choiceNotes": [
+            "ผิด — ขัดกับย่อหน้า 2 ที่บอกว่า 'cooks used them to create the strong, complex flavors'",
+            "ผิด — บทความไม่ได้กล่าวว่าคนยุโรปไม่กินเนื้อ",
+            "ถูก — ตรงกับ 'Anyone who could afford expensive spices could also afford fresh meat'",
+            "ผิด — ขัดกับย่อหน้า 2 ที่บอกว่า 'Doctors prescribed them as medicines' แพทย์สั่งให้ใช้ ไม่ได้เตือน"
+          ],
+          "tip": "เห็น According to paragraph ... → กลับไปหาคำสำคัญ (reject) ในย่อหน้านั้น แล้วอ่านประโยคถัดไปที่ให้เหตุผล"
+        },
+        {
+          "id": "m2r33",
+          "prompt": "The word \"resented\" in paragraph 3 is closest in meaning to _____.",
+          "choices": [
+            "welcomed",
+            "disliked",
+            "ignored",
+            "expected"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)** — บริบท (Context) คือข้อความรอบ ๆ คำที่ช่วยบอกความหมาย\n\nย่อหน้า 3: \"Venice grew extremely rich from this business, **but** other European states **resented** paying such high prices to a single city.\"\n= เวนิสร่ำรวยมากจากธุรกิจนี้ **แต่** รัฐอื่น ๆ ในยุโรป ___ การต้องจ่ายราคาแพงขนาดนั้นให้เมืองเดียว\n\nเบาะแส:\n1. คำว่า **but** บอกว่าความรู้สึกของรัฐอื่นตรงข้ามกับความร่ำรวยของเวนิส\n2. ย่อหน้า 4 เริ่มด้วย \"This resentment helped to inspire the great voyages\" = ความไม่พอใจนี้ผลักดันให้ออกสำรวจหาเส้นทางเอง\n\nresent = ไม่พอใจ ขุ่นเคือง → **disliked**",
+          "choiceNotes": [
+            "ผิด — welcomed = ยินดีต้อนรับ ความหมายกลับขั้ว ขัดกับคำว่า but",
+            "ถูก — disliked = ไม่ชอบ ไม่พอใจ ตรงกับ resented",
+            "ผิด — ignored = เพิกเฉย แต่รัฐเหล่านี้ไม่ได้เพิกเฉย พวกเขาลงมือหาเส้นทางใหม่ (ย่อหน้า 4)",
+            "ผิด — expected = คาดไว้แล้ว ไม่แสดงความรู้สึกไม่พอใจที่นำไปสู่การออกสำรวจ"
+          ],
+          "tip": "เห็นคำถามศัพท์ → ดูคำเชื่อมรอบ ๆ (but, however) และประโยคถัดไป เพื่อดูว่าคำนั้นเป็นความหมายบวกหรือลบ"
+        },
+        {
+          "id": "m2r34",
+          "prompt": "The word \"it\" in \"carried it across the Indian Ocean\" in paragraph 3 refers to _____.",
+          "choices": [
+            "the Indian Ocean",
+            "a European kitchen",
+            "the Persian Gulf",
+            "a spice"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้เป็นคำถาม **Reference (การอ้างถึง)** — ถามว่า **Pronoun (คำสรรพนาม = คำที่ใช้แทนคำนาม)** แทนคำนามตัวไหน\n\nย่อหน้า 3: \"Before reaching a European kitchen, **a spice** passed through many hands. Malay, Indian, Arab, and Persian merchants **carried it** across the Indian Ocean... From there, **it traveled** overland... where traders from Venice **bought it and sold it** throughout Europe.\"\n\nวิธีคิด:\n1. it เป็นเอกพจน์ → แทนคำนามเอกพจน์\n2. ดูกริยาที่ใช้กับ it: **ถูกขนไป (carried), เดินทาง (traveled), ถูกซื้อและขาย (bought, sold)** → ต้องเป็นสินค้า\n3. สิ่งที่พ่อค้าขนข้ามมหาสมุทรและซื้อขายได้คือ **a spice** (เครื่องเทศ)",
+          "choiceNotes": [
+            "ผิด — พ่อค้าขนสินค้า 'across the Indian Ocean' มหาสมุทรเป็นเส้นทาง ไม่ใช่สิ่งที่ถูกขน",
+            "ผิด — ครัวในยุโรปคือปลายทาง ไม่สามารถถูกซื้อขายหรือขนข้ามมหาสมุทรได้",
+            "ผิด — อ่าวเปอร์เซียเป็นจุดที่สินค้าไปถึง ไม่ใช่สิ่งที่ 'traveled overland'",
+            "ถูก — a spice คือสิ่งที่ถูกขน เดินทาง และถูกซื้อขายต่อกันหลายทอด"
+          ],
+          "tip": "เห็นคำถาม it/they refers to → ดูกริยาที่ตามหลังสรรพนาม แล้วถามว่าคำนามตัวไหนทำกริยานั้นได้จริง"
+        },
+        {
+          "id": "m2r35",
+          "prompt": "According to paragraph 2, spices were used for all of the following purposes EXCEPT _____.",
+          "choices": [
+            "keeping meat fresh",
+            "treating illnesses",
+            "religious ceremonies",
+            "flavoring food"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **NOT/EXCEPT (หาข้อที่ไม่จริง หรือไม่ได้กล่าวถึง)** — ต้องหาว่าการใช้เครื่องเทศข้อไหน **ไม่ใช่** สิ่งที่ย่อหน้า 2 บอก\n\nย่อหน้า 2 ระบุการใช้เครื่องเทศไว้ 3 อย่าง:\n• \"Doctors prescribed them as **medicines**\" = ใช้เป็นยา\n• \"churches burned them as **incense**\" = ใช้เผาเป็นเครื่องหอมในโบสถ์ (พิธีทางศาสนา)\n• \"cooks used them to create the strong, complex **flavors**\" = ใช้ปรุงรส\n\nส่วนเรื่องการรักษาเนื้อให้สดหรือกลบกลิ่นเนื้อเน่า ย่อหน้า 2 บอกว่าเป็น \"A popular belief\" ที่ \"Most historians now **reject**\" และบอกว่า **salt** (เกลือ) ต่างหากที่ใช้ถนอมอาหาร → คำตอบคือ 1",
+          "choiceNotes": [
+            "ไม่จริง — ย่อหน้า 2 ปฏิเสธความเชื่อนี้ และบอกว่าเกลือเป็นวิธีถนอมอาหารที่ถูกกว่า",
+            "จริง — 'Doctors prescribed them as medicines'",
+            "จริง — 'churches burned them as incense'",
+            "จริง — 'cooks used them to create the strong, complex flavors'"
+          ],
+          "tip": "เห็น EXCEPT → ขีดถูกตัวเลือกที่เจอในบทความทีละข้อ ข้อที่เหลือ (หรือข้อที่บทความปฏิเสธ) คือคำตอบ"
+        },
+        {
+          "id": "m2r36",
+          "prompt": "According to paragraph 5, what was new about the Dutch East India Company?",
+          "choices": [
+            "It was the first company to use armed ships in Asia.",
+            "It was the first to discover the Banda Islands.",
+            "It sold shares to the public so that ordinary investors could share risks and profits.",
+            "It made peaceful agreements with the people of the Spice Islands."
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Detail (รายละเอียดที่บทความบอกไว้ตรง ๆ)** — คำถามถามว่าบริษัทนี้มีอะไร **ใหม่**\n\nย่อหน้า 5: \"The Dutch East India Company, founded in 1602, was **one of the first companies to sell shares to the public**, allowing **ordinary investors to share both the risks and the profits** of long voyages.\"\n= บริษัท Dutch East India ก่อตั้งปี 1602 เป็น **หนึ่งในบริษัทแรก ๆ ที่ขายหุ้นให้ประชาชนทั่วไป** ทำให้นักลงทุนธรรมดา **ร่วมรับทั้งความเสี่ยงและกำไร** จากการเดินเรือไกล\n\nคำว่า \"one of the first\" (หนึ่งในรายแรก) แสดงว่าเป็นสิ่งใหม่ → คำตอบคือ 3",
+          "choiceNotes": [
+            "ผิด — ย่อหน้า 5 บอกว่าโปรตุเกสใช้เรือติดอาวุธมาก่อนแล้ว ('The Portuguese used armed ships')",
+            "ผิด — บทความบอกว่าบริษัท 'conquered' (พิชิต) หมู่เกาะบันดา ไม่ได้บอกว่าเป็นผู้ค้นพบ",
+            "ถูก — ตรงกับ 'one of the first companies to sell shares to the public'",
+            "ผิด — ขัดกับบทความ บริษัท 'was also brutal' และฆ่าหรือจับคนท้องถิ่นเป็นทาส"
+          ],
+          "tip": "เห็นคำถามว่าอะไร 'ใหม่' → มองหาคำว่า first, the first time, new ในย่อหน้าที่ระบุ"
+        },
+        {
+          "id": "m2r37",
+          "prompt": "The word \"monopoly\" in paragraph 6 is closest in meaning to _____.",
+          "choices": [
+            "complete control over the supply of a product",
+            "a large farm that grows only one crop",
+            "a trade agreement between two countries",
+            "a tax charged on imported goods"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Vocabulary in context (เดาความหมายศัพท์จากบริบท)**\n\nย่อหน้า 6: \"a French official smuggled clove and nutmeg plants out of the Spice Islands and grew them in French colonies, **ending the Dutch monopoly**.\"\n= เจ้าหน้าที่ฝรั่งเศสลักลอบนำต้นกานพลูและจันทน์เทศออกไปปลูกในอาณานิคมของฝรั่งเศส **ทำให้ monopoly ของดัตช์สิ้นสุดลง**\n\nเบาะแส:\n1. ย่อหน้า 5 บอกว่าดัตช์ยึดหมู่เกาะบันดา \"**the world's only source of nutmeg**\" เพื่อ \"**control production**\" = ควบคุมการผลิตแต่เพียงผู้เดียว\n2. เมื่อฝรั่งเศสปลูกเองได้ ดัตช์ก็ไม่ใช่ผู้ควบคุมแหล่งเดียวอีกต่อไป\n\nmonopoly = การผูกขาด → **complete control over the supply of a product**",
+          "choiceNotes": [
+            "ถูก — การควบคุมสินค้าแต่เพียงผู้เดียว ตรงกับที่ดัตช์ควบคุมแหล่งจันทน์เทศแห่งเดียวในโลก",
+            "ผิด — ฟาร์มขนาดใหญ่ไม่เกี่ยวกับการ 'ending' ที่เกิดจากการนำต้นไม้ไปปลูกที่อื่น",
+            "ผิด — บทความไม่ได้พูดถึงข้อตกลงการค้าระหว่างสองประเทศ",
+            "ผิด — ภาษีสินค้านำเข้าไม่สิ้นสุดเพียงเพราะมีคนนำต้นไม้ไปปลูกในที่อื่น"
+          ],
+          "tip": "เห็นคำถามศัพท์ → ถามตัวเองว่า 'อะไรทำให้สิ่งนี้สิ้นสุด' แล้วย้อนดูย่อหน้าก่อนหน้าเพื่อหาเบาะแส"
+        },
+        {
+          "id": "m2r38",
+          "prompt": "What can be inferred from paragraph 4 about Columbus's voyage?",
+          "choices": [
+            "It was paid for by the kingdom of Portugal.",
+            "It did not achieve its original goal.",
+            "It reached Asia before Vasco da Gama's voyage did.",
+            "Its main purpose was to find new land for farming."
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้เป็นคำถาม **Inference (การอนุมาน = สรุปสิ่งที่บทความไม่ได้พูดตรง ๆ แต่เข้าใจได้จากข้อมูล)**\n\nย่อหน้า 4: \"Christopher Columbus... had headed west **in the hope of reaching the same Asian markets**; **instead**, he arrived in the Americas.\"\n= โคลัมบัสแล่นเรือไปทางตะวันตก **โดยหวังจะไปถึงตลาดในเอเชีย** แต่ **กลับ (instead)** ไปถึงทวีปอเมริกา\n\nวิธีคิด: เป้าหมายเดิม = เอเชีย, ผลจริง = อเมริกา → คำว่า **instead** บอกว่าผลไม่ตรงกับที่ตั้งใจ\nจึงอนุมานได้ว่าการเดินทางนี้ **ไม่บรรลุเป้าหมายเดิม** → คำตอบคือ 2",
+          "choiceNotes": [
+            "ผิด — บทความบอกว่าโคลัมบัส 'sailing for Spain' ไม่ใช่โปรตุเกส",
+            "ถูก — ตั้งใจไปตลาดเอเชีย แต่ 'instead, he arrived in the Americas'",
+            "ผิด — โคลัมบัสไม่ได้ไปถึงเอเชียเลย เขาไปถึงอเมริกา",
+            "ผิด — ย่อหน้า 4 บอกว่าแรงจูงใจหลักคือ 'the desire to obtain spices directly' ไม่ใช่หาที่ดินทำเกษตร"
+          ],
+          "tip": "เห็นคำว่า instead / but / however ในย่อหน้า → มักบอกว่าผลลัพธ์ต่างจากที่คาดไว้ ใช้ตอบคำถาม inference ได้"
+        },
+        {
+          "id": "m2r39",
+          "prompt": "Which of the following sentences can be added to the end of paragraph 1?",
+          "choices": [
+            "Some rich households even kept their spices in locked boxes, as if they were jewels.",
+            "In 1498, Vasco da Gama reached the port of Calicut in India.",
+            "Salt, however, was a much cheaper way to preserve food.",
+            "The Dutch later took control of the Banda Islands by force."
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้เป็นคำถาม **Sentence addition (เติมประโยคท้ายย่อหน้า)** — ประโยคที่เติมต้องอยู่ใน **หัวข้อเดียวกัน (topic = เรื่องหลักของย่อหน้า)** และต่อจากประโยคสุดท้ายได้อย่างลื่นไหล\n\nย่อหน้า 1 พูดถึง **ความล้ำค่าของเครื่องเทศ**: \"a small bag of pepper or nutmeg could be worth more than its weight in silver\" และจบด้วย \"these products were treated as **luxuries**, and wealthy families displayed them at feasts as **a sign of status**\" = เครื่องเทศเป็นของฟุ่มเฟือยและเครื่องแสดงฐานะ\n\nตัวเลือก 1 บอกว่าบ้านคนรวย **เก็บเครื่องเทศในกล่องล็อกกุญแจเหมือนอัญมณี** → ขยายความเรื่องความล้ำค่าต่อได้พอดี",
+          "choiceNotes": [
+            "ถูก — ขยายความเรื่องเครื่องเทศเป็นของมีค่าเหมือนเพชรพลอย ต่อจากประโยคท้ายย่อหน้า 1 ได้ลื่นไหล",
+            "ผิด — การเดินทางของ Vasco da Gama เป็นหัวข้อของย่อหน้า 4",
+            "ผิด — เรื่องเกลือกับการถนอมอาหารเป็นของย่อหน้า 2 และ however ไม่มีอะไรให้ขัดแย้งในย่อหน้า 1",
+            "ผิด — การยึดหมู่เกาะบันดาเป็นหัวข้อของย่อหน้า 5 และคำว่า later กระโดดข้ามเวลาไปไกล"
+          ],
+          "tip": "หาหัวข้อและประโยคสุดท้ายของย่อหน้าก่อน แล้วตัดตัวเลือกที่เป็นหัวข้อของย่อหน้าอื่นทิ้ง"
+        },
+        {
+          "id": "m2r40",
+          "prompt": "Which of the following best explains the way paragraph 3 is organized?",
+          "choices": [
+            "Two different trade routes are compared point by point.",
+            "A problem is stated, and several possible solutions are proposed.",
+            "The journey of a product is traced step by step, and the effects of this journey are then described.",
+            "A popular belief is presented and then shown to be false."
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้เป็นคำถาม **Organization (การจัดลำดับเนื้อหาในย่อหน้า)** — ดูว่าแต่ละประโยคทำหน้าที่อะไร\n\nย่อหน้าที่ 3:\n1) \"a spice **passed through many hands**\" → บอกภาพรวมว่าเครื่องเทศผ่านมือหลายทอด\n2) พ่อค้าขนข้าม **Indian Ocean** → **From there** ไป **Alexandria** → พ่อค้า **Venice** ขายทั่วยุโรป → **เล่าเส้นทางทีละขั้น**\n3) \"**so** the final price was many times the original cost\" และ \"Venice grew extremely rich... **but** other European states resented...\" → **ผลที่ตามมา** (ราคาแพง เวนิสรวย รัฐอื่นไม่พอใจ)\n\nลำดับ: เส้นทางสินค้าทีละขั้น → ผลที่ตามมา → ตัวเลือก 3",
+          "choiceNotes": [
+            "ผิด — ย่อหน้า 3 เล่าเส้นทางเดียวต่อเนื่องกัน ไม่ได้เปรียบเทียบสองเส้นทาง",
+            "ผิด — ไม่มีการเสนอวิธีแก้ปัญหา (การหาเส้นทางใหม่อยู่ในย่อหน้า 4)",
+            "ถูก — เล่าการเดินทางของเครื่องเทศทีละช่วง แล้วบอกผลด้านราคาและความร่ำรวยของเวนิส",
+            "ผิด — การเสนอความเชื่อแล้วหักล้างคือโครงสร้างของย่อหน้า 2"
+          ],
+          "tip": "เห็นคำบอกลำดับ (Before, From there, where) และคำบอกผล (so) → แบ่งย่อหน้าเป็นช่วง 'ขั้นตอน' กับ 'ผลลัพธ์'"
+        }
+      ]
+    }
+  ]
+}

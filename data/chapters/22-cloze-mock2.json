@@ -1,0 +1,308 @@
+{
+  "id": "cloze-mock2",
+  "set": "mock2",
+  "setName": "ชุดจำลอง 2 (Mock Test 2)",
+  "part": "cloze",
+  "order": 2,
+  "title": "Part II: Cloze Test",
+  "titleTh": "เติมคำในบทความ",
+  "directions": "Choose the most appropriate word or phrase for each blank.",
+  "directionsTh": "อ่านบทความแล้วเลือกคำหรือวลีที่เหมาะสมที่สุดเติมลงในช่องว่างแต่ละช่อง",
+  "passages": [
+    {
+      "id": "m2c-p1",
+      "title": "Sleep and Memory",
+      "shuffleQuestions": false,
+      "paragraphs": [
+        "Most people think of sleep as a time when the brain simply switches off. In fact, research carried out over the past twenty years [[m2c01]] that the opposite is true: the sleeping brain is busy organising everything we learned during the day.",
+        "When we learn something new, the information is first held in the hippocampus, [[m2c02]]. This storage, however, is only temporary. At night, the brain replays [[m2c03]] fresh memories again and again and gradually moves the important ones to the cortex, where they can be kept for years. This process, known as memory consolidation, is most [[m2c04]] during deep sleep, the stage that usually occurs in the first half of the night.",
+        "Experiments show how much this matters. In one study, students who slept well after a lesson remembered far more of it the next day. [[m2c05]], students who were kept awake all night forgot much of what they had learned, even after two further nights of normal sleep.",
+        "Despite this evidence, many students still [[m2c06]] sleep before an important exam, believing that extra hours of study will help them. Doctors recommend that teenagers sleep eight to ten hours a night, but surveys show that fewer than a third of them actually [[m2c07]]. The message from science is clear: sleep [[m2c08]] a key role in learning, and it should never be treated as wasted time."
+      ],
+      "questions": [
+        {
+          "id": "m2c01",
+          "choices": [
+            "suggests",
+            "suggest",
+            "are suggesting",
+            "have suggested"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Subject-verb agreement (ความสอดคล้องของประธานกับกริยา — ประธานเอกพจน์ใช้กริยาเอกพจน์ ประธานพหูพจน์ใช้กริยาพหูพจน์)**\n\nขั้นที่ 1 หาประธานจริง: **research** carried out over the past twenty years (งานวิจัยที่ทำมาตลอดยี่สิบปีที่ผ่านมา) → คำนามหลักคือ **research**\n\nขั้นที่ 2 research เป็น **Uncountable noun (คำนามนับไม่ได้ — คำนามที่ไม่มีรูปพหูพจน์ เติม -s ไม่ได้)** จึงนับเป็น**เอกพจน์**เสมอ\n\nขั้นที่ 3 ระวังกับดัก: คำว่า **years** อยู่ติดช่องว่างและเป็นพหูพจน์ แต่เป็นแค่ส่วนขยาย (carried out over the past twenty years) ไม่ใช่ประธาน\n\n→ ต้องใช้ **suggests** = งานวิจัย**ชี้ให้เห็นว่า**ความจริงเป็นตรงกันข้าม",
+          "choiceNotes": [
+            "ถูก — กริยาเอกพจน์ (เติม -s) เข้ากับประธาน research ซึ่งเป็นคำนามนับไม่ได้",
+            "ผิด — suggest ไม่เติม -s ใช้กับประธานพหูพจน์ หลงไปจับคำว่า years",
+            "ผิด — are ใช้กับประธานพหูพจน์ ไม่เข้ากับ research",
+            "ผิด — have ใช้กับประธานพหูพจน์ ประธานเอกพจน์ต้องใช้ has"
+          ],
+          "tip": "เห็นประธานยาวมีวลีขยายตามหลัง → ตัดวลีขยายทิ้ง แล้วดูคำนามหลักตัวแรก (research = นับไม่ได้ = เอกพจน์)"
+        },
+        {
+          "id": "m2c02",
+          "choices": [
+            "a small, curved area deep inside the brain",
+            "which a small, curved area deep inside the brain",
+            "is a small, curved area deep inside the brain",
+            "it is a small, curved area deep inside the brain"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Appositive (ส่วนขยายนามที่วางซ้อนต่อท้าย — นามวลีที่วางหลังคำนามเพื่อบอกว่าสิ่งนั้นคืออะไร โดยคั่นด้วย comma)**\n\nโครงประโยคหลัก: the information **is first held** in the hippocampus\nประโยคมีประธาน (the information) และกริยาแท้ (is held) ครบแล้ว\n\nดังนั้นส่วนที่อยู่หลัง comma ต้องเป็นแค่ **Noun phrase (นามวลี — กลุ่มคำที่มีคำนามเป็นหลัก ไม่มีกริยาแท้)** ที่อธิบายว่า hippocampus คืออะไร\n\n→ **a small, curved area deep inside the brain** = บริเวณเล็ก ๆ รูปโค้งที่อยู่ลึกในสมอง ทำหน้าที่ขยายคำว่า hippocampus",
+          "choiceNotes": [
+            "ถูก — เป็นนามวลีล้วน ๆ ใช้เป็น Appositive ขยาย hippocampus ได้พอดี",
+            "ผิด — which ต้องตามด้วยกริยา (which is ...) แต่ตัวเลือกนี้ไม่มีกริยา จึงไม่ครบประโยค",
+            "ผิด — มีกริยา is ลอย ๆ โดยไม่มีประธาน และไม่มีคำเชื่อมกับประโยคหลัก",
+            "ผิด — it is ... เป็นประโยคสมบูรณ์อีกประโยค ต่อด้วย comma เฉย ๆ ไม่ได้ (เกิด comma splice — การเชื่อมสองประโยคด้วย comma อย่างเดียว)"
+          ],
+          "tip": "เห็นประโยคหลักครบแล้ว + ช่องว่างหลัง comma ขยายคำนาม → เลือกนามวลีที่ไม่มีกริยาและไม่มี which/who ลอย ๆ"
+        },
+        {
+          "id": "m2c03",
+          "choices": [
+            "this",
+            "that",
+            "every",
+            "these"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Demonstrative (คำชี้เฉพาะ — this/that/these/those ใช้ชี้ถึงสิ่งที่พูดถึงไปแล้ว)** และ **Quantifier (คำบอกปริมาณ — เช่น every, many)**\n\nขั้นที่ 1 ดูคำนามหลังช่องว่าง: fresh **memories** → เป็น**พหูพจน์** (เติม -ies)\n\nขั้นที่ 2 ดูบริบท: ประโยคก่อนหน้าพูดถึงข้อมูลใหม่ที่เพิ่งเก็บไว้ใน hippocampus ช่องนี้จึงต้อง**ชี้กลับ**ไปที่ความทรงจำใหม่เหล่านั้น\n\nขั้นที่ 3 คำชี้เฉพาะที่ใช้กับคำนามพหูพจน์คือ **these** (เหล่านี้)\n\n→ the brain replays **these** fresh memories = สมองเล่นซ้ำ**ความทรงจำใหม่เหล่านี้**",
+          "choiceNotes": [
+            "ผิด — this ใช้กับคำนามเอกพจน์ (this memory) ไม่ใช่ memories",
+            "ผิด — that ใช้กับคำนามเอกพจน์เช่นกัน",
+            "ผิด — every ต้องตามด้วยคำนามเอกพจน์ (every memory) และไม่ได้ชี้กลับไปสิ่งที่พูดถึงแล้ว",
+            "ถูก — these ใช้กับคำนามพหูพจน์ และชี้กลับไปยังความทรงจำใหม่ที่เพิ่งกล่าวถึง"
+          ],
+          "tip": "เห็นคำนามหลังช่องว่างเป็นพหูพจน์ → ตัด this / that / every (ใช้กับเอกพจน์) ทิ้งทันที"
+        },
+        {
+          "id": "m2c04",
+          "choices": [
+            "act",
+            "action",
+            "active",
+            "actively"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้วัดเรื่อง **Word form (รูปคำ — การเลือกชนิดของคำให้ถูกตำแหน่ง เช่น คำนาม คำคุณศัพท์ คำกริยาวิเศษณ์)**\n\nโครงประโยค: This process ... **is most _____** during deep sleep\n\nขั้นที่ 1 หลัง **is** (Verb to be) ต้องตามด้วยคำที่บอกลักษณะของประธาน คือ **Adjective (คำคุณศัพท์ — คำที่บอกลักษณะของคำนาม)**\n\nขั้นที่ 2 คำว่า **most** หน้าช่องว่างเป็นรูปขั้นสุดของคุณศัพท์ (most + adjective = ที่สุด) ยืนยันว่าต้องเป็นคุณศัพท์\n\n→ **is most active** = กระบวนการนี้**ทำงานมากที่สุด**ในช่วงหลับลึก",
+          "choiceNotes": [
+            "ผิด — act เป็นคำกริยา/คำนาม วางหลัง is most ไม่ได้",
+            "ผิด — action เป็นคำนาม (การกระทำ) ใช้บอกลักษณะของ process ไม่ได้",
+            "ถูก — active เป็นคุณศัพท์ ใช้หลัง is most ได้ถูกต้อง",
+            "ผิด — actively เป็นคำกริยาวิเศษณ์ (ขยายกริยา) ไม่ใช้หลัง Verb to be เพื่อบอกลักษณะ"
+          ],
+          "tip": "เห็น is / are + most + ช่องว่าง → เลือกคำคุณศัพท์ (มักลงท้าย -ive, -ful, -al, -ous)"
+        },
+        {
+          "id": "m2c05",
+          "choices": [
+            "As a result",
+            "Similarly",
+            "For example",
+            "In contrast"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Transition marker (คำเชื่อมระหว่างประโยค — คำที่บอกว่าประโยคหลังสัมพันธ์กับประโยคหน้าอย่างไร)**\n\nประโยคหน้า: students who **slept well** ... **remembered far more** = นักเรียนที่**นอนหลับดี**หลังเรียน**จำได้มากกว่า**มาก\n\nประโยคหลัง: students who were **kept awake all night forgot much** = นักเรียนที่**ถูกให้อดนอนทั้งคืนลืม**สิ่งที่เรียนไปมาก\n\nความสัมพันธ์: เป็นการ**เปรียบเทียบสองกลุ่มที่ได้ผลตรงข้ามกัน** (นอน → จำได้ / ไม่นอน → ลืม) → ใช้คำเชื่อมบอก **ความแตกต่าง (Contrast)**\n**In contrast** = ในทางตรงกันข้าม",
+          "choiceNotes": [
+            "ผิด — As a result = ผลก็คือ แต่การที่กลุ่มหนึ่งจำได้ ไม่ได้เป็นสาเหตุให้อีกกลุ่มลืม",
+            "ผิด — Similarly = ในทำนองเดียวกัน ใช้กับสิ่งที่เหมือนกัน แต่ผลของสองกลุ่มนี้ตรงข้ามกัน",
+            "ผิด — For example = ตัวอย่างเช่น แต่ประโยคหลังไม่ได้เป็นตัวอย่างของประโยคหน้า",
+            "ถูก — In contrast = ในทางตรงกันข้าม ใช้เทียบสองกลุ่มที่ผลต่างกันชัดเจน"
+          ],
+          "tip": "เห็นสองประโยคพูดถึงสองกลุ่มที่ผลออกมาตรงข้าม (remembered ↔ forgot) → เลือกคำเชื่อมกลุ่ม Contrast"
+        },
+        {
+          "id": "m2c06",
+          "choices": [
+            "give in",
+            "give off",
+            "give out",
+            "give up"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Phrasal verb (กริยาวลี — กริยาที่จับคู่กับคำบุพบท/คำกริยาวิเศษณ์แล้วได้ความหมายใหม่)**\n\nบริบท: many students still _____ **sleep** before an important exam, **believing that extra hours of study will help** them = นักเรียนหลายคนยัง ..._____ การนอนก่อนสอบสำคัญ เพราะเชื่อว่าการอ่านหนังสือเพิ่มอีกหลายชั่วโมงจะช่วยได้\n\nขั้นที่ 1 เหตุผลคือ 'อ่านหนังสือเพิ่ม' แปลว่าต้อง**ยอมเสีย**เวลานอนไป\n\nขั้นที่ 2 **give up** + สิ่งของ = **ยอมสละ / เลิก** สิ่งนั้น\n\n→ **give up sleep** = ยอมสละการนอน",
+          "choiceNotes": [
+            "ผิด — give in = ยอมแพ้/ยอมตาม ไม่ตามด้วยกรรมโดยตรง (ไม่พูดว่า give in sleep)",
+            "ผิด — give off = ปล่อย (กลิ่น ความร้อน แสง) ออกมา ไม่เข้ากับ sleep",
+            "ผิด — give out = แจกจ่าย หรือ หมดแรง ไม่เข้ากับความหมาย",
+            "ถูก — give up = ยอมสละ เข้ากับบริบทที่นักเรียนยอมไม่นอนเพื่ออ่านหนังสือ"
+          ],
+          "tip": "เห็นตัวเลือกเป็นกริยาตัวเดียวกันต่างคำบุพบท → แปลบริบทรอบช่องว่างก่อน แล้วจำความหมายของแต่ละคู่"
+        },
+        {
+          "id": "m2c07",
+          "choices": [
+            "do so",
+            "make so",
+            "do such",
+            "so do"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Substitution (การใช้คำแทน — ใช้คำสั้น ๆ แทนข้อความที่พูดไปแล้วเพื่อไม่ต้องพูดซ้ำ)**\n\nประโยค: Doctors recommend that teenagers **sleep eight to ten hours a night**, but ... fewer than a third of them actually _____.\n\nขั้นที่ 1 ช่องว่างต้องแทนข้อความ **sleep eight to ten hours a night** (นอนคืนละแปดถึงสิบชั่วโมง) ที่พูดไปแล้ว\n\nขั้นที่ 2 คำแทนกริยาวลีที่ถูกต้องคือ **do so** (= ทำอย่างนั้น)\n\n→ fewer than a third of them actually **do so** = มีไม่ถึงหนึ่งในสามที่ทำอย่างนั้นจริง ๆ (คือนอนได้ตามที่แนะนำ)",
+          "choiceNotes": [
+            "ถูก — do so เป็นรูปแทนกริยาวลีที่กล่าวไปแล้ว (= sleep eight to ten hours)",
+            "ผิด — ภาษาอังกฤษไม่ใช้ make so เพื่อแทนการกระทำ",
+            "ผิด — do such ไม่ใช่รูปแทน และ such ต้องตามด้วยคำนาม",
+            "ผิด — so do ใช้ต้นประโยคแบบกลับตำแหน่ง (So do I = ฉันก็เหมือนกัน) วางท้ายประโยคหลังประธานไม่ได้"
+          ],
+          "tip": "เห็นช่องว่างท้ายประโยคที่ต้องการแทนการกระทำที่พูดไปแล้ว → นึกถึง do so"
+        },
+        {
+          "id": "m2c08",
+          "choices": [
+            "makes",
+            "does",
+            "plays",
+            "takes"
+          ],
+          "answer": 3,
+          "explanation": "ข้อนี้วัดเรื่อง **Collocation (คำปรากฏร่วม — คำที่เจ้าของภาษานิยมใช้คู่กันเป็นชุดตายตัว)**\n\nประโยค: sleep _____ **a key role in** learning\n\nขั้นที่ 1 คำนามหลังช่องว่างคือ **role** (บทบาท)\n\nขั้นที่ 2 คำกริยาที่ใช้คู่กับ role เป็นชุดตายตัวคือ **play a role (in)** = มีบทบาทสำคัญ (ใน...)\n\n→ sleep **plays a key role** in learning = การนอน**มีบทบาทสำคัญ**ต่อการเรียนรู้ ซึ่งสรุปเนื้อหาทั้งบทความที่ว่าการนอนช่วยให้สมองจัดเก็บความทรงจำ",
+          "choiceNotes": [
+            "ผิด — make ไม่ใช้คู่กับ role (make ใช้กับ a decision, a mistake)",
+            "ผิด — do ไม่ใช้คู่กับ role (do ใช้กับ homework, research)",
+            "ถูก — play a role in = มีบทบาทใน... เป็นคำคู่ตายตัว",
+            "ผิด — take ไม่ใช้คู่กับ a key role ในความหมายนี้ (take ใช้กับ part, place)"
+          ],
+          "tip": "เห็นคำนาม role / part ตามหลังช่องว่าง → จำคู่ play a role / take part"
+        }
+      ]
+    },
+    {
+      "id": "m2c-p2",
+      "title": "Museums in the Digital Age",
+      "shuffleQuestions": false,
+      "paragraphs": [
+        "For centuries, seeing a famous painting meant travelling to the museum that owned it. Today, [[m2c09]] of the world's leading museums offer free online tours, and anyone with an internet connection can examine their collections in close detail. A student in Bangkok, for example, can study a painting held in Amsterdam without ever going [[m2c10]].",
+        "Since 2020, the number of people who visit museum websites [[m2c11]] grown rapidly. This shift has had a strong [[m2c12]] on how museums work. Many now employ digital teams to photograph objects, write online guides and answer questions from visitors around the world. Some museums even allow the public to download images of famous works and use them freely in their own projects.",
+        "Some critics worry that screens will eventually replace real visits. If people can see the Mona Lisa on their phones, they ask, why would anyone buy a ticket? [[m2c13]], the evidence so far suggests the opposite. Many people who first discover a work of art online later decide to see it in person, and several major museums have reported a [[m2c14]] increase in visitors since launching their digital collections. In this way, technology is not [[m2c15]] museums but helping them reach audiences they could never reach before."
+      ],
+      "questions": [
+        {
+          "id": "m2c09",
+          "choices": [
+            "much",
+            "many",
+            "a little",
+            "every"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้วัดเรื่อง **Quantifier (คำบอกปริมาณ — คำที่บอกว่ามีมากหรือน้อย เช่น many, much, a little)**\n\nขั้นที่ 1 ดูคำนามที่ตามมา: _____ of the world's leading **museums** → museums เป็น**คำนามนับได้พหูพจน์**\n\nขั้นที่ 2 กริยาตามหลังคือ **offer** (ไม่เติม -s) ยืนยันว่าประธานเป็นพหูพจน์\n\nขั้นที่ 3 คำบอกปริมาณที่ใช้กับคำนามนับได้พหูพจน์และตามด้วย of the ... ได้คือ **many**\n\n→ **many of the world's leading museums** = พิพิธภัณฑ์ชั้นนำของโลก**หลายแห่ง**",
+          "choiceNotes": [
+            "ผิด — much ใช้กับคำนามนับไม่ได้ (much water) ไม่ใช้กับ museums",
+            "ถูก — many ใช้กับคำนามนับได้พหูพจน์ และเข้ากับกริยา offer",
+            "ผิด — a little ใช้กับคำนามนับไม่ได้ ไม่ใช้กับ museums",
+            "ผิด — every ไม่ตามด้วย of the ... (ต้องเป็น every one of) และต้องใช้กับกริยาเอกพจน์"
+          ],
+          "tip": "เห็นคำนามนับได้พหูพจน์ → ตัด much / a little (ใช้กับนามนับไม่ได้) ทิ้งก่อน"
+        },
+        {
+          "id": "m2c10",
+          "choices": [
+            "there",
+            "it",
+            "that",
+            "so"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Substitution (การใช้คำแทน — ใช้คำสั้น ๆ แทนสิ่งที่พูดไปแล้วเพื่อไม่ต้องพูดซ้ำ)**\n\nประโยค: A student in Bangkok ... can study a painting held **in Amsterdam** without ever going _____.\n\nขั้นที่ 1 ช่องว่างต้องแทน**สถานที่** คือ **Amsterdam** ที่เพิ่งพูดถึง\n\nขั้นที่ 2 คำว่า **go** ไม่ตามด้วยกรรม ถ้าจะบอกสถานที่ต้องใช้ go to + สถานที่ หรือใช้คำแทนสถานที่คือ **there** (ที่นั่น)\n\n→ without ever going **there** = โดยไม่ต้องเดินทาง**ไปที่นั่น** (อัมสเตอร์ดัม) เลย",
+          "choiceNotes": [
+            "ถูก — there ใช้แทนสถานที่ (Amsterdam) และตามหลัง go ได้โดยไม่ต้องมี to",
+            "ผิด — it เป็นคำสรรพนามแทนสิ่งของ ใช้เป็นกรรมของ go ไม่ได้ (go it ผิด)",
+            "ผิด — that ใช้แทนสิ่งของหรือข้อความ ไม่ใช้แทนสถานที่หลัง go",
+            "ผิด — so ใช้แทนข้อความหลังกริยาบางตัว เช่น think so ไม่ใช้กับ go"
+          ],
+          "tip": "เห็นช่องว่างหลัง go / come / travel ที่ต้องแทนสถานที่ที่พูดไปแล้ว → ใช้ there"
+        },
+        {
+          "id": "m2c11",
+          "choices": [
+            "have",
+            "has",
+            "are",
+            "were"
+          ],
+          "answer": 2,
+          "explanation": "ข้อนี้วัดเรื่อง **Subject-verb agreement (ความสอดคล้องของประธานกับกริยา — ประธานเอกพจน์ใช้กริยาเอกพจน์ ประธานพหูพจน์ใช้กริยาพหูพจน์)**\n\nขั้นที่ 1 หาประธานจริง: **the number** of people who visit museum websites → คำนามหลักคือ **number** (จำนวน) เป็น**เอกพจน์** ส่วน people เป็นแค่ส่วนขยาย\n\nขั้นที่ 2 ดูกาล: มีคำว่า **Since 2020** และ **grown** (Past participle — กริยาช่อง 3) → ต้องเป็น **Present perfect (have/has + V3 — เหตุการณ์ที่เริ่มในอดีตและต่อเนื่องถึงปัจจุบัน)**\n\n→ **the number ... has grown** = จำนวนคนที่เข้าชมเว็บไซต์พิพิธภัณฑ์**เพิ่มขึ้น**อย่างรวดเร็ว",
+          "choiceNotes": [
+            "ผิด — have ใช้กับประธานพหูพจน์ หลงไปจับคำว่า people",
+            "ถูก — has + grown เป็น Present perfect เอกพจน์ เข้ากับ the number และ since 2020",
+            "ผิด — are + grown กลายเป็นรูป passive (ถูกปลูก) ไม่เข้าความหมาย และไม่ตรงกับ since",
+            "ผิด — were เป็นอดีตพหูพจน์ ไม่ตรงกับประธานเอกพจน์และ since 2020"
+          ],
+          "tip": "เห็น The number of + นามพหูพจน์ → กริยาเอกพจน์ (has / is) ส่วน A number of → กริยาพหูพจน์"
+        },
+        {
+          "id": "m2c12",
+          "choices": [
+            "effect",
+            "affect",
+            "affection",
+            "effectiveness"
+          ],
+          "answer": 1,
+          "explanation": "ข้อนี้วัดเรื่อง **Confusing words (คำที่มักใช้สับสน — คำที่สะกดหรือออกเสียงคล้ายกันแต่ความหมาย/ชนิดคำต่างกัน)**\n\nประโยค: This shift has had **a strong _____ on** how museums work\n\nขั้นที่ 1 หลัง **a strong** (คำนำหน้านาม + คำคุณศัพท์) ต้องเป็น**คำนาม**\n\nขั้นที่ 2 ความหมายที่ต้องการคือ 'ผลกระทบ' และสำนวนตายตัวคือ **have an effect on** = ส่งผลต่อ...\n\nขั้นที่ 3 **effect** เป็นคำนาม (ผล) ส่วน **affect** เป็นคำกริยา (ส่งผลต่อ)\n\n→ has had a strong **effect** on = การเปลี่ยนแปลงนี้**ส่งผลอย่างมาก**ต่อวิธีการทำงานของพิพิธภัณฑ์",
+          "choiceNotes": [
+            "ถูก — effect เป็นคำนาม = ผล ใช้ในสำนวน have an effect on",
+            "ผิด — affect เป็นคำกริยา = ส่งผลต่อ วางหลัง a strong ในตำแหน่งคำนามไม่ได้",
+            "ผิด — affection เป็นคำนามแต่แปลว่า ความรักใคร่ ไม่เข้ากับความหมาย",
+            "ผิด — effectiveness = ประสิทธิผล ไม่ใช้กับสำนวน have ... on และความหมายไม่ตรง"
+          ],
+          "tip": "จำ: Affect = Action (กริยา), Effect = End result (คำนาม) → หลัง a / an / the + adj ใช้ effect"
+        },
+        {
+          "id": "m2c13",
+          "choices": [
+            "Therefore",
+            "Moreover",
+            "For instance",
+            "However"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Transition marker (คำเชื่อมระหว่างประโยค — คำที่บอกว่าประโยคหลังสัมพันธ์กับประโยคหน้าอย่างไร)**\n\nประโยคหน้า: critics worry that screens will eventually **replace real visits** ... why would anyone buy a ticket? = นักวิจารณ์**กังวลว่า**หน้าจอจะเข้ามา**แทนที่การไปชมจริง**\n\nประโยคหลัง: the evidence so far suggests **the opposite** = หลักฐานกลับชี้ให้เห็น**สิ่งตรงกันข้าม**\n\nความสัมพันธ์: ประโยคหลัง**ขัดแย้ง/แย้ง**ความเห็นในประโยคหน้า (คำว่า the opposite เป็นสัญญาณชัด) → ใช้คำเชื่อมบอก **ความขัดแย้ง (Contrast)**\n**However** = อย่างไรก็ตาม",
+          "choiceNotes": [
+            "ผิด — Therefore = ดังนั้น บอกผลที่ตามมา แต่ประโยคหลังไม่ได้เป็นผลของความกังวล",
+            "ผิด — Moreover = นอกจากนี้ ใช้เพิ่มข้อมูลไปในทางเดียวกัน แต่ประโยคหลังแย้งประโยคหน้า",
+            "ผิด — For instance = ตัวอย่างเช่น แต่ประโยคหลังไม่ใช่ตัวอย่าง",
+            "ถูก — However = อย่างไรก็ตาม ใช้แย้งความเห็นที่เพิ่งกล่าวไป"
+          ],
+          "tip": "เห็นคำว่า the opposite / but in fact ในประโยคหลัง → เลือกคำเชื่อมกลุ่มขัดแย้ง (However, Nevertheless)"
+        },
+        {
+          "id": "m2c14",
+          "choices": [
+            "steadily",
+            "steadiness",
+            "steadied",
+            "steady"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Word form (รูปคำ — การเลือกชนิดของคำให้ถูกตำแหน่ง)**\n\nโครงประโยค: museums have reported **a _____ increase** in visitors\n\nขั้นที่ 1 คำว่า **increase** ในที่นี้เป็น**คำนาม** (การเพิ่มขึ้น) เพราะมี **a** นำหน้า\n\nขั้นที่ 2 ตำแหน่งระหว่าง a กับคำนาม ต้องเป็น **Adjective (คำคุณศัพท์ — คำที่ขยายคำนาม)**\n\n→ **a steady increase** = การเพิ่มขึ้น**อย่างสม่ำเสมอ** (จำนวนผู้เข้าชมเพิ่มขึ้นอย่างต่อเนื่อง)",
+          "choiceNotes": [
+            "ผิด — steadily เป็นคำกริยาวิเศษณ์ ใช้ขยายกริยา (increase steadily) ไม่ใช้ขยายคำนาม",
+            "ผิด — steadiness เป็นคำนาม (ความมั่นคง) วางหน้าคำนาม increase ไม่ได้",
+            "ผิด — steadied เป็นกริยาช่อง 2/3 (ทำให้มั่นคง) ไม่ได้บอกลักษณะการเพิ่มขึ้น",
+            "ถูก — steady เป็นคุณศัพท์ วางระหว่าง a กับคำนาม increase ได้ถูกต้อง"
+          ],
+          "tip": "เห็น a / an / the + ช่องว่าง + คำนาม → เลือกคำคุณศัพท์ ตัดรูป -ly และ -ness ทิ้ง"
+        },
+        {
+          "id": "m2c15",
+          "choices": [
+            "promoting",
+            "building",
+            "supporting",
+            "replacing"
+          ],
+          "answer": 4,
+          "explanation": "ข้อนี้วัดเรื่อง **Word choice (การเลือกใช้คำ — เลือกคำที่ความหมายเข้ากับบริบท)**\n\nประโยค: technology is **not _____ museums but helping them** reach audiences = เทคโนโลยี**ไม่ได้** ..._____ พิพิธภัณฑ์ **แต่กลับช่วย**ให้เข้าถึงผู้ชมกลุ่มใหม่\n\nขั้นที่ 1 โครงสร้าง **not A but B** ต้องให้ A กับ B **ขัดกัน** — B คือ helping (ช่วย) ดังนั้น A ต้องเป็นสิ่งที่**เป็นผลเสีย**\n\nขั้นที่ 2 ย้อนกลับไปดูความกังวลของนักวิจารณ์ในย่อหน้าเดียวกัน: screens will eventually **replace** real visits\n\n→ technology is not **replacing** museums = เทคโนโลยีไม่ได้**เข้ามาแทนที่**พิพิธภัณฑ์ แต่กลับช่วยเหลือ",
+          "choiceNotes": [
+            "ผิด — promoting = ส่งเสริม เป็นผลดี ขัดกับโครงสร้าง not ... but helping",
+            "ผิด — building = สร้าง ไม่ได้ตรงข้ามกับ helping และไม่เชื่อมกับความกังวลของนักวิจารณ์",
+            "ผิด — supporting = สนับสนุน ความหมายใกล้ helping จึงขัดกับโครงสร้าง not ... but",
+            "ถูก — replacing = แทนที่ ตรงกับความกังวลเรื่อง replace real visits และตรงข้ามกับ helping"
+          ],
+          "tip": "เห็นโครงสร้าง not A but B → A ต้องมีความหมายตรงข้ามกับ B ให้หาคำใบ้จากประโยคก่อนหน้า"
+        }
+      ]
+    }
+  ]
+}
