@@ -86,7 +86,7 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
       <main className="mx-auto max-w-md px-4 py-16 text-center">
         <p className="text-lg">ยังไม่ได้เริ่มชุดข้อสอบ</p>
         <Button asChild size="lg" className="mt-4">
-          <Link href="/mock/">ไปหน้าเริ่มสอบ</Link>
+          <Link href="/">ไปหน้าเริ่มสอบ</Link>
         </Button>
       </main>
     );
@@ -119,7 +119,7 @@ export function ExamRunner({ chapters }: { chapters: Chapter[] }) {
     <>
       <header className="sticky top-0 z-20 border-b bg-card/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3">
-          <Link href="/mock/" className="hidden text-sm font-semibold text-primary sm:block">
+          <Link href="/" className="hidden text-sm font-semibold text-primary sm:block">
             KU-EPT
           </Link>
           <div className="flex-1">

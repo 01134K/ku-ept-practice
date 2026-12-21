@@ -1,6 +1,6 @@
-import { getLessonMetas, getParts } from "@/lib/lessons";
-import { LearnHome } from "./learn-home";
+import { getChapters } from "@/lib/chapters";
+import { StartScreen } from "./start-screen";
 
 export default function Home() {
-  return <LearnHome parts={getParts()} lessons={getLessonMetas()} />;
+  return <StartScreen chapters={getChapters()} />;
 }
