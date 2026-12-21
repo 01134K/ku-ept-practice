@@ -1,0 +1,1765 @@
+{
+  "id": "0-19",
+  "part": "0",
+  "unit": "ประโยค",
+  "order": 19,
+  "title": "ประธานเอกพจน์ กริยาเติม s",
+  "titleEn": "Singular Subjects and the Verb -s",
+  "summary": "ประธานเป็น he/she/it กริยาปัจจุบันต้องเติม s — เติมเมื่อไร เติมอย่างไร และเมื่อไรห้ามเติม",
+  "minutes": 25,
+  "goals": [
+    "บอกได้ว่าประธานแบบไหนทำให้กริยาต้องเติม s โดยใช้วิธีแทนด้วย he/she/it",
+    "สะกดกริยาเติม -s / -es / -ies ได้ถูก รวมถึงคำพิเศษ has, does, goes",
+    "ใช้หลัก \"s ไปที่เดียว\" แยก s ของคำนามกับ s ของกริยาได้",
+    "ใช้ does / doesn't ในคำถามและปฏิเสธ โดยไม่เติม s ซ้ำที่กริยาหลัก",
+    "เช็ก 3 ขั้นเพื่อหาจุดผิดเรื่องกริยาเติม s ได้"
+  ],
+  "sections": [
+    {
+      "id": "why-add-s",
+      "title": "ทำไม \"เขาไป\" ต้องเป็น he goes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยพูดว่า \"ฉันไป\" \"เขาไป\" \"พวกเขาไป\" — คำว่า **ไป** หน้าตาเหมือนเดิมทุกครั้ง ไม่ว่าใครจะเป็นคนไป"
+        },
+        {
+          "type": "p",
+          "text": "แต่ภาษาอังกฤษไม่เป็นแบบนั้น ลองดูว่าคำว่า \"ไป\" เปลี่ยนไปตอนไหน"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "ฉัน**ไป**โรงเรียน\nเขา**ไป**โรงเรียน\nพวกเขา**ไป**โรงเรียน\n→ \"ไป\" เหมือนเดิมทุกประโยค"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "`I go` to school.\n`He goes` to school.\n`They go` to school.\n→ เฉพาะ `he` ที่กริยาเปลี่ยนเป็น `goes`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "He",
+              "role": "S"
+            },
+            {
+              "text": "goes",
+              "role": "V",
+              "label": "กริยา (go + es)"
+            },
+            {
+              "text": "to school",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เขาไปโรงเรียน",
+          "note": "ประธานคือ He (เขาคนเดียว) กริยาจึงต้องเติม -es"
+        },
+        {
+          "type": "p",
+          "text": "สรุปจากตัวอย่าง: ภาษาอังกฤษ **กริยาเปลี่ยนรูปตามประธาน** ส่วนภาษาไทยไม่เปลี่ยน นี่คือสิ่งที่คนไทยลืมบ่อยที่สุดเวลาพูดและเขียน"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Subject",
+              "th": "ประธาน (S)",
+              "meaning": "ผู้ทำ หรือสิ่งที่ประโยคพูดถึง มักอยู่หน้าสุดของประโยค (เรียนในบท 0-16)",
+              "example": "`He` goes. / `My dog` sleeps."
+            },
+            {
+              "term": "Verb",
+              "th": "คำกริยา (V)",
+              "meaning": "คำที่บอกการกระทำหรือสภาพ (เรียนในบท 0-08)",
+              "example": "`go`, `eat`, `have`"
+            },
+            {
+              "term": "Singular",
+              "th": "เอกพจน์",
+              "meaning": "มีจำนวน **หนึ่ง** (เรียนในบท 0-05)",
+              "example": "`a book`, `my friend`"
+            },
+            {
+              "term": "Plural",
+              "th": "พหูพจน์",
+              "meaning": "มีจำนวน **มากกว่าหนึ่ง**",
+              "example": "`books`, `my friends`"
+            },
+            {
+              "term": "Subject–verb agreement",
+              "th": "ความสอดคล้องของประธานกับกริยา",
+              "meaning": "กฎที่ว่า กริยาต้องเปลี่ยนรูปให้ \"เข้าคู่\" กับประธาน เหมือนคู่เต้นที่ต้องก้าวให้ตรงกัน",
+              "example": "`she works` / `they work`"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ประธานเป็น**เอกพจน์** → กริยาในประโยคปัจจุบันต้อง**เติม s**\nประธานเป็น**พหูพจน์** (หรือ I / you) → กริยา**ไม่เติม s**",
+          "title": "กฎหลักของบทนี้"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ในข้อสอบ KU-EPT หัวข้อแรกของส่วนไวยากรณ์คือ Subject–verb agreement ข้อสอบชอบให้เลือกระหว่าง `is/are`, `has/have`, `works/work` บทนี้คือฐานของเรื่องนั้นทั้งหมด"
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "ข้อใดอธิบายความต่างระหว่างภาษาไทยกับภาษาอังกฤษได้ถูกต้อง",
+          "choices": [
+            "ภาษาไทยเปลี่ยนรูปกริยาตามประธาน แต่ภาษาอังกฤษไม่เปลี่ยน",
+            "ภาษาอังกฤษเปลี่ยนรูปกริยาตามประธาน แต่ภาษาไทยไม่เปลี่ยน",
+            "ทั้งสองภาษาเปลี่ยนรูปกริยาตามประธาน",
+            "ภาษาอังกฤษเติม s ที่กริยาทุกประโยค"
+          ],
+          "answer": 2,
+          "explanation": "ลองเทียบ \"ฉันไป / เขาไป\" กับ `I go / he goes` จะเห็นว่าภาษาไทยใช้คำว่า **ไป** เหมือนเดิม แต่ภาษาอังกฤษ**เปลี่ยนรูปกริยา**เมื่อประธานเปลี่ยน กฎนี้เรียกว่า **ความสอดคล้องของประธานกับกริยา (Subject–verb agreement)**",
+          "choiceNotes": [
+            "ผิด — กลับด้าน ภาษาไทยต่างหากที่ไม่เปลี่ยน",
+            "ถูก — เช่น `I go` แต่ `he goes` ส่วนไทยใช้ \"ไป\" เหมือนเดิม",
+            "ผิด — ภาษาไทยไม่เปลี่ยน \"ฉันไป/เขาไป\" ใช้คำเดียวกัน",
+            "ผิด — เติมเฉพาะเมื่อประธานเป็นเอกพจน์ในประโยคปัจจุบัน"
+          ],
+          "tip": "ไทยไม่เปลี่ยน อังกฤษเปลี่ยนตามประธาน"
+        }
+      ]
+    },
+    {
+      "id": "who-gets-s",
+      "title": "ใครทำให้กริยาเติม s: ตารางประธาน 7 ตัว",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "เริ่มจากประธานที่เป็น**คำสรรพนาม (Pronoun)** = คำที่ใช้แทนคนหรือสิ่งของ เช่น ฉัน เขา มัน (เรียนในบท 0-07) ลองดูว่าตัวไหนทำให้กริยา `work` (ทำงาน) เปลี่ยนรูป"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ประธาน",
+            "แปลว่า",
+            "กริยา work",
+            "เติม s?"
+          ],
+          "rows": [
+            [
+              "`I`",
+              "ฉัน",
+              "`I work`",
+              "✗ ไม่เติม"
+            ],
+            [
+              "`You`",
+              "คุณ / พวกคุณ",
+              "`you work`",
+              "✗ ไม่เติม"
+            ],
+            [
+              "`We`",
+              "พวกเรา",
+              "`we work`",
+              "✗ ไม่เติม"
+            ],
+            [
+              "`They`",
+              "พวกเขา / พวกมัน",
+              "`they work`",
+              "✗ ไม่เติม"
+            ],
+            [
+              "`He`",
+              "เขา (ผู้ชาย)",
+              "`he works`",
+              "✓ เติม s"
+            ],
+            [
+              "`She`",
+              "เธอ (ผู้หญิง)",
+              "`she works`",
+              "✓ เติม s"
+            ],
+            [
+              "`It`",
+              "มัน (สัตว์ สิ่งของ)",
+              "`it works`",
+              "✓ เติม s"
+            ]
+          ],
+          "caption": "มีแค่ 3 ตัวล่างที่ทำให้กริยาเติม s"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Third person",
+              "th": "บุรุษที่ 3",
+              "meaning": "คนหรือสิ่งที่ \"ถูกพูดถึง\" ไม่ใช่คนพูด (I, we = บุรุษที่ 1) และไม่ใช่คนฟัง (you = บุรุษที่ 2)",
+              "example": "`he`, `she`, `it`, `they`"
+            },
+            {
+              "term": "Third-person singular",
+              "th": "บุรุษที่ 3 เอกพจน์",
+              "meaning": "บุรุษที่ 3 ที่มีจำนวนหนึ่ง ได้แก่ he / she / it — ตำราเรียกกฎของบทนี้ว่า \"third-person singular -s\"",
+              "example": "`he`, `she`, `it`"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "จำง่ายๆ: **He – She – It ติด s**\nตัวอื่น (I, you, we, they) ไม่ติด s",
+          "title": "ท่องจำ"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "S"
+            },
+            {
+              "text": "drinks",
+              "role": "V",
+              "label": "กริยา (drink + s)"
+            },
+            {
+              "text": "coffee",
+              "role": "O"
+            },
+            {
+              "text": "every morning",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอดื่มกาแฟทุกเช้า"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She **drinks** coffee every morning.",
+              "th": "เธอดื่มกาแฟทุกเช้า"
+            },
+            {
+              "en": "It **rains** a lot in July.",
+              "th": "ฝนตกบ่อยในเดือนกรกฎาคม",
+              "note": "it = มัน (ใช้กับสภาพอากาศ) → เติม s"
+            },
+            {
+              "en": "He **plays** football on Sundays.",
+              "th": "เขาเล่นฟุตบอลทุกวันอาทิตย์"
+            },
+            {
+              "en": "They **play** football on Sundays.",
+              "th": "พวกเขาเล่นฟุตบอลทุกวันอาทิตย์",
+              "note": "they → ไม่เติม s"
+            },
+            {
+              "en": "I **live** near the campus.",
+              "th": "ฉันอาศัยอยู่ใกล้มหาวิทยาลัย",
+              "note": "I → ไม่เติม s"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "`you` ถึงจะหมายถึงคนเดียว ก็**ไม่เติม s**\n❌ `You looks tired.` → ✅ `You look tired.`\n`I` ก็ไม่เติม: ❌ `I works here.` → ✅ `I work here.`",
+          "title": "ระวัง"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "เติม s เฉพาะประโยค **ปัจจุบันธรรมดา (Present simple)** = รูปกริยาที่ใช้เล่าสิ่งที่ทำเป็นประจำ นิสัย หรือความจริงทั่วไป (เรียนละเอียดในบท 0-23)\nถ้าเป็น**อดีต** ไม่ต้องเติม s เพราะกริยาอดีตเหมือนกันทุกประธาน: `I walked` / `he walked` / `they went` / `she went`",
+          "title": "เติม s เฉพาะปัจจุบัน"
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "ประธานข้อใดทำให้กริยา `speak` ต้องเปลี่ยนเป็น `speaks`",
+          "choices": [
+            "You",
+            "They",
+            "She",
+            "We"
+          ],
+          "answer": 3,
+          "explanation": "ในประโยคปัจจุบัน ประธานที่ทำให้กริยาเติม s มีแค่ **he / she / it** (บุรุษที่ 3 เอกพจน์) ดังนั้น `She speaks` ส่วน I, you, we, they ใช้ `speak` รูปเดิม",
+          "choiceNotes": [
+            "ผิด — you ไม่เติม s แม้หมายถึงคนเดียว",
+            "ผิด — they เป็นพหูพจน์ → `they speak`",
+            "ถูก — She = บุรุษที่ 3 เอกพจน์ → `she speaks`",
+            "ผิด — we เป็นพหูพจน์ → `we speak`"
+          ],
+          "tip": "He–She–It ติด s"
+        }
+      ]
+    },
+    {
+      "id": "spelling",
+      "title": "เติม -s, -es หรือ -ies: กฎการสะกด",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "รู้แล้วว่า**เมื่อไร**ต้องเติม s ต่อไปคือ**เติมอย่างไร** ส่วนใหญ่เติม -s เฉยๆ แต่บางคำต้องเติม -es หรือเปลี่ยน y เป็น ies"
+        },
+        {
+          "type": "p",
+          "text": "ข่าวดี: กฎนี้**เหมือนกับการเติม s ให้คำนามพหูพจน์**ที่เรียนในบท 0-05 (box → boxes, city → cities) เลย"
+        },
+        {
+          "type": "table",
+          "head": [
+            "กฎ",
+            "ใช้กับคำที่ลงท้ายด้วย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "เติม **-s**",
+              "คำทั่วไปเกือบทั้งหมด",
+              "work → `works`\nread → `reads`\nmake → `makes`"
+            ],
+            [
+              "เติม **-es**",
+              "-s, -ss, -sh, -ch, -x, -z, -o",
+              "miss → `misses`\nwash → `washes`\nwatch → `watches`\nfix → `fixes`\ngo → `goes`"
+            ],
+            [
+              "เปลี่ยน y เป็น **-ies**",
+              "**พยัญชนะ** + y\n(ตัวหน้า y ไม่ใช่ a e i o u)",
+              "study → `studies`\ntry → `tries`\ncarry → `carries`"
+            ],
+            [
+              "เติม **-s** ธรรมดา",
+              "**สระ** + y\n(ay, ey, oy, uy)",
+              "play → `plays`\nenjoy → `enjoys`\nbuy → `buys`"
+            ]
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Vowel",
+              "th": "สระ",
+              "meaning": "ตัวอักษร a, e, i, o, u"
+            },
+            {
+              "term": "Consonant",
+              "th": "พยัญชนะ",
+              "meaning": "ตัวอักษรที่เหลือทั้งหมด เช่น b, c, d, r, t"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ทำไมต้อง -es? ลองออกเสียง \"watchs\" — ยากมาก! ตัว e ที่เพิ่มเข้าไปทำให้เกิดเสียง \"อิซ\" (วอท-ชิซ) ออกเสียงง่ายขึ้น คำที่ลงท้ายเสียง ซ/ช/ชฺ จึงเติม -es",
+          "title": "ทำไมบางคำเติม -es"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "S"
+            },
+            {
+              "text": "studies",
+              "role": "V",
+              "label": "กริยา (study → studies)"
+            },
+            {
+              "text": "English",
+              "role": "O"
+            },
+            {
+              "text": "every night",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอเรียนภาษาอังกฤษทุกคืน",
+          "note": "study ลงท้าย d + y (พยัญชนะ + y) → ตัด y เติม ies"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My brother **watches** TV after dinner.",
+              "th": "พี่ชายดูทีวีหลังอาหารเย็น",
+              "note": "watch ลงท้าย -ch → -es"
+            },
+            {
+              "en": "The baby **cries** at night.",
+              "th": "ทารกร้องไห้ตอนกลางคืน",
+              "note": "cry: r + y → ies"
+            },
+            {
+              "en": "He **fixes** computers for a living.",
+              "th": "เขาซ่อมคอมพิวเตอร์เป็นอาชีพ",
+              "note": "fix ลงท้าย -x → -es"
+            },
+            {
+              "en": "She **enjoys** cooking.",
+              "th": "เธอชอบทำอาหาร",
+              "note": "enjoy: o + y (สระ + y) → เติม s ธรรมดา"
+            },
+            {
+              "en": "The bus **goes** to the airport.",
+              "th": "รถบัสไปสนามบิน",
+              "note": "go ลงท้าย -o → -es"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `He studys` → ✅ `He studies`\n❌ `She plaies` → ✅ `She plays`\n❌ `He watchs` → ✅ `He watches`",
+          "title": "สะกดผิดบ่อย"
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "กริยา `try` เมื่อใช้กับประธาน `she` ในประโยคปัจจุบัน เขียนอย่างไร",
+          "choices": [
+            "tries",
+            "trys",
+            "tryes",
+            "tryies"
+          ],
+          "answer": 1,
+          "explanation": "`try` ลงท้ายด้วย **r + y** ตัวหน้า y เป็น**พยัญชนะ** จึงใช้กฎ \"ตัด y แล้วเติม -ies\" ได้ `tries` (เทียบกับ play ที่หน้า y เป็นสระ a จึงเติม s ธรรมดาเป็น plays)",
+          "choiceNotes": [
+            "ถูก — r + y (พยัญชนะ + y) → ตัด y เติม ies",
+            "ผิด — ตัวหน้า y เป็นพยัญชนะ ต้องเปลี่ยน y เป็น ies",
+            "ผิด — ไม่มีกฎเติม -es ต่อท้าย y",
+            "ผิด — ต้องตัด y ทิ้งก่อนเติม ies"
+          ],
+          "tip": "ดูตัวหน้า y: พยัญชนะ → ies, สระ → s"
+        }
+      ]
+    },
+    {
+      "id": "has-does-goes",
+      "title": "คำพิเศษ: has, does, goes และ is",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "คนไทยพูดว่า \"เขา**มี**รถ\" แล้วมักเขียนว่า `He have a car.` ผิด! เพราะ `have` เป็นกริยาพิเศษ เติม s แล้วหน้าตาเปลี่ยนไปเลย"
+        },
+        {
+          "type": "table",
+          "head": [
+            "กริยารูปเดิม",
+            "ใช้กับ I / you / we / they",
+            "ใช้กับ he / she / it",
+            "หมายเหตุ"
+          ],
+          "rows": [
+            [
+              "have (มี)",
+              "`have`",
+              "`has`",
+              "**ไม่ใช่** haves"
+            ],
+            [
+              "do (ทำ)",
+              "`do`",
+              "`does`",
+              "ออกเสียง \"ดัซ\""
+            ],
+            [
+              "go (ไป)",
+              "`go`",
+              "`goes`",
+              "ตามกฎ -o → -es"
+            ],
+            [
+              "be (เป็น อยู่ คือ)",
+              "`am` / `are`",
+              "`is`",
+              "เรียนในบท 0-18"
+            ]
+          ],
+          "caption": "ต้องจำ 4 ตัวนี้ให้ขึ้นใจ"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "My sister",
+              "role": "S"
+            },
+            {
+              "text": "has",
+              "role": "V",
+              "label": "กริยา (have → has)"
+            },
+            {
+              "text": "a new phone",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "น้องสาวฉันมีโทรศัพท์ใหม่"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She **has** two sisters.",
+              "th": "เธอมีพี่น้องผู้หญิงสองคน"
+            },
+            {
+              "en": "My father **does** the dishes after dinner.",
+              "th": "พ่อล้างจานหลังอาหารเย็น",
+              "note": "`do the dishes` = ล้างจาน"
+            },
+            {
+              "en": "The train **goes** to Chiang Mai.",
+              "th": "รถไฟไปเชียงใหม่"
+            },
+            {
+              "en": "Our teacher **has** a lot of books.",
+              "th": "ครูของเรามีหนังสือเยอะ"
+            },
+            {
+              "en": "We **have** class on Monday.",
+              "th": "พวกเรามีเรียนวันจันทร์",
+              "note": "we → have รูปเดิม"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `He have a car.` → ✅ `He has a car.`\n❌ `She haves a cat.` → ✅ `She has a cat.`\n❌ `It do not work.` → ✅ `It does not work.`",
+          "title": "ข้อผิดของคนไทย"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "`has` คู่กับประธานเอกพจน์ (he, she, it, my mother, the school)\n`have` คู่กับ I, you, we, they และประธานพหูพจน์ (my parents, the schools)"
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "My mother _____ a small shop near the market.",
+          "choices": [
+            "have",
+            "haves",
+            "having",
+            "has"
+          ],
+          "answer": 4,
+          "explanation": "ประธานคือ `My mother` (แม่ฉัน หนึ่งคน) แทนด้วย **she** ได้ → เป็นบุรุษที่ 3 เอกพจน์ กริยา `have` ต้องเปลี่ยนเป็น **has** (ไม่ใช่ haves) ประโยคแปลว่า \"แม่ของฉันมีร้านเล็กๆ ใกล้ตลาด\"",
+          "choiceNotes": [
+            "ผิด — have ใช้กับ I/you/we/they หรือพหูพจน์",
+            "ผิด — have ไม่เติม s แบบนี้ รูปที่ถูกคือ has",
+            "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักของประโยคไม่ได้",
+            "ถูก — my mother = she → have เปลี่ยนเป็น has"
+          ],
+          "tip": "she/he/it + has"
+        }
+      ]
+    },
+    {
+      "id": "singular-subjects",
+      "title": "ประธานแบบไหนนับเป็นเอกพจน์",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ในชีวิตจริง ประธานไม่ได้เป็น he/she/it ตลอด ส่วนใหญ่เป็นคำนาม เช่น `my teacher`, `the dog`, `water` แล้วจะรู้ได้อย่างไรว่าต้องเติม s?"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ลองแทนประธานด้วย **he / she / it**\n• แทนได้ → กริยา**เติม s**\n• ต้องแทนด้วย **they** → กริยา**ไม่เติม s**",
+          "title": "วิธีทดสอบ: แทนด้วยสรรพนาม"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ประธาน",
+            "แทนด้วย",
+            "กริยา"
+          ],
+          "rows": [
+            [
+              "`My teacher`",
+              "she",
+              "`teaches` ✓"
+            ],
+            [
+              "`The dog`",
+              "it",
+              "`barks` ✓"
+            ],
+            [
+              "`Tom`",
+              "he",
+              "`works` ✓"
+            ],
+            [
+              "`Bangkok`",
+              "it",
+              "`has` ✓"
+            ],
+            [
+              "`Water`",
+              "it",
+              "`boils` ✓"
+            ],
+            [
+              "`My teachers`",
+              "they",
+              "`teach` ✗"
+            ],
+            [
+              "`Tom and Mary`",
+              "they",
+              "`work` ✗"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "ประธานที่นับเป็น**เอกพจน์** (กริยาเติม s) มี 3 กลุ่ม:"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**he / she / it**",
+            "**นามนับได้ที่มีจำนวนหนึ่ง** เช่น `a student`, `the car`, `my friend` รวมถึงชื่อคน ชื่อสถานที่ เช่น `Tom`, `Thailand`",
+            "**นามนับไม่ได้ (Uncountable noun)** = คำนามที่นับเป็นชิ้นๆ ไม่ได้ จึงไม่มีรูปพหูพจน์ (บท 0-05) เช่น `water`, `money`, `information`, `advice`, `equipment`, `research` → ใช้กริยาเติม s เสมอ"
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The information",
+              "role": "S",
+              "label": "ประธาน (นามนับไม่ได้ → แทนด้วย it)"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "useful",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ข้อมูลนี้มีประโยชน์"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Thailand **has** many beautiful beaches.",
+              "th": "ประเทศไทยมีชายหาดสวยๆ มากมาย",
+              "note": "Thailand = it"
+            },
+            {
+              "en": "My laptop **works** well.",
+              "th": "แล็ปท็อปของฉันใช้งานได้ดี",
+              "note": "my laptop = it"
+            },
+            {
+              "en": "Good advice **helps** people.",
+              "th": "คำแนะนำดีๆ ช่วยผู้คนได้",
+              "note": "advice นับไม่ได้ = it"
+            },
+            {
+              "en": "Rice **grows** well in this area.",
+              "th": "ข้าวขึ้นดีในพื้นที่นี้",
+              "note": "rice นับไม่ได้ = it"
+            },
+            {
+              "en": "Research **takes** a long time.",
+              "th": "งานวิจัยใช้เวลานาน",
+              "note": "research นับไม่ได้ = it"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "`and` เชื่อมคำนาม 2 ตัว = **พหูพจน์** (แทนด้วย they)\n❌ `Tom and Mary lives here.` → ✅ `Tom and Mary live here.`\n❌ `My father and my uncle works...` → ✅ `My father and my uncle work...`",
+          "title": "ระวัง: A and B"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "กริยาเติม -ing ที่ขึ้นต้นประโยคเพื่อใช้แทนความหมาย \"การ…\" เช่น `Swimming` (การว่ายน้ำ) ทำหน้าที่เป็นคำนาม (เรียนในบท 0-21) และนับเป็น**เอกพจน์** แทนด้วย it ได้\n`Swimming **keeps** you healthy.` = การว่ายน้ำทำให้คุณสุขภาพดี",
+          "title": "เกริ่นไว้ก่อน: \"การ…\" ก็เป็นเอกพจน์"
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "Good advice _____ people make better choices.",
+          "choices": [
+            "help",
+            "helping",
+            "helps",
+            "are help"
+          ],
+          "answer": 3,
+          "explanation": "`advice` (คำแนะนำ) เป็น**นามนับไม่ได้** ไม่มีรูปพหูพจน์ แทนด้วย **it** ได้ → กริยาต้องเติม s เป็น **helps** ประโยคแปลว่า \"คำแนะนำดีๆ ช่วยให้คนตัดสินใจได้ดีขึ้น\"",
+          "choiceNotes": [
+            "ผิด — advice ไม่ใช่พหูพจน์ แทนด้วย they ไม่ได้",
+            "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+            "ถูก — advice เป็นนามนับไม่ได้ แทนด้วย it → เติม s",
+            "ผิด — ห้ามใช้ be คู่กับกริยารูปเดิม"
+          ],
+          "tip": "นามนับไม่ได้ = it = เติม s"
+        }
+      ]
+    },
+    {
+      "id": "s-one-place",
+      "title": "s ไปที่เดียว: s ของคำนาม กับ s ของกริยา",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "คนไทยงงบ่อย: \"ประธานพหูพจน์ก็มี s แล้ว ทำไมกริยาไม่มี s?\" ลองเทียบสองประโยคนี้"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The dog",
+              "role": "S",
+              "label": "ประธาน (เอกพจน์ ไม่มี s)"
+            },
+            {
+              "text": "barks",
+              "role": "V",
+              "label": "กริยา (มี s)"
+            },
+            {
+              "text": "at night",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "หมา (ตัวเดียว) เห่าตอนกลางคืน"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The dogs",
+              "role": "S",
+              "label": "ประธาน (พหูพจน์ มี s)"
+            },
+            {
+              "text": "bark",
+              "role": "V",
+              "label": "กริยา (ไม่มี s)"
+            },
+            {
+              "text": "at night",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "หมา (หลายตัว) เห่าตอนกลางคืน"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ปกติ s จะไปอยู่**ที่เดียว**: ที่คำนามประธาน (พหูพจน์) **หรือ** ที่กริยา (ประธานเอกพจน์) — ไม่ใช่ทั้งสองที่ และไม่ใช่ไม่มีเลย",
+          "title": "s ไปที่เดียว"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "เอกพจน์",
+              "text": "`The student studies.`\n`My friend lives in Bangkok.`\n→ s อยู่ที่**กริยา**"
+            },
+            {
+              "label": "พหูพจน์",
+              "text": "`The students study.`\n`My friends live in Bangkok.`\n→ s อยู่ที่**คำนาม**"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "**นามพหูพจน์ที่ไม่มี s** (บท 0-05) เช่น `people` (ผู้คน), `children` (เด็กๆ), `men`, `women` เป็นพหูพจน์ = they → กริยา**ไม่เติม s**\n❌ `People likes this song.` → ✅ `People like this song.`\n❌ `Children needs sleep.` → ✅ `Children need sleep.`",
+          "title": "ข้อยกเว้นที่ต้องระวัง"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The child **plays** with a ball.",
+              "th": "เด็ก (คนเดียว) เล่นลูกบอล"
+            },
+            {
+              "en": "The children **play** with a ball.",
+              "th": "เด็กๆ เล่นลูกบอล",
+              "note": "children = they"
+            },
+            {
+              "en": "My friend **lives** in Bangkok.",
+              "th": "เพื่อนฉัน (คนเดียว) อยู่กรุงเทพฯ"
+            },
+            {
+              "en": "My friends **live** in Bangkok.",
+              "th": "เพื่อนๆ ฉันอยู่กรุงเทพฯ"
+            },
+            {
+              "en": "The bus **stops** here.",
+              "th": "รถบัสจอดที่นี่",
+              "note": "bus ลงท้าย s อยู่แล้วแต่เป็นเอกพจน์ (รถคันเดียว) → กริยาเติม s"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `The students studies hard.` (s ทั้งสองที่)\n❌ `The student study hard.` (ไม่มี s เลย)\n✅ `The student studies hard.` / ✅ `The students study hard.`",
+          "title": "ผิดสองแบบที่เจอบ่อย"
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "ประโยคใดถูกต้อง",
+          "choices": [
+            "The birds sings in the morning.",
+            "The birds sing in the morning.",
+            "The bird sing in the morning.",
+            "The birds singing in the morning."
+          ],
+          "answer": 2,
+          "explanation": "ใช้หลัก **s ไปที่เดียว**: `The birds` มี s ที่คำนามแล้ว (พหูพจน์ = they) กริยาจึง**ไม่เติม s** → `sing` ถ้าเป็นนกตัวเดียวต้องเป็น `The bird sings`",
+          "choiceNotes": [
+            "ผิด — มี s ทั้งที่คำนามและกริยา",
+            "ถูก — birds พหูพจน์ (s ที่คำนาม) → sing ไม่เติม s",
+            "ผิด — bird เอกพจน์ กริยาต้องเป็น sings",
+            "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้"
+          ],
+          "tip": "s อยู่ที่คำนาม หรือกริยา ที่เดียว"
+        }
+      ]
+    },
+    {
+      "id": "does-neg-question",
+      "title": "ปฏิเสธและคำถาม: s ย้ายไปอยู่ที่ does",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยปฏิเสธง่ายมาก แค่เติม \"ไม่\" เช่น \"เธอ**ไม่**ชอบกาแฟ\" แต่ภาษาอังกฤษต้องเรียก**กริยาช่วย**มาช่วย"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Auxiliary verb",
+              "th": "กริยาช่วย (aux)",
+              "meaning": "กริยาตัวเล็กที่มาอยู่หน้ากริยาหลักเพื่อช่วยทำประโยคปฏิเสธ คำถาม หรือบอกเวลา (เรียนในบท 0-08)",
+              "example": "`do`, `does`, `can`, `will`"
+            },
+            {
+              "term": "Main verb",
+              "th": "กริยาหลัก",
+              "meaning": "กริยาที่บอกความหมายจริงของการกระทำ",
+              "example": "`like`, `eat`, `work`"
+            },
+            {
+              "term": "Base form (V1)",
+              "th": "กริยารูปเดิม",
+              "meaning": "รูปที่อยู่ในพจนานุกรม ไม่เติมอะไรเลย",
+              "example": "`like`, `go`, `have`"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "บอกเล่า",
+              "text": "`She likes coffee.`\n(s อยู่ที่ likes)"
+            },
+            {
+              "label": "ปฏิเสธ",
+              "text": "`She doesn't like coffee.`\n(s ย้ายไปที่ does)"
+            },
+            {
+              "label": "คำถาม",
+              "text": "`Does she like coffee?`\n(s ย้ายไปที่ does)"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "S"
+            },
+            {
+              "text": "doesn't",
+              "role": "aux",
+              "label": "กริยาช่วย (s อยู่ตรงนี้)"
+            },
+            {
+              "text": "like",
+              "role": "V",
+              "label": "กริยาหลัก (V1 ไม่เติม s)"
+            },
+            {
+              "text": "coffee",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอไม่ชอบกาแฟ"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "s มีได้**ตัวเดียว** — เมื่อ `does` รับ s ไปแล้ว กริยาหลักต้องกลับเป็น**รูปเดิม (V1)**\n`does` = `do` + es นั่นเอง",
+          "title": "s ย้ายบ้าน"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ประธาน",
+            "ปฏิเสธ",
+            "คำถาม"
+          ],
+          "rows": [
+            [
+              "I / you / we / they / นามพหูพจน์",
+              "`don't` + V1",
+              "`Do` + ประธาน + V1 ?"
+            ],
+            [
+              "he / she / it / นามเอกพจน์ / นามนับไม่ได้",
+              "`doesn't` + V1",
+              "`Does` + ประธาน + V1 ?"
+            ]
+          ],
+          "caption": "don't = do not, doesn't = does not"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "He **doesn't eat** meat.",
+              "th": "เขาไม่กินเนื้อสัตว์"
+            },
+            {
+              "en": "**Does** your sister **live** in Bangkok?",
+              "th": "น้องสาวคุณอยู่กรุงเทพฯ หรือเปล่า"
+            },
+            {
+              "en": "My phone **doesn't work**.",
+              "th": "โทรศัพท์ฉันใช้ไม่ได้"
+            },
+            {
+              "en": "**Does** the library **open** on Sundays?",
+              "th": "ห้องสมุดเปิดวันอาทิตย์ไหม"
+            },
+            {
+              "en": "They **don't watch** TV.",
+              "th": "พวกเขาไม่ดูทีวี",
+              "note": "they → don't"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `She doesn't likes coffee.` → ✅ `She doesn't like coffee.`\n❌ `Does he works here?` → ✅ `Does he work here?`\n❌ `He don't know.` → ✅ `He doesn't know.`",
+          "title": "ข้อผิดของคนไทย"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "กริยาช่วยกลุ่ม **modal** เช่น `can` (ได้), `will` (จะ), `must` (ต้อง) (บท 0-08) **ไม่เติม s เลย** และกริยาหลักที่ตามมาก็เป็น V1\n❌ `She cans swim.` / ❌ `She can swims.` → ✅ `She can swim.`",
+          "title": "can / will / must ไม่เติม s"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "_____ your brother play the guitar?",
+          "choices": [
+            "Do",
+            "Is",
+            "Has",
+            "Does"
+          ],
+          "answer": 4,
+          "explanation": "ประธานคือ `your brother` = **he** (เอกพจน์) ประโยคคำถามปัจจุบันธรรมดาจึงใช้ **Does** + ประธาน + กริยารูปเดิม → `Does your brother play the guitar?` สังเกตว่า play ไม่เติม s เพราะ s ไปอยู่ที่ does แล้ว",
+          "choiceNotes": [
+            "ผิด — do ใช้กับ I/you/we/they หรือพหูพจน์",
+            "ผิด — is + play (V1) ไม่ได้ ถ้าใช้ is ต้องเป็น is playing",
+            "ผิด — has + play ไม่ใช่รูปคำถามของปัจจุบันธรรมดา",
+            "ถูก — your brother = he → ใช้ Does + V1 (play)"
+          ],
+          "tip": "he/she/it → Does ... V1?"
+        }
+      ]
+    },
+    {
+      "id": "check-3-steps",
+      "title": "เช็ก 3 ขั้นก่อนตอบ และจุดผิดที่เจอบ่อย",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "เวลาเจอโจทย์ให้เลือก `work / works` หรือ `has / have` ให้ทำตาม 3 ขั้นนี้ทุกครั้ง ไม่ต้องเดา"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 1: ดูว่าเป็นปัจจุบันธรรมดาไหม",
+              "text": "ถ้าเป็นอดีต หรือมี can / will / must อยู่หน้า → ไม่ต้องเติม s เลย"
+            },
+            {
+              "title": "ขั้น 2: หาประธานของกริยาตัวนั้น",
+              "text": "ถามว่า \"ใคร/อะไร ทำกริยานี้\" (ข้ามคำบอกเวลาอย่าง every morning ไป)"
+            },
+            {
+              "title": "ขั้น 3: แทนประธานด้วย he/she/it หรือ they",
+              "text": "he/she/it → เติม s (has, does, goes) / I, you, we, they → ไม่เติม s"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Every morning",
+              "role": "M",
+              "label": "ส่วนขยาย (บอกเวลา)"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "my grandmother",
+              "role": "S",
+              "label": "ประธาน (= she)"
+            },
+            {
+              "text": "walks",
+              "role": "V",
+              "label": "กริยา (เติม s)"
+            },
+            {
+              "text": "to the market",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ทุกเช้า คุณยายเดินไปตลาด",
+          "note": "คำบอกเวลาอยู่หน้าประโยค ไม่ใช่ประธาน — ประธานจริงคือ my grandmother"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ถ้าประธานตัวเดียวทำกริยา 2 ตัว (เชื่อมด้วย and) **ต้องเติม s ทั้งสองตัว**\n`She cooks and cleans every day.` ❌ `She cooks and clean...`",
+          "title": "กริยาสองตัว เติม s ทั้งคู่"
+        },
+        {
+          "type": "table",
+          "head": [
+            "❌ ผิด",
+            "✅ ถูก",
+            "เหตุผล"
+          ],
+          "rows": [
+            [
+              "`My father work in a bank.`",
+              "`My father works in a bank.`",
+              "my father = he"
+            ],
+            [
+              "`She have a cat.`",
+              "`She has a cat.`",
+              "have → has"
+            ],
+            [
+              "`The children plays outside.`",
+              "`The children play outside.`",
+              "children = they"
+            ],
+            [
+              "`He doesn't goes to work on Sundays.`",
+              "`He doesn't go to work on Sundays.`",
+              "s อยู่ที่ does แล้ว"
+            ],
+            [
+              "`Information are important.`",
+              "`Information is important.`",
+              "นามนับไม่ได้ = it"
+            ],
+            [
+              "`She cans drive.`",
+              "`She can drive.`",
+              "can ไม่เติม s"
+            ]
+          ],
+          "caption": "จุดผิด 6 แบบที่เจอบ่อย"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ในข้อสอบ KU-EPT ส่วนเติมคำ (Part I และ II) ช้อยส์มักต่างกันแค่ s เช่น `(A) develop (B) develops (C) developing (D) to develop` — ทำ 3 ขั้นข้างบนแล้วจะตอบได้ในไม่กี่วินาที"
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "ประโยค `My grandmother walk to the market and buys vegetables every morning.` ผิดที่คำใด",
+          "choices": [
+            "walk",
+            "buys",
+            "vegetables",
+            "every"
+          ],
+          "answer": 1,
+          "explanation": "ประธานคือ `My grandmother` แทนด้วย **she** ได้ และประโยคเป็นปัจจุบันธรรมดา (ทุกเช้า) ดังนั้นกริยา**ทั้งสองตัว**ต้องเติม s: `walks` และ `buys` คำที่ผิดคือ **walk** ต้องแก้เป็น `walks`",
+          "choiceNotes": [
+            "ถูก — my grandmother = she → ต้องเป็น walks",
+            "ผิด — ถูกแล้ว she → buys",
+            "ผิด — คำนามพหูพจน์ ถูกแล้ว",
+            "ผิด — every morning เป็นคำบอกเวลา ถูกแล้ว"
+          ],
+          "tip": "ประธานเดียว กริยาสองตัว → เติม s ทั้งคู่"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "ภาษาไทยกริยาไม่เปลี่ยน แต่ภาษาอังกฤษกริยาต้อง \"เข้าคู่\" กับประธาน (Subject–verb agreement)",
+    "ประโยคปัจจุบันธรรมดา: he / she / it → กริยาเติม s ส่วน I / you / we / they → ไม่เติม",
+    "สะกด: ทั่วไป +s / ลงท้าย s, sh, ch, x, z, o → +es / พยัญชนะ + y → ies / สระ + y → +s",
+    "คำพิเศษ: have → has, do → does, go → goes, be → is",
+    "ทดสอบประธาน: แทนด้วย he/she/it ได้ = เติม s (รวมนามนับไม่ได้ เช่น information, water) / แทนด้วย they = ไม่เติม (รวม A and B, people, children)",
+    "s ไปที่เดียว: The dog barks / The dogs bark",
+    "ปฏิเสธและคำถาม: s ย้ายไปที่ does → doesn't + V1, Does ... V1? และ can/will/must ไม่ติด s",
+    "อดีตไม่ต้องเติม s — เช็ก 3 ขั้น: ดูเวลา → หาประธาน → แทนด้วย he/she/it หรือ they"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "My brother _____ in a hospital.",
+        "choices": [
+          "work",
+          "works",
+          "working",
+          "are work"
+        ],
+        "answer": 2,
+        "explanation": "ประธานคือ `My brother` (พี่ชาย หนึ่งคน) แทนด้วย **he** → บุรุษที่ 3 เอกพจน์ ประโยคเป็นปัจจุบันธรรมดา (เล่าว่าทำงานที่ไหนเป็นประจำ) กริยาจึงเติม s เป็น **works** แปลว่า \"พี่ชายฉันทำงานที่โรงพยาบาล\"",
+        "choiceNotes": [
+          "ผิด — ประธานเอกพจน์ กริยาต้องเติม s",
+          "ถูก — my brother = he → เติม s",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — ห้ามมี be หน้ากริยารูปเดิม"
+        ],
+        "tip": "แทนด้วย he ได้ → เติม s"
+      },
+      {
+        "id": "q02",
+        "prompt": "They _____ rice every day.",
+        "choices": [
+          "eats",
+          "eating",
+          "is eat",
+          "eat"
+        ],
+        "answer": 4,
+        "explanation": "ประธานคือ **they** (พวกเขา) เป็นพหูพจน์ ไม่ใช่ he/she/it กริยาในประโยคปัจจุบันจึง**ไม่เติม s** → `They eat rice every day.` = พวกเขากินข้าวทุกวัน",
+        "choiceNotes": [
+          "ผิด — they ไม่เติม s",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — they ใช้ is ไม่ได้ และ be + V1 ผิด",
+          "ถูก — they เป็นพหูพจน์ → ไม่เติม s"
+        ],
+        "tip": "I/you/we/they ไม่ติด s"
+      },
+      {
+        "id": "q03",
+        "prompt": "ประธานข้อใดต้องใช้คู่กับ `has` ไม่ใช่ `have`",
+        "choices": [
+          "The cat",
+          "The cats",
+          "You",
+          "My parents"
+        ],
+        "answer": 1,
+        "explanation": "`has` ใช้กับประธาน**เอกพจน์**ที่แทนด้วย he/she/it ได้ `The cat` (แมวหนึ่งตัว) = **it** จึงใช้ `has` ส่วน The cats, My parents เป็นพหูพจน์ (they) และ You ใช้ `have` เสมอ",
+        "choiceNotes": [
+          "ถูก — the cat (แมวหนึ่งตัว) = it → has",
+          "ผิด — พหูพจน์ = they → have",
+          "ผิด — you ใช้ have เสมอ",
+          "ผิด — พ่อแม่ = 2 คน = they → have"
+        ],
+        "tip": "he/she/it → has"
+      },
+      {
+        "id": "q04",
+        "prompt": "กริยา `watch` เมื่อใช้กับประธาน `he` ในประโยคปัจจุบัน เขียนอย่างไร",
+        "choices": [
+          "watchs",
+          "watchies",
+          "watches",
+          "watchess"
+        ],
+        "answer": 3,
+        "explanation": "`watch` ลงท้ายด้วย **-ch** ซึ่งอยู่ในกลุ่ม -s, -ss, -sh, -ch, -x, -z, -o ที่ต้อง**เติม -es** เพื่อให้ออกเสียงได้ (วอท-ชิซ) จึงเป็น **watches**",
+        "choiceNotes": [
+          "ผิด — คำที่ลงท้าย -ch ต้องเติม -es",
+          "ผิด — ไม่มีกฎเติม -ies กับคำนี้ (ใช้กับพยัญชนะ + y)",
+          "ถูก — ลงท้าย -ch → เติม -es",
+          "ผิด — เติม -es ไม่ใช่ -ess"
+        ],
+        "tip": "ลงท้ายเสียง ซ/ช → -es"
+      },
+      {
+        "id": "q05",
+        "prompt": "กริยา `carry` เมื่อใช้กับประธาน `she` ในประโยคปัจจุบัน เขียนอย่างไร",
+        "choices": [
+          "carrys",
+          "carryes",
+          "carries",
+          "carryies"
+        ],
+        "answer": 3,
+        "explanation": "`carry` ลงท้ายด้วย **r + y** ตัวหน้า y เป็น**พยัญชนะ** จึงต้องตัด y แล้วเติม **-ies** → `carries` (เหมือน study → studies)",
+        "choiceNotes": [
+          "ผิด — หน้า y เป็นพยัญชนะ ต้องเปลี่ยนเป็น ies",
+          "ผิด — ไม่มีกฎเติม -es หลัง y",
+          "ถูก — r + y → ตัด y เติม ies",
+          "ผิด — ต้องตัด y ก่อนเติม ies"
+        ],
+        "tip": "พยัญชนะ + y → ies"
+      },
+      {
+        "id": "q06",
+        "prompt": "กริยา `enjoy` เมื่อใช้กับประธาน `he` ในประโยคปัจจุบัน เขียนอย่างไร",
+        "choices": [
+          "enjoys",
+          "enjoies",
+          "enjoyes",
+          "enjoy"
+        ],
+        "answer": 1,
+        "explanation": "`enjoy` ลงท้ายด้วย **o + y** ตัวหน้า y เป็น**สระ** จึงเติม -s ธรรมดา ไม่ต้องเปลี่ยน y → **enjoys** (เหมือน play → plays, buy → buys)",
+        "choiceNotes": [
+          "ถูก — o + y (สระ + y) → เติม s ธรรมดา",
+          "ผิด — หน้า y เป็นสระ o ไม่ต้องเปลี่ยน y",
+          "ผิด — ไม่มีกฎเติม -es หลัง y",
+          "ผิด — he ต้องเติม s"
+        ],
+        "tip": "สระ + y → เติม s เฉยๆ"
+      },
+      {
+        "id": "q07",
+        "prompt": "กริยา `do` เมื่อใช้กับประธาน `she` ในประโยคปัจจุบัน เขียนอย่างไร",
+        "choices": [
+          "dos",
+          "doies",
+          "doing",
+          "does"
+        ],
+        "answer": 4,
+        "explanation": "`do` ลงท้ายด้วย **-o** จึงเติม **-es** ได้ **does** (ออกเสียง \"ดัซ\") เหมือน go → goes ใช้กับ he/she/it เช่น `She does her homework.`",
+        "choiceNotes": [
+          "ผิด — ลงท้าย -o ต้องเติม -es",
+          "ผิด — ไม่มีกฎนี้",
+          "ผิด — เป็นรูป V-ing ไม่ใช่รูปเติม s",
+          "ถูก — do ลงท้าย -o → เติม -es"
+        ],
+        "tip": "do → does, go → goes"
+      },
+      {
+        "id": "q08",
+        "prompt": "ข้อใดอธิบายได้ถูกต้องว่าทำไมกริยาใน `She reads.` ต้องเติม s",
+        "choices": [
+          "เพราะกริยาทุกตัวในภาษาอังกฤษต้องเติม s",
+          "ประธานเป็นบุรุษที่ 3 เอกพจน์ และประโยคเป็นปัจจุบันธรรมดา",
+          "เพราะ reads เป็นคำนามพหูพจน์",
+          "เพราะประโยคเป็นอดีต"
+        ],
+        "answer": 2,
+        "explanation": "กริยาเติม s เมื่อเข้า**สองเงื่อนไข**: (1) ประธานเป็น**บุรุษที่ 3 เอกพจน์** (he/she/it หรือคำนามที่แทนด้วย he/she/it ได้) และ (2) ประโยคเป็น**ปัจจุบันธรรมดา** `She reads.` เข้าทั้งสองข้อ",
+        "choiceNotes": [
+          "ผิด — I read / they read ไม่เติม",
+          "ถูก — ครบทั้งสองเงื่อนไข",
+          "ผิด — reads ในที่นี้เป็นกริยา",
+          "ผิด — อดีตไม่ต้องเติม s"
+        ],
+        "tip": "เอกพจน์ + ปัจจุบัน = เติม s"
+      },
+      {
+        "id": "q09",
+        "prompt": "You _____ English very well.",
+        "choices": [
+          "speak",
+          "speaks",
+          "speaking",
+          "are speak"
+        ],
+        "answer": 1,
+        "explanation": "`you` ไม่ว่าจะหมายถึงคนเดียวหรือหลายคน**ไม่เติม s** เสมอ เพราะไม่ใช่บุรุษที่ 3 (you = คนฟัง) จึงใช้ `speak` → `You speak English very well.` = คุณพูดภาษาอังกฤษเก่งมาก",
+        "choiceNotes": [
+          "ถูก — you ไม่เติม s",
+          "ผิด — you ไม่เติม s แม้หมายถึงคนเดียว",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิด"
+        ],
+        "tip": "you ไม่ติด s เสมอ"
+      },
+      {
+        "id": "q10",
+        "prompt": "I _____ to music every night.",
+        "choices": [
+          "listens",
+          "listen",
+          "listening",
+          "am listen"
+        ],
+        "answer": 2,
+        "explanation": "ประธานคือ **I** (ฉัน) ซึ่งเป็นบุรุษที่ 1 ไม่ใช่ he/she/it กริยาจึงใช้**รูปเดิม** `listen` → `I listen to music every night.` = ฉันฟังเพลงทุกคืน",
+        "choiceNotes": [
+          "ผิด — I ไม่ใช่ he/she/it",
+          "ถูก — I ไม่เติม s",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิด"
+        ],
+        "tip": "I ไม่ติด s"
+      },
+      {
+        "id": "q11",
+        "prompt": "Water _____ at 100 degrees Celsius.",
+        "choices": [
+          "boil",
+          "boiling",
+          "boils",
+          "are boil"
+        ],
+        "answer": 3,
+        "explanation": "`Water` (น้ำ) เป็น**นามนับไม่ได้** แทนด้วย **it** ได้ จึงนับเป็นเอกพจน์ และประโยคนี้เป็นความจริงทั่วไป (ปัจจุบันธรรมดา) → **boils** แปลว่า \"น้ำเดือดที่ 100 องศาเซลเซียส\"",
+        "choiceNotes": [
+          "ผิด — water ไม่ใช่พหูพจน์",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ถูก — water นับไม่ได้ = it → เติม s",
+          "ผิด — be + V1 ผิด"
+        ],
+        "tip": "นามนับไม่ได้ = it"
+      },
+      {
+        "id": "q12",
+        "prompt": "The children _____ in the park after school.",
+        "choices": [
+          "plays",
+          "playing",
+          "is play",
+          "play"
+        ],
+        "answer": 4,
+        "explanation": "`children` (เด็กๆ) เป็น**พหูพจน์อปกติ** ไม่มี s แต่หมายถึงเด็กหลายคน แทนด้วย **they** → กริยาไม่เติม s → **play** อย่าหลงว่าไม่มี s แล้วเป็นเอกพจน์",
+        "choiceNotes": [
+          "ผิด — children เป็นพหูพจน์แม้ไม่มี s",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — is ใช้กับเอกพจน์ และ be + V1 ผิด",
+          "ถูก — children เป็นพหูพจน์ = they"
+        ],
+        "tip": "children / people = they"
+      },
+      {
+        "id": "q13",
+        "prompt": "Tom and his sister _____ near the university.",
+        "choices": [
+          "lives",
+          "is live",
+          "living",
+          "live"
+        ],
+        "answer": 4,
+        "explanation": "ประธานคือ `Tom and his sister` = คน **2 คน** เชื่อมด้วย `and` จึงแทนด้วย **they** เป็นพหูพจน์ กริยาไม่เติม s → **live** ถึงคำที่อยู่ติดกริยา (sister) จะเป็นเอกพจน์ก็ตาม",
+        "choiceNotes": [
+          "ผิด — สองคนเชื่อมด้วย and เป็นพหูพจน์",
+          "ผิด — be + V1 ผิด",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ถูก — A and B = they → ไม่เติม s"
+        ],
+        "tip": "A and B = they"
+      },
+      {
+        "id": "q14",
+        "prompt": "My cousin _____ not eat spicy food.",
+        "choices": [
+          "do",
+          "is",
+          "does",
+          "has"
+        ],
+        "answer": 3,
+        "explanation": "ประโยคปฏิเสธปัจจุบันธรรมดาใช้ **do/does + not + V1** ประธาน `My cousin` (ลูกพี่ลูกน้องหนึ่งคน) แทนด้วย he หรือ she จึงใช้ **does** → `My cousin does not eat spicy food.` กริยาหลัก eat คงรูปเดิม",
+        "choiceNotes": [
+          "ผิด — do ใช้กับ I/you/we/they",
+          "ผิด — is not eat ผิด ต้องใช้ do/does",
+          "ถูก — my cousin = he/she → does not + V1",
+          "ผิด — has not eat ไม่ใช่รูปปฏิเสธปัจจุบันธรรมดา"
+        ],
+        "tip": "เอกพจน์ → does not + V1"
+      },
+      {
+        "id": "q15",
+        "prompt": "Does your teacher _____ the answers on the board?",
+        "choices": [
+          "writes",
+          "write",
+          "writing",
+          "wrote"
+        ],
+        "answer": 2,
+        "explanation": "ประโยคคำถามขึ้นต้นด้วย **Does** แล้ว ซึ่ง does = do + es รับ s ไปแล้ว กริยาหลักจึงต้องเป็น**รูปเดิม (V1)** → `write` ตามหลัก **s มีได้ตัวเดียว**",
+        "choiceNotes": [
+          "ผิด — s อยู่ที่ does แล้ว ห้ามเติมซ้ำ",
+          "ถูก — หลัง does ใช้ V1",
+          "ผิด — หลัง does ต้องเป็น V1",
+          "ผิด — หลัง does ต้องเป็น V1 ไม่ใช่รูปอดีต"
+        ],
+        "tip": "Does ... V1?"
+      },
+      {
+        "id": "q16",
+        "prompt": "ประโยคใดถูกต้อง",
+        "choices": [
+          "She doesn't have a car.",
+          "She doesn't has a car.",
+          "She don't have a car.",
+          "She not have a car."
+        ],
+        "answer": 1,
+        "explanation": "ประโยคปฏิเสธของประธาน she ใช้ **doesn't + V1** กริยาหลักต้องกลับเป็นรูปเดิม จึงเป็น `have` ไม่ใช่ `has` → `She doesn't have a car.` ข้อผิดที่พบบ่อยคือ `doesn't has` (มี s สองที่)",
+        "choiceNotes": [
+          "ถูก — doesn't + V1 (have)",
+          "ผิด — s อยู่ที่ doesn't แล้ว ห้ามเปลี่ยน have เป็น has",
+          "ผิด — she ต้องใช้ doesn't",
+          "ผิด — ปฏิเสธต้องมีกริยาช่วย doesn't"
+        ],
+        "tip": "doesn't + have (ไม่ใช่ has)"
+      },
+      {
+        "id": "q17",
+        "prompt": "ประโยคใดถูกต้อง",
+        "choices": [
+          "Does he works on Saturdays?",
+          "Does he work on Saturdays?",
+          "Do he work on Saturdays?",
+          "Is he work on Saturdays?"
+        ],
+        "answer": 2,
+        "explanation": "คำถามปัจจุบันธรรมดาที่ประธานเป็น he ใช้ **Does + ประธาน + V1** → `Does he work on Saturdays?` (เขาทำงานวันเสาร์ไหม) works ผิดเพราะ s ไปอยู่ที่ Does แล้ว",
+        "choiceNotes": [
+          "ผิด — s อยู่ที่ Does แล้ว",
+          "ถูก — Does + he + V1",
+          "ผิด — he ต้องใช้ Does",
+          "ผิด — is + V1 ไม่ใช่รูปคำถาม"
+        ],
+        "tip": "Does ... V1?"
+      },
+      {
+        "id": "q18",
+        "prompt": "ประโยค `My mother cook dinner and washes the dishes every evening.` ผิดที่คำใด",
+        "choices": [
+          "cook",
+          "and",
+          "washes",
+          "every"
+        ],
+        "answer": 1,
+        "explanation": "ประธาน `My mother` = **she** และเป็นปัจจุบันธรรมดา (ทุกเย็น) กริยา**ทั้งสองตัว**ที่เชื่อมด้วย and ต้องเติม s ตัวที่สองเติมแล้ว (washes) แต่ตัวแรก **cook** ยังไม่เติม ต้องแก้เป็น `cooks`",
+        "choiceNotes": [
+          "ถูก — my mother = she → cooks",
+          "ผิด — and เชื่อมกริยาสองตัว ถูกแล้ว",
+          "ผิด — ถูกแล้ว wash → washes",
+          "ผิด — every evening บอกเวลา ถูกแล้ว"
+        ],
+        "tip": "ประธานเดียว กริยาสองตัว เติม s ทั้งคู่"
+      },
+      {
+        "id": "q19",
+        "prompt": "The news _____ everyone happy today.",
+        "choices": [
+          "make",
+          "making",
+          "are make",
+          "makes"
+        ],
+        "answer": 4,
+        "explanation": "`news` (ข่าว) ลงท้ายด้วย s แต่**ไม่ใช่พหูพจน์** มันเป็น**นามนับไม่ได้** (บท 0-05) แทนด้วย **it** → กริยาเติม s เป็น **makes** แปลว่า \"ข่าวนี้ทำให้ทุกคนมีความสุขวันนี้\"",
+        "choiceNotes": [
+          "ผิด — news ดูเหมือนพหูพจน์ แต่เป็นนามนับไม่ได้",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิด",
+          "ถูก — news เป็นนามนับไม่ได้ = it"
+        ],
+        "tip": "news = it แม้ลงท้าย s"
+      },
+      {
+        "id": "q20",
+        "prompt": "This equipment _____ a lot of electricity.",
+        "choices": [
+          "use",
+          "using",
+          "uses",
+          "are use"
+        ],
+        "answer": 3,
+        "explanation": "`equipment` (อุปกรณ์) เป็น**นามนับไม่ได้** ไม่มีรูป equipments และนับเป็นเอกพจน์ แทนด้วย **it** → **uses** แปลว่า \"อุปกรณ์นี้ใช้ไฟฟ้ามาก\"",
+        "choiceNotes": [
+          "ผิด — equipment ไม่ใช่พหูพจน์",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ถูก — equipment นับไม่ได้ = it",
+          "ผิด — be + V1 ผิด"
+        ],
+        "tip": "equipment / information / advice = it"
+      },
+      {
+        "id": "q21",
+        "prompt": "People _____ this restaurant because the food is cheap.",
+        "choices": [
+          "loves",
+          "loving",
+          "love",
+          "is love"
+        ],
+        "answer": 3,
+        "explanation": "`People` (ผู้คน) เป็น**พหูพจน์อปกติ** ไม่มี s แต่หมายถึงหลายคน = **they** กริยาจึงไม่เติม s → **love** ส่วนช่วงหลัง `the food is` ใช้ is เพราะ food เป็นนามนับไม่ได้",
+        "choiceNotes": [
+          "ผิด — people เป็นพหูพจน์แม้ไม่มี s",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ถูก — people เป็นพหูพจน์ = they",
+          "ผิด — be + V1 ผิด"
+        ],
+        "tip": "people = they"
+      },
+      {
+        "id": "q22",
+        "prompt": "ประโยคใดมี s **ผิดที่**",
+        "choices": [
+          "The student studies hard.",
+          "The students study hard.",
+          "The student doesn't study hard.",
+          "The students studies hard."
+        ],
+        "answer": 4,
+        "explanation": "ตามหลัก **s ไปที่เดียว**: `The students` มี s ที่คำนามแล้ว (พหูพจน์) กริยาต้องไม่เติม s แต่ประโยคนี้ใช้ `studies` จึงมี s สองที่ → ผิด ต้องแก้เป็น `The students study hard.`",
+        "choiceNotes": [
+          "ผิด — ถูก: เอกพจน์ s อยู่ที่กริยา",
+          "ผิด — ถูก: พหูพจน์ s อยู่ที่คำนาม",
+          "ผิด — ถูก: s อยู่ที่ doesn't",
+          "ถูก — มี s ทั้งที่คำนามและกริยา"
+        ],
+        "tip": "s อยู่ที่คำนาม หรือกริยา ที่เดียว"
+      },
+      {
+        "id": "q23",
+        "prompt": "ถ้าประธานแทนด้วย `they` ได้ กริยาในประโยคปัจจุบันธรรมดาจะเป็นอย่างไร",
+        "choices": [
+          "ใช้รูปเดิม ไม่เติม s",
+          "เติม s เสมอ",
+          "เติม -ing เสมอ",
+          "ใช้ does นำหน้าเสมอ"
+        ],
+        "answer": 1,
+        "explanation": "วิธีทดสอบของบทนี้: แทนประธานด้วยสรรพนาม ถ้าแทนด้วย **he/she/it** ได้ → เติม s ถ้าต้องแทนด้วย **they** → ประธานเป็นพหูพจน์ กริยา**ใช้รูปเดิม ไม่เติม s** เช่น `My friends (= they) like pizza.`",
+        "choiceNotes": [
+          "ถูก — they = พหูพจน์",
+          "ผิด — เติม s เฉพาะ he/she/it",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — does ใช้กับเอกพจน์ และใช้เฉพาะปฏิเสธ/คำถาม"
+        ],
+        "tip": "they → ไม่เติม s"
+      },
+      {
+        "id": "q24",
+        "prompt": "He _____ swim very well.",
+        "choices": [
+          "cans",
+          "can",
+          "can to",
+          "does can"
+        ],
+        "answer": 2,
+        "explanation": "`can` เป็นกริยาช่วยกลุ่ม **modal** ซึ่ง**ไม่เติม s** กับทุกประธาน และกริยาที่ตามหลังก็เป็นรูปเดิม → `He can swim very well.` = เขาว่ายน้ำเก่งมาก",
+        "choiceNotes": [
+          "ผิด — can ไม่เติม s แม้ประธานเป็น he",
+          "ถูก — modal ไม่เติม s",
+          "ผิด — หลัง can ไม่มี to",
+          "ผิด — ห้ามใช้ does คู่กับ can"
+        ],
+        "tip": "can / will / must ไม่ติด s"
+      },
+      {
+        "id": "q25",
+        "prompt": "Last year, my uncle _____ in Japan.",
+        "choices": [
+          "worked",
+          "works",
+          "workes",
+          "working"
+        ],
+        "answer": 1,
+        "explanation": "ขั้น 1 ของการเช็ก: **ดูเวลาก่อน** `Last year` (ปีที่แล้ว) บอกว่าเป็น**อดีต** กริยาอดีตเหมือนกันทุกประธาน ไม่ต้องเติม s → **worked** ถึงประธาน my uncle จะเป็นเอกพจน์ก็ตาม (รูปอดีตจะเรียนในบท 0-21)",
+        "choiceNotes": [
+          "ถูก — อดีต ไม่ต้องเติม s",
+          "ผิด — last year เป็นอดีต ไม่ใช่ปัจจุบัน",
+          "ผิด — สะกดผิด และเป็นปัจจุบัน",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้"
+        ],
+        "tip": "อดีต → ไม่ต้องคิดเรื่อง s"
+      },
+      {
+        "id": "q26",
+        "prompt": "ประโยค `The baby cry every night, so her parents are tired.` ผิดที่คำใด",
+        "choices": [
+          "every",
+          "her",
+          "cry",
+          "are"
+        ],
+        "answer": 3,
+        "explanation": "ประธานของกริยาตัวแรกคือ `The baby` (ทารกหนึ่งคน) เป็นเอกพจน์ ประโยคเป็นปัจจุบัน (ทุกคืน) จึงต้องเติม s และ cry ลงท้าย **r + y** → ต้องเป็น **cries** ส่วน `her parents are` ถูกเพราะ parents เป็นพหูพจน์",
+        "choiceNotes": [
+          "ผิด — every night ถูกแล้ว",
+          "ผิด — her ใช้แทนเจ้าของ ถูกแล้ว",
+          "ถูก — the baby = it/she → cries",
+          "ผิด — her parents เป็นพหูพจน์ ใช้ are ถูกแล้ว"
+        ],
+        "tip": "เช็กกริยาทุกตัวกับประธานของมันเอง"
+      },
+      {
+        "id": "q27",
+        "prompt": "ประโยคใดถูกต้องทั้งประโยค",
+        "choices": [
+          "My sister study law and works part-time.",
+          "My sister studies law and works part-time.",
+          "My sister studies law and work part-time.",
+          "My sister studying law and works part-time."
+        ],
+        "answer": 2,
+        "explanation": "ประธาน `My sister` = **she** ทำกริยา **2 ตัว** คือ study และ work ซึ่งเชื่อมด้วย and ทั้งสองตัวต้องเติม s → `studies` (พยัญชนะ + y → ies) และ `works` แปลว่า \"น้องสาวเรียนกฎหมายและทำงานพาร์ตไทม์\"",
+        "choiceNotes": [
+          "ผิด — study ต้องเติม s",
+          "ถูก — she → studies + works",
+          "ผิด — work ต้องเติม s",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้"
+        ],
+        "tip": "กริยาสองตัว เติม s ทั้งคู่"
+      },
+      {
+        "id": "q28",
+        "prompt": "Swimming _____ your heart strong.",
+        "choices": [
+          "keep",
+          "keeping",
+          "are keep",
+          "keeps"
+        ],
+        "answer": 4,
+        "explanation": "`Swimming` ขึ้นต้นประโยคแปลว่า \"**การ**ว่ายน้ำ\" ทำหน้าที่เป็นคำนาม และเป็นเรื่องเดียว แทนด้วย **it** → กริยาเติม s เป็น **keeps** แปลว่า \"การว่ายน้ำทำให้หัวใจแข็งแรง\"",
+        "choiceNotes": [
+          "ผิด — swimming ไม่ใช่พหูพจน์",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิด",
+          "ถูก — การว่ายน้ำ = it → เติม s"
+        ],
+        "tip": "\"การ…\" (V-ing) = it"
+      },
+      {
+        "id": "q29",
+        "prompt": "ประโยคใด**ผิด**",
+        "choices": [
+          "He don't like cold weather.",
+          "They don't like cold weather.",
+          "She doesn't like cold weather.",
+          "I don't like cold weather."
+        ],
+        "answer": 1,
+        "explanation": "ประธาน **he** เป็นบุรุษที่ 3 เอกพจน์ รูปปฏิเสธต้องเป็น **doesn't** + V1 → `He doesn't like cold weather.` ส่วน I และ they ใช้ don't ได้ถูกต้อง",
+        "choiceNotes": [
+          "ถูก — he ต้องใช้ doesn't",
+          "ผิด — ถูก: they → don't",
+          "ผิด — ถูก: she → doesn't",
+          "ผิด — ถูก: I → don't"
+        ],
+        "tip": "he/she/it → doesn't"
+      },
+      {
+        "id": "q30",
+        "prompt": "My father _____ coffee, but my mother and my sister _____ tea.",
+        "choices": [
+          "drink / drinks",
+          "drinks / drink",
+          "drinks / drinks",
+          "drink / drink"
+        ],
+        "answer": 2,
+        "explanation": "ช่องแรก: `My father` = **he** → `drinks` ช่องที่สอง: `my mother and my sister` = 2 คนเชื่อมด้วย and = **they** → `drink` ข้อนี้วัดว่าเช็กกริยาแต่ละตัวกับประธาน**ของมันเอง**",
+        "choiceNotes": [
+          "ผิด — กลับด้าน",
+          "ถูก — my father = he / A and B = they",
+          "ผิด — my mother and my sister เป็นพหูพจน์",
+          "ผิด — my father เป็นเอกพจน์"
+        ],
+        "tip": "ประธานแต่ละครึ่งประโยคเช็กแยกกัน"
+      }
+    ]
+  }
+}

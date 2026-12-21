@@ -1,12 +1,16 @@
 import { Fragment, type ReactNode } from "react";
 
-/** รองรับ **ตัวหนา** ในข้อความ */
-function inline(text: string): ReactNode[] {
-  return text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
+/** รองรับ **ตัวหนา** และ `ภาษาอังกฤษ` (แสดงเป็นป้ายตัวอย่าง) ในข้อความ */
+export function inline(text: string): ReactNode[] {
+  return text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g).map((part, i) =>
     part.startsWith("**") && part.endsWith("**") ? (
       <strong key={i} className="font-semibold">
-        {part.slice(2, -2)}
+        {inline(part.slice(2, -2))}
       </strong>
+    ) : part.startsWith("`") && part.endsWith("`") && part.length > 1 ? (
+      <span key={i} className="rounded-md bg-brand-soft px-1.5 py-0.5 font-medium text-accent-foreground">
+        {part.slice(1, -1)}
+      </span>
     ) : (
       <Fragment key={i}>{part}</Fragment>
     ),

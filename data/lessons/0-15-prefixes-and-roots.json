@@ -1,0 +1,1928 @@
+{
+  "id": "0-15",
+  "part": "0",
+  "unit": "ชนิดของคำ",
+  "order": 15,
+  "title": "ดูหน้าคำและรากคำแล้วเดาความหมาย (Prefix และ Root)",
+  "titleEn": "Prefixes and Roots",
+  "summary": "แยกคำยาวเป็นชิ้น หน้าคำ-รากคำ-ท้ายคำ แล้วเดาความหมายศัพท์ที่ไม่รู้จัก",
+  "minutes": 30,
+  "goals": [
+    "บอกได้ว่า prefix, root และ suffix คืออะไร และแต่ละชิ้นบอกข้อมูลอะไร",
+    "รู้ความหมายของ prefix ปฏิเสธ (un-, in-/im-/il-/ir-, dis-, non-, mis-) และเลือกใช้ im-/il-/ir- ตามตัวอักษรแรก",
+    "รู้ความหมายของ prefix ที่พบบ่อย เช่น re-, pre-, over-, inter-, trans-, co-, anti-, multi-",
+    "รู้จักรากคำ 10 ตัว (bio, geo, graph, scrib, spect, vis, aud, dict, port, struct)",
+    "เดาความหมายศัพท์ที่ไม่รู้จักในข้อสอบ Reading โดยแยกชิ้นคำแล้วเช็กกับบริบท"
+  ],
+  "sections": [
+    {
+      "id": "why-word-parts",
+      "title": "เจอศัพท์ยาวที่ไม่รู้จัก ทำอย่างไรดี",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองนึกภาพว่าเรากำลังทำข้อสอบ Reading แล้วเจอคำว่า `unpredictable` ไม่มีพจนานุกรม ไม่มีเวลา จะยอมแพ้เลยไหม?"
+        },
+        {
+          "type": "p",
+          "text": "ไม่ต้อง! คำยาวในภาษาอังกฤษส่วนใหญ่ **ต่อขึ้นจากชิ้นเล็กๆ** เหมือนตัวต่อเลโก้ ถ้ารู้ความหมายของแต่ละชิ้น ก็เดาความหมายทั้งคำได้"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "un",
+              "role": "M",
+              "label": "ไม่"
+            },
+            {
+              "text": "predict",
+              "role": "S",
+              "label": "ทำนาย"
+            },
+            {
+              "text": "able",
+              "role": "C",
+              "label": "ได้"
+            }
+          ],
+          "th": "unpredictable = ไม่ + ทำนาย + ได้ → ทำนายไม่ได้, คาดเดาไม่ได้",
+          "note": "ชิ้นหน้า = prefix, ชิ้นกลาง = root, ชิ้นท้าย = suffix"
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "ภาษาไทยก็ทำแบบนี้! คำว่า **ชีววิทยา** = ชีว (ชีวิต) + วิทยา (วิชา) ตรงกับภาษาอังกฤษ `biology` = bio (ชีวิต) + logy (วิชา) เป๊ะๆ\nหรือคำว่า **อมตะ** = อ (ไม่) + มตะ (ตาย) = ไม่ตาย เหมือน `un-` ในภาษาอังกฤษ",
+          "title": "ภาษาไทยก็มีตัวต่อ"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Prefix",
+              "th": "คำนำหน้า (อุปสรรค)",
+              "meaning": "ชิ้นเล็กๆ ที่ติดอยู่**หน้า**คำ ทำให้ความหมายเปลี่ยน เช่น กลายเป็นตรงข้าม หรือเพิ่มความหมาย 'อีกครั้ง'",
+              "example": "`un`happy, `re`write"
+            },
+            {
+              "term": "Root",
+              "th": "รากคำ",
+              "meaning": "แกนความหมายหลักของคำ หลายตัวมาจากภาษาละตินหรือกรีก บางตัวอยู่ลำพังเป็นคำไม่ได้",
+              "example": "`port` (ขน), `vis` (เห็น)"
+            },
+            {
+              "term": "Suffix",
+              "th": "คำลงท้าย (เรียนในบท 0-14)",
+              "meaning": "ชิ้นที่ติดอยู่**ท้าย**คำ มักบอกว่าคำนั้นเป็นคำชนิดใด",
+              "example": "decis`ion`, care`ful`"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**Prefix บอกความหมาย** (ไม่, อีกครั้ง, ก่อน, ข้าม…)\n**Root บอกเรื่องหลัก** (ชีวิต, เขียน, ดู…)\n**Suffix บอกชนิดของคำ** (นาม, คุณศัพท์…)"
+        },
+        {
+          "type": "p",
+          "text": "ในข้อสอบ KU-EPT พาร์ต Reading มีข้อที่ถามว่า \"คำนี้มีความหมายใกล้เคียงกับคำใด\" การแยกชิ้นคำช่วยเดาได้แม้ไม่เคยเห็นคำนั้นมาก่อน"
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "ในคำว่า `rewrite` ชิ้นใดเป็น **prefix**",
+          "choices": [
+            "re",
+            "write",
+            "rite",
+            "ไม่มี prefix"
+          ],
+          "answer": 1,
+          "explanation": "**Prefix (คำนำหน้า)** คือชิ้นที่ติดอยู่หน้าคำแล้วเปลี่ยนความหมาย\n`rewrite` = **re** (อีกครั้ง) + **write** (เขียน) = เขียนใหม่ เขียนอีกครั้ง\nดังนั้น prefix คือ **re** ส่วน write คือแกนความหมาย",
+          "choiceNotes": [
+            "ถูก — re อยู่หน้าคำ write และเพิ่มความหมาย 'อีกครั้ง' จึงเป็น prefix",
+            "ผิด — write เป็นแกนความหมายหลัก (เขียน) คือ root",
+            "ผิด — แยกผิดที่ ชิ้นที่มีความหมายคือ re + write ไม่ใช่ rew + rite",
+            "ผิด — มี re- ซึ่งแปลว่า อีกครั้ง"
+          ],
+          "tip": "ดูชิ้นหน้าสุดที่ตัดออกแล้วยังเหลือคำที่มีความหมาย"
+        }
+      ]
+    },
+    {
+      "id": "negative-prefixes",
+      "title": "Prefix ที่แปลว่า \"ไม่\": un-, in-, dis-, non-, mis-",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยอยากพูดตรงข้าม ก็แค่เติม \"ไม่\" ข้างหน้า: สุข → ไม่สุข, ยุติธรรม → ไม่ยุติธรรม"
+        },
+        {
+          "type": "p",
+          "text": "ภาษาอังกฤษมีคำว่า `not` ก็จริง แต่ยังนิยม**ติดชิ้นปฏิเสธเข้าไปในคำเลย** และมีให้เลือกหลายตัว ตัวที่ใช้บ่อยมีดังนี้"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Prefix",
+            "ความหมาย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`un-`",
+              "ไม่",
+              "`unhappy` ไม่มีความสุข, `unfair` ไม่ยุติธรรม, `unable` ทำไม่ได้, `unusual` ไม่ปกติ"
+            ],
+            [
+              "`in-` (และร่างอื่น im- il- ir-)",
+              "ไม่",
+              "`incorrect` ไม่ถูกต้อง, `incomplete` ไม่ครบ, `inactive` ไม่เคลื่อนไหว"
+            ],
+            [
+              "`dis-`",
+              "ไม่ / ตรงข้าม / ทำกลับ",
+              "`dislike` ไม่ชอบ, `disagree` ไม่เห็นด้วย, `dishonest` ไม่ซื่อสัตย์, `disappear` หายไป"
+            ],
+            [
+              "`non-`",
+              "ไม่ใช่",
+              "`nonstop` ไม่หยุด, `non-smoker` คนที่ไม่สูบบุหรี่, `nonfiction` หนังสือที่ไม่ใช่นิยาย"
+            ],
+            [
+              "`mis-`",
+              "ผิด, พลาด",
+              "`misunderstand` เข้าใจผิด, `misspell` สะกดผิด, `misuse` ใช้ผิดวิธี"
+            ]
+          ],
+          "caption": "Prefix ปฏิเสธ 5 กลุ่ม"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "dis",
+              "role": "M",
+              "label": "ไม่"
+            },
+            {
+              "text": "agree",
+              "role": "S",
+              "label": "เห็นด้วย"
+            }
+          ],
+          "th": "disagree = ไม่เห็นด้วย"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "mis",
+              "role": "M",
+              "label": "ผิด"
+            },
+            {
+              "text": "understand",
+              "role": "S",
+              "label": "เข้าใจ"
+            }
+          ],
+          "th": "misunderstand = เข้าใจผิด",
+          "note": "mis- ไม่ได้แปลว่า 'ไม่' ตรงๆ แต่แปลว่า 'ทำผิด/พลาด' — เข้าใจแล้ว แต่เข้าใจผิด"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "It is **unfair** to give him all the work.",
+              "th": "มันไม่ยุติธรรมที่จะให้เขาทำงานทั้งหมด"
+            },
+            {
+              "en": "Your answer is **incorrect**. Try again.",
+              "th": "คำตอบของคุณไม่ถูกต้อง ลองใหม่อีกครั้ง"
+            },
+            {
+              "en": "Many people **disagree** with the new rule.",
+              "th": "หลายคนไม่เห็นด้วยกับกฎใหม่"
+            },
+            {
+              "en": "This is a **non-smoking** area.",
+              "th": "ที่นี่เป็นเขตห้ามสูบบุหรี่ (เขตไม่สูบบุหรี่)"
+            },
+            {
+              "en": "I think you **misunderstood** my message.",
+              "th": "ฉันคิดว่าคุณเข้าใจข้อความของฉันผิด"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "เลือก prefix เองตามใจไม่ได้ ต้องจำคู่ที่ใช้จริง\n❌ `unhonest` → ✅ `dishonest`\n❌ `dissure` → ✅ `unsure`\n❌ `unpossible` → ✅ `impossible`\nเวลาเขียน ถ้าไม่แน่ใจให้เปิดพจนานุกรม แต่เวลาอ่าน แค่รู้ว่า 'มีความหมายปฏิเสธ' ก็พอแล้ว",
+          "title": "ข้อผิดพลาดที่พบบ่อย"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "`un-` และ `dis-` ที่ติดหน้า**คำกริยา**มักแปลว่า '**ทำกลับ**' ไม่ใช่ 'ไม่ได้ทำ'\n`unlock` = ไขกุญแจ (กลับจาก lock), `unpack` = แกะของออกจากกระเป๋า, `disconnect` = ตัดการเชื่อมต่อ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "ข้อใดเติม prefix ให้มีความหมายว่า \"ไม่ชอบ\" ได้ถูกต้อง",
+          "choices": [
+            "unlike",
+            "mislike",
+            "dislike",
+            "nonlike"
+          ],
+          "answer": 3,
+          "explanation": "คำว่า 'ไม่ชอบ' คือ **dislike** = **dis** (ไม่/ตรงข้าม) + **like** (ชอบ)\nแม้ un-, dis-, non- จะแปลว่า 'ไม่' เหมือนกัน แต่แต่ละคำใช้คู่กับ prefix ตัวเดียวที่เจ้าของภาษาใช้จริง\nระวัง `unlike` ซึ่งมีจริงแต่ความหมายคือ 'ไม่เหมือน'",
+          "choiceNotes": [
+            "ผิด — unlike มีอยู่จริงแต่แปลว่า 'ไม่เหมือน' ไม่ใช่ 'ไม่ชอบ'",
+            "ผิด — mis- แปลว่า ผิด/พลาด และ mislike ไม่ใช่คำที่ใช้ทั่วไป",
+            "ถูก — ใช้ dis- กับ like เป็นคู่ที่ใช้จริง",
+            "ผิด — ไม่มีคำนี้ใช้ในภาษาอังกฤษ"
+          ],
+          "tip": "จำเป็นคู่: dislike, disagree, dishonest"
+        }
+      ]
+    },
+    {
+      "id": "in-family",
+      "title": "ตระกูล in-: ทำไมบางทีเป็น im- il- ir-",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองพูดเร็วๆ ว่า \"in-possible\" จะรู้สึกว่าลิ้นสะดุด เพราะ n ต่อกับ p ไม่สะดวก ภาษาอังกฤษเลย**เปลี่ยน in- ให้เข้ากับตัวอักษรแรกของคำ** เพื่อให้ออกเสียงง่าย"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ตัวอักษรแรกของคำ",
+            "ใช้",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "p, b, m",
+              "`im-`",
+              "`impossible` เป็นไปไม่ได้, `impolite` ไม่สุภาพ, `imbalance` ความไม่สมดุล, `immature` ยังไม่โต/ไม่เป็นผู้ใหญ่"
+            ],
+            [
+              "l",
+              "`il-`",
+              "`illegal` ผิดกฎหมาย (ไม่ถูกกฎหมาย), `illogical` ไม่มีเหตุผล"
+            ],
+            [
+              "r",
+              "`ir-`",
+              "`irregular` ไม่สม่ำเสมอ, `irrelevant` ไม่เกี่ยวข้อง, `irresponsible` ไม่รับผิดชอบ"
+            ],
+            [
+              "ตัวอื่นๆ",
+              "`in-`",
+              "`incorrect`, `informal` ไม่เป็นทางการ, `independent` ไม่ต้องพึ่งใคร (อิสระ)"
+            ]
+          ],
+          "caption": "4 ร่างของ in- (ทั้งหมดแปลว่า 'ไม่')"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "il",
+              "role": "M",
+              "label": "ไม่ (in- → il-)"
+            },
+            {
+              "text": "legal",
+              "role": "S",
+              "label": "ถูกกฎหมาย"
+            }
+          ],
+          "th": "illegal = ไม่ถูกกฎหมาย"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "ir",
+              "role": "M",
+              "label": "ไม่ (in- → ir-)"
+            },
+            {
+              "text": "regular",
+              "role": "S",
+              "label": "สม่ำเสมอ"
+            }
+          ],
+          "th": "irregular = ไม่สม่ำเสมอ, ไม่ปกติ",
+          "note": "จำง่าย: il- กับ ir- คือ 'อักษรตัวแรกซ้ำ' ill-, irr- เสมอ"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "It is **impossible** to finish this in one day.",
+              "th": "เป็นไปไม่ได้ที่จะทำสิ่งนี้เสร็จในวันเดียว"
+            },
+            {
+              "en": "Parking here is **illegal**.",
+              "th": "การจอดรถตรงนี้ผิดกฎหมาย"
+            },
+            {
+              "en": "Your example is **irrelevant** to the topic.",
+              "th": "ตัวอย่างของคุณไม่เกี่ยวข้องกับหัวข้อ"
+            },
+            {
+              "en": "Please don't use **informal** words in your essay.",
+              "th": "อย่าใช้คำที่ไม่เป็นทางการในเรียงความ"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "**in- / im- ไม่ได้แปลว่า 'ไม่' ทุกครั้ง!** บางคำ in- แปลว่า 'ข้างใน' หรือไม่ได้เป็น prefix เลย\n`include` = รวมเข้าไว้, `income` = รายได้ (เงินที่เข้ามา), `import` = นำเข้า, `important` = สำคัญ\nและตัวที่หลอกที่สุด: `invaluable` = **มีค่ามหาศาล** (ไม่ใช่ 'ไม่มีค่า')",
+          "title": "ระวังคำหลอก"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ทดสอบง่ายๆ: ตัด in-/im- ออกแล้ว **ยังเหลือคำที่มีความหมายตรงข้ามไหม**\n`impossible` → `possible` (เป็นไปได้) ✅ ตรงข้ามกัน = in- แปลว่า ไม่\n`important` → `portant` ❌ ไม่มีคำนี้ = ไม่ใช่ prefix ปฏิเสธ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "คำตรงข้ามของ `responsible` (มีความรับผิดชอบ) คือข้อใด",
+          "choices": [
+            "inresponsible",
+            "unresponsible",
+            "imresponsible",
+            "irresponsible"
+          ],
+          "answer": 4,
+          "explanation": "`responsible` ขึ้นต้นด้วยตัว **r** ตามกฎตระกูล in-:\n• หน้า p/b/m → im-\n• หน้า l → il-\n• หน้า r → **ir-**\nจึงได้ **irresponsible** = ไม่รับผิดชอบ สังเกตว่ามี r สองตัวติดกัน (irr-)",
+          "choiceNotes": [
+            "ผิด — หน้า r ต้องเปลี่ยน in- เป็น ir-",
+            "ผิด — ไม่ใช่คำที่ใช้กันทั่วไป คำมาตรฐานคือ irresponsible",
+            "ผิด — im- ใช้หน้า p, b, m เท่านั้น",
+            "ถูก — คำเริ่มด้วย r จึงใช้ ir-"
+          ],
+          "tip": "หน้า r ใช้ ir- (rr ซ้อน), หน้า l ใช้ il- (ll ซ้อน)"
+        }
+      ]
+    },
+    {
+      "id": "prefix-keeps-class",
+      "title": "Prefix เปลี่ยนความหมาย แต่ไม่เปลี่ยนชนิดของคำ",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ในบท 0-14 เราเห็นว่า suffix (คำลงท้าย) เปลี่ยนชนิดของคำได้ เช่น `decide` (กริยา) → `decision` (นาม) แล้ว prefix ล่ะ?"
+        },
+        {
+          "type": "p",
+          "text": "ลองดูคู่นี้: `happy` เป็นคำคุณศัพท์ (Adjective = คำที่บอกว่าคำนาม 'เป็นแบบไหน') พอเติม un- เป็น `unhappy` ก็**ยังเป็นคำคุณศัพท์**อยู่ดี ใส่ very ข้างหน้าได้เหมือนเดิม"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "pron"
+            },
+            {
+              "text": "is",
+              "role": "v"
+            },
+            {
+              "text": "happy",
+              "role": "adj"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอมีความสุข"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "pron"
+            },
+            {
+              "text": "is",
+              "role": "v"
+            },
+            {
+              "text": "unhappy",
+              "role": "adj"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอไม่มีความสุข",
+          "note": "unhappy อยู่ตำแหน่งเดียวกับ happy — ชนิดของคำไม่เปลี่ยน เปลี่ยนแค่ความหมาย"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "They",
+              "role": "pron"
+            },
+            {
+              "text": "will",
+              "role": "v"
+            },
+            {
+              "text": "rebuild",
+              "role": "v"
+            },
+            {
+              "text": "the",
+              "role": "det"
+            },
+            {
+              "text": "old",
+              "role": "adj"
+            },
+            {
+              "text": "bridge",
+              "role": "n"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "พวกเขาจะสร้างสะพานเก่าขึ้นใหม่",
+          "note": "build เป็นกริยา → rebuild ก็ยังเป็นกริยา"
+        },
+        {
+          "type": "table",
+          "head": [
+            "คำเดิม (ชนิด)",
+            "+ prefix",
+            "ชนิดหลังเติม"
+          ],
+          "rows": [
+            [
+              "`happy` (คุณศัพท์)",
+              "`unhappy`",
+              "คุณศัพท์"
+            ],
+            [
+              "`understand` (กริยา)",
+              "`misunderstand`",
+              "กริยา"
+            ],
+            [
+              "`agreement` (นาม)",
+              "`disagreement`",
+              "นาม"
+            ],
+            [
+              "`correctly` (วิเศษณ์)",
+              "`incorrectly`",
+              "วิเศษณ์"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**Prefix → เปลี่ยนความหมาย** (ชนิดคำเหมือนเดิม)\n**Suffix → เปลี่ยนชนิดของคำ**\nดังนั้นเวลาจะหาว่าคำยาวๆ เป็นคำชนิดไหน ให้ดู**ท้ายคำ** ส่วนจะหาว่าความหมายบวกหรือลบ ให้ดู**หน้าคำ**"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "dis",
+              "role": "M",
+              "label": "ไม่ → ความหมายลบ"
+            },
+            {
+              "text": "agree",
+              "role": "S",
+              "label": "เห็นด้วย"
+            },
+            {
+              "text": "ment",
+              "role": "C",
+              "label": "→ เป็นคำนาม"
+            }
+          ],
+          "th": "disagreement = ความไม่เห็นด้วย (คำนาม)",
+          "note": "หน้าคำบอกความหมาย ท้ายคำบอกชนิด"
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "คำว่า `uncomfortable` เป็นคำชนิดใด (`comfortable` = สบาย เป็นคำคุณศัพท์)",
+          "choices": [
+            "คำคุณศัพท์",
+            "คำนาม",
+            "คำกริยา",
+            "คำวิเศษณ์"
+          ],
+          "answer": 1,
+          "explanation": "**Prefix ไม่เปลี่ยนชนิดของคำ** มันเปลี่ยนแค่ความหมาย\n`comfortable` เป็น**คำคุณศัพท์** (ลงท้าย -able) พอเติม **un-** ข้างหน้าเป็น `uncomfortable` ก็ยังเป็นคำคุณศัพท์ แปลว่า ไม่สบายตัว อึดอัด\nทดสอบ: ใส่ very ข้างหน้าได้ → `very uncomfortable` ✅",
+          "choiceNotes": [
+            "ถูก — un- ไม่เปลี่ยนชนิดคำ และท้ายคำ -able ก็บอกว่าเป็นคำคุณศัพท์",
+            "ผิด — ไม่มีคำลงท้ายแบบคำนาม เช่น -ness หรือ -tion",
+            "ผิด — un- ไม่ได้ทำให้คำกลายเป็นกริยา",
+            "ผิด — ถ้าเป็นวิเศษณ์ต้องเป็น uncomfortably"
+          ],
+          "tip": "อยากรู้ชนิดคำ ดูท้ายคำ ไม่ใช่หน้าคำ"
+        }
+      ]
+    },
+    {
+      "id": "time-amount-prefixes",
+      "title": "Prefix บอกเวลาและปริมาณ: re-, pre-, post-, over-, under-",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยพูดว่า \"เขียน**ใหม่**\" \"ดู**ล่วงหน้า**\" \"ทำงาน**มากเกินไป**\" ต้องใช้หลายคำ แต่ภาษาอังกฤษใส่ไว้ในคำเดียวด้วย prefix"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Prefix",
+            "ความหมาย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`re-`",
+              "อีกครั้ง, กลับ",
+              "`rewrite` เขียนใหม่, `rebuild` สร้างใหม่, `recycle` นำกลับมาใช้ใหม่, `return` กลับคืน"
+            ],
+            [
+              "`pre-`",
+              "ก่อน, ล่วงหน้า",
+              "`preview` ดูตัวอย่างล่วงหน้า, `prehistoric` ยุคก่อนประวัติศาสตร์, `pre-test` แบบทดสอบก่อนเรียน"
+            ],
+            [
+              "`post-`",
+              "หลัง",
+              "`postgraduate` (ระดับ) หลังปริญญาตรี, `postwar` หลังสงคราม, `post-test` แบบทดสอบหลังเรียน"
+            ],
+            [
+              "`over-`",
+              "มากเกินไป, เหนือ",
+              "`overeat` กินมากเกินไป, `overweight` น้ำหนักเกิน, `overseas` ต่างประเทศ (ข้ามทะเล)"
+            ],
+            [
+              "`under-`",
+              "น้อยเกินไป, ใต้",
+              "`underpaid` ได้ค่าจ้างน้อยเกินไป, `underground` ใต้ดิน, `underwater` ใต้น้ำ"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "pre",
+              "role": "M",
+              "label": "ก่อน"
+            },
+            {
+              "text": "view",
+              "role": "S",
+              "label": "ดู"
+            }
+          ],
+          "th": "preview = ดูก่อน, ดูตัวอย่างล่วงหน้า"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "over",
+              "role": "M",
+              "label": "มากเกินไป"
+            },
+            {
+              "text": "work",
+              "role": "S",
+              "label": "ทำงาน"
+            }
+          ],
+          "th": "overwork = ทำงานหนักเกินไป"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "under",
+              "role": "M",
+              "label": "น้อยเกินไป"
+            },
+            {
+              "text": "estimate",
+              "role": "S",
+              "label": "ประมาณ"
+            }
+          ],
+          "th": "underestimate = ประเมินต่ำเกินไป",
+          "note": "คู่ตรงข้ามคือ overestimate = ประเมินสูงเกินไป"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Please **rewrite** this paragraph.",
+              "th": "กรุณาเขียนย่อหน้านี้ใหม่"
+            },
+            {
+              "en": "We **recycle** plastic bottles at school.",
+              "th": "เรานำขวดพลาสติกกลับมาใช้ใหม่ที่โรงเรียน"
+            },
+            {
+              "en": "Students take a **pre-test** on the first day.",
+              "th": "นักเรียนทำแบบทดสอบก่อนเรียนในวันแรก"
+            },
+            {
+              "en": "Don't **underestimate** this exam.",
+              "th": "อย่าประเมินข้อสอบนี้ต่ำเกินไป"
+            },
+            {
+              "en": "Many nurses feel **overworked** and **underpaid**.",
+              "th": "พยาบาลหลายคนรู้สึกว่าทำงานหนักเกินไปแต่ได้ค่าจ้างน้อยเกินไป"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "`over-` กับ `under-` มักเป็นคู่ตรงข้ามกันเสมอ: overpaid/underpaid, overestimate/underestimate, overcooked/undercooked\nรู้ตัวหนึ่ง ก็เดาอีกตัวได้ทันที"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "บางคำขึ้นต้นด้วย re แต่ไม่ได้แปลว่า 'อีกครั้ง' เช่น `ready` (พร้อม), `real` (จริง), `reason` (เหตุผล) — ใช้วิธีเดิม: ตัด re ออกแล้วต้องเหลือคำที่มีความหมาย"
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "`The teacher asked us to **redo** the exercise.` คำว่า `redo` หมายความว่าอะไร",
+          "choices": [
+            "ไม่ต้องทำ",
+            "ทำใหม่อีกครั้ง",
+            "ทำล่วงหน้า",
+            "ทำมากเกินไป"
+          ],
+          "answer": 2,
+          "explanation": "แยกชิ้น: **re** (อีกครั้ง) + **do** (ทำ) = **ทำใหม่อีกครั้ง**\nประโยคนี้จึงแปลว่า 'ครูให้เราทำแบบฝึกหัดใหม่อีกรอบ'\nจำ: re- = อีกครั้ง, pre- = ก่อน, over- = มากเกิน",
+          "choiceNotes": [
+            "ผิด — re- ไม่ได้แปลว่า ไม่",
+            "ถูก — re- = อีกครั้ง + do = ทำ",
+            "ผิด — ทำล่วงหน้าต้องใช้ pre-",
+            "ผิด — มากเกินไปต้องใช้ over-"
+          ],
+          "tip": "เห็น re- หน้ากริยา ลองแปลว่า 'ทำ…ใหม่'"
+        }
+      ]
+    },
+    {
+      "id": "relation-prefixes",
+      "title": "Prefix บอกตำแหน่งและความสัมพันธ์: inter-, trans-, sub-, co-, anti-, multi-",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "คำในข่าวและบทความวิชาการ เช่น `international`, `transport`, `cooperate` ดูยาวน่ากลัว แต่ถ้ารู้ prefix ชุดนี้ จะเห็นว่ามันตรงไปตรงมามาก"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Prefix",
+            "ความหมาย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`inter-`",
+              "ระหว่าง",
+              "`international` ระหว่างประเทศ, `interact` มีปฏิสัมพันธ์กัน, `interview` สัมภาษณ์"
+            ],
+            [
+              "`trans-`",
+              "ข้าม, เปลี่ยน",
+              "`transport` ขนส่ง, `translate` แปลภาษา, `transform` เปลี่ยนรูป"
+            ],
+            [
+              "`sub-`",
+              "ใต้, ย่อย",
+              "`subway` รถไฟใต้ดิน, `submarine` เรือดำน้ำ, `subtitle` คำบรรยายใต้ภาพ, `subtopic` หัวข้อย่อย"
+            ],
+            [
+              "`co-`",
+              "ร่วมกัน",
+              "`cooperate` ร่วมมือ, `coworker` เพื่อนร่วมงาน, `co-author` ผู้เขียนร่วม"
+            ],
+            [
+              "`anti-`",
+              "ต่อต้าน",
+              "`antivirus` ป้องกันไวรัส, `antibiotic` ยาปฏิชีวนะ (ต้านเชื้อ), `anti-war` ต่อต้านสงคราม"
+            ],
+            [
+              "`multi-`",
+              "หลาย",
+              "`multicultural` หลายวัฒนธรรม, `multimedia` สื่อผสม, `multinational` ข้ามชาติ (หลายประเทศ)"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "inter",
+              "role": "M",
+              "label": "ระหว่าง"
+            },
+            {
+              "text": "nation",
+              "role": "S",
+              "label": "ชาติ"
+            },
+            {
+              "text": "al",
+              "role": "C",
+              "label": "→ คุณศัพท์"
+            }
+          ],
+          "th": "international = ระหว่างประเทศ"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "sub",
+              "role": "M",
+              "label": "ใต้"
+            },
+            {
+              "text": "marine",
+              "role": "S",
+              "label": "ทะเล"
+            }
+          ],
+          "th": "submarine = (เรือ) ใต้ทะเล → เรือดำน้ำ"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "co",
+              "role": "M",
+              "label": "ร่วมกัน"
+            },
+            {
+              "text": "worker",
+              "role": "S",
+              "label": "คนทำงาน"
+            }
+          ],
+          "th": "coworker = คนที่ทำงานด้วยกัน → เพื่อนร่วมงาน"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Thailand has many **international** schools.",
+              "th": "ประเทศไทยมีโรงเรียนนานาชาติจำนวนมาก"
+            },
+            {
+              "en": "Can you **translate** this sentence into Thai?",
+              "th": "คุณแปลประโยคนี้เป็นภาษาไทยได้ไหม"
+            },
+            {
+              "en": "I watch English movies with Thai **subtitles**.",
+              "th": "ฉันดูหนังภาษาอังกฤษพร้อมคำบรรยายภาษาไทย"
+            },
+            {
+              "en": "The two companies agreed to **cooperate**.",
+              "th": "สองบริษัทตกลงที่จะร่วมมือกัน"
+            },
+            {
+              "en": "Bangkok is a **multicultural** city.",
+              "th": "กรุงเทพฯ เป็นเมืองที่มีหลายวัฒนธรรม"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "ภาษาไทยมีคำคู่กันหลายคำ: **นานาชาติ** ≈ `international`, **ข้ามชาติ** ≈ `multinational`/`transnational`, **ร่วม**มือ ≈ `co`operate, **ต่อต้าน** ≈ `anti-`\nลองจับคู่คำไทยกับ prefix แบบนี้ แล้วจะจำได้ง่ายขึ้น"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "อย่าสับสน `inter-` (ระหว่าง) กับ `intra-` (ภายใน) ซึ่งพบน้อยกว่า: `interstate` = ระหว่างรัฐ แต่ `intranet` = เครือข่ายภายในองค์กร"
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "`an **anti-smoking** campaign` หมายถึงอะไร",
+          "choices": [
+            "การรณรงค์ให้สูบบุหรี่",
+            "การรณรงค์สูบบุหรี่ร่วมกัน",
+            "การรณรงค์หลายรูปแบบเรื่องบุหรี่",
+            "การรณรงค์ต่อต้านการสูบบุหรี่"
+          ],
+          "answer": 4,
+          "explanation": "**anti-** แปลว่า **ต่อต้าน** เหมือนใน `antivirus` (ต้านไวรัส)\n`anti-smoking` จึงแปลว่า ต่อต้านการสูบบุหรี่ และ `campaign` = การรณรงค์\nรวมกัน: **การรณรงค์ต่อต้านการสูบบุหรี่**",
+          "choiceNotes": [
+            "ผิด — กลับความหมาย anti- แปลว่า ต่อต้าน ไม่ใช่สนับสนุน",
+            "ผิด — ร่วมกันต้องใช้ co-",
+            "ผิด — หลายต้องใช้ multi-",
+            "ถูก — anti- = ต่อต้าน"
+          ],
+          "tip": "anti- = ต้าน, co- = ร่วม, multi- = หลาย"
+        }
+      ]
+    },
+    {
+      "id": "roots-1",
+      "title": "รากคำชุดที่ 1: ชีวิต โลก และการเขียน (bio, geo, graph, scrib)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Prefix ติดหน้าคำ แต่ **รากคำ (root)** คือ 'หัวใจ' ของคำ ยิ่งเป็นศัพท์วิชาการ ยิ่งมีรากคำจากภาษาละตินและกรีกเยอะ"
+        },
+        {
+          "type": "p",
+          "text": "ข่าวดีคือ ภาษาไทยก็ยืมรากคำจากภาษาบาลี-สันสกฤตแบบเดียวกัน เช่น ชีว-, ภูมิ- เราจึงมีคำคู่ที่เทียบกันได้สวยๆ"
+        },
+        {
+          "type": "table",
+          "head": [
+            "รากคำ",
+            "ความหมาย",
+            "ตัวอย่าง",
+            "เทียบไทย"
+          ],
+          "rows": [
+            [
+              "`bio`",
+              "ชีวิต",
+              "`biology` ชีววิทยา, `biography` ชีวประวัติ, `antibiotic` ยาปฏิชีวนะ",
+              "ชีว-"
+            ],
+            [
+              "`geo`",
+              "โลก, พื้นดิน",
+              "`geography` ภูมิศาสตร์, `geology` ธรณีวิทยา",
+              "ภูมิ-, ธรณี-"
+            ],
+            [
+              "`graph`",
+              "เขียน, วาด, บันทึก",
+              "`photograph` ภาพถ่าย, `paragraph` ย่อหน้า, `autograph` ลายเซ็น",
+              "-เลข (โทรเลข)"
+            ],
+            [
+              "`scrib` / `script`",
+              "เขียน",
+              "`describe` บรรยาย, `subscribe` สมัครสมาชิก (เซ็นชื่อข้างใต้), `script` บท, `manuscript` ต้นฉบับ",
+              "ลิขิต"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "bio",
+              "role": "S",
+              "label": "ชีวิต"
+            },
+            {
+              "text": "graph",
+              "role": "S",
+              "label": "เขียน"
+            },
+            {
+              "text": "y",
+              "role": "C",
+              "label": "→ คำนาม"
+            }
+          ],
+          "th": "biography = การเขียนเรื่องชีวิต → ชีวประวัติ",
+          "note": "คำหนึ่งมีรากคำสองตัวต่อกันได้"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "geo",
+              "role": "S",
+              "label": "โลก"
+            },
+            {
+              "text": "graph",
+              "role": "S",
+              "label": "เขียน/บรรยาย"
+            },
+            {
+              "text": "y",
+              "role": "C",
+              "label": "→ คำนาม"
+            }
+          ],
+          "th": "geography = การบรรยายเรื่องโลก → ภูมิศาสตร์"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "de",
+              "role": "M",
+              "label": "ลง"
+            },
+            {
+              "text": "scribe",
+              "role": "S",
+              "label": "เขียน"
+            }
+          ],
+          "th": "describe = เขียนลงไป → บรรยาย, อธิบายลักษณะ"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She is reading a **biography** of Steve Jobs.",
+              "th": "เธอกำลังอ่านชีวประวัติของสตีฟ จ็อบส์"
+            },
+            {
+              "en": "**Geography** is my favourite subject.",
+              "th": "ภูมิศาสตร์เป็นวิชาที่ฉันชอบที่สุด"
+            },
+            {
+              "en": "Can you **describe** the man you saw?",
+              "th": "คุณบรรยายลักษณะผู้ชายที่คุณเห็นได้ไหม"
+            },
+            {
+              "en": "The first **paragraph** introduces the main idea.",
+              "th": "ย่อหน้าแรกแนะนำใจความหลัก"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "แถมรากคำที่ใช้คู่กันบ่อย: `logy` = วิชา (biology, geology), `auto` = ตัวเอง (autograph = ลายมือของตัวเอง), `photo` = แสง (photograph = บันทึกด้วยแสง), `tele` = ไกล (telephone)"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "`bio` ใน `biology` และ `biodiversity` หมายความว่าอะไร",
+          "choices": [
+            "ชีวิต, สิ่งมีชีวิต",
+            "โลก",
+            "การเขียน",
+            "หลาย"
+          ],
+          "answer": 1,
+          "explanation": "**bio** = **ชีวิต** เหมือน 'ชีว-' ในคำไทย\n`biology` = ชีว + วิทยา = ชีววิทยา\n`biodiversity` = ความหลากหลาย (diversity) ของสิ่งมีชีวิต = ความหลากหลายทางชีวภาพ",
+          "choiceNotes": [
+            "ถูก — bio = ชีวิต ตรงกับ 'ชีว-' ในภาษาไทย",
+            "ผิด — โลกคือ geo",
+            "ผิด — การเขียนคือ graph หรือ scrib",
+            "ผิด — หลายคือ multi-"
+          ],
+          "tip": "bio = ชีว-, geo = ภูมิ-"
+        }
+      ]
+    },
+    {
+      "id": "roots-2",
+      "title": "รากคำชุดที่ 2: ดู ได้ยิน พูด ขน สร้าง (spect, vis, aud, dict, port, struct)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "รากคำชุดนี้เกี่ยวกับ**ประสาทสัมผัส**และ**การกระทำ** เจอบ่อยมากในบทความวิชาการ"
+        },
+        {
+          "type": "table",
+          "head": [
+            "รากคำ",
+            "ความหมาย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`spect`",
+              "ดู",
+              "`inspect` ตรวจดู, `spectator` ผู้ชม, `perspective` มุมมอง, `respect` เคารพ (มองกลับด้วยความนับถือ)"
+            ],
+            [
+              "`vis` / `vid`",
+              "เห็น",
+              "`vision` การมองเห็น, `visible` มองเห็นได้, `video` วิดีโอ, `supervise` ดูแล (มองจากข้างบน)"
+            ],
+            [
+              "`aud`",
+              "ได้ยิน",
+              "`audio` เสียง, `audience` ผู้ฟัง/ผู้ชม, `audible` ได้ยินได้"
+            ],
+            [
+              "`dict`",
+              "พูด, บอก",
+              "`dictionary` พจนานุกรม, `predict` ทำนาย (บอกล่วงหน้า), `dictation` การเขียนตามคำบอก"
+            ],
+            [
+              "`port`",
+              "ขน, แบก",
+              "`transport` ขนส่ง, `import` นำเข้า, `export` ส่งออก, `portable` พกพาได้"
+            ],
+            [
+              "`struct`",
+              "สร้าง, ประกอบ",
+              "`structure` โครงสร้าง, `construct` ก่อสร้าง, `instruction` คำสั่ง (การสร้างความรู้ให้)"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "in",
+              "role": "M",
+              "label": "ไม่"
+            },
+            {
+              "text": "vis",
+              "role": "S",
+              "label": "เห็น"
+            },
+            {
+              "text": "ible",
+              "role": "C",
+              "label": "→ คุณศัพท์ (ได้)"
+            }
+          ],
+          "th": "invisible = มองไม่เห็น",
+          "note": "in- ตัวนี้แปลว่า 'ไม่' เพราะ visible = มองเห็นได้ → invisible = มองไม่เห็น"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "pre",
+              "role": "M",
+              "label": "ก่อน"
+            },
+            {
+              "text": "dict",
+              "role": "S",
+              "label": "พูด/บอก"
+            }
+          ],
+          "th": "predict = บอกก่อน → ทำนาย"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "ex",
+              "role": "M",
+              "label": "ออก"
+            },
+            {
+              "text": "port",
+              "role": "S",
+              "label": "ขน"
+            }
+          ],
+          "th": "export = ขนออก → ส่งออก",
+          "note": "คู่ตรงข้าม: im + port = ขนเข้า → นำเข้า"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "re",
+              "role": "M",
+              "label": "อีกครั้ง"
+            },
+            {
+              "text": "con",
+              "role": "M",
+              "label": "รวมกัน"
+            },
+            {
+              "text": "struct",
+              "role": "S",
+              "label": "สร้าง"
+            },
+            {
+              "text": "ion",
+              "role": "C",
+              "label": "→ คำนาม"
+            }
+          ],
+          "th": "reconstruction = การสร้างขึ้นใหม่, การบูรณะ"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Thailand **exports** a lot of rice.",
+              "th": "ประเทศไทยส่งออกข้าวจำนวนมาก"
+            },
+            {
+              "en": "The **audience** clapped loudly.",
+              "th": "ผู้ชมปรบมือเสียงดัง"
+            },
+            {
+              "en": "Scientists cannot **predict** earthquakes exactly.",
+              "th": "นักวิทยาศาสตร์ไม่สามารถทำนายแผ่นดินไหวได้อย่างแม่นยำ"
+            },
+            {
+              "en": "Try to see the problem from a different **perspective**.",
+              "th": "ลองมองปัญหาจากมุมมองที่ต่างออกไป"
+            },
+            {
+              "en": "The **structure** of this essay is clear.",
+              "th": "โครงสร้างของเรียงความนี้ชัดเจน"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "จับกลุ่มด้วยประสาทสัมผัส: **spect / vis = ตา**, **aud = หู**, **dict = ปาก** — เห็นรากคำปุ๊บ รู้เลยว่าคำนั้นเกี่ยวกับการดู การฟัง หรือการพูด"
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "`The new laptop is light and **portable**.` คำว่า `portable` น่าจะหมายความว่าอะไร",
+          "choices": [
+            "มองเห็นได้",
+            "ราคาถูก",
+            "พกพาได้",
+            "ได้ยินชัด"
+          ],
+          "answer": 3,
+          "explanation": "แยกชิ้น: **port** (ขน, แบก) + **able** (ทำได้) = แบกไปได้ → **พกพาได้**\nบริบทช่วยยืนยัน: light (เบา) and portable — ของที่เบามักพกพาง่าย\nรากเดียวกันกับ `transport` (ขนข้าม = ขนส่ง)",
+          "choiceNotes": [
+            "ผิด — มองเห็นได้คือ visible (vis)",
+            "ผิด — ไม่มีชิ้นไหนในคำที่แปลว่า ราคา",
+            "ถูก — port = ขน/แบก + -able = ได้",
+            "ผิด — ได้ยินคือราก aud"
+          ],
+          "tip": "port = ขน → transport, import, export, portable"
+        }
+      ]
+    },
+    {
+      "id": "guess-in-reading",
+      "title": "ใช้จริงในข้อสอบ Reading: เดาความหมายศัพท์ที่ไม่รู้จัก",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ในข้อสอบ เราจะไม่ได้เจอคำแยกชิ้นมาให้ แต่เจอในประโยคยาวๆ ลองดูตัวอย่างนี้"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "After the earthquake, the old bridge was **unstable**, so engineers decided to **reconstruct** it.",
+              "th": "หลังแผ่นดินไหว สะพานเก่าไม่มั่นคง วิศวกรจึงตัดสินใจสร้างใหม่"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "After",
+              "role": "prep"
+            },
+            {
+              "text": "the",
+              "role": "det"
+            },
+            {
+              "text": "earthquake",
+              "role": "n"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "the",
+              "role": "det"
+            },
+            {
+              "text": "old",
+              "role": "adj"
+            },
+            {
+              "text": "bridge",
+              "role": "n"
+            },
+            {
+              "text": "was",
+              "role": "v"
+            },
+            {
+              "text": "unstable",
+              "role": "adj"
+            },
+            {
+              "text": "…"
+            }
+          ],
+          "th": "หลังแผ่นดินไหว สะพานเก่าไม่มั่นคง…",
+          "note": "unstable อยู่หลัง was → ตำแหน่งคำคุณศัพท์ (บท 0-13)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "1. ดูตำแหน่ง → รู้ชนิดคำ",
+              "text": "`unstable` อยู่หลัง `was` จึงน่าจะเป็นคำคุณศัพท์ (บท 0-13) และท้ายคำ -able ก็ยืนยัน (บท 0-14)"
+            },
+            {
+              "title": "2. ดูหน้าคำ → รู้ว่าบวกหรือลบ",
+              "text": "`un-` = ไม่ → ความหมายเป็นลบ"
+            },
+            {
+              "title": "3. ดูแกนกลาง → รู้เรื่องหลัก",
+              "text": "`stable` ≈ คงที่, มั่นคง (คล้าย stand = ยืน)"
+            },
+            {
+              "title": "4. รวมความหมาย",
+              "text": "un + stable = **ไม่มั่นคง** ส่วน re + con + struct = **สร้างขึ้นใหม่**"
+            },
+            {
+              "title": "5. เช็กกับบริบท",
+              "text": "แผ่นดินไหวทำให้สะพาน 'ไม่มั่นคง' แล้ววิศวกร 'สร้างใหม่' → ความหมายเข้ากันดี ✅"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "แยกชิ้นคำแล้ว**ต้องเช็กกับบริบทเสมอ** การแยกชิ้นให้ 'ทิศทาง' ของความหมาย (บวก/ลบ, เกี่ยวกับอะไร) ส่วนบริบทบอกความหมายที่แท้จริง"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "บางคำ**ดูเหมือน**มี prefix แต่จริงๆ ไม่ใช่ อย่าแยกมั่ว\n`uncle` ≠ un + cle, `discuss` (อภิปราย) ≠ dis + cuss, `understand` (เข้าใจ) ไม่ได้แปลว่า 'ยืนข้างใต้'\nกฎเดิม: ตัดชิ้นหน้าออกแล้ว ส่วนที่เหลือต้องเป็นคำหรือรากที่มีความหมายเข้ากัน",
+          "title": "คำหลอก"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The handwriting was almost **illegible**.",
+              "th": "ลายมือแทบอ่านไม่ออก",
+              "note": "il- (ไม่) + leg (อ่าน) + ible (ได้) → อ่านไม่ได้"
+            },
+            {
+              "en": "Thailand **imports** oil from other countries.",
+              "th": "ไทยนำเข้าน้ำมันจากประเทศอื่น",
+              "note": "im- (เข้า) + port (ขน) → ขนเข้า"
+            },
+            {
+              "en": "The company is **restructuring** its departments.",
+              "th": "บริษัทกำลังปรับโครงสร้างแผนกต่างๆ",
+              "note": "re- (ใหม่) + struct (สร้าง) → จัดโครงสร้างใหม่"
+            },
+            {
+              "en": "This lake is home to many **aquatic** animals.",
+              "th": "ทะเลสาบนี้เป็นที่อยู่ของสัตว์น้ำหลายชนิด",
+              "note": "aqua = น้ำ (เหมือน 'อควา' ในชื่อร้านตู้ปลา) + -ic (คุณศัพท์)"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k09",
+          "prompt": "`Many workers felt **undervalued** by the company.` คำว่า `undervalued` น่าจะหมายความว่าอะไร",
+          "choices": [
+            "ถูกมองว่ามีค่ามากเกินไป",
+            "ถูกมองว่ามีค่าน้อยกว่าที่ควร",
+            "ได้รับค่าจ้างสูง",
+            "ทำงานใต้ดิน"
+          ],
+          "answer": 2,
+          "explanation": "แยกชิ้น: **under** (น้อยเกินไป) + **value** (คุณค่า, ให้ค่า) + **-ed**\n= ถูกให้ค่า**น้อยเกินไป** → รู้สึกว่าไม่ได้รับการเห็นคุณค่า\nบริบท 'workers felt…' เป็นเรื่องความรู้สึกของพนักงาน จึงเลือกความหมายเชิงคุณค่า ไม่ใช่ 'ใต้ดิน'",
+          "choiceNotes": [
+            "ผิด — มากเกินไปคือ over-",
+            "ถูก — under- = น้อยเกินไป + value = คุณค่า",
+            "ผิด — under- ให้ความหมายลบ ไม่ใช่สูง",
+            "ผิด — under- ในที่นี้ไม่ได้แปลว่าใต้ (ทางกายภาพ) บริบทเป็นเรื่องคุณค่าของคน"
+          ],
+          "tip": "under-/over- คู่กัน: น้อยเกิน / มากเกิน"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "คำยาวต่อขึ้นจากชิ้นเล็กๆ: prefix (หน้าคำ) + root (รากคำ) + suffix (ท้ายคำ)",
+    "prefix เปลี่ยนความหมาย แต่ไม่เปลี่ยนชนิดของคำ ส่วน suffix บอกชนิดของคำ",
+    "prefix ปฏิเสธ: un-, in-, dis-, non- = ไม่ และ mis- = ทำผิด/พลาด",
+    "in- เปลี่ยนร่างตามตัวอักษรแรก: im- (p, b, m), il- (l), ir- (r)",
+    "re- = อีกครั้ง, pre- = ก่อน, post- = หลัง, over-/under- = มากเกิน/น้อยเกิน",
+    "inter- = ระหว่าง, trans- = ข้าม, sub- = ใต้, co- = ร่วม, anti- = ต้าน, multi- = หลาย",
+    "รากคำ: bio ชีวิต, geo โลก, graph/scrib เขียน, spect/vis ดู, aud ฟัง, dict พูด, port ขน, struct สร้าง",
+    "ระวังคำหลอก (income, important, invaluable, discuss) และเช็กกับบริบททุกครั้ง"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "ข้อใดอธิบาย **prefix (คำนำหน้า)** ได้ถูกต้อง",
+        "choices": [
+          "ชิ้นที่ติดท้ายคำ แล้วบอกชนิดของคำ",
+          "ชิ้นที่ติดหน้าคำ แล้วทำให้ความหมายของคำเปลี่ยน",
+          "คำนำหน้านาม เช่น a, an, the",
+          "คำที่วางไว้หน้าประโยคเสมอ"
+        ],
+        "answer": 2,
+        "explanation": "**Prefix (คำนำหน้า)** คือชิ้นเล็กๆ ที่ติด**อยู่ในคำ ตรงหน้าคำ** และทำหน้าที่**เปลี่ยนความหมาย** เช่น\n`happy` → `unhappy` (ไม่มีความสุข)\n`write` → `rewrite` (เขียนใหม่)\nอย่าสับสนกับ suffix ซึ่งติดท้ายคำและบอกชนิดของคำ",
+        "choiceNotes": [
+          "ผิด — นั่นคือ suffix (คำลงท้าย) จากบท 0-14",
+          "ถูก — ตรงกับนิยาม เช่น un- ทำให้ happy กลายเป็น unhappy",
+          "ผิด — a/an/the เรียกว่า determiner เป็นคำแยก ไม่ได้ติดอยู่ในคำ",
+          "ผิด — prefix เป็นชิ้นส่วนภายในคำ ไม่เกี่ยวกับตำแหน่งในประโยค"
+        ],
+        "tip": "pre = ก่อน → prefix = ชิ้นที่มาก่อน (หน้าคำ)"
+      },
+      {
+        "id": "q02",
+        "prompt": "`He is an **unkind** person.` คำว่า `unkind` หมายความว่าอะไร",
+        "choices": [
+          "ใจดีมาก",
+          "ใจดีอีกครั้ง",
+          "ใจดีเกินไป",
+          "ไม่ใจดี, ใจร้าย"
+        ],
+        "answer": 4,
+        "explanation": "แยกชิ้น: **un** (ไม่) + **kind** (ใจดี) = **ไม่ใจดี**\nprefix **un-** เป็นตัวปฏิเสธที่พบบ่อยที่สุด ทำให้ความหมายกลายเป็นตรงข้าม เช่น unhappy, unfair, unknown",
+        "choiceNotes": [
+          "ผิด — un- ทำให้ความหมายตรงข้าม ไม่ได้เพิ่มระดับ",
+          "ผิด — อีกครั้งคือ re-",
+          "ผิด — เกินไปคือ over-",
+          "ถูก — un- = ไม่ + kind = ใจดี"
+        ],
+        "tip": "un- = ไม่"
+      },
+      {
+        "id": "q03",
+        "prompt": "คำตรงข้ามของ `patient` (อดทน) คือข้อใด",
+        "choices": [
+          "impatient",
+          "unpatient",
+          "dispatient",
+          "inpatient"
+        ],
+        "answer": 1,
+        "explanation": "ตามกฎตระกูล **in-**: ถ้าคำขึ้นต้นด้วย **p, b, m** ให้เปลี่ยน in- เป็น **im-** เพื่อให้ออกเสียงง่าย\n`patient` → **impatient** = ใจร้อน ไม่อดทน\nสังเกตว่า inpatient เป็นคนละคำ (in = ข้างใน → ผู้ป่วยใน) จึงเป็นตัวหลอกที่ดี",
+        "choiceNotes": [
+          "ถูก — patient ขึ้นต้นด้วย p จึงใช้ im-",
+          "ผิด — ไม่ใช่คำที่ใช้จริง",
+          "ผิด — ไม่ใช่คำที่ใช้จริง",
+          "ผิด — inpatient มีจริงแต่แปลว่า 'ผู้ป่วยใน' (คนไข้ที่นอนโรงพยาบาล) ไม่ใช่ 'ไม่อดทน'"
+        ],
+        "tip": "หน้า p/b/m ใช้ im-"
+      },
+      {
+        "id": "q04",
+        "prompt": "`literate` แปลว่า 'อ่านออกเขียนได้' ถ้าต้องการคำที่แปลว่า 'อ่านไม่ออกเขียนไม่ได้' ควรใช้ข้อใด",
+        "choices": [
+          "inliterate",
+          "irliterate",
+          "illiterate",
+          "misliterate"
+        ],
+        "answer": 3,
+        "explanation": "`literate` ขึ้นต้นด้วยตัว **l** ตามกฎตระกูล in- ให้ใช้ **il-**\nจึงได้ **illiterate** (มี l สองตัวติดกัน) = ไม่รู้หนังสือ\nเทียบกับ illegal, illogical ที่ใช้กฎเดียวกัน",
+        "choiceNotes": [
+          "ผิด — หน้า l ต้องเปลี่ยน in- เป็น il-",
+          "ผิด — ir- ใช้หน้าคำที่ขึ้นต้นด้วย r",
+          "ถูก — หน้า l ใช้ il-",
+          "ผิด — mis- แปลว่า ผิด/พลาด และไม่มีคำนี้"
+        ],
+        "tip": "หน้า l ใช้ il- (ll ซ้อน)"
+      },
+      {
+        "id": "q05",
+        "prompt": "`The referee **misjudged** the situation.` คำว่า `misjudged` หมายความว่าอะไร",
+        "choices": [
+          "ไม่ได้ตัดสิน",
+          "ตัดสินใหม่",
+          "ตัดสินผิดพลาด",
+          "ตัดสินล่วงหน้า"
+        ],
+        "answer": 3,
+        "explanation": "แยกชิ้น: **mis** (ผิด, พลาด) + **judge** (ตัดสิน) + ed\n= **ตัดสินผิดพลาด**\nจุดสำคัญ: **mis-** ต่างจาก un-/dis- ตรงที่ไม่ได้แปลว่า 'ไม่' แต่แปลว่า 'ทำไปแล้วแต่ทำผิด' เหมือน misunderstand (เข้าใจผิด), misspell (สะกดผิด)",
+        "choiceNotes": [
+          "ผิด — mis- ไม่ได้แปลว่า 'ไม่ได้ทำ' แต่แปลว่า 'ทำแล้วแต่ทำผิด'",
+          "ผิด — ตัดสินใหม่ต้องใช้ re-",
+          "ถูก — mis- = ผิด/พลาด + judge = ตัดสิน",
+          "ผิด — ล่วงหน้าต้องใช้ pre-"
+        ],
+        "tip": "mis- = ทำผิด ไม่ใช่ ไม่ทำ"
+      },
+      {
+        "id": "q06",
+        "prompt": "`The museum will **reopen** next month.` คำว่า `reopen` หมายความว่าอะไร",
+        "choices": [
+          "เปิดอีกครั้ง",
+          "ปิดถาวร",
+          "เปิดก่อนเวลา",
+          "เปิดผิดเวลา"
+        ],
+        "answer": 1,
+        "explanation": "แยกชิ้น: **re** (อีกครั้ง, กลับ) + **open** (เปิด) = **เปิดอีกครั้ง**\nประโยคนี้แปลว่า 'พิพิธภัณฑ์จะกลับมาเปิดอีกครั้งเดือนหน้า' แสดงว่าก่อนหน้านี้ปิดไปชั่วคราว",
+        "choiceNotes": [
+          "ถูก — re- = อีกครั้ง",
+          "ผิด — re- ไม่ได้แปลว่าตรงข้าม",
+          "ผิด — ก่อนต้องใช้ pre-",
+          "ผิด — ผิดต้องใช้ mis-"
+        ],
+        "tip": "re- + กริยา = ทำ…อีกครั้ง"
+      },
+      {
+        "id": "q07",
+        "prompt": "ในสูตรอาหารเขียนว่า `**Preheat** the oven to 180°C.` คำว่า `preheat` หมายความว่าอะไร",
+        "choices": [
+          "อุ่นซ้ำอีกครั้ง",
+          "ทำให้ร้อนเกินไป",
+          "ไม่ต้องอุ่น",
+          "อุ่นไว้ล่วงหน้า"
+        ],
+        "answer": 4,
+        "explanation": "แยกชิ้น: **pre** (ก่อน) + **heat** (ทำให้ร้อน) = **ทำให้ร้อนไว้ก่อน** หรืออุ่นเตาไว้ล่วงหน้า\nเปรียบเทียบกับตระกูลเดียวกัน:\n• reheat = อุ่นซ้ำ\n• overheat = ร้อนเกินไป\nprefix ต่างกันทำให้ความหมายต่างกันทันที",
+        "choiceNotes": [
+          "ผิด — อีกครั้งคือ re- (reheat)",
+          "ผิด — เกินไปคือ over- (overheat)",
+          "ผิด — pre- ไม่ใช่ prefix ปฏิเสธ",
+          "ถูก — pre- = ก่อน + heat = ทำให้ร้อน"
+        ],
+        "tip": "pre- = ก่อน, post- = หลัง"
+      },
+      {
+        "id": "q08",
+        "prompt": "`lingu` แปลว่า 'ภาษา' คนที่เป็น `multilingual` คือคนแบบไหน",
+        "choices": [
+          "คนที่ไม่รู้ภาษาใดเลย",
+          "คนที่ใช้ได้หลายภาษา",
+          "คนที่แปลภาษาผิดบ่อย",
+          "คนที่ใช้ได้ภาษาเดียว"
+        ],
+        "answer": 2,
+        "explanation": "แยกชิ้น: **multi** (หลาย) + **lingu** (ภาษา) + **al** (คำคุณศัพท์)\n= เกี่ยวกับหลายภาษา → **คนที่ใช้ได้หลายภาษา**\nเหมือน multicultural (หลายวัฒนธรรม), multinational (หลายประเทศ)",
+        "choiceNotes": [
+          "ผิด — multi- ไม่ได้แปลว่า ไม่",
+          "ถูก — multi- = หลาย + lingu = ภาษา",
+          "ผิด — ผิดคือ mis-",
+          "ผิด — ภาษาเดียวคือ monolingual (mono = หนึ่ง)"
+        ],
+        "tip": "multi- = หลาย"
+      },
+      {
+        "id": "q09",
+        "prompt": "`a **transatlantic** flight` หมายถึงเที่ยวบินแบบใด",
+        "choices": [
+          "เที่ยวบินใต้มหาสมุทรแอตแลนติก",
+          "เที่ยวบินข้ามมหาสมุทรแอตแลนติก",
+          "เที่ยวบินภายในประเทศ",
+          "เที่ยวบินต่อต้านแอตแลนติก"
+        ],
+        "answer": 2,
+        "explanation": "แยกชิ้น: **trans** (ข้าม) + **Atlantic** (มหาสมุทรแอตแลนติก) + ic\n= **ข้ามมหาสมุทรแอตแลนติก** เช่น บินจากลอนดอนไปนิวยอร์ก\ntrans- ตัวเดียวกับใน transport (ขนข้าม), translate (ถ่ายข้ามภาษา)",
+        "choiceNotes": [
+          "ผิด — ใต้คือ sub-",
+          "ถูก — trans- = ข้าม",
+          "ผิด — ไม่มีชิ้นไหนแปลว่า ภายในประเทศ",
+          "ผิด — ต่อต้านคือ anti-"
+        ],
+        "tip": "trans- = ข้าม"
+      },
+      {
+        "id": "q10",
+        "prompt": "ในคำว่า `biochemistry` ชิ้น `bio` หมายความว่าอะไร",
+        "choices": [
+          "โลก",
+          "หนังสือ",
+          "น้ำ",
+          "ชีวิต"
+        ],
+        "answer": 4,
+        "explanation": "**bio** = **ชีวิต** ตรงกับ 'ชีว-' ในภาษาไทย\n`biochemistry` = bio (ชีวิต) + chemistry (เคมี) = **ชีวเคมี** คือเคมีของสิ่งมีชีวิต\nคำอื่นในตระกูลเดียวกัน: biology, biography",
+        "choiceNotes": [
+          "ผิด — โลกคือ geo",
+          "ผิด — bio ไม่ได้แปลว่าหนังสือ (หนังสือคือ biblio ซึ่งเป็นคนละราก)",
+          "ผิด — น้ำคือ aqua",
+          "ถูก — bio = ชีวิต → ชีวเคมี"
+        ],
+        "tip": "bio = ชีว-"
+      },
+      {
+        "id": "q11",
+        "prompt": "ในข้อใด `in-` **ไม่ได้**แปลว่า 'ไม่'",
+        "choices": [
+          "income",
+          "incorrect",
+          "incomplete",
+          "inactive"
+        ],
+        "answer": 1,
+        "explanation": "ใช้วิธีทดสอบ: ตัด in- ออก แล้วดูว่าได้คำที่มีความหมาย**ตรงข้าม**หรือไม่\n• incorrect → correct (ถูก) ตรงข้ามกัน ✅\n• incomplete → complete ตรงข้ามกัน ✅\n• inactive → active ตรงข้ามกัน ✅\n• **income** → come (มา) ไม่ใช่คู่ตรงข้าม in ในที่นี้แปลว่า '**เข้า**' → เงินที่เข้ามา = **รายได้**",
+        "choiceNotes": [
+          "ถูก — income = in (เข้า) + come (มา) = เงินที่เข้ามา → รายได้",
+          "ผิด — in- = ไม่ → ไม่ถูกต้อง",
+          "ผิด — in- = ไม่ → ไม่ครบ",
+          "ผิด — in- = ไม่ → ไม่เคลื่อนไหว"
+        ],
+        "tip": "ตัด in- ออก ต้องได้คำตรงข้าม ถึงจะแปลว่า 'ไม่'"
+      },
+      {
+        "id": "q12",
+        "prompt": "คำว่า `unfriendly` เป็นคำชนิดใด",
+        "choices": [
+          "คำวิเศษณ์ เพราะลงท้าย -ly",
+          "คำนาม",
+          "คำคุณศัพท์",
+          "คำกริยา"
+        ],
+        "answer": 3,
+        "explanation": "ทำ 2 ขั้น:\n1. **un-** เป็น prefix → **ไม่เปลี่ยนชนิดของคำ** เปลี่ยนแค่ความหมาย\n2. `friendly` เป็น**คำคุณศัพท์** (จำจากบท 0-13: friendly, lovely ลงท้าย -ly แต่เป็นคุณศัพท์)\nดังนั้น `unfriendly` = ไม่เป็นมิตร ยังเป็น**คำคุณศัพท์** เช่น `an unfriendly dog`",
+        "choiceNotes": [
+          "ผิด — friendly เป็นคุณศัพท์ที่ลงท้าย -ly (บท 0-13) ไม่ใช่วิเศษณ์",
+          "ผิด — ไม่มีคำลงท้ายแบบคำนาม",
+          "ถูก — friendly เป็นคุณศัพท์ และ un- ไม่เปลี่ยนชนิดคำ",
+          "ผิด — un- ไม่ได้ทำให้คำกลายเป็นกริยา"
+        ],
+        "tip": "prefix เปลี่ยนความหมาย ไม่เปลี่ยนชนิดคำ"
+      },
+      {
+        "id": "q13",
+        "prompt": "ข้อใดสรุปความต่างของ prefix กับ suffix ได้ถูกต้องที่สุด",
+        "choices": [
+          "prefix มักเปลี่ยนชนิดของคำ ส่วน suffix มักเปลี่ยนความหมาย",
+          "ทั้งสองแบบไม่มีผลกับคำเลย",
+          "prefix มักเปลี่ยนความหมาย ส่วน suffix มักเปลี่ยนชนิดของคำ",
+          "prefix ใช้กับคำนามเท่านั้น"
+        ],
+        "answer": 3,
+        "explanation": "เทียบให้เห็นชัด:\n• **prefix**: happy → **un**happy ความหมายกลับเป็นลบ แต่ยังเป็นคุณศัพท์\n• **suffix**: happy → happi**ness** ความหมายคล้ายเดิม แต่กลายเป็นคำนาม\nสรุป: **หน้าคำบอกความหมาย ท้ายคำบอกชนิดของคำ**",
+        "choiceNotes": [
+          "ผิด — สลับกัน — un-happy ยังเป็นคุณศัพท์ แต่ happi-ness กลายเป็นคำนาม",
+          "ผิด — มีผลแน่นอน เช่น happy กับ unhappy ความหมายตรงข้ามกัน",
+          "ถูก — ตรงกับหลักในบทเรียน",
+          "ผิด — prefix ใช้ได้กับหลายชนิด เช่น unhappy (adj), rewrite (v)"
+        ],
+        "tip": "หน้า = ความหมาย, ท้าย = ชนิดคำ"
+      },
+      {
+        "id": "q14",
+        "prompt": "เลือกคำที่ถูกต้อง: `Please don't add any _____ information to your answer.` (ข้อมูลที่ไม่เกี่ยวข้อง)",
+        "choices": [
+          "irrelevant",
+          "unrelevant",
+          "inrelevant",
+          "disrelevant"
+        ],
+        "answer": 1,
+        "explanation": "`relevant` = เกี่ยวข้อง ขึ้นต้นด้วย **r**\nตามกฎตระกูล in-: หน้า r ใช้ **ir-** → **irrelevant** = ไม่เกี่ยวข้อง\nประโยค: 'อย่าใส่ข้อมูลที่ไม่เกี่ยวข้องลงในคำตอบ'\nคำนี้เจอบ่อยมากในงานเขียนเชิงวิชาการ",
+        "choiceNotes": [
+          "ถูก — relevant ขึ้นต้นด้วย r ใช้ ir-",
+          "ผิด — ไม่ใช่คำที่ใช้จริง",
+          "ผิด — หน้า r ต้องเปลี่ยนเป็น ir-",
+          "ผิด — ไม่ใช่คำที่ใช้จริง"
+        ],
+        "tip": "หน้า r ใช้ ir-"
+      },
+      {
+        "id": "q15",
+        "prompt": "เลือกคำที่ถูกต้อง: `Many students _____ the question and wrote about the wrong topic.`",
+        "choices": [
+          "disunderstood",
+          "ununderstood",
+          "nonunderstood",
+          "misunderstood"
+        ],
+        "answer": 4,
+        "explanation": "บริบทบอกว่านักเรียน 'เขียนผิดหัวข้อ' แปลว่าเขา**เข้าใจคำถามผิด**\nprefix ที่แปลว่า 'ผิด/พลาด' คือ **mis-** → **misunderstood** = เข้าใจผิด (รูปอดีต)\nส่วน dis-, un-, non- ไม่ใช้กับ understand",
+        "choiceNotes": [
+          "ผิด — ไม่มีคำนี้",
+          "ผิด — ไม่มีคำนี้",
+          "ผิด — ไม่มีคำนี้",
+          "ถูก — mis- = เข้าใจผิด ตรงกับบริบทที่เขียนผิดหัวข้อ"
+        ],
+        "tip": "เข้าใจผิด = misunderstand"
+      },
+      {
+        "id": "q16",
+        "prompt": "เลือกคำที่ถูกต้อง: `He is _____; he often lies to his friends.`",
+        "choices": [
+          "unhonest",
+          "dishonest",
+          "inhonest",
+          "mishonest"
+        ],
+        "answer": 2,
+        "explanation": "ประโยคหลังบอกว่า 'เขาโกหกเพื่อนบ่อย' จึงต้องการคำว่า **ไม่ซื่อสัตย์**\n`honest` ใช้คู่กับ **dis-** → **dishonest**\nคนไทยมักเดาเป็น unhonest เพราะ un- พบบ่อย แต่ prefix ปฏิเสธต้องใช้ตามคู่ที่เจ้าของภาษาใช้จริง",
+        "choiceNotes": [
+          "ผิด — ไม่มีคำนี้ในภาษาอังกฤษมาตรฐาน — ข้อผิดพลาดที่พบบ่อย",
+          "ถูก — honest ใช้คู่กับ dis-",
+          "ผิด — ไม่มีคำนี้",
+          "ผิด — ไม่มีคำนี้"
+        ],
+        "tip": "dishonest ไม่ใช่ unhonest"
+      },
+      {
+        "id": "q17",
+        "prompt": "`The police officer **inspected** the car carefully.` รากคำ `spect` ช่วยบอกว่า `inspected` เกี่ยวกับอะไร",
+        "choices": [
+          "การพูด",
+          "การดู",
+          "การฟัง",
+          "การขน"
+        ],
+        "answer": 2,
+        "explanation": "**spect** = **ดู** เช่น spectator (ผู้ชม), perspective (มุมมอง)\n`inspect` = in (เข้าไป) + spect (ดู) = **ดูเข้าไปอย่างละเอียด → ตรวจสอบ**\nประโยค: 'ตำรวจตรวจดูรถอย่างละเอียด'",
+        "choiceNotes": [
+          "ผิด — การพูดคือราก dict",
+          "ถูก — spect = ดู → inspect = ตรวจดู",
+          "ผิด — การฟังคือราก aud",
+          "ผิด — การขนคือราก port"
+        ],
+        "tip": "spect / vis = ตา"
+      },
+      {
+        "id": "q18",
+        "prompt": "`Some people have **auditory** problems.` คำว่า `auditory` เกี่ยวกับเรื่องใด",
+        "choices": [
+          "การมองเห็น",
+          "การพูด",
+          "การเขียน",
+          "การได้ยิน"
+        ],
+        "answer": 4,
+        "explanation": "**aud** = **ได้ยิน** เหมือนใน audio (เสียง), audience (ผู้ฟัง)\n`auditory` จึงเป็นคำคุณศัพท์ที่แปลว่า **เกี่ยวกับการได้ยิน**\n`auditory problems` = ปัญหาด้านการได้ยิน",
+        "choiceNotes": [
+          "ผิด — การมองเห็นคือราก vis/spect",
+          "ผิด — การพูดคือราก dict",
+          "ผิด — การเขียนคือราก scrib/graph",
+          "ถูก — aud = ได้ยิน"
+        ],
+        "tip": "aud = หู"
+      },
+      {
+        "id": "q19",
+        "prompt": "ครูบอกว่า `Use **visual** aids in your presentation.` ข้อใดน่าจะเป็น `visual aids`",
+        "choices": [
+          "รูปภาพ แผนภูมิ และสไลด์",
+          "ไมโครโฟน",
+          "เพลงประกอบ",
+          "บทพูดที่ท่องจำ"
+        ],
+        "answer": 1,
+        "explanation": "**vis** = **เห็น** → `visual` = เกี่ยวกับการมองเห็น\n`visual aids` = สื่อช่วยที่ใช้การมองเห็น เช่น **รูปภาพ แผนภูมิ สไลด์**\nรากเดียวกับ vision (การมองเห็น), video, visible",
+        "choiceNotes": [
+          "ถูก — vis = เห็น → สื่อที่ใช้การมองเห็น",
+          "ผิด — ไมโครโฟนเกี่ยวกับเสียง (aud)",
+          "ผิด — เพลงเกี่ยวกับการได้ยิน",
+          "ผิด — บทพูดเกี่ยวกับการพูด (dict)"
+        ],
+        "tip": "vis = เห็น"
+      },
+      {
+        "id": "q20",
+        "prompt": "`A **porter** helped us with our heavy bags at the hotel.` จากรากคำ `port` คนนี้น่าจะทำอะไร",
+        "choices": [
+          "ทำอาหาร",
+          "ตรวจตั๋ว",
+          "ขนกระเป๋า",
+          "แปลภาษา"
+        ],
+        "answer": 3,
+        "explanation": "แยกชิ้น: **port** (ขน, แบก) + **er** (คนที่ทำ — suffix คำนามจากบท 0-14)\n= **คนที่ขนของ → พนักงานขนกระเป๋า**\nบริบท 'heavy bags' (กระเป๋าหนัก) ยืนยันความหมาย\nรากเดียวกับ transport, import, export",
+        "choiceNotes": [
+          "ผิด — ไม่เกี่ยวกับรากคำ port",
+          "ผิด — การตรวจดูน่าจะใช้ราก spect",
+          "ถูก — port = ขน/แบก + -er = คนที่ทำ",
+          "ผิด — แปลภาษาคือ translate"
+        ],
+        "tip": "port = ขน"
+      },
+      {
+        "id": "q21",
+        "prompt": "`The scientist made a famous **prediction** about climate change.` คำว่า `prediction` หมายถึงอะไร",
+        "choices": [
+          "การสร้าง",
+          "การเขียนใหม่",
+          "การทำนาย, คำทำนาย",
+          "การตรวจสอบ"
+        ],
+        "answer": 3,
+        "explanation": "แยกชิ้น 3 ส่วน:\n• **pre** = ก่อน\n• **dict** = พูด, บอก\n• **ion** = suffix คำนาม\nรวม = การบอกล่วงหน้า → **คำทำนาย**\nประโยค: 'นักวิทยาศาสตร์ทำนายเรื่องการเปลี่ยนแปลงสภาพภูมิอากาศไว้อย่างโด่งดัง'",
+        "choiceNotes": [
+          "ผิด — การสร้างคือราก struct",
+          "ผิด — เขียนใหม่คือ rewrite",
+          "ถูก — pre (ก่อน) + dict (บอก) + ion (คำนาม)",
+          "ผิด — ตรวจสอบคือ inspection (spect)"
+        ],
+        "tip": "dict = พูด/บอก"
+      },
+      {
+        "id": "q22",
+        "prompt": "`The storm caused serious **structural** damage to the building.` หมายความว่าอย่างไร",
+        "choices": [
+          "พายุทำให้โครงสร้างของอาคารเสียหายหนัก",
+          "พายุทำให้คนในอาคารได้ยินเสียงดัง",
+          "พายุทำให้มองไม่เห็นอาคาร",
+          "พายุทำให้ต้องขนของออกจากอาคาร"
+        ],
+        "answer": 1,
+        "explanation": "**struct** = **สร้าง** → `structure` = โครงสร้าง → `structural` (+ -al = คุณศัพท์) = **เกี่ยวกับโครงสร้าง**\n`structural damage` = ความเสียหายต่อโครงสร้าง\nทั้งประโยค: พายุทำให้โครงสร้างอาคารเสียหายรุนแรง",
+        "choiceNotes": [
+          "ถูก — struct = สร้าง → structural = เกี่ยวกับโครงสร้าง",
+          "ผิด — ได้ยินคือราก aud",
+          "ผิด — มองเห็นคือราก vis",
+          "ผิด — ขนคือราก port"
+        ],
+        "tip": "struct = สร้าง → structure, construct"
+      },
+      {
+        "id": "q23",
+        "prompt": "เลือกคำที่ถูกต้อง: `The rice is _____; it is still hard in the middle.`",
+        "choices": [
+          "overcooked",
+          "precooked",
+          "recooked",
+          "undercooked"
+        ],
+        "answer": 4,
+        "explanation": "บริบท: ข้าว**ยังแข็งตรงกลาง** = ยังสุกไม่พอ\n**under-** = น้อยเกินไป → **undercooked** = สุกไม่พอ\nคู่ตรงข้ามคือ overcooked = สุกเกินไป\nนี่คือเหตุผลที่ต้อง**เช็กกับบริบท**ทุกครั้ง เพราะตัวเลือกล้วนเป็นคำที่ดูเข้าท่า",
+        "choiceNotes": [
+          "ผิด — overcooked = สุกเกินไป แต่ข้าวยังแข็งอยู่ แปลว่ายังสุกไม่พอ",
+          "ผิด — precooked = ปรุงสุกไว้ล่วงหน้า ไม่ได้อธิบายว่าข้าวยังแข็ง",
+          "ผิด — ไม่ใช่คำที่ใช้ทั่วไป และไม่ตรงบริบท",
+          "ถูก — under- = น้อยเกินไป → ยังสุกไม่พอ"
+        ],
+        "tip": "under- = น้อยเกิน, over- = มากเกิน"
+      },
+      {
+        "id": "q24",
+        "prompt": "`Smiling and nodding are examples of **nonverbal** communication.` คำว่า `nonverbal` หมายความว่าอะไร",
+        "choices": [
+          "ที่ใช้คำพูดมากเกินไป",
+          "ที่ไม่ใช้คำพูด",
+          "ที่ใช้คำพูดผิด",
+          "ที่พูดซ้ำๆ"
+        ],
+        "answer": 2,
+        "explanation": "แยกชิ้น: **non** (ไม่ใช่) + **verbal** (เกี่ยวกับคำพูด)\n= **ไม่ใช้คำพูด**\nตัวอย่างในประโยคช่วยยืนยัน: ยิ้มและพยักหน้า (smiling and nodding) เป็นการสื่อสารที่ไม่ต้องพูดเลย",
+        "choiceNotes": [
+          "ผิด — มากเกินไปคือ over-",
+          "ถูก — non- = ไม่ใช่ + verbal = เกี่ยวกับคำพูด",
+          "ผิด — ผิดคือ mis-",
+          "ผิด — ซ้ำคือ re-"
+        ],
+        "tip": "non- = ไม่ใช่"
+      },
+      {
+        "id": "q25",
+        "prompt": "`My aunt is a **co-founder** of a small company.` ข้อใดอธิบายได้ถูกต้อง",
+        "choices": [
+          "ป้าก่อตั้งบริษัทคนเดียว",
+          "ป้าเป็นหนึ่งในผู้ที่ก่อตั้งบริษัทร่วมกัน",
+          "ป้าเป็นผู้ต่อต้านบริษัท",
+          "ป้าก่อตั้งบริษัทหลายแห่ง"
+        ],
+        "answer": 2,
+        "explanation": "แยกชิ้น: **co** (ร่วมกัน) + **found** (ก่อตั้ง) + **er** (คนที่ทำ)\n= **ผู้ร่วมก่อตั้ง** แปลว่ามีคนอื่นก่อตั้งร่วมกับป้าด้วย\nprefix co- ตัวเดียวกับ coworker (เพื่อนร่วมงาน), cooperate (ร่วมมือ)",
+        "choiceNotes": [
+          "ผิด — co- บอกว่ามีคนอื่นร่วมด้วย",
+          "ถูก — co- = ร่วมกัน + founder = ผู้ก่อตั้ง",
+          "ผิด — ต่อต้านคือ anti-",
+          "ผิด — หลายคือ multi-"
+        ],
+        "tip": "co- = ร่วมกัน"
+      },
+      {
+        "id": "q26",
+        "prompt": "`Doctors warned that the damage to his liver was **irreversible**.` (`reverse` = ย้อนกลับ) ข้อใดคือความหมายของ `irreversible`",
+        "choices": [
+          "ย้อนกลับได้ง่าย",
+          "ย้อนกลับซ้ำๆ",
+          "ยังไม่ได้ตรวจ",
+          "ย้อนกลับไม่ได้, รักษาให้กลับเหมือนเดิมไม่ได้"
+        ],
+        "answer": 4,
+        "explanation": "แยก 3 ชิ้น:\n• **ir-** = ไม่ (in- ที่เปลี่ยนเป็น ir- เพราะคำขึ้นต้นด้วย r)\n• **revers(e)** = ย้อนกลับ\n• **-ible** = ทำได้ (suffix คุณศัพท์)\nรวม = **ย้อนกลับไม่ได้** บริบท 'doctors warned' (หมอเตือน) ก็บอกว่าเป็นข่าวร้าย ตรงกับความหมายลบ",
+        "choiceNotes": [
+          "ผิด — ir- เป็นตัวปฏิเสธ ความหมายต้องเป็นลบ",
+          "ผิด — ไม่มี prefix ที่แปลว่า ซ้ำ ในคำนี้",
+          "ผิด — ไม่เกี่ยวกับความหมายของชิ้นส่วนใดเลย",
+          "ถูก — ir- (ไม่) + reverse (ย้อนกลับ) + ible (ได้)"
+        ],
+        "tip": "แยกทีละชิ้น หน้า-กลาง-ท้าย แล้วเช็กบริบท"
+      },
+      {
+        "id": "q27",
+        "prompt": "`Last winter, Moscow had **subzero** temperatures for weeks.` ข้อใดถูกต้อง",
+        "choices": [
+          "อุณหภูมิต่ำกว่าศูนย์องศา",
+          "อุณหภูมิสูงกว่าศูนย์องศาเล็กน้อย",
+          "อุณหภูมิเท่ากับศูนย์พอดี",
+          "อุณหภูมิเปลี่ยนไปมาหลายครั้ง"
+        ],
+        "answer": 1,
+        "explanation": "แยกชิ้น: **sub** (ใต้, ต่ำกว่า) + **zero** (ศูนย์)\n= **ต่ำกว่าศูนย์** → อากาศหนาวจนติดลบ\nsub- ตัวเดียวกับ subway (ทางใต้ดิน), submarine (ใต้ทะเล) แม้ไม่เคยเห็น subzero ก็เดาได้",
+        "choiceNotes": [
+          "ถูก — sub- = ใต้/ต่ำกว่า + zero = ศูนย์",
+          "ผิด — สูงกว่าน่าจะใช้ over-/above ไม่ใช่ sub-",
+          "ผิด — sub- บอกว่า 'ต่ำกว่า'",
+          "ผิด — ไม่มีชิ้นไหนแปลว่า เปลี่ยน"
+        ],
+        "tip": "sub- = ใต้, ต่ำกว่า"
+      },
+      {
+        "id": "q28",
+        "prompt": "ข้อใด**ไม่ควร**แยกเป็น prefix + คำ เพื่อเดาความหมาย",
+        "choices": [
+          "disloyal",
+          "unsafe",
+          "discuss",
+          "misprint"
+        ],
+        "answer": 3,
+        "explanation": "วิธีทดสอบคำหลอก: **ตัดชิ้นหน้าออก แล้วส่วนที่เหลือต้องเป็นคำที่มีความหมายเข้ากัน**\n• disloyal → loyal ✅\n• unsafe → safe ✅\n• misprint → print ✅\n• **discuss** → cuss ❌ ไม่ได้แปลว่าคำตรงข้ามของ 'อภิปราย' — dis ในคำนี้ไม่ใช่ prefix ปฏิเสธ",
+        "choiceNotes": [
+          "ผิด — dis + loyal (จงรักภักดี) = ไม่จงรักภักดี แยกได้",
+          "ผิด — un + safe (ปลอดภัย) = ไม่ปลอดภัย แยกได้",
+          "ถูก — ตัด dis ออกเหลือ cuss ซึ่งไม่ได้มีความหมายตรงข้าม discuss = อภิปราย",
+          "ผิด — mis + print (พิมพ์) = พิมพ์ผิด แยกได้"
+        ],
+        "tip": "ตัดชิ้นหน้าออก ต้องเหลือคำที่เข้ากัน"
+      },
+      {
+        "id": "q29",
+        "prompt": "`Due to the drought, the country had to **import** rice.` ข้อใดคือความหมายที่ถูกต้อง",
+        "choices": [
+          "ประเทศไม่สามารถขนข้าวได้",
+          "ประเทศต้องส่งออกข้าว",
+          "ประเทศต้องนำเข้าข้าว",
+          "ประเทศต้องเก็บข้าวไว้ใช้เอง"
+        ],
+        "answer": 3,
+        "explanation": "**import** = im (**เข้า**) + port (**ขน**) = ขนเข้ามา → **นำเข้า**\nจุดหลอก: im- ไม่ได้แปลว่า 'ไม่' ทุกครั้ง ในคำนี้มาจาก in- ที่แปลว่า 'ข้างใน'\nบริบทช่วยยืนยัน: drought (ภัยแล้ง) ทำให้ข้าวไม่พอ จึงต้องนำเข้าจากที่อื่น",
+        "choiceNotes": [
+          "ผิด — im- ในคำนี้ไม่ได้แปลว่า ไม่ — ตัด im ออกเหลือ port ซึ่งไม่ใช่คำตรงข้ามของ import",
+          "ผิด — ส่งออกคือ export (ex = ออก)",
+          "ถูก — im- ในคำนี้ = เข้า + port = ขน",
+          "ผิด — ไม่ตรงกับชิ้นส่วนของคำ"
+        ],
+        "tip": "import = ขนเข้า, export = ขนออก"
+      },
+      {
+        "id": "q30",
+        "prompt": "เจอศัพท์ที่ไม่รู้จักในข้อสอบ Reading ข้อใดเป็นลำดับการเดาความหมายที่ดีที่สุด",
+        "choices": [
+          "ดูตำแหน่งเพื่อรู้ชนิดคำ → แยกชิ้น prefix/root/suffix → เช็กว่าเข้ากับบริบทไหม",
+          "แยกชิ้นคำแล้วเลือกความหมายตามนั้นทันที ไม่ต้องดูบริบท",
+          "ข้ามประโยคนั้นไปเลยทุกครั้ง",
+          "ดูแค่ตัวอักษรตัวแรกของคำ"
+        ],
+        "answer": 1,
+        "explanation": "ขั้นตอนที่ได้ผลที่สุด:\n1. ดู**ตำแหน่ง**ในประโยค → รู้ว่าเป็นคำนาม กริยา หรือคุณศัพท์\n2. **แยกชิ้น**: หน้าคำบอกบวก/ลบ แกนกลางบอกเรื่องหลัก ท้ายคำบอกชนิด\n3. **เช็กบริบท**ว่าความหมายที่เดาเข้ากับประโยครอบข้างไหม\nการข้ามขั้นที่ 3 อันตราย เพราะมีคำหลอกอย่าง invaluable หรือ discuss",
+        "choiceNotes": [
+          "ถูก — ตรงกับ 5 ขั้นในบทเรียน",
+          "ผิด — แยกชิ้นให้แค่ทิศทาง ต้องเช็กบริบทเสมอเพราะมีคำหลอก",
+          "ผิด — เสียโอกาส เพราะการแยกชิ้นช่วยเดาได้บ่อย",
+          "ผิด — ตัวอักษรตัวแรกไม่บอกความหมาย"
+        ],
+        "tip": "แยกชิ้นให้ทิศทาง บริบทให้คำตอบ"
+      }
+    ]
+  }
+}

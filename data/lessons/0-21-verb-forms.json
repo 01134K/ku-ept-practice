@@ -1,0 +1,1989 @@
+{
+  "id": "0-21",
+  "part": "0",
+  "unit": "กริยาและเวลา",
+  "order": 21,
+  "title": "รูปกริยา 5 แบบ และกริยาอปกติ",
+  "titleEn": "Verb Forms and Irregular Verbs",
+  "summary": "รู้จัก V1 V2 V3 V-ing to-V สะกด -ed ให้ถูก จำกริยาอปกติเป็นกลุ่ม และเลือกรูปจากคำข้างหน้า",
+  "minutes": 35,
+  "goals": [
+    "เรียกชื่อและสร้างรูปกริยา 5 แบบ (V1 V2 V3 V-ing to-V) ได้",
+    "สะกดกริยาเมื่อเติม -ed และ -ing ได้ถูกต้อง",
+    "แยกกริยาอปกติเป็น 4 กลุ่ม AAA ABB ABC ABA และจำกริยาที่ใช้บ่อยได้",
+    "ดูคำข้างหน้าช่องว่างแล้วเลือกรูปกริยาที่ถูกได้"
+  ],
+  "sections": [
+    {
+      "id": "why-forms",
+      "title": "ทำไมกริยาภาษาอังกฤษต้องเปลี่ยนรูป",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองดูประโยคไทย 3 ประโยคนี้ คำว่า **กิน** ไม่เปลี่ยนเลยสักครั้ง เราบอกเวลาด้วยคำอื่นที่เติมเข้ามา เช่น \"เมื่อวาน\" \"แล้ว\" \"กำลัง\""
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "ฉัน**กิน**ข้าว\nเมื่อวานฉัน**กิน**ข้าว\nฉัน**กิน**ข้าวแล้ว\nฉันกำลัง**กิน**ข้าว"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "I `eat` rice.\nI `ate` rice yesterday.\nI have `eaten` rice.\nI am `eating` rice."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "ภาษาอังกฤษ**เปลี่ยนตัวกริยาเอง** `eat` กลายเป็น `ate` `eaten` `eating` แต่ละรูปมีงานของมัน ถ้าใช้ผิดรูป ประโยคก็ผิดทันที"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "ate",
+              "role": "V",
+              "label": "กริยา (รูป V2)"
+            },
+            {
+              "text": "rice",
+              "role": "O"
+            },
+            {
+              "text": "yesterday",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เมื่อวานฉันกินข้าว",
+          "note": "`ate` ตัวเดียวบอกได้เลยว่าเป็นอดีต ไม่ต้องมีคำว่า \"แล้ว\""
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "title": "เทียบกับภาษาไทย",
+          "text": "ภาษาไทย: กริยาเหมือนเดิม + เติมคำบอกเวลา\nภาษาอังกฤษ: **เปลี่ยนรูปกริยา** (และบางทีเติมกริยาช่วยด้วย)"
+        },
+        {
+          "type": "p",
+          "text": "ข่าวดีคือ กริยาทุกตัวมีรูปให้จำแค่ **5 แบบ** เท่านั้น บทนี้จะพาไปรู้จักทั้ง 5 แบบ วิธีสะกด และรูปไหนใช้ตอนไหน"
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "ภาษาอังกฤษบอกว่า \"เกิดในอดีต\" ด้วยวิธีใดเป็นหลัก",
+          "choices": [
+            "เปลี่ยนรูปตัวกริยา เช่น `eat` เป็น `ate`",
+            "เติมคำว่า `already` ทุกครั้ง",
+            "ใช้กริยารูปเดิมเหมือนภาษาไทย",
+            "วางกริยาไว้ท้ายประโยค"
+          ],
+          "answer": 1,
+          "explanation": "ภาษาไทยใช้กริยารูปเดิมแล้วเติมคำอย่าง \"เมื่อวาน\" \"แล้ว\" แต่ภาษาอังกฤษ**เปลี่ยนรูปกริยา** เช่น `eat` → `ate` แค่เห็น `ate` ก็รู้ว่าเป็นอดีต",
+          "choiceNotes": [
+            "ถูก — ภาษาอังกฤษเปลี่ยนตัวกริยาเองเพื่อบอกเวลา",
+            "ผิด — ไม่ต้องเติมทุกครั้ง รูปกริยาบอกเวลาอยู่แล้ว",
+            "ผิด — นั่นคือวิธีของภาษาไทย ภาษาอังกฤษต้องเปลี่ยนรูป",
+            "ผิด — ตำแหน่งกริยาไม่ได้บอกเวลา"
+          ],
+          "tip": "ภาษาอังกฤษ: เวลาเปลี่ยน กริยาเปลี่ยน"
+        }
+      ]
+    },
+    {
+      "id": "five-forms",
+      "title": "รูปกริยา 5 แบบ: V1 V2 V3 V-ing to-V",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "คนไทยเรียกรูปกริยาด้วยชื่อย่อสั้นๆ ตัว **V** มาจาก `Verb` = คำกริยา ตัวเลขข้างหลังคือ \"รูปที่เท่าไร\""
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "V1 (base form)",
+              "th": "กริยาช่อง 1 / รูปตั้งต้น",
+              "meaning": "รูปเดิมที่เปิดเจอในพจนานุกรม ยังไม่เติมอะไรเลย",
+              "example": "`eat`, `go`, `play`"
+            },
+            {
+              "term": "V2 (past simple)",
+              "th": "กริยาช่อง 2 / รูปอดีต",
+              "meaning": "รูปที่ใช้บอกว่าเรื่องนั้น**เกิดและจบไปแล้วในอดีต**",
+              "example": "`ate`, `went`, `played`"
+            },
+            {
+              "term": "V3 (past participle)",
+              "th": "กริยาช่อง 3",
+              "meaning": "รูปที่ใช้คู่กับ `have` (ทำเสร็จแล้ว) หรือคู่กับ `be` (ถูกกระทำ) เกือบไม่เคยยืนเป็นกริยาลำพัง",
+              "example": "`eaten`, `gone`, `played`"
+            },
+            {
+              "term": "V-ing (present participle)",
+              "th": "กริยาเติม -ing",
+              "meaning": "เติม -ing ท้าย V1 ใช้บอก \"กำลังทำ\" หรือใช้เป็นคำนามได้",
+              "example": "`eating`, `going`, `playing`"
+            },
+            {
+              "term": "to-V (infinitive)",
+              "th": "to + กริยาช่อง 1",
+              "meaning": "คำว่า `to` ตามด้วย V1 เสมอ แปลประมาณ \"ที่จะ…\" \"เพื่อ…\"",
+              "example": "`to eat`, `to go`, `to play`"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "กริยา 3 ตัว ใน 5 รูป",
+          "head": [
+            "V1",
+            "V2",
+            "V3",
+            "V-ing",
+            "to-V"
+          ],
+          "rows": [
+            [
+              "play (เล่น)",
+              "played",
+              "played",
+              "playing",
+              "to play"
+            ],
+            [
+              "eat (กิน)",
+              "ate",
+              "eaten",
+              "eating",
+              "to eat"
+            ],
+            [
+              "go (ไป)",
+              "went",
+              "gone",
+              "going",
+              "to go"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "We **play** football every Sunday.",
+              "th": "พวกเราเล่นฟุตบอลทุกวันอาทิตย์",
+              "note": "V1"
+            },
+            {
+              "en": "We **played** football last Sunday.",
+              "th": "พวกเราเล่นฟุตบอลเมื่อวันอาทิตย์ที่แล้ว",
+              "note": "V2"
+            },
+            {
+              "en": "We have **played** here many times.",
+              "th": "พวกเราเคยเล่นที่นี่หลายครั้งแล้ว",
+              "note": "have + V3"
+            },
+            {
+              "en": "We are **playing** now.",
+              "th": "พวกเรากำลังเล่นอยู่ตอนนี้",
+              "note": "be + V-ing"
+            },
+            {
+              "en": "We want **to play** again.",
+              "th": "พวกเราอยากเล่นอีก",
+              "note": "to-V"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "title": "จำ 2 อย่าง",
+          "text": "1) V-ing กับ to-V สร้างจาก V1 เสมอ ไม่มีวันผิดกฎ\n2) ที่ต้องท่องจริงๆ มีแค่ **V2 กับ V3** ของกริยาบางตัว"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "รูป V1 + s",
+          "text": "รูป `plays` `eats` `goes` คือ V1 ที่เติม s เมื่อประธานเป็นเอกพจน์ในปัจจุบัน (เรียนแล้วในบท 0-19) ไม่ได้นับเป็นรูปใหม่"
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "`to` ใน to-V ต้องตามด้วยกริยารูปใดเสมอ",
+          "choices": [
+            "V2",
+            "V3",
+            "V1",
+            "V-ing"
+          ],
+          "answer": 3,
+          "explanation": "**to-V (infinitive)** คือ `to` + **V1** เท่านั้น เช่น `to eat` `to study` ไม่ว่าประโยคจะเป็นอดีตหรือปัจจุบัน หลัง `to` ก็ยังเป็น V1 เช่น `Yesterday I wanted to go.`",
+          "choiceNotes": [
+            "ผิด — `to went` ผิดเสมอ",
+            "ผิด — `to gone` ผิดเสมอ",
+            "ถูก — to-V = to + V1 เช่น `to go`",
+            "ผิด — `to going` ไม่ใช่รูป to-V"
+          ],
+          "tip": "เห็น to-V ให้ใช้ V1 เสมอ"
+        }
+      ]
+    },
+    {
+      "id": "ed-spelling",
+      "title": "กริยาปกติ: เติม -ed ให้สะกดถูก",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "กริยาส่วนใหญ่ทำ V2 และ V3 ง่ายมาก คือ**เติม -ed** แล้ว V2 กับ V3 ก็หน้าตาเหมือนกัน กริยาแบบนี้เรียกว่า **กริยาปกติ (regular verb)** = กริยาที่เปลี่ยนรูปตามกฎ เติม -ed ได้เลย"
+        },
+        {
+          "type": "p",
+          "text": "แต่การเติม -ed มีกฎการสะกด 4 ข้อ ลองดูว่าแต่ละข้อดูจาก**ตัวอักษรท้ายคำ**"
+        },
+        {
+          "type": "table",
+          "caption": "กฎการสะกดเมื่อเติม -ed",
+          "head": [
+            "ท้ายคำเป็นแบบไหน",
+            "ทำอย่างไร",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "ทั่วไป",
+              "เติม -ed",
+              "work → worked, help → helped, clean → cleaned"
+            ],
+            [
+              "ลงท้ายด้วย e",
+              "เติมแค่ -d",
+              "like → liked, use → used, move → moved"
+            ],
+            [
+              "พยัญชนะ + y",
+              "เปลี่ยน y เป็น i แล้วเติม -ed",
+              "study → studied, cry → cried, try → tried"
+            ],
+            [
+              "สระ + y",
+              "เติม -ed ได้เลย (y ไม่เปลี่ยน)",
+              "play → played, stay → stayed, enjoy → enjoyed"
+            ],
+            [
+              "คำสั้น 1 พยางค์ ลงท้าย พยัญชนะ-สระ-พยัญชนะ",
+              "เพิ่มพยัญชนะตัวท้ายอีก 1 ตัว แล้วเติม -ed",
+              "stop → stopped, plan → planned, drop → dropped"
+            ]
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Vowel",
+              "th": "สระ",
+              "meaning": "ตัวอักษร a e i o u",
+              "example": "`a`, `o`"
+            },
+            {
+              "term": "Consonant",
+              "th": "พยัญชนะ",
+              "meaning": "ตัวอักษรที่เหลือทั้งหมดที่ไม่ใช่สระ",
+              "example": "`t`, `p`, `n`"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ดูตัวท้ายสุดก่อน",
+              "text": "เป็น e ไหม → เติม d"
+            },
+            {
+              "title": "ถ้าเป็น y",
+              "text": "ดูตัวหน้า y: พยัญชนะ → ied (study → studied) / สระ → yed (play → played)"
+            },
+            {
+              "title": "ถ้าเป็นคำสั้นแบบ stop",
+              "text": "3 ตัวท้ายเป็น พยัญชนะ-สระ-พยัญชนะ (s-**t-o-p**) → เบิ้ลตัวท้าย stopped"
+            },
+            {
+              "title": "นอกนั้น",
+              "text": "เติม -ed ธรรมดา"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "ข้อยกเว้นที่เจอบ่อย",
+          "text": "ไม่เบิ้ลตัวท้ายเมื่อลงท้ายด้วย w x y: `fix → fixed`, `show → showed`\nคำ 2 พยางค์ส่วนใหญ่ไม่เบิ้ล: `visit → visited`, `open → opened`"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She **studied** for three hours.",
+              "th": "เธออ่านหนังสือ 3 ชั่วโมง",
+              "note": "study → studied (y หลังพยัญชนะ)"
+            },
+            {
+              "en": "The bus **stopped** near the gate.",
+              "th": "รถเมล์จอดใกล้ประตู",
+              "note": "stop → stopped (เบิ้ล p)"
+            },
+            {
+              "en": "They **stayed** at a small hotel.",
+              "th": "พวกเขาพักที่โรงแรมเล็กๆ",
+              "note": "stay → stayed (y หลังสระ)"
+            },
+            {
+              "en": "I **used** my friend's laptop.",
+              "th": "ฉันใช้แล็ปท็อปของเพื่อน",
+              "note": "use → used (ลงท้าย e)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "ออกเสียง -ed 3 แบบ",
+          "text": "ส่วนใหญ่ออกเสียงเบาๆ ว่า \"ท\" หรือ \"ด\" ท้ายคำ เช่น `worked` (เวิร์คท) `played` (เพลด)\nถ้า V1 ลงท้ายด้วยเสียง t หรือ d จะออกเสียงเป็นพยางค์ใหม่ \"อิด\" เช่น `wanted` (ว้อน-ทิด) `needed` (นี-ดิด)"
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "V2 ของ `try` สะกดอย่างไร",
+          "choices": [
+            "tryed",
+            "tried",
+            "tryied",
+            "tred"
+          ],
+          "answer": 2,
+          "explanation": "`try` ลงท้าย **พยัญชนะ (r) + y** ตามกฎให้เปลี่ยน y เป็น i แล้วเติม -ed → `tried` เหมือน `study → studied` ต่างจาก `play` ที่ y อยู่หลังสระ a จึงเป็น `played`",
+          "choiceNotes": [
+            "ผิด — y อยู่หลังพยัญชนะ ต้องเปลี่ยนเป็น i",
+            "ถูก — r เป็นพยัญชนะอยู่หน้า y จึงเปลี่ยน y เป็น i แล้วเติม -ed",
+            "ผิด — เปลี่ยน y เป็น i แล้ว ไม่ต้องคง y ไว้",
+            "ผิด — ตัด y ทิ้งไม่ได้"
+          ],
+          "tip": "พยัญชนะ+y → ied, สระ+y → yed"
+        }
+      ]
+    },
+    {
+      "id": "irregular-groups",
+      "title": "กริยาอปกติ 4 กลุ่ม: AAA ABB ABC ABA",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองเดาดู ถ้าเติม -ed กับ `go` จะได้ `goed` ใช่ไหม? คำตอบคือ**ผิด** ที่ถูกคือ `went` กริยาที่ไม่ทำตามกฎ -ed แบบนี้เรียกว่า **กริยาอปกติ (irregular verb)** = กริยาที่ V2 และ V3 เปลี่ยนรูปแบบของมันเอง ต้องจำเป็นตัวๆ"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "กริยาปกติ",
+              "text": "`walk → walked → walked`\nเติม -ed ตามกฎ"
+            },
+            {
+              "label": "กริยาอปกติ",
+              "text": "`go → went → gone`\n`buy → bought → bought`\nไม่มีกฎ ต้องจำ"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "ข่าวดีคือกริยาอปกติไม่ได้มั่วทั้งหมด เราจัดกลุ่มได้ 4 แบบ โดยให้ตัวอักษร A B C แทน \"หน้าตา\" ของแต่ละรูป ถ้าตัวอักษรเหมือนกัน แปลว่ารูปนั้นหน้าตาเหมือนกัน"
+        },
+        {
+          "type": "table",
+          "caption": "4 กลุ่มของกริยาอปกติ",
+          "head": [
+            "กลุ่ม",
+            "ความหมาย",
+            "ตัวอย่าง V1 – V2 – V3"
+          ],
+          "rows": [
+            [
+              "AAA",
+              "3 รูปเหมือนกันหมด",
+              "cut – cut – cut"
+            ],
+            [
+              "ABB",
+              "V2 กับ V3 เหมือนกัน",
+              "buy – bought – bought"
+            ],
+            [
+              "ABC",
+              "3 รูปต่างกันหมด",
+              "eat – ate – eaten"
+            ],
+            [
+              "ABA",
+              "V1 กับ V3 เหมือนกัน",
+              "come – came – come"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "S"
+            },
+            {
+              "text": "has",
+              "role": "aux"
+            },
+            {
+              "text": "come",
+              "role": "V",
+              "label": "กริยา (V3 หน้าตาเหมือน V1)"
+            },
+            {
+              "text": "home",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอกลับบ้านมาแล้ว",
+          "note": "`come` กลุ่ม ABA ตรงนี้คือ V3 (เพราะอยู่หลัง `has`) ไม่ใช่ V1"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "ประโยชน์ของการรู้กลุ่ม",
+          "text": "กลุ่ม **AAA** และ **ABB** ใช้รูปเดียวกันทั้ง V2 และ V3 จำแค่ 2 คำก็พอ\nกลุ่ม **ABC** อันตรายที่สุด เพราะ V2 กับ V3 ต่างกัน คนมักสลับกัน เช่น ❌ `I have ate`"
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "`buy – bought – bought` อยู่กลุ่มใด",
+          "choices": [
+            "AAA",
+            "ABC",
+            "ABA",
+            "ABB"
+          ],
+          "answer": 4,
+          "explanation": "ให้ V1 = A แล้วดูทีละรูป `bought` ต่างจาก `buy` จึงเป็น B และ V3 `bought` เหมือน V2 จึงเป็น B อีกตัว → **ABB**",
+          "choiceNotes": [
+            "ผิด — AAA ต้องเหมือนกันทั้ง 3 รูป แต่ buy ต่างจาก bought",
+            "ผิด — ABC ต้องต่างกันทั้ง 3 รูป แต่ V2 กับ V3 เหมือนกัน",
+            "ผิด — ABA คือ V1 = V3 แต่ buy ≠ bought",
+            "ถูก — V2 กับ V3 เหมือนกัน (bought) แต่ต่างจาก V1"
+          ],
+          "tip": "เทียบหน้าตาทีละรูป เหมือนกันใช้ตัวอักษรเดียวกัน"
+        }
+      ]
+    },
+    {
+      "id": "irregular-table",
+      "title": "ตารางกริยาอปกติที่ใช้บ่อย 58 ตัว",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ตารางนี้จัดตามกลุ่ม และในกลุ่มใหญ่ยังแบ่งตาม \"เสียงที่คล้ายกัน\" ให้จำเป็นชุดได้ ไม่ต้องท่องทีเดียวหมด วันละ 1 ตารางก็พอ"
+        },
+        {
+          "type": "table",
+          "caption": "กลุ่ม AAA: เหมือนกันทั้ง 3 รูป (10 ตัว)",
+          "head": [
+            "V1",
+            "V2",
+            "V3",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "cut",
+              "cut",
+              "cut",
+              "ตัด"
+            ],
+            [
+              "put",
+              "put",
+              "put",
+              "วาง ใส่"
+            ],
+            [
+              "hit",
+              "hit",
+              "hit",
+              "ตี ชน"
+            ],
+            [
+              "let",
+              "let",
+              "let",
+              "ยอมให้ ปล่อยให้"
+            ],
+            [
+              "set",
+              "set",
+              "set",
+              "ตั้ง วาง กำหนด"
+            ],
+            [
+              "cost",
+              "cost",
+              "cost",
+              "มีราคา (เท่านั้นเท่านี้)"
+            ],
+            [
+              "hurt",
+              "hurt",
+              "hurt",
+              "ทำให้เจ็บ เจ็บ"
+            ],
+            [
+              "shut",
+              "shut",
+              "shut",
+              "ปิด"
+            ],
+            [
+              "spread",
+              "spread",
+              "spread",
+              "แพร่ กระจาย"
+            ],
+            [
+              "read",
+              "read",
+              "read",
+              "อ่าน (V2 V3 ออกเสียงว่า \"เร้ด\")"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "กลุ่ม ABB ชุด -ought / -aught (5 ตัว)",
+          "head": [
+            "V1",
+            "V2",
+            "V3",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "buy",
+              "bought",
+              "bought",
+              "ซื้อ"
+            ],
+            [
+              "bring",
+              "brought",
+              "brought",
+              "นำมา พามา"
+            ],
+            [
+              "think",
+              "thought",
+              "thought",
+              "คิด"
+            ],
+            [
+              "teach",
+              "taught",
+              "taught",
+              "สอน"
+            ],
+            [
+              "catch",
+              "caught",
+              "caught",
+              "จับ รับ (ลูกบอล) ขึ้น (รถ)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "กลุ่ม ABB ชุดลงท้าย -t (9 ตัว)",
+          "head": [
+            "V1",
+            "V2",
+            "V3",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "feel",
+              "felt",
+              "felt",
+              "รู้สึก"
+            ],
+            [
+              "keep",
+              "kept",
+              "kept",
+              "เก็บ รักษาไว้"
+            ],
+            [
+              "sleep",
+              "slept",
+              "slept",
+              "นอนหลับ"
+            ],
+            [
+              "leave",
+              "left",
+              "left",
+              "ออกจาก ทิ้งไว้"
+            ],
+            [
+              "lose",
+              "lost",
+              "lost",
+              "ทำหาย แพ้"
+            ],
+            [
+              "meet",
+              "met",
+              "met",
+              "พบ เจอ"
+            ],
+            [
+              "send",
+              "sent",
+              "sent",
+              "ส่ง"
+            ],
+            [
+              "spend",
+              "spent",
+              "spent",
+              "ใช้ (เงิน เวลา)"
+            ],
+            [
+              "build",
+              "built",
+              "built",
+              "สร้าง"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "กลุ่ม ABB ตัวอื่นที่ใช้บ่อย (8 ตัว)",
+          "head": [
+            "V1",
+            "V2",
+            "V3",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "have",
+              "had",
+              "had",
+              "มี"
+            ],
+            [
+              "make",
+              "made",
+              "made",
+              "ทำ สร้าง"
+            ],
+            [
+              "say",
+              "said",
+              "said",
+              "พูด กล่าว"
+            ],
+            [
+              "pay",
+              "paid",
+              "paid",
+              "จ่าย"
+            ],
+            [
+              "tell",
+              "told",
+              "told",
+              "บอก เล่า"
+            ],
+            [
+              "sell",
+              "sold",
+              "sold",
+              "ขาย"
+            ],
+            [
+              "find",
+              "found",
+              "found",
+              "หา พบ"
+            ],
+            [
+              "understand",
+              "understood",
+              "understood",
+              "เข้าใจ"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "กลุ่ม ABC ชุด i – a – u (4 ตัว)",
+          "head": [
+            "V1",
+            "V2",
+            "V3",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "begin",
+              "began",
+              "begun",
+              "เริ่ม"
+            ],
+            [
+              "drink",
+              "drank",
+              "drunk",
+              "ดื่ม"
+            ],
+            [
+              "swim",
+              "swam",
+              "swum",
+              "ว่ายน้ำ"
+            ],
+            [
+              "sing",
+              "sang",
+              "sung",
+              "ร้องเพลง"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "กลุ่ม ABC ชุด V3 ลงท้าย -own (4 ตัว)",
+          "head": [
+            "V1",
+            "V2",
+            "V3",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "know",
+              "knew",
+              "known",
+              "รู้ รู้จัก"
+            ],
+            [
+              "grow",
+              "grew",
+              "grown",
+              "เติบโต ปลูก"
+            ],
+            [
+              "throw",
+              "threw",
+              "thrown",
+              "โยน ขว้าง"
+            ],
+            [
+              "fly",
+              "flew",
+              "flown",
+              "บิน"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "กลุ่ม ABC ชุด V3 ลงท้าย -en (10 ตัว)",
+          "head": [
+            "V1",
+            "V2",
+            "V3",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "eat",
+              "ate",
+              "eaten",
+              "กิน"
+            ],
+            [
+              "take",
+              "took",
+              "taken",
+              "หยิบ เอาไป ใช้ (เวลา)"
+            ],
+            [
+              "give",
+              "gave",
+              "given",
+              "ให้"
+            ],
+            [
+              "write",
+              "wrote",
+              "written",
+              "เขียน"
+            ],
+            [
+              "drive",
+              "drove",
+              "driven",
+              "ขับรถ"
+            ],
+            [
+              "speak",
+              "spoke",
+              "spoken",
+              "พูด"
+            ],
+            [
+              "break",
+              "broke",
+              "broken",
+              "ทำแตก ทำพัง"
+            ],
+            [
+              "choose",
+              "chose",
+              "chosen",
+              "เลือก"
+            ],
+            [
+              "forget",
+              "forgot",
+              "forgotten",
+              "ลืม"
+            ],
+            [
+              "fall",
+              "fell",
+              "fallen",
+              "ตก ล้ม"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "กลุ่ม ABC ตัวสำคัญที่ต้องจำเดี่ยวๆ (5 ตัว)",
+          "head": [
+            "V1",
+            "V2",
+            "V3",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "be (am/is/are)",
+              "was / were",
+              "been",
+              "เป็น อยู่ คือ"
+            ],
+            [
+              "do",
+              "did",
+              "done",
+              "ทำ"
+            ],
+            [
+              "go",
+              "went",
+              "gone",
+              "ไป"
+            ],
+            [
+              "see",
+              "saw",
+              "seen",
+              "เห็น"
+            ],
+            [
+              "wear",
+              "wore",
+              "worn",
+              "สวม ใส่ (เสื้อผ้า)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "กลุ่ม ABA: V1 กับ V3 เหมือนกัน (3 ตัว)",
+          "head": [
+            "V1",
+            "V2",
+            "V3",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "come",
+              "came",
+              "come",
+              "มา"
+            ],
+            [
+              "become",
+              "became",
+              "become",
+              "กลายเป็น"
+            ],
+            [
+              "run",
+              "ran",
+              "run",
+              "วิ่ง"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "วิธีท่องให้ติด",
+          "text": "อ่านออกเสียงเป็นจังหวะ 3 คำ เช่น \"ดริ้งค์ – แดร้งค์ – ดรั้งค์\"\nแต่งประโยคสั้นๆ ของตัวเอง 1 ประโยคต่อกริยา 1 ตัว เช่น `I drank too much coffee.`\nทบทวนชุดที่เสียงคล้ายกันพร้อมกัน (i-a-u, -ought, -own)"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "อย่าเติม -ed ให้กริยาอปกติ",
+          "text": "❌ `buyed` ✅ `bought`\n❌ `teached` ✅ `taught`\n❌ `catched` ✅ `caught`\n❌ `cutted` ✅ `cut`"
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "title": "หมายเหตุ get",
+          "text": "`get – got – got` (อังกฤษแบบบริติช) หรือ `get – got – gotten` (แบบอเมริกัน) ใช้ได้ทั้งคู่ แปลว่า ได้รับ กลายเป็น"
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "ข้อใดเขียน V1 – V2 – V3 ถูกต้อง",
+          "choices": [
+            "drink – drank – drunk",
+            "drink – drunk – drank",
+            "drink – drinked – drinked",
+            "drink – drank – drank"
+          ],
+          "answer": 1,
+          "explanation": "`drink` อยู่ชุด **i – a – u** เหมือน `begin – began – begun` และ `swim – swam – swum` จำง่ายๆ ว่าสระเปลี่ยน i → a → u ตามลำดับ V1 → V2 → V3",
+          "choiceNotes": [
+            "ถูก — ชุด i – a – u",
+            "ผิด — สลับ V2 กับ V3 V2 ต้องเป็น a (drank)",
+            "ผิด — drink เป็นกริยาอปกติ ห้ามเติม -ed",
+            "ผิด — V3 ของ drink คือ drunk ไม่ใช่ drank"
+          ],
+          "tip": "i – a – u: drink drank drunk"
+        }
+      ]
+    },
+    {
+      "id": "ing-to",
+      "title": "สะกด V-ing และ to-V",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "V-ing ทำจาก V1 เสมอ ไม่มีกริยาอปกติ แต่ก็มีกฎสะกดคล้ายๆ -ed ลองดูท้ายคำอีกครั้ง"
+        },
+        {
+          "type": "table",
+          "caption": "กฎการสะกดเมื่อเติม -ing",
+          "head": [
+            "ท้ายคำ",
+            "ทำอย่างไร",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "ทั่วไป",
+              "เติม -ing",
+              "read → reading, go → going, study → studying"
+            ],
+            [
+              "ลงท้ายด้วย e (ไม่ออกเสียง)",
+              "ตัด e แล้วเติม -ing",
+              "make → making, write → writing, take → taking"
+            ],
+            [
+              "ลงท้ายด้วย ie",
+              "เปลี่ยน ie เป็น y แล้วเติม -ing",
+              "lie → lying, die → dying"
+            ],
+            [
+              "คำสั้น พยัญชนะ-สระ-พยัญชนะ",
+              "เบิ้ลตัวท้าย แล้วเติม -ing",
+              "run → running, sit → sitting, swim → swimming"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "y ไม่เปลี่ยนเมื่อเติม -ing",
+          "text": "❌ `studiing` ✅ `studying`\n❌ `plaiing` ✅ `playing`\n(เปลี่ยน y เป็น i เฉพาะตอนเติม -ed หรือ -s เท่านั้น)"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The children",
+              "role": "S"
+            },
+            {
+              "text": "are",
+              "role": "aux"
+            },
+            {
+              "text": "swimming",
+              "role": "V",
+              "label": "กริยา (V-ing)"
+            },
+            {
+              "text": "in the pool",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เด็กๆ กำลังว่ายน้ำอยู่ในสระ",
+          "note": "swim → swimming เบิ้ล m เพราะ s-w-**i-m** ลงท้าย สระ + พยัญชนะ"
+        },
+        {
+          "type": "p",
+          "text": "ส่วน **to-V** ง่ายที่สุด คือ `to` + V1 ไม่ต้องเปลี่ยนอะไรเลย"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I need **to finish** this report.",
+              "th": "ฉันต้องทำรายงานนี้ให้เสร็จ"
+            },
+            {
+              "en": "She went to the library **to borrow** a book.",
+              "th": "เธอไปห้องสมุดเพื่อยืมหนังสือ",
+              "note": "to-V บอกจุดประสงค์ \"เพื่อ…\""
+            },
+            {
+              "en": "They decided **to move** to Bangkok.",
+              "th": "พวกเขาตัดสินใจย้ายไปกรุงเทพฯ",
+              "note": "ประโยคอดีต แต่หลัง to ยังเป็น V1"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "to ไม่ใช่ to-V เสมอไป",
+          "text": "`to` ที่แปลว่า \"ไปยัง\" เป็น**คำบุพบท** (เรียนในบท 0-11) ตามด้วยคำนาม เช่น `go to school`\nวิธีเช็ก: คำหลัง `to` เป็นกริยาไหม ถ้าเป็นกริยา นั่นคือ to-V"
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "V-ing ของ `write` สะกดอย่างไร",
+          "choices": [
+            "writeing",
+            "writing",
+            "writting",
+            "wroting"
+          ],
+          "answer": 2,
+          "explanation": "`write` ลงท้ายด้วย **e ที่ไม่ออกเสียง** ให้ตัด e ทิ้งแล้วเติม -ing → `writing` เหมือน `make → making` และ V-ing ต้องทำจาก **V1** เสมอ ไม่ใช่จาก V2",
+          "choiceNotes": [
+            "ผิด — ต้องตัด e ที่ไม่ออกเสียงก่อนเติม -ing",
+            "ถูก — ตัด e ท้ายคำแล้วเติม -ing",
+            "ผิด — write ไม่ได้ลงท้าย พยัญชนะ-สระ-พยัญชนะ จึงไม่เบิ้ล t",
+            "ผิด — V-ing ทำจาก V1 ไม่ใช่ V2 (wrote)"
+          ],
+          "tip": "ลงท้าย e เงียบ → ตัด e + ing"
+        }
+      ]
+    },
+    {
+      "id": "which-form",
+      "title": "รูปไหนใช้ตอนไหน",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "รู้จักครบ 5 รูปแล้ว คำถามต่อไปคือ \"ช่องว่างนี้ต้องใช้รูปไหน\" เคล็ดลับคือ**ดูคำที่อยู่ข้างหน้ากริยา** คำข้างหน้าเป็นตัวบอกรูป"
+        },
+        {
+          "type": "table",
+          "caption": "ดูคำข้างหน้า แล้วรู้รูปกริยา",
+          "head": [
+            "ข้างหน้าเป็น…",
+            "ใช้รูป",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "ประธาน (ปัจจุบัน)",
+              "V1 / V1+s",
+              "They **live** here. / He **lives** here."
+            ],
+            [
+              "ประธาน (อดีต ไม่มีกริยาช่วย)",
+              "V2",
+              "He **lived** here in 2020."
+            ],
+            [
+              "do / does / did",
+              "V1",
+              "Did you **live** here?"
+            ],
+            [
+              "can / will / must / should",
+              "V1",
+              "You can **live** here."
+            ],
+            [
+              "to",
+              "V1 (รวมเป็น to-V)",
+              "I want to **live** here."
+            ],
+            [
+              "have / has / had",
+              "V3",
+              "I have **lived** here for 5 years."
+            ],
+            [
+              "am / is / are / was / were",
+              "V-ing (กำลังทำ) หรือ V3 (ถูกกระทำ)",
+              "I am **living** here. / The house was **built** in 1990."
+            ],
+            [
+              "คำบุพบท (in, of, before…)",
+              "V-ing",
+              "before **leaving**, without **saying**"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "My phone",
+              "role": "S"
+            },
+            {
+              "text": "was",
+              "role": "aux"
+            },
+            {
+              "text": "stolen",
+              "role": "V",
+              "label": "กริยา (be + V3 = ถูกกระทำ)"
+            },
+            {
+              "text": "yesterday",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "โทรศัพท์ของฉันถูกขโมยเมื่อวาน",
+          "note": "โทรศัพท์ไม่ได้ขโมยเอง แต่ \"ถูก\" ขโมย จึงใช้ `was` + V3 (`steal – stole – stolen`)"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Passive voice",
+              "th": "ประโยคถูกกระทำ",
+              "meaning": "ประโยคที่ประธาน \"ถูก\" ทำ ไม่ได้ทำเอง ใช้ be + V3 (เรียนละเอียดในภาค 1)",
+              "example": "`The door was opened.`"
+            },
+            {
+              "term": "Gerund",
+              "th": "V-ing ที่ทำหน้าที่คำนาม",
+              "meaning": "V-ing ที่ใช้เป็นชื่อของการกระทำ วางตำแหน่งคำนามได้",
+              "example": "`Reading is fun.`"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Swimming** is good exercise.",
+              "th": "การว่ายน้ำเป็นการออกกำลังกายที่ดี",
+              "note": "V-ing เป็นคำนาม (ประธาน)"
+            },
+            {
+              "en": "She has **forgotten** my name.",
+              "th": "เธอลืมชื่อฉันไปแล้ว",
+              "note": "has + V3"
+            },
+            {
+              "en": "Does he **speak** Chinese?",
+              "th": "เขาพูดภาษาจีนได้ไหม",
+              "note": "does + V1 (ไม่เติม s)"
+            },
+            {
+              "en": "This song was **written** by a student.",
+              "th": "เพลงนี้ถูกแต่งโดยนักศึกษาคนหนึ่ง",
+              "note": "was + V3"
+            },
+            {
+              "en": "I am interested in **learning** Japanese.",
+              "th": "ฉันสนใจเรียนภาษาญี่ปุ่น",
+              "note": "หลังบุพบท in ใช้ V-ing"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "title": "สรุปสั้นที่สุด",
+          "text": "have → V3\nbe → V-ing หรือ V3\ndo/did, modal, to → V1\nอดีตไม่มีกริยาช่วย → V2"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "เรื่องเวลา (tense) แต่ละแบบจะเรียนละเอียดในบท 0-23 ถึง 0-25 ตอนนี้แค่จำว่า \"คำข้างหน้าบอกรูป\" ก็พอ ในข้อสอบ KU-EPT ข้อเลือกรูปกริยาแทบทุกข้อใช้หลักนี้"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "They have _____ the project already.",
+          "choices": [
+            "finish",
+            "finishing",
+            "finished",
+            "to finish"
+          ],
+          "answer": 3,
+          "explanation": "คำข้างหน้าช่องว่างคือ `have` ซึ่งเป็นกริยาช่วย สูตรคือ **have + V3** = ทำเสร็จแล้ว `finish` เป็นกริยาปกติ V3 = `finished` และคำว่า `already` (แล้ว) ก็ยืนยันความหมายนี้",
+          "choiceNotes": [
+            "ผิด — หลัง have ต้องใช้ V3 ไม่ใช่ V1",
+            "ผิด — have ไม่ได้ตามด้วย V-ing (be ต่างหากที่ตามด้วย V-ing)",
+            "ถูก — have + V3",
+            "ผิด — have + to-V แปลว่า \"ต้อง\" ซึ่งไม่เข้ากับ already"
+          ],
+          "tip": "เห็น have/has/had ข้างหน้า → V3"
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "ข้อผิดที่คนไทยพลาดบ่อย",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "เพราะภาษาไทยไม่มีการเปลี่ยนรูปกริยา เราจึงพลาดแบบเดิมซ้ำๆ ลองดู 5 แบบที่เจอบ่อยที่สุด"
+        },
+        {
+          "type": "table",
+          "head": [
+            "❌ ผิด",
+            "✅ ถูก",
+            "เหตุผล"
+          ],
+          "rows": [
+            [
+              "Did you went there?",
+              "Did you **go** there?",
+              "did บอกอดีตแล้ว กริยาหลักกลับเป็น V1"
+            ],
+            [
+              "I have ate lunch.",
+              "I have **eaten** lunch.",
+              "have + V3 (ate เป็น V2)"
+            ],
+            [
+              "He buyed a car.",
+              "He **bought** a car.",
+              "buy เป็นกริยาอปกติ"
+            ],
+            [
+              "I want to went home.",
+              "I want to **go** home.",
+              "to + V1 เสมอ"
+            ],
+            [
+              "She can speaks English.",
+              "She can **speak** English.",
+              "หลัง can ใช้ V1 ไม่เติม s"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Did",
+              "role": "aux"
+            },
+            {
+              "text": "she",
+              "role": "S"
+            },
+            {
+              "text": "call",
+              "role": "V",
+              "label": "กริยา (V1 หลัง did)"
+            },
+            {
+              "text": "you",
+              "role": "O"
+            },
+            {
+              "text": "?"
+            }
+          ],
+          "th": "เธอโทรหาคุณหรือเปล่า",
+          "note": "`did` รับหน้าที่บอกอดีตไปแล้ว `call` จึงไม่ต้องเป็น `called`"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "title": "หลัก \"บอกเวลาครั้งเดียว\"",
+          "text": "ในกลุ่มกริยาหนึ่งกลุ่ม ความเป็นอดีตแสดงแค่**ที่เดียว** ถ้า did บอกแล้ว กริยาหลักก็ไม่ต้องบอกซ้ำ"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "ระวังคำที่หน้าตาคล้ายกัน",
+          "text": "`lose` (ทำหาย) – `lost` ≠ `loose` (หลวม)\n`fall – fell – fallen` (ตก) ≠ `feel – felt – felt` (รู้สึก)\n`leave – left` (ออกจาก) ≠ `live – lived` (อาศัย)"
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "ข้อใดถูกต้อง",
+          "choices": [
+            "I have saw this film before.",
+            "I have see this film before.",
+            "I have seed this film before.",
+            "I have seen this film before."
+          ],
+          "answer": 4,
+          "explanation": "`see` อยู่กลุ่ม **ABC**: `see – saw – seen` หลัง `have` ต้องใช้ **V3** จึงเป็น `seen` ความผิดแบบ `have saw` เกิดจากการสลับ V2 กับ V3 ซึ่งพบบ่อยมากในกลุ่ม ABC",
+          "choiceNotes": [
+            "ผิด — saw เป็น V2 ใช้หลัง have ไม่ได้",
+            "ผิด — หลัง have ต้องเป็น V3 ไม่ใช่ V1",
+            "ผิด — see เป็นกริยาอปกติ ไม่มีรูป seed",
+            "ถูก — have + V3 (see – saw – seen)"
+          ],
+          "tip": "กลุ่ม ABC: ระวังสลับ V2 กับ V3"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "ภาษาอังกฤษบอกเวลาด้วยการ**เปลี่ยนรูปกริยา** ไม่ใช่เติมคำแบบภาษาไทย",
+    "รูปกริยา 5 แบบ: **V1** (รูปตั้งต้น) **V2** (อดีต) **V3** (ใช้กับ have/be) **V-ing** และ **to-V**",
+    "กริยาปกติเติม -ed: ลงท้าย e เติม d, พยัญชนะ+y → ied, สระ+y → yed, คำสั้นแบบ stop เบิ้ลตัวท้าย",
+    "กริยาอปกติ 4 กลุ่ม: **AAA** (cut) **ABB** (buy) **ABC** (eat) **ABA** (come)",
+    "V-ing และ to-V สร้างจาก V1 เสมอ: ตัด e (making) เบิ้ล (running) ie → y (lying)",
+    "ดูคำข้างหน้า: have → V3, be → V-ing/V3, do/did/modal/to → V1, อดีตไม่มีกริยาช่วย → V2",
+    "ข้อผิดยอดฮิต: `did went`, `have ate`, `buyed`, `to went`, `can speaks`"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "V2 ของ `go` คือข้อใด",
+        "choices": [
+          "went",
+          "goed",
+          "gone",
+          "going"
+        ],
+        "answer": 1,
+        "explanation": "`go` เป็น**กริยาอปกติ**กลุ่ม ABC: `go – went – gone`\nV2 (รูปอดีต) คือ `went` ส่วน `gone` เป็น V3 ใช้หลัง have/has/had",
+        "choiceNotes": [
+          "ถูก — go – went – gone",
+          "ผิด — go เป็นกริยาอปกติ เติม -ed ไม่ได้",
+          "ผิด — gone เป็น V3",
+          "ผิด — going เป็น V-ing"
+        ],
+        "tip": "go – went – gone ต้องจำเป็นชุด"
+      },
+      {
+        "id": "q02",
+        "prompt": "V3 ของ `write` คือข้อใด",
+        "choices": [
+          "wrote",
+          "writed",
+          "written",
+          "writing"
+        ],
+        "answer": 3,
+        "explanation": "`write` อยู่กลุ่ม **ABC** ชุดที่ V3 ลงท้าย -en: `write – wrote – written` (สังเกต t เบิ้ลใน written)\nV3 จึงเป็น `written`",
+        "choiceNotes": [
+          "ผิด — wrote เป็น V2",
+          "ผิด — write เป็นกริยาอปกติ",
+          "ถูก — write – wrote – written",
+          "ผิด — writing เป็น V-ing"
+        ],
+        "tip": "V3 ชุด -en: eaten, taken, written"
+      },
+      {
+        "id": "q03",
+        "prompt": "V2 ของ `stop` สะกดอย่างไร",
+        "choices": [
+          "stoped",
+          "stopt",
+          "stopped",
+          "stoping"
+        ],
+        "answer": 3,
+        "explanation": "`stop` เป็นคำ 1 พยางค์ 3 ตัวท้ายคือ **t-o-p** = พยัญชนะ-สระ-พยัญชนะ ตามกฎให้**เบิ้ลตัวท้าย**แล้วเติม -ed → `stopped`",
+        "choiceNotes": [
+          "ผิด — ลืมเบิ้ล p",
+          "ผิด — ไม่ใช่การสะกดมาตรฐาน",
+          "ถูก — คำสั้น ลงท้าย พยัญชนะ-สระ-พยัญชนะ ต้องเบิ้ล p",
+          "ผิด — นี่เป็นรูป -ing และสะกดผิดด้วย"
+        ],
+        "tip": "พยัญชนะ-สระ-พยัญชนะ → เบิ้ลตัวท้าย"
+      },
+      {
+        "id": "q04",
+        "prompt": "V2 ของ `cry` (ร้องไห้) สะกดอย่างไร",
+        "choices": [
+          "cryed",
+          "cryied",
+          "crid",
+          "cried"
+        ],
+        "answer": 4,
+        "explanation": "ท้ายคำ `cry` คือ **r + y** (พยัญชนะ + y) จึงเปลี่ยน y เป็น i แล้วเติม -ed → `cried` แบบเดียวกับ `study → studied`",
+        "choiceNotes": [
+          "ผิด — y อยู่หลังพยัญชนะ ต้องเปลี่ยนเป็น i",
+          "ผิด — เปลี่ยน y เป็น i แล้วไม่ต้องคง y",
+          "ผิด — ต้องมี e ด้วย",
+          "ถูก — r (พยัญชนะ) + y → เปลี่ยน y เป็น i แล้วเติม -ed"
+        ],
+        "tip": "พยัญชนะ + y → ied"
+      },
+      {
+        "id": "q05",
+        "prompt": "V2 ของ `enjoy` สะกดอย่างไร",
+        "choices": [
+          "enjoyed",
+          "enjoied",
+          "enjoyyed",
+          "enjoyd"
+        ],
+        "answer": 1,
+        "explanation": "ท้ายคำ `enjoy` คือ **o + y** (สระ + y) กฎบอกว่า y หลังสระไม่ต้องเปลี่ยน เติม -ed ได้เลย → `enjoyed` เหมือน `play → played`",
+        "choiceNotes": [
+          "ถูก — o (สระ) + y → เติม -ed ได้เลย",
+          "ผิด — y อยู่หลังสระ ไม่ต้องเปลี่ยนเป็น i",
+          "ผิด — ไม่ต้องเบิ้ล y",
+          "ผิด — ต้องเติม -ed ไม่ใช่ -d"
+        ],
+        "tip": "สระ + y → yed"
+      },
+      {
+        "id": "q06",
+        "prompt": "กริยาข้อใดอยู่กลุ่ม AAA (3 รูปเหมือนกัน)",
+        "choices": [
+          "buy",
+          "put",
+          "go",
+          "come"
+        ],
+        "answer": 2,
+        "explanation": "กลุ่ม **AAA** คือ V1 V2 V3 หน้าตาเหมือนกันหมด `put – put – put` ตรงตามนี้ ตัวอื่นในกลุ่มเดียวกัน เช่น `cut`, `hit`, `cost`, `shut`",
+        "choiceNotes": [
+          "ผิด — buy – bought – bought เป็น ABB",
+          "ถูก — put – put – put",
+          "ผิด — go – went – gone เป็น ABC",
+          "ผิด — come – came – come เป็น ABA"
+        ],
+        "tip": "AAA: cut put hit cost shut"
+      },
+      {
+        "id": "q07",
+        "prompt": "V2 และ V3 ของ `bring` คือข้อใด",
+        "choices": [
+          "brang – brung",
+          "bringed – bringed",
+          "brought – brought",
+          "brought – brung"
+        ],
+        "answer": 3,
+        "explanation": "`bring` อยู่กลุ่ม **ABB** ชุดเสียง -ought เหมือน `buy – bought`, `think – thought`\nV2 = V3 = `brought`\nระวัง! หน้าตาคล้าย `sing – sang – sung` แต่ไม่ได้ผันแบบเดียวกัน",
+        "choiceNotes": [
+          "ผิด — bring ไม่ได้อยู่ชุด i-a-u แบบ sing",
+          "ผิด — bring เป็นกริยาอปกติ",
+          "ถูก — กลุ่ม ABB ชุด -ought",
+          "ผิด — V3 ก็เป็น brought เหมือน V2"
+        ],
+        "tip": "bring/buy/think → -ought"
+      },
+      {
+        "id": "q08",
+        "prompt": "Yesterday I _____ a new pair of shoes.",
+        "choices": [
+          "buy",
+          "buyed",
+          "buying",
+          "bought"
+        ],
+        "answer": 4,
+        "explanation": "คำว่า `yesterday` บอกว่าเป็น**อดีต** และหน้าช่องว่างมีแค่ประธาน `I` ไม่มีกริยาช่วย จึงใช้ **V2**\n`buy – bought – bought` → `bought`",
+        "choiceNotes": [
+          "ผิด — มี yesterday ต้องใช้รูปอดีต",
+          "ผิด — buy เป็นกริยาอปกติ",
+          "ผิด — V-ing ต้องมี be นำหน้า",
+          "ถูก — V2 ของ buy บอกอดีต"
+        ],
+        "tip": "อดีต + ไม่มีกริยาช่วย → V2"
+      },
+      {
+        "id": "q09",
+        "prompt": "My parents want _____ a small house in the countryside.",
+        "choices": [
+          "to build",
+          "to built",
+          "to building",
+          "builds"
+        ],
+        "answer": 1,
+        "explanation": "หลัง `want` ใช้ **to-V** และ to-V คือ `to` + **V1** เสมอ จึงเป็น `to build`\n`built` เป็น V2/V3 ใช้หลัง to ไม่ได้",
+        "choiceNotes": [
+          "ถูก — to + V1",
+          "ผิด — หลัง to ต้องเป็น V1 ไม่ใช่ V2/V3",
+          "ผิด — to-V ไม่ใช้ V-ing",
+          "ผิด — ขาด to และกริยาที่สองต้องเป็นรูป to-V"
+        ],
+        "tip": "to + V1 เสมอ"
+      },
+      {
+        "id": "q10",
+        "prompt": "V-ing ของ `make` สะกดอย่างไร",
+        "choices": [
+          "makeing",
+          "making",
+          "makking",
+          "maked"
+        ],
+        "answer": 2,
+        "explanation": "`make` ลงท้ายด้วย **e ที่ไม่ออกเสียง** ตัด e ทิ้งแล้วเติม -ing → `making` เหมือน `take → taking`, `write → writing`",
+        "choiceNotes": [
+          "ผิด — ต้องตัด e ก่อน",
+          "ถูก — ตัด e แล้วเติม -ing",
+          "ผิด — ไม่ต้องเบิ้ล k",
+          "ผิด — นั่นไม่ใช่ V-ing และ make เป็นกริยาอปกติ"
+        ],
+        "tip": "e เงียบท้ายคำ → ตัด e + ing"
+      },
+      {
+        "id": "q11",
+        "prompt": "She has _____ all her homework, so she can go out now.",
+        "choices": [
+          "did",
+          "do",
+          "done",
+          "doing"
+        ],
+        "answer": 3,
+        "explanation": "คำข้างหน้าช่องว่างคือ `has` สูตร **have/has + V3** = ทำเสร็จแล้ว\n`do – did – done` (กลุ่ม ABC) → V3 คือ `done`\nความผิดที่พบบ่อยคือใช้ `did` เพราะสลับ V2 กับ V3",
+        "choiceNotes": [
+          "ผิด — did เป็น V2 ใช้หลัง has ไม่ได้",
+          "ผิด — หลัง has ต้องเป็น V3",
+          "ถูก — has + V3 (do – did – done)",
+          "ผิด — has ไม่ได้ตามด้วย V-ing"
+        ],
+        "tip": "has/have/had → V3"
+      },
+      {
+        "id": "q12",
+        "prompt": "Did you _____ the email from the teacher?",
+        "choices": [
+          "readed",
+          "reading",
+          "to read",
+          "read"
+        ],
+        "answer": 4,
+        "explanation": "หลัง `did` ใช้ **V1** เสมอ เพราะ did บอกอดีตไปแล้ว `read` เป็นกลุ่ม **AAA** หน้าตาเหมือนกันทั้ง 3 รูป แต่ในประโยคนี้มันทำหน้าที่ V1 (อ่านว่า \"รีด\")",
+        "choiceNotes": [
+          "ผิด — read ไม่เติม -ed และหลัง did ต้องเป็น V1",
+          "ผิด — หลัง did ไม่ใช้ V-ing",
+          "ผิด — หลัง did ไม่มี to",
+          "ถูก — did + V1"
+        ],
+        "tip": "did + V1 เสมอ"
+      },
+      {
+        "id": "q13",
+        "prompt": "คำที่ผิดในประโยค `I have went to Phuket two times.` คือข้อใด",
+        "choices": [
+          "have",
+          "went",
+          "to",
+          "times"
+        ],
+        "answer": 2,
+        "explanation": "`have` + **V3** แต่ `went` เป็น **V2** ของ `go`\n`go – went – gone` ต้องแก้เป็น `I have gone…` (หรือ `I have been to Phuket twice.` ที่เจ้าของภาษานิยมเมื่อบอกว่าเคยไป)",
+        "choiceNotes": [
+          "ผิด — have ถูกแล้ว เป็นกริยาช่วยของ V3",
+          "ถูก — หลัง have ต้องเป็น V3 คือ gone",
+          "ผิด — go to + สถานที่ ถูกต้อง",
+          "ผิด — two times ถูกต้อง"
+        ],
+        "tip": "have + went ผิดเสมอ"
+      },
+      {
+        "id": "q14",
+        "prompt": "`become – became – become` อยู่กลุ่มใด",
+        "choices": [
+          "AAA",
+          "ABB",
+          "ABC",
+          "ABA"
+        ],
+        "answer": 4,
+        "explanation": "ให้ `become` = A แล้ว `became` ต่างไป = B ส่วน V3 กลับมาเป็น `become` = A อีกครั้ง → **ABA** กลุ่มนี้มีตัวที่ใช้บ่อยแค่ `come`, `become`, `run`",
+        "choiceNotes": [
+          "ผิด — V2 became ต่างจาก V1",
+          "ผิด — V2 กับ V3 ไม่เหมือนกัน",
+          "ผิด — V1 กับ V3 เหมือนกัน จึงไม่ต่างกันทั้ง 3 รูป",
+          "ถูก — V1 กับ V3 หน้าตาเหมือนกัน"
+        ],
+        "tip": "ABA: come become run"
+      },
+      {
+        "id": "q15",
+        "prompt": "กริยาข้อใดผันแบบเดียวกับ `know – knew – known`",
+        "choices": [
+          "grow",
+          "bring",
+          "cut",
+          "run"
+        ],
+        "answer": 1,
+        "explanation": "`know – knew – known` อยู่ชุด **V2 ลงท้าย -ew และ V3 ลงท้าย -own** สมาชิกในชุดเดียวกันคือ `grow – grew – grown`, `throw – threw – thrown`, `fly – flew – flown`",
+        "choiceNotes": [
+          "ถูก — grow – grew – grown",
+          "ผิด — bring – brought – brought ผันแบบ ABB",
+          "ผิด — cut – cut – cut ผันแบบ AAA",
+          "ผิด — run – ran – run ผันแบบ ABA"
+        ],
+        "tip": "ชุด -ew / -own: know grow throw fly"
+      },
+      {
+        "id": "q16",
+        "prompt": "V2 และ V3 ของ `sing` คือข้อใด",
+        "choices": [
+          "sung – sang",
+          "singed – singed",
+          "sang – sang",
+          "sang – sung"
+        ],
+        "answer": 4,
+        "explanation": "`sing` อยู่ชุด **i – a – u** เหมือน `drink – drank – drunk`\nV2 = `sang` (สระ a) และ V3 = `sung` (สระ u)",
+        "choiceNotes": [
+          "ผิด — สลับลำดับ V2 คือ a, V3 คือ u",
+          "ผิด — sing เป็นกริยาอปกติ",
+          "ผิด — V3 ต้องเป็น sung",
+          "ถูก — ชุด i – a – u"
+        ],
+        "tip": "i → a → u"
+      },
+      {
+        "id": "q17",
+        "prompt": "ข้อใดกล่าวถึงกริยา `read` ถูกต้อง",
+        "choices": [
+          "เขียนเหมือนกันทั้ง 3 รูป แต่ V2 และ V3 ออกเสียงว่า \"เร้ด\"",
+          "V2 คือ readed",
+          "V2 คือ red",
+          "ใช้เป็น V3 ไม่ได้"
+        ],
+        "answer": 1,
+        "explanation": "`read – read – read` สะกดเหมือนกันทั้ง 3 รูป (กลุ่ม **AAA**) แต่ V1 ออกเสียง \"รีด\" ส่วน V2 กับ V3 ออกเสียง \"เร้ด\" เวลาอ่านจึงต้องดูบริบทว่าเป็นรูปไหน",
+        "choiceNotes": [
+          "ถูก — กลุ่ม AAA ที่เสียงเปลี่ยน",
+          "ผิด — read เป็นกริยาอปกติ ไม่เติม -ed",
+          "ผิด — red แปลว่าสีแดง ไม่ใช่กริยา",
+          "ผิด — ใช้ได้ เช่น I have read it."
+        ],
+        "tip": "read: เขียนเหมือน ออกเสียงต่าง"
+      },
+      {
+        "id": "q18",
+        "prompt": "Last month we _____ a trip to Krabi with our classmates.",
+        "choices": [
+          "planed",
+          "planned",
+          "planning",
+          "plan"
+        ],
+        "answer": 2,
+        "explanation": "`last month` บอกอดีต ใช้ **V2** `plan` สะกด p-l-**a-n** ลงท้าย สระ + พยัญชนะ ในคำพยางค์เดียว จึงเบิ้ล n → `planned`",
+        "choiceNotes": [
+          "ผิด — ลืมเบิ้ล n (planed เป็นคำอื่นที่แปลว่าไสไม้)",
+          "ถูก — plan เป็นคำสั้น ลงท้าย พยัญชนะ-สระ-พยัญชนะ เบิ้ล n",
+          "ผิด — V-ing ต้องมี be นำหน้า",
+          "ผิด — มี last month ต้องใช้อดีต"
+        ],
+        "tip": "plan → planned, stop → stopped"
+      },
+      {
+        "id": "q19",
+        "prompt": "V2 ของ `visit` สะกดอย่างไร",
+        "choices": [
+          "visitted",
+          "visitd",
+          "visited",
+          "visted"
+        ],
+        "answer": 3,
+        "explanation": "กฎเบิ้ลตัวท้ายใช้กับ**คำสั้นพยางค์เดียว** เป็นหลัก `visit` มี 2 พยางค์ (วิ-ซิท) ส่วนใหญ่ไม่เบิ้ล → เติม -ed ธรรมดา `visited` เหมือน `open → opened`",
+        "choiceNotes": [
+          "ผิด — visit เน้นเสียงพยางค์แรก จึงไม่เบิ้ล",
+          "ผิด — ต้องเติม -ed",
+          "ถูก — คำ 2 พยางค์แบบนี้ไม่เบิ้ล t",
+          "ผิด — ห้ามตัดตัวอักษรเดิม"
+        ],
+        "tip": "คำ 2 พยางค์ส่วนใหญ่ไม่เบิ้ล"
+      },
+      {
+        "id": "q20",
+        "prompt": "ข้อใดถูกต้อง",
+        "choices": [
+          "Mr. Lee teached us English last year.",
+          "Mr. Lee teach us English last year.",
+          "Mr. Lee tought us English last year.",
+          "Mr. Lee taught us English last year."
+        ],
+        "answer": 4,
+        "explanation": "`last year` บอกอดีต ใช้ **V2** และ `teach` เป็นกริยาอปกติกลุ่ม ABB: `teach – taught – taught`\nสังเกตการสะกด -**aught** (ไม่ใช่ -ought แบบ thought)",
+        "choiceNotes": [
+          "ผิด — teach เป็นกริยาอปกติ",
+          "ผิด — last year ต้องใช้ V2",
+          "ผิด — สะกดผิด ต้องเป็น taught",
+          "ถูก — teach – taught – taught"
+        ],
+        "tip": "teach/catch → -aught"
+      },
+      {
+        "id": "q21",
+        "prompt": "The window was _____ by the strong wind last night.",
+        "choices": [
+          "broken",
+          "broke",
+          "break",
+          "breaked"
+        ],
+        "answer": 1,
+        "explanation": "หน้าต่างไม่ได้ทำแตกเอง แต่ **ถูก** ลมพัดจนแตก ความหมาย \"ถูกกระทำ\" ใช้ **be + V3**\n`break – broke – broken` → `was broken`",
+        "choiceNotes": [
+          "ถูก — was + V3 = ถูกกระทำ",
+          "ผิด — broke เป็น V2 ใช้หลัง was ในความหมาย \"ถูก…\" ไม่ได้",
+          "ผิด — หลัง was ไม่ใช้ V1",
+          "ผิด — break เป็นกริยาอปกติ"
+        ],
+        "tip": "be + V3 = ถูก…"
+      },
+      {
+        "id": "q22",
+        "prompt": "ข้อใดอธิบายการใช้ V3 ได้ถูกต้อง",
+        "choices": [
+          "ใช้ตามหลัง do/does/did",
+          "ใช้ตามหลัง have/has/had หรือตามหลัง be",
+          "ใช้ตามหลัง to เสมอ",
+          "ใช้ตามหลัง can/will"
+        ],
+        "answer": 2,
+        "explanation": "**V3** มีงานหลัก 2 อย่าง: ตามหลัง **have/has/had** (ทำเสร็จแล้ว) และตามหลัง **be** (ถูกกระทำ) ส่วน do/did, to, can/will ตามด้วย **V1** ทั้งหมด",
+        "choiceNotes": [
+          "ผิด — หลัง do/does/did ใช้ V1",
+          "ถูก — have + V3 = ทำเสร็จแล้ว, be + V3 = ถูกกระทำ",
+          "ผิด — หลัง to (to-V) ใช้ V1",
+          "ผิด — หลัง modal ใช้ V1"
+        ],
+        "tip": "V3 คู่กับ have หรือ be"
+      },
+      {
+        "id": "q23",
+        "prompt": "Be quiet! The baby is _____ in the next room.",
+        "choices": [
+          "sleep",
+          "slept",
+          "sleeping",
+          "sleeps"
+        ],
+        "answer": 3,
+        "explanation": "เด็ก**กำลัง**นอนอยู่ตอนนี้ (`Be quiet!`) สูตร \"กำลังทำ\" คือ **be + V-ing** → `is sleeping`\nรูป `is slept` ผิดเพราะเด็กไม่ได้ \"ถูกนอน\"",
+        "choiceNotes": [
+          "ผิด — หลัง is ใช้ V1 ไม่ได้",
+          "ผิด — is + V3 แปลว่าถูกทำ ไม่เข้ากับความหมาย",
+          "ถูก — is + V-ing = กำลังทำ",
+          "ผิด — is + sleeps มีกริยาสองตัวซ้อนกัน"
+        ],
+        "tip": "be + V-ing = กำลัง…"
+      },
+      {
+        "id": "q24",
+        "prompt": "_____ every morning helps me stay healthy.",
+        "choices": [
+          "Walk",
+          "Walked",
+          "Walks",
+          "Walking"
+        ],
+        "answer": 4,
+        "explanation": "ช่องว่างอยู่ตำแหน่ง**ประธาน** (หน้ากริยา `helps`) จึงต้องการคำนาม รูปกริยาที่ทำหน้าที่คำนามได้คือ **V-ing** → `Walking` = การเดิน",
+        "choiceNotes": [
+          "ผิด — V1 ไม่ใช้เป็นประธานแบบนี้",
+          "ผิด — V2 ทำหน้าที่ประธานไม่ได้",
+          "ผิด — walks เป็นกริยา ไม่ใช่คำนาม",
+          "ถูก — V-ing ทำหน้าที่คำนามเป็นประธาน"
+        ],
+        "tip": "ต้องการ \"การ…\" ในตำแหน่งคำนาม → V-ing"
+      },
+      {
+        "id": "q25",
+        "prompt": "ข้อใดเป็นกริยาปกติ (เติม -ed) ทั้งหมด",
+        "choices": [
+          "walk, cry, stop",
+          "go, eat, see",
+          "cut, put, hit",
+          "buy, think, teach"
+        ],
+        "answer": 1,
+        "explanation": "**กริยาปกติ** ทำ V2/V3 โดยเติม -ed ตามกฎสะกด: `walked`, `cried` (y → ied), `stopped` (เบิ้ล p)\nแม้การสะกดจะเปลี่ยนนิดหน่อย แต่ก็ยังเป็นการเติม -ed",
+        "choiceNotes": [
+          "ถูก — walked, cried, stopped",
+          "ผิด — ทั้งหมดเป็นกริยาอปกติ",
+          "ผิด — ทั้งหมดเป็นกริยาอปกติกลุ่ม AAA",
+          "ผิด — ทั้งหมดเป็นกริยาอปกติกลุ่ม ABB"
+        ],
+        "tip": "สะกดเปลี่ยน ≠ อปกติ ถ้ายังเติม -ed"
+      },
+      {
+        "id": "q26",
+        "prompt": "คำที่ผิดในประโยค `She didn't went to class because she was sick.` คือข้อใด",
+        "choices": [
+          "didn't",
+          "went",
+          "because",
+          "was"
+        ],
+        "answer": 2,
+        "explanation": "`didn't` (= did not) บอกอดีตไปแล้ว กริยาหลักจึงกลับเป็น **V1** ต้องแก้เป็น `She didn't go to class…`\nหลัก: บอกเวลาครั้งเดียวในกลุ่มกริยาหนึ่งกลุ่ม",
+        "choiceNotes": [
+          "ผิด — didn't ถูกต้อง บอกปฏิเสธในอดีต",
+          "ถูก — หลัง didn't ต้องเป็น V1 คือ go",
+          "ผิด — because ใช้บอกเหตุผล ถูกต้อง",
+          "ผิด — she was sick ถูกต้อง"
+        ],
+        "tip": "did/didn't + V1"
+      },
+      {
+        "id": "q27",
+        "prompt": "I can't open the door. I think I have _____ my keys.",
+        "choices": [
+          "lose",
+          "losed",
+          "lost",
+          "loose"
+        ],
+        "answer": 3,
+        "explanation": "หลัง `have` ใช้ **V3** และ `lose` (ทำหาย) อยู่กลุ่ม ABB ชุดลงท้าย -t: `lose – lost – lost`\nระวังสับสนกับ `loose` (หลวม) ซึ่งเป็นคำคุณศัพท์",
+        "choiceNotes": [
+          "ผิด — หลัง have ต้องเป็น V3",
+          "ผิด — lose เป็นกริยาอปกติ",
+          "ถูก — have + V3 (lose – lost – lost)",
+          "ผิด — loose เป็นคุณศัพท์ แปลว่า หลวม"
+        ],
+        "tip": "lose ≠ loose"
+      },
+      {
+        "id": "q28",
+        "prompt": "ข้อใดใช้รูปกริยาถูกต้อง",
+        "choices": [
+          "She has chose a topic for her report.",
+          "She chose a topic for her report yesterday.",
+          "She has choose a topic for her report.",
+          "She choosed a topic for her report yesterday."
+        ],
+        "answer": 2,
+        "explanation": "`choose – chose – chosen` (กลุ่ม ABC)\nมี `yesterday` + ไม่มีกริยาช่วย → **V2** `chose` ถูก\nถ้ามี `has` ต้องเป็น **V3** `chosen` ดังนั้น `has chose` และ `has choose` ผิด",
+        "choiceNotes": [
+          "ผิด — has + V3 ต้องเป็น chosen",
+          "ถูก — yesterday + V2 (choose – chose – chosen)",
+          "ผิด — หลัง has ต้องเป็น V3",
+          "ผิด — choose เป็นกริยาอปกติ"
+        ],
+        "tip": "ABC: V2 ใช้ลำพัง, V3 ต้องมี have/be"
+      },
+      {
+        "id": "q29",
+        "prompt": "The report _____ by our team was sent to the manager.",
+        "choices": [
+          "written",
+          "wrote",
+          "writes",
+          "write"
+        ],
+        "answer": 1,
+        "explanation": "รายงาน**ถูก**ทีมเขียน ความหมาย \"ที่ถูก…\" ใช้ **V3** วางหลังคำนามได้ → `The report written by our team` = รายงานที่ถูกเขียนโดยทีม\nกริยาหลักของประโยคคือ `was sent` (เรื่องนี้เรียนต่อในบท 0-22)",
+        "choiceNotes": [
+          "ถูก — V3 ขยายคำนาม = ที่ถูกเขียน",
+          "ผิด — wrote เป็น V2 ใช้ขยายนามในความหมายถูกกระทำไม่ได้",
+          "ผิด — ประโยคนี้มีกริยาหลัก was sent แล้ว",
+          "ผิด — V1 วางขยายนามตรงนี้ไม่ได้"
+        ],
+        "tip": "\"ที่ถูก…\" → V3"
+      },
+      {
+        "id": "q30",
+        "prompt": "ข้อใด V2 **ไม่เหมือน** V3",
+        "choices": [
+          "make – made – made",
+          "fly – flew – flown",
+          "hit – hit – hit",
+          "spend – spent – spent"
+        ],
+        "answer": 2,
+        "explanation": "ข้อที่ V2 ต่างจาก V3 คือกลุ่ม **ABC** (และ ABA) `fly – flew – flown` อยู่ชุด -ew / -own\n`make` และ `spend` เป็น ABB, `hit` เป็น AAA ซึ่ง V2 = V3",
+        "choiceNotes": [
+          "ผิด — V2 = V3 = made",
+          "ถูก — flew ≠ flown (กลุ่ม ABC)",
+          "ผิด — เหมือนกันหมด",
+          "ผิด — V2 = V3 = spent"
+        ],
+        "tip": "ABC/ABA: V2 ≠ V3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2082 @@
+{
+  "id": "0-26",
+  "part": "0",
+  "unit": "กริยาและเวลา",
+  "order": 26,
+  "title": "ประโยคคำถาม ปฏิเสธ และ Modal เบื้องต้น",
+  "titleEn": "Questions, Negatives and Basic Modals",
+  "summary": "กฎ \"กริยาช่วยตัวแรก\" ใช้ทำคำถามและปฏิเสธได้ทุก tense พร้อม do/does/did และ modal + V1",
+  "minutes": 35,
+  "goals": [
+    "หา \"กริยาช่วยตัวแรก\" ในกลุ่มกริยาได้ และใช้มันทำประโยคปฏิเสธกับคำถามได้ทุก tense",
+    "รู้ว่าเมื่อไหร่ต้องเรียก do / does / did มาช่วย และคืนกริยาหลักเป็น V1",
+    "สร้างคำถาม Wh- ได้ถูกลำดับ และรู้จักคำถามที่ถามหาประธาน (ไม่ใช้ do)",
+    "ใช้ modal + V1 ได้ถูกรูป (ไม่มี to ไม่เติม s) และเลือก modal ให้ตรงความหมาย"
+  ],
+  "sections": [
+    {
+      "id": "first-aux",
+      "title": "กฎ \"กริยาช่วยตัวแรก\": กุญแจดอกเดียวใช้ได้ทุก Tense",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ในภาษาไทย ถ้าอยากเปลี่ยน **\"เขากำลังทำงาน\"** เป็นคำถาม เราแค่เติม **\"ไหม\"** ท้ายประโยค ถ้าอยากปฏิเสธก็เติม **\"ไม่ได้\"** ข้างหน้า ส่วนคำอื่นอยู่ที่เดิม"
+        },
+        {
+          "type": "p",
+          "text": "แต่ภาษาอังกฤษ `She is working.` กลายเป็น `Is she working?` และ `She is not working.` คำว่า `is` ย้ายที่! ทำไม? และย้ายตัวไหน?"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "เขากำลังทำงาน → เขากำลังทำงาน**ไหม** → เขา**ไม่ได้**กำลังทำงาน\n(เติมคำ ไม่ย้ายอะไร)"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "`She is working.` → `Is she working?` → `She is not working.`\n(ย้าย / เติม not ที่ **กริยาช่วยตัวแรก**)"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Auxiliary",
+              "th": "กริยาช่วย",
+              "meaning": "ทวนจากบท 0-08 และ 0-25: กริยาที่ช่วยบอกเวลาหรือมุมมอง เช่น be, have, will และ modal อย่าง can, must",
+              "example": "`is`, `has`, `will`, `can`"
+            },
+            {
+              "term": "Verb group",
+              "th": "กลุ่มกริยา",
+              "meaning": "กริยาช่วยทุกตัว + กริยาหลัก ที่ต่อกันเป็นชุด (เหมือนตัวต่อ LEGO บท 0-25)",
+              "example": "`will have been working`"
+            },
+            {
+              "term": "First auxiliary",
+              "th": "กริยาช่วยตัวแรก",
+              "meaning": "กริยาช่วยตัว **ซ้ายสุด** ในกลุ่มกริยา เป็นตัวที่ทำงานทุกอย่างในคำถามและปฏิเสธ",
+              "example": "`will` ใน `will have been working`"
+            },
+            {
+              "term": "Negative",
+              "th": "ประโยคปฏิเสธ",
+              "meaning": "ประโยคที่บอกว่า \"ไม่\"",
+              "example": "`She is not working.`"
+            },
+            {
+              "term": "Question",
+              "th": "ประโยคคำถาม",
+              "meaning": "ประโยคที่ถาม ลงท้ายด้วย ?",
+              "example": "`Is she working?`"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "ประโยค",
+            "กลุ่มกริยา",
+            "กริยาช่วยตัวแรก"
+          ],
+          "rows": [
+            [
+              "`She is reading.`",
+              "is reading",
+              "**is**"
+            ],
+            [
+              "`They have finished.`",
+              "have finished",
+              "**have**"
+            ],
+            [
+              "`I have been waiting.`",
+              "have been waiting",
+              "**have**"
+            ],
+            [
+              "`He will have left.`",
+              "will have left",
+              "**will**"
+            ],
+            [
+              "`You can swim.`",
+              "can swim",
+              "**can**"
+            ]
+          ],
+          "caption": "ฝึกหากริยาช่วยตัวแรก"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The students",
+              "role": "S"
+            },
+            {
+              "text": "will",
+              "role": "aux",
+              "label": "กริยาช่วยตัวแรก ★"
+            },
+            {
+              "text": "have",
+              "role": "aux",
+              "label": "กริยาช่วย"
+            },
+            {
+              "text": "finished",
+              "role": "V",
+              "label": "กริยาหลัก (V3)"
+            },
+            {
+              "text": "the test",
+              "role": "O"
+            },
+            {
+              "text": "by noon",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นักเรียนจะทำข้อสอบเสร็จภายในเที่ยง",
+          "note": "มีกริยาช่วย 2 ตัว แต่ตัวที่จะ \"ทำงาน\" ในคำถามและปฏิเสธคือ will ตัวเดียว"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**ปฏิเสธ** = ใส่ `not` **หลัง** กริยาช่วยตัวแรก\n**คำถาม** = ย้ายกริยาช่วยตัวแรกไป **หน้าประธาน**\nกฎนี้ใช้ได้กับทั้ง 12 tense และ modal ทุกตัว",
+          "title": "กฎกริยาช่วยตัวแรก"
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "ในประโยค `My parents have been travelling around Europe.` กริยาช่วยตัวแรกคือคำใด",
+          "choices": [
+            "been",
+            "travelling",
+            "have",
+            "parents"
+          ],
+          "answer": 3,
+          "explanation": "กลุ่มกริยาคือ `have been travelling` มีกริยาช่วย 2 ตัว (have, been) และกริยาหลัก 1 ตัว (travelling) **กริยาช่วยตัวแรก** คือตัวซ้ายสุด = **have**\nถ้าจะทำคำถามจึงย้าย have: `Have my parents been travelling…?`",
+          "choiceNotes": [
+            "ผิด — been เป็นกริยาช่วยตัวที่สอง",
+            "ผิด — travelling เป็นกริยาหลัก ไม่ใช่กริยาช่วย",
+            "ถูก — เป็นกริยาช่วยตัวซ้ายสุดของกลุ่ม have been travelling",
+            "ผิด — parents เป็นคำนาม ทำหน้าที่ประธาน"
+          ],
+          "tip": "กริยาช่วยตัวแรก = กริยาช่วยตัวซ้ายสุด"
+        }
+      ]
+    },
+    {
+      "id": "negatives",
+      "title": "ประโยคปฏิเสธ: not ตามหลังกริยาช่วยตัวแรก",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "คนไทยพูดว่า **\"ฉันไม่ได้ทำการบ้าน\"** โดยวาง \"ไม่\" ไว้หน้ากริยา เลยชอบเขียนว่า `I not finished my homework.` ซึ่งผิด เพราะในภาษาอังกฤษ `not` ต้องเกาะหลัง **กริยาช่วย** เสมอ"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "หากริยาช่วยตัวแรก",
+              "text": "`They have finished the project.` → ตัวแรกคือ `have`"
+            },
+            {
+              "title": "ใส่ not ตามหลังมัน",
+              "text": "`They have not finished the project.`"
+            },
+            {
+              "title": "(ถ้าต้องการ) ย่อรวมกัน",
+              "text": "`They haven't finished the project.`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "They",
+              "role": "S"
+            },
+            {
+              "text": "have",
+              "role": "aux",
+              "label": "กริยาช่วยตัวแรก"
+            },
+            {
+              "text": "not",
+              "role": "M",
+              "label": "ปฏิเสธ"
+            },
+            {
+              "text": "finished",
+              "role": "V",
+              "label": "V3"
+            },
+            {
+              "text": "the project",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "พวกเขายังทำโปรเจกต์ไม่เสร็จ"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She **is not** sleeping.",
+              "th": "เธอไม่ได้กำลังนอน",
+              "note": "Present continuous"
+            },
+            {
+              "en": "We **were not** at home last night.",
+              "th": "เมื่อคืนเราไม่ได้อยู่บ้าน",
+              "note": "be เป็นกริยาหลัก ก็ใส่ not หลัง be ได้เลย"
+            },
+            {
+              "en": "He **has not** called me.",
+              "th": "เขายังไม่ได้โทรหาฉัน",
+              "note": "Present perfect"
+            },
+            {
+              "en": "I **will not** be late.",
+              "th": "ฉันจะไม่มาสาย",
+              "note": "Future simple"
+            },
+            {
+              "en": "They **had not** eaten before the show.",
+              "th": "พวกเขายังไม่ได้กินอะไรก่อนการแสดง",
+              "note": "Past perfect"
+            },
+            {
+              "en": "You **should not** worry.",
+              "th": "คุณไม่ควรกังวล",
+              "note": "modal"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "เต็ม",
+            "ย่อ",
+            "เต็ม",
+            "ย่อ"
+          ],
+          "rows": [
+            [
+              "is not",
+              "`isn't`",
+              "have not",
+              "`haven't`"
+            ],
+            [
+              "are not",
+              "`aren't`",
+              "has not",
+              "`hasn't`"
+            ],
+            [
+              "was not",
+              "`wasn't`",
+              "had not",
+              "`hadn't`"
+            ],
+            [
+              "were not",
+              "`weren't`",
+              "will not",
+              "`won't`"
+            ],
+            [
+              "am not",
+              "`I'm not` (ไม่มี amn't)",
+              "cannot",
+              "`can't`"
+            ],
+            [
+              "do not",
+              "`don't`",
+              "does not",
+              "`doesn't`"
+            ],
+            [
+              "did not",
+              "`didn't`",
+              "should not",
+              "`shouldn't`"
+            ]
+          ],
+          "caption": "รูปย่อ (contraction) = รวมกริยาช่วยกับ not เป็นคำเดียว ใช้มากในภาษาพูด"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `She not is happy.` → ✅ `She is not happy.`\n❌ `I not have seen it.` → ✅ `I have not seen it.`\n❌ `He will not to come.` → ✅ `He will not come.`\n❌ `will not` ย่อเป็น `willn't` → ✅ `won't`",
+          "title": "ผิดบ่อย"
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "ภาษาไทย \"ไม่\" อยู่หน้ากริยาหลัก แต่ภาษาอังกฤษ `not` อยู่หลังกริยาช่วยตัวแรก ถ้ากลุ่มกริยายาว not จะห่างจากกริยาหลัก เช่น `will not have finished`"
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "รูปปฏิเสธของ `The library will have closed by 8 p.m.` คือข้อใด",
+          "choices": [
+            "The library will not have closed by 8 p.m.",
+            "The library will have not closed by 8 p.m.",
+            "The library not will have closed by 8 p.m.",
+            "The library doesn't will have closed by 8 p.m."
+          ],
+          "answer": 1,
+          "explanation": "กลุ่มกริยาคือ `will have closed` กริยาช่วยตัวแรกคือ **will** จึงใส่ **not หลัง will** → `will not have closed` (ย่อ `won't have closed`)\nไม่ต้องเรียก does มาช่วย เพราะมีกริยาช่วยอยู่แล้ว",
+          "choiceNotes": [
+            "ถูก — not ตามหลัง will ซึ่งเป็นกริยาช่วยตัวแรก",
+            "ผิด — not ต้องอยู่หลังกริยาช่วยตัวแรก (will) ไม่ใช่ตัวที่สอง",
+            "ผิด — not ห้ามอยู่หน้ากริยาช่วย",
+            "ผิด — มีกริยาช่วยอยู่แล้ว ไม่ต้องใช้ do/does"
+          ],
+          "tip": "not เกาะหลังกริยาช่วยตัวแรกเสมอ"
+        }
+      ]
+    },
+    {
+      "id": "yes-no-questions",
+      "title": "คำถาม Yes/No: ย้ายกริยาช่วยตัวแรกไปหน้าประธาน",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยทำคำถามด้วยการเติม **\"ไหม\" \"หรือเปล่า\" \"หรือยัง\"** ท้ายประโยค แต่ภาษาอังกฤษทำคำถามด้วยการ **สลับที่** กริยาช่วยตัวแรกกับประธาน"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Yes/No question",
+              "th": "คำถามที่ตอบ ใช่/ไม่ใช่",
+              "meaning": "คำถามที่ตอบได้ด้วย Yes หรือ No",
+              "example": "`Are you hungry?`"
+            },
+            {
+              "term": "Short answer",
+              "th": "คำตอบสั้น",
+              "meaning": "ตอบ Yes/No + ประธาน + กริยาช่วยตัวเดิม",
+              "example": "`Yes, I am.` `No, she hasn't.`"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "เริ่มจากประโยคบอกเล่า",
+              "text": "`She has finished her report.`"
+            },
+            {
+              "title": "หากริยาช่วยตัวแรก",
+              "text": "`has`"
+            },
+            {
+              "title": "ย้ายไปไว้หน้าประธาน",
+              "text": "`Has she finished her report?` (คำอื่นอยู่ที่เดิม)"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Has",
+              "role": "aux",
+              "label": "กริยาช่วยตัวแรก (ย้ายมาหน้า)"
+            },
+            {
+              "text": "she",
+              "role": "S"
+            },
+            {
+              "text": "finished",
+              "role": "V",
+              "label": "V3"
+            },
+            {
+              "text": "her report",
+              "role": "O"
+            },
+            {
+              "text": "?"
+            }
+          ],
+          "th": "เธอเขียนรายงานเสร็จหรือยัง"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Will",
+              "role": "aux",
+              "label": "กริยาช่วยตัวแรก (ย้ายมาหน้า)"
+            },
+            {
+              "text": "you",
+              "role": "S"
+            },
+            {
+              "text": "be working",
+              "role": "V",
+              "label": "กริยาช่วยที่เหลือ + กริยาหลัก"
+            },
+            {
+              "text": "tomorrow",
+              "role": "M"
+            },
+            {
+              "text": "?"
+            }
+          ],
+          "th": "พรุ่งนี้คุณจะทำงานอยู่ไหม",
+          "note": "ย้ายแค่ will ตัวเดียว ส่วน be working อยู่ที่เดิม"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Are** they waiting outside?",
+              "th": "พวกเขารออยู่ข้างนอกหรือเปล่า"
+            },
+            {
+              "en": "**Was** the exam difficult?",
+              "th": "ข้อสอบยากไหม",
+              "note": "be เป็นกริยาหลักก็ย้ายได้เลย"
+            },
+            {
+              "en": "**Have** you ever visited Laos?",
+              "th": "คุณเคยไปลาวไหม"
+            },
+            {
+              "en": "**Had** the plane landed when you called?",
+              "th": "ตอนคุณโทร เครื่องบินลงจอดแล้วหรือยัง"
+            },
+            {
+              "en": "**Can** you speak Chinese?",
+              "th": "คุณพูดภาษาจีนได้ไหม"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "คำถาม",
+            "ตอบ Yes",
+            "ตอบ No"
+          ],
+          "rows": [
+            [
+              "`Is he a doctor?`",
+              "`Yes, he is.`",
+              "`No, he isn't.`"
+            ],
+            [
+              "`Have you eaten?`",
+              "`Yes, I have.`",
+              "`No, I haven't.`"
+            ],
+            [
+              "`Will they come?`",
+              "`Yes, they will.`",
+              "`No, they won't.`"
+            ],
+            [
+              "`Can she drive?`",
+              "`Yes, she can.`",
+              "`No, she can't.`"
+            ]
+          ],
+          "caption": "คำตอบสั้น: ใช้กริยาช่วยตัวเดียวกับที่ถาม"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "ย้าย **ตัวแรกตัวเดียว** เท่านั้น\n❌ `Have been they waiting?` → ✅ `Have they been waiting?`\n❌ `She is working?` (ในภาษาเขียนและในข้อสอบต้องสลับที่) → ✅ `Is she working?`",
+          "title": "ผิดบ่อย"
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "ข้อใดเป็นคำถามที่ถูกต้องของ `The workers have been repairing the road.`",
+          "choices": [
+            "Have been the workers repairing the road?",
+            "Have the workers been repairing the road?",
+            "Do the workers have been repairing the road?",
+            "The workers have been repairing the road?"
+          ],
+          "answer": 2,
+          "explanation": "กริยาช่วยตัวแรกคือ **have** ย้ายเฉพาะ have ไปไว้หน้าประธาน `the workers` ส่วน `been repairing` อยู่ที่เดิม → `Have the workers been repairing the road?`",
+          "choiceNotes": [
+            "ผิด — ย้ายได้แค่กริยาช่วยตัวแรก been ต้องอยู่ที่เดิม",
+            "ถูก — ย้าย have (ตัวแรก) ไปหน้าประธานตัวเดียว",
+            "ผิด — มีกริยาช่วยอยู่แล้ว ไม่ต้องใช้ do",
+            "ผิด — ในภาษาเขียนต้องสลับกริยาช่วยกับประธาน"
+          ],
+          "tip": "คำถาม = ย้ายกริยาช่วยตัวแรกตัวเดียว"
+        }
+      ]
+    },
+    {
+      "id": "do-support",
+      "title": "ไม่มีกริยาช่วย? เรียก do / does / did มาช่วย",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองทำคำถามจาก `She works here.` ดู กลุ่มกริยามีแค่ `works` คำเดียว **ไม่มีกริยาช่วยเลย** แล้วจะย้ายอะไร? จะใส่ not หลังอะไร?"
+        },
+        {
+          "type": "p",
+          "text": "Present simple และ Past simple (บท 0-23) เป็น 2 tense ที่ไม่มีกริยาช่วย ภาษาอังกฤษจึงเรียก **do** มาทำหน้าที่เป็นกริยาช่วยแทน"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Tense",
+            "ประธาน",
+            "กริยาช่วยที่เรียกมา",
+            "กริยาหลัก"
+          ],
+          "rows": [
+            [
+              "Present simple",
+              "I / You / We / They / นามพหูพจน์",
+              "`do`",
+              "V1"
+            ],
+            [
+              "Present simple",
+              "He / She / It / นามเอกพจน์",
+              "`does`",
+              "V1"
+            ],
+            [
+              "Past simple",
+              "ทุกประธาน",
+              "`did`",
+              "V1"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "do / does / did \"แบก\" เวลาและ -s ไปแล้ว กริยาหลักจึงต้อง **กลับเป็น V1** เสมอ\nคิดแบบ LEGO: ชิ้น do สั่งให้คำถัดไปเป็น **V1**",
+          "title": "กฎสำคัญ"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "S"
+            },
+            {
+              "text": "works",
+              "role": "V",
+              "label": "V1 + s (ไม่มีกริยาช่วย)"
+            },
+            {
+              "text": "here",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอทำงานที่นี่"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "S"
+            },
+            {
+              "text": "does",
+              "role": "aux",
+              "label": "เรียกมาช่วย (แบก -s)"
+            },
+            {
+              "text": "not",
+              "role": "M",
+              "label": "ปฏิเสธ"
+            },
+            {
+              "text": "work",
+              "role": "V",
+              "label": "กลับเป็น V1"
+            },
+            {
+              "text": "here",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอไม่ได้ทำงานที่นี่"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Does",
+              "role": "aux",
+              "label": "กริยาช่วยตัวแรก (ย้ายมาหน้า)"
+            },
+            {
+              "text": "she",
+              "role": "S"
+            },
+            {
+              "text": "work",
+              "role": "V",
+              "label": "V1"
+            },
+            {
+              "text": "here",
+              "role": "M"
+            },
+            {
+              "text": "?"
+            }
+          ],
+          "th": "เธอทำงานที่นี่หรือเปล่า"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "They **don't** **eat** meat.",
+              "th": "พวกเขาไม่กินเนื้อสัตว์"
+            },
+            {
+              "en": "**Do** you **live** near the university?",
+              "th": "คุณอยู่ใกล้มหาวิทยาลัยไหม"
+            },
+            {
+              "en": "My brother **doesn't** **like** spicy food.",
+              "th": "พี่ชายฉันไม่ชอบอาหารเผ็ด"
+            },
+            {
+              "en": "**Did** you **watch** the match last night?",
+              "th": "เมื่อคืนคุณดูการแข่งขันไหม"
+            },
+            {
+              "en": "I **didn't** **go** to class yesterday.",
+              "th": "เมื่อวานฉันไม่ได้ไปเรียน"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `Does she works here?` → ✅ `Does she work here?`\n❌ `Did you went home?` → ✅ `Did you go home?`\n❌ `He doesn't likes it.` → ✅ `He doesn't like it.`\nมี -s หรือ V2 ได้ **ที่เดียว**: ถ้า do/does/did รับไปแล้ว กริยาหลักต้องเป็น V1",
+          "title": "ผิดบ่อยมาก"
+        },
+        {
+          "type": "table",
+          "head": [
+            "กริยาหลัก",
+            "ปฏิเสธ",
+            "คำถาม"
+          ],
+          "rows": [
+            [
+              "be (`She is a nurse.`)",
+              "`She isn't a nurse.`",
+              "`Is she a nurse?`"
+            ],
+            [
+              "have = มี (`He has a car.`)",
+              "`He doesn't have a car.`",
+              "`Does he have a car?`"
+            ],
+            [
+              "กริยาอื่น (`He drives.`)",
+              "`He doesn't drive.`",
+              "`Does he drive?`"
+            ]
+          ],
+          "caption": "ข้อยกเว้น: be เป็นกริยาหลักก็ไม่ต้องใช้ do (ย้าย be ได้เลย)"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `Does she be a nurse?` → ✅ `Is she a nurse?`\n❌ `Do you are hungry?` → ✅ `Are you hungry?`"
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "`_____ your sister usually _____ the bus to work?`",
+          "choices": [
+            "Does / take",
+            "Does / takes",
+            "Do / take",
+            "Is / take"
+          ],
+          "answer": 1,
+          "explanation": "ประโยคบอกเล่าคือ `Your sister usually takes the bus.` เป็น **Present simple** ไม่มีกริยาช่วย จึงเรียก **does** (ประธานเอกพจน์) มาไว้หน้าประธาน แล้วคืนกริยาหลักเป็น **V1** → `Does … take`",
+          "choiceNotes": [
+            "ถูก — ไม่มีกริยาช่วย ประธานเอกพจน์ → Does + V1",
+            "ผิด — does รับ -s ไปแล้ว กริยาหลักต้องเป็น V1",
+            "ผิด — `your sister` เป็นเอกพจน์ ต้องใช้ does",
+            "ผิด — is ต้องตามด้วย V-ing หรือคำนาม/คุณศัพท์ ไม่ใช่ V1"
+          ],
+          "tip": "does แบก -s ไปแล้ว → กริยาหลักเป็น V1"
+        }
+      ]
+    },
+    {
+      "id": "wh-questions",
+      "title": "คำถาม Wh-: ถามหาข้อมูล",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทย คำแสดงคำถามอยู่ตรงที่คำตอบจะไปอยู่ เช่น **\"เธอไปไหน\"** (\"ไหน\" อยู่ท้าย) แต่ภาษาอังกฤษ คำแสดงคำถามต้องไปอยู่ **หน้าสุด** เสมอ: `Where did you go?`"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Wh- question",
+              "th": "คำถามที่ขึ้นต้นด้วยคำแสดงคำถาม",
+              "meaning": "คำถามที่ต้องการข้อมูล ตอบด้วย Yes/No ไม่ได้ คำแสดงคำถามส่วนใหญ่ขึ้นต้นด้วย wh- (และ how)",
+              "example": "`Where…?` `Why…?`"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "คำแสดงคำถาม",
+            "ถามเรื่อง",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`what`",
+              "อะไร",
+              "`What are you reading?`"
+            ],
+            [
+              "`where`",
+              "ที่ไหน",
+              "`Where does he live?`"
+            ],
+            [
+              "`when`",
+              "เมื่อไหร่",
+              "`When will the exam start?`"
+            ],
+            [
+              "`who`",
+              "ใคร",
+              "`Who did you meet?`"
+            ],
+            [
+              "`why`",
+              "ทำไม",
+              "`Why did she leave early?`"
+            ],
+            [
+              "`how`",
+              "อย่างไร",
+              "`How do you spell it?`"
+            ],
+            [
+              "`which`",
+              "อันไหน (มีตัวเลือก)",
+              "`Which bag is yours?`"
+            ],
+            [
+              "`whose`",
+              "ของใคร",
+              "`Whose phone is this?`"
+            ],
+            [
+              "`how many` / `how much`",
+              "กี่ (นับได้) / เท่าไหร่ (นับไม่ได้)",
+              "`How many students are there?`"
+            ],
+            [
+              "`how long` / `how often`",
+              "นานแค่ไหน / บ่อยแค่ไหน",
+              "`How long have you lived here?`"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**Wh- + กริยาช่วยตัวแรก + ประธาน + ส่วนที่เหลือ ?**\nคือ คำถาม Yes/No ที่มีคำแสดงคำถามเติมไว้ข้างหน้า",
+          "title": "สูตร"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ทำคำถาม Yes/No ก่อน",
+              "text": "`You went to Hua Hin.` → `Did you go to Hua Hin?`"
+            },
+            {
+              "title": "เอาข้อมูลที่อยากรู้ออก",
+              "text": "ไม่รู้ว่าไปไหน → ตัด `to Hua Hin` ออก"
+            },
+            {
+              "title": "ใส่คำแสดงคำถามไว้หน้าสุด",
+              "text": "`Where did you go?`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Where",
+              "role": "M",
+              "label": "คำแสดงคำถาม (ที่ไหน)"
+            },
+            {
+              "text": "did",
+              "role": "aux",
+              "label": "กริยาช่วยตัวแรก"
+            },
+            {
+              "text": "you",
+              "role": "S"
+            },
+            {
+              "text": "go",
+              "role": "V",
+              "label": "V1"
+            },
+            {
+              "text": "last weekend",
+              "role": "M"
+            },
+            {
+              "text": "?"
+            }
+          ],
+          "th": "สุดสัปดาห์ที่แล้วคุณไปไหนมา"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "How long",
+              "role": "M",
+              "label": "คำแสดงคำถาม (นานแค่ไหน)"
+            },
+            {
+              "text": "have",
+              "role": "aux",
+              "label": "กริยาช่วยตัวแรก"
+            },
+            {
+              "text": "you",
+              "role": "S"
+            },
+            {
+              "text": "been studying",
+              "role": "V",
+              "label": "been + V-ing"
+            },
+            {
+              "text": "English",
+              "role": "O"
+            },
+            {
+              "text": "?"
+            }
+          ],
+          "th": "คุณเรียนภาษาอังกฤษมานานแค่ไหนแล้ว"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**What** is she cooking?",
+              "th": "เธอกำลังทำอาหารอะไร"
+            },
+            {
+              "en": "**Why** didn't you call me?",
+              "th": "ทำไมคุณไม่โทรหาฉัน"
+            },
+            {
+              "en": "**How often** do you exercise?",
+              "th": "คุณออกกำลังกายบ่อยแค่ไหน"
+            },
+            {
+              "en": "**When** will the results come out?",
+              "th": "ผลจะออกเมื่อไหร่"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "แต่มีข้อยกเว้นสำคัญ: ถ้าคำแสดงคำถาม (who / what) **เป็นประธานเอง** ไม่ต้องสลับ และไม่ต้องใช้ do/does/did"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ถามหา **กรรม** (ใช้ did)",
+              "text": "`Who did you call?` = คุณโทรหาใคร\n(คุณ = ประธาน, ใคร = คนที่ถูกโทรหา)"
+            },
+            {
+              "label": "ถามหา **ประธาน** (ไม่ใช้ did)",
+              "text": "`Who called you?` = ใครโทรหาคุณ\n(ใคร = ประธาน คนที่โทร)"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Who** broke the window?",
+              "th": "ใครทำหน้าต่างแตก",
+              "note": "คำตอบ: Ton broke it. → Ton คือประธาน"
+            },
+            {
+              "en": "**What** happened at the meeting?",
+              "th": "เกิดอะไรขึ้นในที่ประชุม"
+            },
+            {
+              "en": "**Which** team won the game?",
+              "th": "ทีมไหนชนะ"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ลองตอบคำถามเป็นประโยคเต็ม ถ้าคำตอบไปอยู่ **ตำแหน่งประธาน** → ไม่ใช้ do/did และกริยาผันตามปกติ (`Who called?` → `Mai called.`)",
+          "title": "วิธีทดสอบ"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `Where you went?` → ✅ `Where did you go?`\n❌ `What she is doing?` → ✅ `What is she doing?`\n❌ `Who did call you?` (เมื่อถามว่าใครเป็นคนโทร) → ✅ `Who called you?`",
+          "title": "ผิดบ่อย"
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "เลือกคำถามที่ถูกต้อง",
+          "choices": [
+            "What time the library opens?",
+            "What time does the library opens?",
+            "What time is the library open at it?",
+            "What time does the library open?"
+          ],
+          "answer": 4,
+          "explanation": "ประโยคบอกเล่า `The library opens at 9.` เป็น Present simple ไม่มีกริยาช่วย → เรียก **does** มา, ย้ายไว้หน้าประธาน, คืนกริยาหลักเป็น **V1**, แล้วเติมคำแสดงคำถาม `What time` ไว้หน้าสุด → `What time does the library open?`",
+          "choiceNotes": [
+            "ผิด — ต้องมีกริยาช่วย (does) อยู่หน้าประธาน",
+            "ผิด — หลัง does ต้องเป็น V1 `open`",
+            "ผิด — โครงสร้างผิด มีคำเกินและไม่เป็นธรรมชาติ",
+            "ถูก — Wh- + does + ประธาน + V1"
+          ],
+          "tip": "Wh- + กริยาช่วย + ประธาน + V"
+        }
+      ]
+    },
+    {
+      "id": "modal-form",
+      "title": "Modal: กริยาช่วยพิเศษ + V1",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยมีคำว่า **\"สามารถ\" \"ต้อง\" \"ควร\" \"อาจจะ\"** วางหน้ากริยาโดยไม่ต้องเปลี่ยนอะไร ภาษาอังกฤษก็มีคำแบบนี้ เรียกว่า **modal** และใช้ง่ายมาก แต่คนไทยชอบเติม to หรือ s เกินมา"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Modal (modal verb)",
+              "th": "กริยาช่วยแสดงทัศนคติ",
+              "meaning": "กริยาช่วยที่บอก \"ความรู้สึกหรือความคิด\" ของผู้พูดต่อการกระทำ เช่น ทำได้ ต้องทำ ควรทำ อาจจะทำ",
+              "example": "`can`, `could`, `will`, `would`, `may`, `might`, `must`, `should`"
+            },
+            {
+              "term": "V1",
+              "th": "กริยารูปพื้นฐาน",
+              "meaning": "กริยาที่ไม่เติมอะไรเลย (ไม่มี to ไม่มี s ไม่มี -ed)",
+              "example": "`go`, `eat`, `be`, `have`"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**modal + V1** ทุกครั้ง\n① ไม่มี `to` ข้างหลัง\n② ไม่เติม `s` ทั้งที่ modal และที่กริยาหลัก แม้ประธานเป็นเอกพจน์\n③ ไม่ใช้ do/does/did เพราะ modal เป็นกริยาช่วยตัวแรกอยู่แล้ว",
+          "title": "กฎ 3 ข้อ"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "S"
+            },
+            {
+              "text": "can",
+              "role": "aux",
+              "label": "modal"
+            },
+            {
+              "text": "speak",
+              "role": "V",
+              "label": "V1 (ไม่เติม s)"
+            },
+            {
+              "text": "three languages",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอพูดได้สามภาษา"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Students",
+              "role": "S"
+            },
+            {
+              "text": "must",
+              "role": "aux",
+              "label": "modal"
+            },
+            {
+              "text": "not",
+              "role": "M",
+              "label": "ปฏิเสธ"
+            },
+            {
+              "text": "use",
+              "role": "V",
+              "label": "V1"
+            },
+            {
+              "text": "phones",
+              "role": "O"
+            },
+            {
+              "text": "during the exam",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นักศึกษาห้ามใช้โทรศัพท์ระหว่างสอบ"
+        },
+        {
+          "type": "table",
+          "head": [
+            "❌ ผิด",
+            "✅ ถูก",
+            "เหตุผล"
+          ],
+          "rows": [
+            [
+              "`He can to swim.`",
+              "`He can swim.`",
+              "ไม่มี to หลัง modal"
+            ],
+            [
+              "`She musts go.`",
+              "`She must go.`",
+              "modal ไม่เติม s"
+            ],
+            [
+              "`He should goes.`",
+              "`He should go.`",
+              "หลัง modal เป็น V1"
+            ],
+            [
+              "`Does she can drive?`",
+              "`Can she drive?`",
+              "ไม่ใช้ do กับ modal"
+            ],
+            [
+              "`I don't can come.`",
+              "`I can't come.`",
+              "not ตามหลัง modal"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "You **should** **drink** more water.",
+              "th": "คุณควรดื่มน้ำให้มากขึ้น"
+            },
+            {
+              "en": "It **might** **rain** this afternoon.",
+              "th": "บ่ายนี้ฝนอาจจะตก"
+            },
+            {
+              "en": "**May** I **sit** here?",
+              "th": "ขอนั่งตรงนี้ได้ไหมคะ/ครับ"
+            },
+            {
+              "en": "We **cannot** **park** here.",
+              "th": "เราจอดรถตรงนี้ไม่ได้"
+            },
+            {
+              "en": "**Could** you **open** the door, please?",
+              "th": "ช่วยเปิดประตูให้หน่อยได้ไหม"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "`will` ในบท 0-25 ก็คือ modal ตัวหนึ่ง! ในตัวต่อ LEGO เราจึงเอา modal อื่นไปวางแทนที่ `will` ได้เลย เช่น `might be working` (อาจจะกำลังทำงาน), `should have finished` (ควรจะทำเสร็จไปแล้ว) ความหมายแบบละเอียดของ modal + have + V3 จะเรียนในภาคหลัง",
+          "title": "เชื่อมกับบท 0-25"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "`have to` (ต้อง) และ `need to` (จำเป็นต้อง) **ไม่ใช่ modal** มี to ตามหลัง เติม s ได้ และใช้ do/does/did ทำคำถาม\n`She has to work.` → `Does she have to work?` → `She doesn't have to work.`"
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "ข้อใดถูกต้อง",
+          "choices": [
+            "My grandfather cans still ride a bicycle.",
+            "My grandfather can still to ride a bicycle.",
+            "My grandfather can still ride a bicycle.",
+            "My grandfather can still rides a bicycle."
+          ],
+          "answer": 3,
+          "explanation": "**modal + V1** เสมอ: modal ไม่เติม s (แม้ประธานเป็นเอกพจน์) ไม่มี to และกริยาหลักเป็น V1 → `can still ride` (คำว่า still แทรกระหว่าง modal กับ V1 ได้)",
+          "choiceNotes": [
+            "ผิด — modal ไม่เติม s",
+            "ผิด — ไม่มี to หลัง modal",
+            "ถูก — can + V1 ไม่มี to ไม่เติม s",
+            "ผิด — หลัง modal ต้องเป็น V1 ไม่เติม s"
+          ],
+          "tip": "modal → V1 เปลือยๆ"
+        }
+      ]
+    },
+    {
+      "id": "modal-meanings",
+      "title": "Modal แต่ละตัวแปลว่าอะไร",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "modal แต่ละตัวมี \"อารมณ์\" ต่างกัน เปรียบเทียบกับคำไทยแบบนี้"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Modal",
+            "ความหมายหลัก",
+            "ตัวอย่าง",
+            "แปล"
+          ],
+          "rows": [
+            [
+              "`can`",
+              "ทำได้ (ความสามารถ) / ขออนุญาตแบบเป็นกันเอง",
+              "`I can cook.`",
+              "ฉันทำอาหารเป็น"
+            ],
+            [
+              "`could`",
+              "ทำได้ (ในอดีต) / ขอร้องสุภาพ / อาจจะ",
+              "`Could you help me?`",
+              "ช่วยฉันหน่อยได้ไหม"
+            ],
+            [
+              "`will`",
+              "จะ (อนาคต) / ตั้งใจ",
+              "`I will call you.`",
+              "ฉันจะโทรหาคุณ"
+            ],
+            [
+              "`would`",
+              "ขอร้อง/เสนออย่างสุภาพ / ถ้า…จะ",
+              "`Would you like some tea?`",
+              "รับชาไหม"
+            ],
+            [
+              "`may`",
+              "อาจจะ / ขออนุญาตแบบทางการ",
+              "`May I come in?`",
+              "ขออนุญาตเข้าไปได้ไหม"
+            ],
+            [
+              "`might`",
+              "อาจจะ (ไม่ค่อยแน่ใจ)",
+              "`She might be late.`",
+              "เธออาจจะมาสาย"
+            ],
+            [
+              "`must`",
+              "ต้อง (กฎ/จำเป็นมาก) / ต้องแน่ๆ (เดาอย่างมั่นใจ)",
+              "`You must wear a seatbelt.`",
+              "คุณต้องคาดเข็มขัดนิรภัย"
+            ],
+            [
+              "`should`",
+              "ควร (คำแนะนำ)",
+              "`You should rest.`",
+              "คุณควรพักผ่อน"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "มั่นใจมาก",
+            "→",
+            "→",
+            "มั่นใจน้อย"
+          ],
+          "rows": [
+            [
+              "`will` (จะ…แน่)",
+              "`must` (ต้อง…แน่ๆ)",
+              "`may` (อาจจะ)",
+              "`might` / `could` (อาจจะนะ)"
+            ]
+          ],
+          "caption": "เวลาใช้ modal \"เดา\" ความเป็นไปได้"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "That **must** be Somchai. He always wears a red cap.",
+              "th": "นั่นต้องเป็นสมชายแน่ๆ เขาใส่หมวกแดงตลอด",
+              "note": "must = เดาอย่างมั่นใจ"
+            },
+            {
+              "en": "The train **may** arrive late because of the rain.",
+              "th": "รถไฟอาจมาช้าเพราะฝนตก"
+            },
+            {
+              "en": "You **shouldn't** stay up so late.",
+              "th": "คุณไม่ควรนอนดึกขนาดนี้"
+            },
+            {
+              "en": "When I was young, I **could** run very fast.",
+              "th": "ตอนเด็กๆ ฉันวิ่งได้เร็วมาก",
+              "note": "could = can ในอดีต"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "คู่ที่คนไทยสับสนบ่อยที่สุดคือ **must not** กับ **don't have to** ซึ่งแปลว่า \"ไม่ต้อง\" เหมือนกันในบางครั้ง แต่ความหมายต่างกันมาก"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "`must not` = ห้าม",
+              "text": "`You must not smoke here.`\nห้ามสูบบุหรี่ที่นี่ (ทำไม่ได้ ผิดกฎ)"
+            },
+            {
+              "label": "`don't have to` = ไม่จำเป็นต้อง",
+              "text": "`You don't have to come early.`\nคุณไม่ต้องมาเช้าก็ได้ (จะมาก็ได้ ไม่มาก็ได้)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `You mustn't pay. It's free.` (แปลว่า \"ห้ามจ่าย\" ผิดความหมาย) → ✅ `You don't have to pay. It's free.` (ไม่ต้องจ่าย เพราะฟรี)",
+          "title": "ระวังความหมาย"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ในข้อสอบ KU-EPT ส่วน Reading มักถามว่าผู้เขียน \"มั่นใจ\" แค่ไหน ดู modal: `may` / `might` / `could` = ยังไม่แน่นอน, `must` / `will` = มั่นใจ",
+          "title": "ใช้ในข้อสอบ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "`The museum is free on Sundays, so you _____ buy a ticket.`",
+          "choices": [
+            "must not",
+            "don't have to",
+            "must",
+            "don't must"
+          ],
+          "answer": 2,
+          "explanation": "พิพิธภัณฑ์ **ฟรี** ในวันอาทิตย์ จึง **ไม่จำเป็นต้อง** ซื้อตั๋ว (จะซื้อหรือไม่ก็ไม่ผิด) → **don't have to**\n`must not` แปลว่า **ห้าม** ซึ่งผิดความหมาย ส่วน `don't must` ผิดรูปเพราะ modal ไม่ใช้ do",
+          "choiceNotes": [
+            "ผิด — must not = ห้ามซื้อ ไม่ตรงความหมาย",
+            "ถูก — ไม่จำเป็นต้องซื้อ เพราะฟรี",
+            "ผิด — ฟรีแล้วไม่ต้องซื้อ must = ต้องซื้อ จึงขัดกัน",
+            "ผิด — ไม่ใช้ do กับ modal"
+          ],
+          "tip": "must not = ห้าม / don't have to = ไม่จำเป็นต้อง"
+        }
+      ]
+    },
+    {
+      "id": "check-verb-group",
+      "title": "รวมพลัง: ตรวจกลุ่มกริยาแบบข้อสอบ",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ตอนนี้เรามีเครื่องมือครบแล้ว: ตัวต่อ LEGO จากบท 0-25 + กฎกริยาช่วยตัวแรก + do/does/did + modal มารวมเป็นตารางเดียว"
+        },
+        {
+          "type": "table",
+          "head": [
+            "กริยาช่วย",
+            "คำถัดไปต้องเป็น",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`do` / `does` / `did`",
+              "V1",
+              "`Did she leave?`"
+            ],
+            [
+              "modal (`can`, `will`, `must`, `should` …)",
+              "V1",
+              "`He should leave.`"
+            ],
+            [
+              "`have` / `has` / `had`",
+              "V3",
+              "`Has she left?`"
+            ],
+            [
+              "`be` (am/is/are/was/were/been)",
+              "V-ing (ในความหมาย \"กำลัง\")",
+              "`Is she leaving?`"
+            ]
+          ],
+          "caption": "สรุปคำสั่งของกริยาช่วยทุกชิ้น"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "หาประธาน",
+              "text": "ประธานเป็นเอกพจน์หรือพหูพจน์?"
+            },
+            {
+              "title": "หากริยาช่วยตัวแรก",
+              "text": "ถ้าไม่มีเลย และเป็นคำถาม/ปฏิเสธ → ต้องมี do / does / did"
+            },
+            {
+              "title": "เช็กว่าตัวแรกตรงกับประธานและเวลา",
+              "text": "does/has/is กับเอกพจน์, did/had/was กับอดีต"
+            },
+            {
+              "title": "เช็กทีละคู่",
+              "text": "กริยาช่วยแต่ละตัว สั่งให้คำถัดไปเป็นรูปที่ถูกไหม"
+            },
+            {
+              "title": "ถ้าเป็นคำถาม",
+              "text": "เช็กลำดับ: (Wh-) + กริยาช่วยตัวแรก + ประธาน + ส่วนที่เหลือ"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "ลองทำตัวอย่าง: `Where _____ your parents spend their holiday last year?`"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ประธาน",
+              "text": "`your parents` (พหูพจน์)"
+            },
+            {
+              "title": "เวลา",
+              "text": "`last year` → อดีต และ `spend` เป็น V1 → ไม่มีกริยาช่วยอื่น"
+            },
+            {
+              "title": "เลือก",
+              "text": "อดีต + ไม่มีกริยาช่วย → **did** → `Where did your parents spend…?`"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Did** your parents **spend** their holiday in Krabi?",
+              "th": "พ่อแม่คุณไปเที่ยวพักผ่อนที่กระบี่หรือเปล่า"
+            },
+            {
+              "en": "**Should** we **bring** our own lunch?",
+              "th": "เราควรเอาข้าวกลางวันมาเองไหม"
+            },
+            {
+              "en": "**Hasn't** the professor **marked** our papers yet?",
+              "th": "อาจารย์ยังไม่ได้ตรวจงานของเราอีกหรือ"
+            },
+            {
+              "en": "What **were** you **doing** at 10 p.m. last night?",
+              "th": "เมื่อคืนตอนสี่ทุ่มคุณกำลังทำอะไรอยู่"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ข้อสอบ KU-EPT ชอบให้หาจุดผิดในกลุ่มกริยา เช่น `Does he likes`, `can to go`, `Did they went` ให้ไล่เช็ก \"ทีละคู่\" จะเจอจุดผิดเร็วมาก",
+          "title": "ใช้ในข้อสอบ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "หาจุดผิด: `Why did the manager cancelled the meeting this morning?`",
+          "choices": [
+            "`did` ต้องเป็น `does`",
+            "`Why` ต้องเป็น `What`",
+            "ต้องสลับเป็น `the manager did`",
+            "`cancelled` ต้องเป็น `cancel`"
+          ],
+          "answer": 4,
+          "explanation": "เช็กทีละคู่: `did` เป็นกริยาช่วยที่แบกความเป็นอดีตไปแล้ว ชิ้น do สั่งให้คำถัดไปเป็น **V1** ดังนั้น `cancelled` (V2) ผิด ต้องเป็น **`cancel`** → `Why did the manager cancel the meeting this morning?`",
+          "choiceNotes": [
+            "ผิด — this morning เป็นอดีต did ถูกแล้ว",
+            "ผิด — ถามเหตุผล ใช้ Why ถูกแล้ว",
+            "ผิด — คำถามต้องมีกริยาช่วยหน้าประธาน ลำดับเดิมถูกแล้ว",
+            "ถูก — did สั่งให้คำถัดไปเป็น V1"
+          ],
+          "tip": "did + V1 เสมอ"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "**กริยาช่วยตัวแรก** = กริยาช่วยตัวซ้ายสุดในกลุ่มกริยา เป็นกุญแจของคำถามและปฏิเสธทุก tense",
+    "**ปฏิเสธ**: ใส่ `not` หลังกริยาช่วยตัวแรก; **คำถาม**: ย้ายกริยาช่วยตัวแรก (ตัวเดียว) ไปหน้าประธาน",
+    "ไม่มีกริยาช่วย (Present/Past simple) → เรียก **do / does / did** แล้วคืนกริยาหลักเป็น **V1**",
+    "be เป็นกริยาหลักไม่ต้องใช้ do: `Is she…?` ไม่ใช่ `Does she be…?`",
+    "**Wh- + กริยาช่วยตัวแรก + ประธาน + …?** ยกเว้นเมื่อ who/what เป็นประธานเอง → ไม่ใช้ do (`Who called you?`)",
+    "**modal + V1**: ไม่มี to ไม่เติม s ไม่ใช้ do; have to / need to ไม่ใช่ modal",
+    "ความหมาย: can = ได้, should = ควร, must = ต้อง/ต้องแน่ๆ, may/might = อาจจะ; **must not = ห้าม** แต่ **don't have to = ไม่จำเป็นต้อง**",
+    "ตรวจกลุ่มกริยาทีละคู่: do/modal → V1, have → V3, be → V-ing"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "รูปปฏิเสธของ `Mint is watching TV.` คือข้อใด",
+        "choices": [
+          "Mint not is watching TV.",
+          "Mint does not watching TV.",
+          "Mint is not watching TV.",
+          "Mint is watching not TV."
+        ],
+        "answer": 3,
+        "explanation": "กลุ่มกริยาคือ `is watching` กริยาช่วยตัวแรกคือ **is** → ใส่ **not หลัง is** → `Mint is not watching TV.` (ย่อ `isn't`) ไม่ต้องเรียก does เพราะมีกริยาช่วยอยู่แล้ว",
+        "choiceNotes": [
+          "ผิด — not ต้องอยู่หลังกริยาช่วย",
+          "ผิด — มี is เป็นกริยาช่วยแล้ว ไม่ต้องใช้ does",
+          "ถูก — not ตามหลัง is (กริยาช่วยตัวแรก)",
+          "ผิด — not ต้องอยู่หลังกริยาช่วยตัวแรก ไม่ใช่หลังกริยาหลัก"
+        ],
+        "tip": "not ตามหลังกริยาช่วยตัวแรก"
+      },
+      {
+        "id": "q02",
+        "prompt": "คำถามของ `The guests have arrived.` คือข้อใด",
+        "choices": [
+          "Have the guests arrived?",
+          "Do the guests have arrived?",
+          "The guests have arrived?",
+          "Have arrived the guests?"
+        ],
+        "answer": 1,
+        "explanation": "กริยาช่วยตัวแรกคือ **have** ย้ายไปไว้ **หน้าประธาน** `the guests` ส่วนกริยาหลัก `arrived` อยู่ที่เดิม → `Have the guests arrived?`",
+        "choiceNotes": [
+          "ถูก — ย้าย have ไปหน้าประธาน",
+          "ผิด — มี have เป็นกริยาช่วยแล้ว ไม่ต้องใช้ do",
+          "ผิด — ภาษาเขียนต้องสลับกริยาช่วยกับประธาน",
+          "ผิด — ย้ายได้แค่กริยาช่วยตัวแรก ไม่ย้ายกริยาหลัก"
+        ],
+        "tip": "คำถาม = ย้ายกริยาช่วยตัวแรกไปหน้าประธาน"
+      },
+      {
+        "id": "q03",
+        "prompt": "คำถามของ `Ben plays the guitar.` คือข้อใด",
+        "choices": [
+          "Does Ben plays the guitar?",
+          "Plays Ben the guitar?",
+          "Do Ben play the guitar?",
+          "Does Ben play the guitar?"
+        ],
+        "answer": 4,
+        "explanation": "`plays` เป็น Present simple **ไม่มีกริยาช่วย** จึงเรียก **does** (ประธานเอกพจน์) มาไว้หน้าประธาน แล้ว **คืนกริยาหลักเป็น V1** → `Does Ben play the guitar?`",
+        "choiceNotes": [
+          "ผิด — does รับ -s ไปแล้ว กริยาหลักต้องเป็น V1",
+          "ผิด — ย้ายกริยาหลักไม่ได้ ต้องเรียก do มาช่วย",
+          "ผิด — Ben เป็นเอกพจน์ ต้องใช้ does",
+          "ถูก — ไม่มีกริยาช่วย → does + V1"
+        ],
+        "tip": "ไม่มีกริยาช่วย → do/does/did + V1"
+      },
+      {
+        "id": "q04",
+        "prompt": "ข้อใดถูกต้อง",
+        "choices": [
+          "Did you saw the news this morning?",
+          "Did you seen the news this morning?",
+          "You did see the news this morning?",
+          "Did you see the news this morning?"
+        ],
+        "answer": 4,
+        "explanation": "**did** แบกความเป็นอดีตไปแล้ว กริยาหลักจึงต้องกลับเป็น **V1** → `see` ไม่ใช่ saw หรือ seen และในคำถาม did ต้องอยู่หน้าประธาน",
+        "choiceNotes": [
+          "ผิด — หลัง did ต้องเป็น V1",
+          "ผิด — หลัง did ต้องเป็น V1 ไม่ใช่ V3",
+          "ผิด — คำถามต้องย้าย did ไปหน้าประธาน",
+          "ถูก — did + V1"
+        ],
+        "tip": "did + V1 เสมอ"
+      },
+      {
+        "id": "q05",
+        "prompt": "`My roommate doesn't _____ horror films.`",
+        "choices": [
+          "enjoys",
+          "enjoyed",
+          "enjoy",
+          "enjoying"
+        ],
+        "answer": 3,
+        "explanation": "`doesn't` = does + not ชิ้น do **สั่งให้คำถัดไปเป็น V1** และ -s ของประธานเอกพจน์ถูกเติมที่ does ไปแล้ว → `doesn't enjoy`",
+        "choiceNotes": [
+          "ผิด — does รับ -s ไปแล้ว ไม่ต้องเติมซ้ำ",
+          "ผิด — หลัง doesn't ต้องเป็น V1",
+          "ถูก — doesn't + V1",
+          "ผิด — V-ing ตามหลัง be ไม่ใช่ do"
+        ],
+        "tip": "doesn't + V1 (ห้ามเติม s ซ้ำ)"
+      },
+      {
+        "id": "q06",
+        "prompt": "`_____ your grandparents live in the countryside?`",
+        "choices": [
+          "Does",
+          "Do",
+          "Are",
+          "Have"
+        ],
+        "answer": 2,
+        "explanation": "มีกริยาหลัก `live` (V1) ไม่มีกริยาช่วย จึงต้องเรียก do มา ประธาน `your grandparents` เป็น **พหูพจน์** → **Do**\nใช้ Are หรือ Have ไม่ได้ เพราะ be สั่ง V-ing และ have สั่ง V3",
+        "choiceNotes": [
+          "ผิด — your grandparents เป็นพหูพจน์ ต้องใช้ do",
+          "ถูก — ไม่มีกริยาช่วย ประธานพหูพจน์ → Do",
+          "ผิด — are + live (V1) ผิดรูป ถ้าใช้ are ต้องเป็น living",
+          "ผิด — have ต้องตามด้วย V3 ไม่ใช่ live (V1)"
+        ],
+        "tip": "พหูพจน์ → Do / เอกพจน์ → Does"
+      },
+      {
+        "id": "q07",
+        "prompt": "`_____ it raining when you left the office?`",
+        "choices": [
+          "Was",
+          "Did",
+          "Were",
+          "Does"
+        ],
+        "answer": 1,
+        "explanation": "มี `raining` (V-ing) แปลว่าชิ้นก่อนหน้าต้องเป็น **be** และ `left` บอกว่าเป็น **อดีต** ประธาน `it` → **was** → `Was it raining…?` (Past continuous)",
+        "choiceNotes": [
+          "ถูก — Past continuous: was + V-ing, ประธาน it",
+          "ผิด — did ต้องตามด้วย V1 ไม่ใช่ raining",
+          "ผิด — ประธาน it ใช้ was",
+          "ผิด — เป็นเรื่องในอดีต (left) และ does ต้องตามด้วย V1"
+        ],
+        "tip": "เห็น V-ing → กริยาช่วยต้องเป็น be"
+      },
+      {
+        "id": "q08",
+        "prompt": "คำถามของ `Nida has been learning Japanese for two years.` คือข้อใด",
+        "choices": [
+          "Has Nida been learning Japanese for two years?",
+          "Has been Nida learning Japanese for two years?",
+          "Does Nida has been learning Japanese for two years?",
+          "Is Nida been learning Japanese for two years?"
+        ],
+        "answer": 1,
+        "explanation": "กลุ่มกริยา `has been learning` กริยาช่วยตัวแรกคือ **has** ย้ายเฉพาะ has ไปหน้าประธาน ส่วน `been learning` อยู่ที่เดิม → `Has Nida been learning…?`",
+        "choiceNotes": [
+          "ถูก — ย้าย has ตัวเดียว",
+          "ผิด — ย้ายได้เฉพาะกริยาช่วยตัวแรก",
+          "ผิด — มีกริยาช่วยแล้ว ไม่ใช้ does",
+          "ผิด — กริยาช่วยตัวแรกคือ has ไม่ใช่ is"
+        ],
+        "tip": "ย้ายตัวแรกตัวเดียว ที่เหลืออยู่กับที่"
+      },
+      {
+        "id": "q09",
+        "prompt": "รูปปฏิเสธของ `We will have moved by June.` คือข้อใด",
+        "choices": [
+          "We will haven't moved by June.",
+          "We won't have moved by June.",
+          "We don't will have moved by June.",
+          "We willn't have moved by June."
+        ],
+        "answer": 2,
+        "explanation": "กริยาช่วยตัวแรกคือ **will** ใส่ not หลัง will → `will not have moved` ย่อเป็น **won't** (ไม่มีรูป willn't)",
+        "choiceNotes": [
+          "ผิด — not ต้องตามหลัง will (ตัวแรก)",
+          "ถูก — won't = will not ตามหลังกริยาช่วยตัวแรก",
+          "ผิด — ไม่ใช้ do กับ modal",
+          "ผิด — will not ย่อเป็น won't"
+        ],
+        "tip": "will not = won't"
+      },
+      {
+        "id": "q10",
+        "prompt": "`Pim can _____ three musical instruments.`",
+        "choices": [
+          "plays",
+          "to play",
+          "playing",
+          "play"
+        ],
+        "answer": 4,
+        "explanation": "**modal + V1** เสมอ: `can` เป็น modal จึงตามด้วย V1 เปลือยๆ → `play` ไม่เติม s แม้ประธาน Pim เป็นเอกพจน์ และไม่มี to",
+        "choiceNotes": [
+          "ผิด — หลัง modal ไม่เติม s",
+          "ผิด — หลัง modal ไม่มี to",
+          "ผิด — หลัง modal ต้องเป็น V1",
+          "ถูก — can + V1"
+        ],
+        "tip": "modal → V1"
+      },
+      {
+        "id": "q11",
+        "prompt": "ข้อใดถูกต้อง",
+        "choices": [
+          "Every visitor musts sign the book.",
+          "Every visitor must sign the book.",
+          "Every visitor must to sign the book.",
+          "Every visitor must signs the book."
+        ],
+        "answer": 2,
+        "explanation": "แม้ประธาน `Every visitor` เป็นเอกพจน์ แต่ **modal ไม่เติม s** และกริยาหลักหลัง modal ต้องเป็น **V1** ไม่มี to → `must sign`",
+        "choiceNotes": [
+          "ผิด — modal ไม่เติม s",
+          "ถูก — must + V1",
+          "ผิด — ไม่มี to หลัง must",
+          "ผิด — หลัง modal ต้องเป็น V1"
+        ],
+        "tip": "modal ไม่เคยเติม s"
+      },
+      {
+        "id": "q12",
+        "prompt": "ข้อใดอธิบาย **modal** (เช่น can, should, might) ได้ถูกต้อง",
+        "choices": [
+          "ต้องตามด้วย to + V1 เสมอ",
+          "ต้องเติม s เมื่อประธานเป็นเอกพจน์",
+          "เป็นกริยาช่วยที่ตามด้วย V1 และทำคำถามได้เองโดยไม่ต้องใช้ do",
+          "ต้องใช้ do/does ในประโยคคำถาม"
+        ],
+        "answer": 3,
+        "explanation": "**modal** เป็นกริยาช่วยพิเศษ กฎ 3 ข้อ: ตามด้วย **V1** (ไม่มี to), **ไม่เติม s**, และ **ไม่ใช้ do** ในคำถามหรือปฏิเสธ เพราะตัวมันเองเป็นกริยาช่วยตัวแรก เช่น `Can you…?` `She shouldn't…`",
+        "choiceNotes": [
+          "ผิด — หลัง modal ไม่มี to",
+          "ผิด — modal ไม่เติม s",
+          "ถูก — modal เป็นกริยาช่วยตัวแรกอยู่แล้ว",
+          "ผิด — modal ย้ายไปหน้าประธานเองได้"
+        ],
+        "tip": "modal = กริยาช่วยตัวแรกในตัว"
+      },
+      {
+        "id": "q13",
+        "prompt": "นักเรียนอยากขออนุญาตครูอย่างสุภาพว่า \"ขอออกไปข้างนอกได้ไหมครับ\" ควรใช้ข้อใด",
+        "choices": [
+          "May I go outside?",
+          "Must I go outside?",
+          "Should I going outside?",
+          "Do I may go outside?"
+        ],
+        "answer": 1,
+        "explanation": "การ **ขออนุญาตอย่างสุภาพ** ใช้ **May I + V1?** (หรือ Can I… แบบเป็นกันเอง) ส่วน must ถามความจำเป็น should ถามคำแนะนำ และ modal ไม่ใช้คู่กับ do",
+        "choiceNotes": [
+          "ถูก — may ใช้ขออนุญาตแบบสุภาพ/ทางการ",
+          "ผิด — must ถามว่า \"จำเป็นต้องไปไหม\" ไม่ใช่ขออนุญาต",
+          "ผิด — หลัง should ต้องเป็น V1 และ should ถามขอคำแนะนำ",
+          "ผิด — ไม่ใช้ do กับ modal"
+        ],
+        "tip": "ขออนุญาตสุภาพ → May I …?"
+      },
+      {
+        "id": "q14",
+        "prompt": "`You should get more sleep.` ผู้พูดต้องการสื่ออะไร",
+        "choices": [
+          "ออกคำสั่งตามกฎ (ต้องนอน)",
+          "ให้คำแนะนำ (ควรนอนให้มากขึ้น)",
+          "ห้ามนอน",
+          "บอกความสามารถ (นอนได้)"
+        ],
+        "answer": 2,
+        "explanation": "**should** = \"ควร\" ใช้ **ให้คำแนะนำ** ผู้ฟังจะทำหรือไม่ก็ได้ ต่างจาก **must** ที่หนักกว่า (ต้องทำ) และ **can** ที่บอกความสามารถ",
+        "choiceNotes": [
+          "ผิด — ถ้าเป็นกฎ/ความจำเป็นมาก ใช้ must",
+          "ถูก — should = ควร",
+          "ผิด — ห้ามใช้ must not",
+          "ผิด — ความสามารถใช้ can"
+        ],
+        "tip": "should = ควร (แนะนำ)"
+      },
+      {
+        "id": "q15",
+        "prompt": "`You _____ use your phone in the exam room. It's against the rules.`",
+        "choices": [
+          "don't have to",
+          "must not",
+          "must",
+          "doesn't must"
+        ],
+        "answer": 2,
+        "explanation": "`It's against the rules` = ผิดกฎ จึงต้องเป็น **ห้าม** → **must not** (mustn't)\n`don't have to` แปลว่า \"ไม่จำเป็นต้อง\" (ทำก็ได้ไม่ทำก็ได้) ไม่ตรงความหมาย",
+        "choiceNotes": [
+          "ผิด — แปลว่าไม่จำเป็นต้อง ไม่ได้ห้าม",
+          "ถูก — ผิดกฎ = ห้าม",
+          "ผิด — must = ต้องใช้ ขัดกับ against the rules",
+          "ผิด — ไม่ใช้ do กับ modal"
+        ],
+        "tip": "ผิดกฎ → must not"
+      },
+      {
+        "id": "q16",
+        "prompt": "`Tomorrow is a holiday, so the students _____ wake up early.`",
+        "choices": [
+          "don't have to",
+          "must not",
+          "doesn't have to",
+          "must"
+        ],
+        "answer": 1,
+        "explanation": "วันหยุด = **ไม่จำเป็นต้อง** ตื่นเช้า (จะตื่นก็ได้) → **don't have to** ประธาน `the students` เป็นพหูพจน์จึงใช้ don't\nส่วน `must not` แปลว่าห้าม ซึ่งไม่มีเหตุผล",
+        "choiceNotes": [
+          "ถูก — วันหยุด → ไม่จำเป็นต้องตื่นเช้า",
+          "ผิด — must not = ห้ามตื่นเช้า ไม่สมเหตุสมผล",
+          "ผิด — the students เป็นพหูพจน์ ต้องใช้ don't",
+          "ผิด — วันหยุดไม่จำเป็นต้องตื่นเช้า"
+        ],
+        "tip": "ไม่จำเป็น → don't have to"
+      },
+      {
+        "id": "q17",
+        "prompt": "A: `_____ did you move to Bangkok?` B: `In 2022.`",
+        "choices": [
+          "Where",
+          "Why",
+          "Who",
+          "When"
+        ],
+        "answer": 4,
+        "explanation": "คำตอบ `In 2022` บอก **เวลา** จึงต้องถามด้วย **When** (เมื่อไหร่) โครงสร้าง When + did + ประธาน + V1 ถูกต้อง",
+        "choiceNotes": [
+          "ผิด — คำตอบจะเป็นสถานที่",
+          "ผิด — คำตอบจะเป็นเหตุผล",
+          "ผิด — คำตอบจะเป็นคน",
+          "ถูก — คำตอบเป็นเวลา"
+        ],
+        "tip": "ดูคำตอบ แล้วเลือกคำแสดงคำถาม"
+      },
+      {
+        "id": "q18",
+        "prompt": "ข้อใดเป็นคำถามที่ถูกต้อง",
+        "choices": [
+          "Where your father works?",
+          "Where does your father works?",
+          "Where does your father work?",
+          "Where works your father?"
+        ],
+        "answer": 3,
+        "explanation": "ประโยคบอกเล่า `Your father works at a bank.` ไม่มีกริยาช่วย → เรียก **does** มาไว้หน้าประธาน คืนกริยาหลักเป็น **V1** และวาง `Where` ไว้หน้าสุด → `Where does your father work?`",
+        "choiceNotes": [
+          "ผิด — ขาดกริยาช่วยหน้าประธาน",
+          "ผิด — หลัง does ต้องเป็น V1",
+          "ถูก — Wh- + does + ประธาน + V1",
+          "ผิด — ย้ายกริยาหลักไม่ได้ ต้องใช้ does"
+        ],
+        "tip": "Wh- + กริยาช่วย + ประธาน + V1"
+      },
+      {
+        "id": "q19",
+        "prompt": "A: `Who _____ the cake?` B: `My mother made it.`",
+        "choices": [
+          "did make",
+          "made",
+          "did made",
+          "make"
+        ],
+        "answer": 2,
+        "explanation": "คำตอบ `My mother made it.` → \"ใคร\" อยู่ **ตำแหน่งประธาน** (My mother) เมื่อคำแสดงคำถามเป็นประธานเอง **ไม่ต้องสลับและไม่ใช้ did** กริยาผันตามปกติเป็น V2 → `Who made the cake?`",
+        "choiceNotes": [
+          "ผิด — เมื่อ who เป็นประธาน ไม่ต้องใช้ did",
+          "ถูก — who เป็นประธาน ไม่ใช้ did กริยาผันปกติ",
+          "ผิด — ผิดทั้งการใช้ did และรูป V2 หลัง did",
+          "ผิด — เป็นเรื่องอดีต (made it) ต้องใช้ V2"
+        ],
+        "tip": "who/what เป็นประธาน → ไม่ใช้ do/did"
+      },
+      {
+        "id": "q20",
+        "prompt": "`How long _____ you lived in this apartment?`",
+        "choices": [
+          "do",
+          "did",
+          "have",
+          "are"
+        ],
+        "answer": 3,
+        "explanation": "ดูคำที่ตามหลังประธาน: `lived` เป็น **V3** (และในประโยคนี้ไม่ใช่ V2 เพราะมีช่องให้กริยาช่วย) ชิ้นที่สั่ง V3 คือ **have** → `How long have you lived…?` ใช้ Present perfect เพราะถามช่วงเวลาที่ต่อเนื่องถึงตอนนี้",
+        "choiceNotes": [
+          "ผิด — do สั่ง V1 แต่ lived ไม่ใช่ V1",
+          "ผิด — did สั่ง V1 แต่ lived ไม่ใช่ V1",
+          "ถูก — have + lived (V3) = Present perfect",
+          "ผิด — are สั่ง V-ing แต่ lived ไม่ใช่ V-ing"
+        ],
+        "tip": "ย้อนดูรูปกริยาหลัก แล้วหาชิ้นที่สั่งรูปนั้น"
+      },
+      {
+        "id": "q21",
+        "prompt": "A: `Has Krit finished his project?` B: `Yes, he _____.`",
+        "choices": [
+          "does",
+          "is",
+          "finished",
+          "has"
+        ],
+        "answer": 4,
+        "explanation": "**คำตอบสั้น** = Yes/No + ประธาน + **กริยาช่วยตัวเดียวกับที่ถาม** คำถามขึ้นต้นด้วย `Has` จึงตอบ `Yes, he has.` / `No, he hasn't.`",
+        "choiceNotes": [
+          "ผิด — คำถามใช้ has ไม่ใช่ does",
+          "ผิด — คำถามใช้ has ไม่ใช่ is",
+          "ผิด — คำตอบสั้นใช้กริยาช่วย ไม่ใช้กริยาหลัก",
+          "ถูก — คำตอบสั้นใช้กริยาช่วยตัวเดียวกับที่ถาม"
+        ],
+        "tip": "ถามด้วยตัวไหน ตอบด้วยตัวนั้น"
+      },
+      {
+        "id": "q22",
+        "prompt": "`_____ your best friend a university student?`",
+        "choices": [
+          "Is",
+          "Does",
+          "Do",
+          "Has"
+        ],
+        "answer": 1,
+        "explanation": "ประโยคบอกเล่าคือ `Your best friend is a university student.` กริยาหลักคือ **be** ซึ่งเป็นข้อยกเว้น **ไม่ต้องใช้ do** ย้าย be ไปหน้าประธานได้เลย → `Is your best friend…?`",
+        "choiceNotes": [
+          "ถูก — be เป็นกริยาหลัก ย้าย be ได้เลย",
+          "ผิด — be เป็นกริยาหลักไม่ใช้ does",
+          "ผิด — be เป็นกริยาหลักไม่ใช้ do และประธานเป็นเอกพจน์",
+          "ผิด — has ต้องตามด้วย V3 หรือแปลว่ามี ซึ่งไม่เข้ากับประโยค"
+        ],
+        "tip": "be เป็นกริยาหลัก → ย้าย be ไม่ใช้ do"
+      },
+      {
+        "id": "q23",
+        "prompt": "หาจุดผิดและเลือกประโยคที่แก้แล้วถูกต้อง: `Why she is crying?`",
+        "choices": [
+          "Why does she crying?",
+          "Why she crying?",
+          "Why is she crying?",
+          "Why is crying she?"
+        ],
+        "answer": 3,
+        "explanation": "คำถาม Wh- ต้องเรียงเป็น **Wh- + กริยาช่วยตัวแรก + ประธาน + ส่วนที่เหลือ** กริยาช่วยตัวแรกคือ `is` จึงต้องย้ายไปหน้า `she` → `Why is she crying?`",
+        "choiceNotes": [
+          "ผิด — crying ต้องใช้กับ be ไม่ใช่ does",
+          "ผิด — ขาดกริยาช่วย",
+          "ถูก — Wh- + กริยาช่วยตัวแรก + ประธาน",
+          "ผิด — ย้ายได้แค่กริยาช่วยตัวแรก ไม่ย้ายกริยาหลัก"
+        ],
+        "tip": "Wh- แล้วตามด้วยกริยาช่วยทันที"
+      },
+      {
+        "id": "q24",
+        "prompt": "`Bring a jacket. It _____ get cold tonight.`",
+        "choices": [
+          "might",
+          "might to",
+          "mights",
+          "is might"
+        ],
+        "answer": 1,
+        "explanation": "ผู้พูดไม่แน่ใจว่าคืนนี้จะหนาวไหม จึงใช้ **might** (อาจจะ) และ modal ต้องตามด้วย **V1** → `might get` ไม่มี to ไม่เติม s และไม่ซ้อนกับ be",
+        "choiceNotes": [
+          "ถูก — might + V1 = อาจจะ",
+          "ผิด — หลัง modal ไม่มี to",
+          "ผิด — modal ไม่เติม s",
+          "ผิด — modal ใช้ซ้อนกับ is ไม่ได้"
+        ],
+        "tip": "อาจจะ → may / might + V1"
+      },
+      {
+        "id": "q25",
+        "prompt": "ในประโยค `The results will have been announced by Friday.` ถ้าจะทำเป็นคำถาม ต้องย้ายคำใด",
+        "choices": [
+          "have",
+          "been",
+          "announced",
+          "will"
+        ],
+        "answer": 4,
+        "explanation": "กลุ่มกริยามีกริยาช่วย 3 ตัว (will, have, been) **ตัวแรก (ซ้ายสุด)** คือ **will** จึงย้าย will ตัวเดียวไปหน้าประธาน → `Will the results have been announced by Friday?`",
+        "choiceNotes": [
+          "ผิด — have เป็นกริยาช่วยตัวที่สอง",
+          "ผิด — been เป็นกริยาช่วยตัวที่สาม",
+          "ผิด — announced เป็นกริยาหลัก ย้ายไม่ได้",
+          "ถูก — กริยาช่วยตัวแรก (ซ้ายสุด)"
+        ],
+        "tip": "กลุ่มยาวแค่ไหนก็ย้ายตัวแรกตัวเดียว"
+      },
+      {
+        "id": "q26",
+        "prompt": "ข้อใดเป็นคำถามที่ถูกต้อง",
+        "choices": [
+          "What did happen after the class?",
+          "What did happened after the class?",
+          "What happen after the class?",
+          "What happened after the class?"
+        ],
+        "answer": 4,
+        "explanation": "\"อะไรเกิดขึ้น\" → `what` คือ **สิ่งที่เกิดขึ้น = ประธาน** เมื่อคำแสดงคำถามเป็นประธานเอง **ไม่ใช้ do/did** กริยาผันตามปกติ (อดีต → V2) → `What happened…?`",
+        "choiceNotes": [
+          "ผิด — เมื่อ what เป็นประธาน ไม่ต้องใช้ did",
+          "ผิด — ไม่ใช้ did และหลัง did ต้องเป็น V1",
+          "ผิด — เป็นอดีต ต้องใช้ V2 happened",
+          "ถูก — what เป็นประธาน ไม่ใช้ did"
+        ],
+        "tip": "ถามหาประธาน → Wh- + กริยาผันปกติ"
+      },
+      {
+        "id": "q27",
+        "prompt": "ประโยค `She has to finish the report today.` ทำเป็นคำถามได้อย่างไร",
+        "choices": [
+          "Has she have to finish the report today?",
+          "Does she has to finish the report today?",
+          "Does she have to finish the report today?",
+          "Must she to finish the report today?"
+        ],
+        "answer": 3,
+        "explanation": "`have to` (ต้อง) **ไม่ใช่ modal** แต่เป็นกริยาหลักธรรมดา จึงทำคำถามด้วย **does** (ประธานเอกพจน์) และคืน has เป็น **V1 = have** → `Does she have to finish…?`",
+        "choiceNotes": [
+          "ผิด — have to ไม่ใช่กริยาช่วย ย้าย has ไปหน้าประธานไม่ได้ และมี have ซ้อนเกิน",
+          "ผิด — หลัง does ต้องเป็น V1 คือ have",
+          "ถูก — have to ไม่ใช่ modal ใช้ does + V1",
+          "ผิด — หลัง must ไม่มี to"
+        ],
+        "tip": "have to ใช้ do/does/did เหมือนกริยาทั่วไป"
+      },
+      {
+        "id": "q28",
+        "prompt": "รูปปฏิเสธของ `The teacher told us the answer.` คือข้อใด",
+        "choices": [
+          "The teacher didn't told us the answer.",
+          "The teacher didn't tell us the answer.",
+          "The teacher not told us the answer.",
+          "The teacher doesn't tell us the answer."
+        ],
+        "answer": 2,
+        "explanation": "`told` เป็น Past simple **ไม่มีกริยาช่วย** จึงเรียก **did** มารับ not แล้วคืนกริยาหลักเป็น **V1** (`tell`) → `didn't tell` ส่วน doesn't เปลี่ยนเวลาเป็นปัจจุบัน ซึ่งผิดความหมาย",
+        "choiceNotes": [
+          "ผิด — หลัง didn't ต้องเป็น V1",
+          "ถูก — didn't + V1",
+          "ผิด — ต้องมีกริยาช่วย (did) มารับ not",
+          "ผิด — ประโยคเดิมเป็นอดีต ต้องใช้ did"
+        ],
+        "tip": "อดีตไม่มีกริยาช่วย → didn't + V1"
+      },
+      {
+        "id": "q29",
+        "prompt": "`Could you _____ me carry these boxes?`",
+        "choices": [
+          "help",
+          "helping",
+          "to help",
+          "helps"
+        ],
+        "answer": 1,
+        "explanation": "`Could you…?` เป็นการขอร้องอย่างสุภาพ `could` เป็น modal จึงตามด้วย **V1** → `help` (ไม่มี to ไม่เติม s ไม่ใช่ -ing)",
+        "choiceNotes": [
+          "ถูก — could + V1",
+          "ผิด — หลัง modal ต้องเป็น V1",
+          "ผิด — หลัง modal ไม่มี to",
+          "ผิด — หลัง modal ไม่เติม s"
+        ],
+        "tip": "Could you + V1? = ช่วย…หน่อยได้ไหม"
+      },
+      {
+        "id": "q30",
+        "prompt": "ข้อใดถูกต้อง",
+        "choices": [
+          "Did you ever been to Phuket?",
+          "Have you ever been to Phuket?",
+          "Have you ever went to Phuket?",
+          "Do you ever been to Phuket?"
+        ],
+        "answer": 2,
+        "explanation": "ถามประสบการณ์ใช้ **Present perfect**: ย้าย **have** ไปหน้าประธาน แล้วตามด้วย **V3** → `Have you ever been…?` ข้ออื่นผิดเพราะคู่กริยาช่วยกับรูปกริยาไม่ตรงกัน (did/do → V1, have → V3)",
+        "choiceNotes": [
+          "ผิด — หลัง did ต้องเป็น V1",
+          "ถูก — Have + ประธาน + ever + V3",
+          "ผิด — หลัง have ต้องเป็น V3 ไม่ใช่ V2",
+          "ผิด — do สั่ง V1 แต่ been เป็น V3"
+        ],
+        "tip": "เช็กทีละคู่: do→V1, have→V3"
+      }
+    ]
+  }
+}

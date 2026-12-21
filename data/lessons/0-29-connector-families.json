@@ -1,0 +1,1809 @@
+{
+  "id": "0-29",
+  "part": "0",
+  "unit": "ประโยคยาว",
+  "order": 29,
+  "title": "คำเชื่อม 3 ตระกูล: and / although / despite",
+  "titleEn": "Three Families of Connectors",
+  "summary": "แยกคำเชื่อมตามสิ่งที่ตามหลัง: and/but, although/because, despite/because of และ however",
+  "minutes": 30,
+  "goals": [
+    "แยกคำเชื่อมได้ว่าอยู่ตระกูล and, although, despite หรือกลุ่ม however",
+    "บอกได้ว่าหลังคำเชื่อมแต่ละตระกูลต้องตามด้วยอนุประโยคหรือคำนาม",
+    "หลีกเลี่ยงคำเชื่อมซ้อนแบบ \"แม้ว่า...แต่\" และ comma splice กับ however",
+    "เลือกคำเชื่อมในข้อเติมคำด้วย 3 ขั้น: ดูของที่ตามมา ตำแหน่ง แล้วความหมาย"
+  ],
+  "sections": [
+    {
+      "id": "same-meaning-different-grammar",
+      "title": "ปัญหา: ความหมายเดียวกัน แต่ใช้คนละแบบ",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยพูดว่า \"**แม้ว่า**ฝนจะตก เราก็ยังไปเที่ยว\" หรือ \"**แม้**ฝนตก เราก็ไป\" ก็ได้ คำว่า \"แม้\" จะตามด้วยอะไรก็ไม่ผิด"
+        },
+        {
+          "type": "p",
+          "text": "แต่ภาษาอังกฤษมีคำที่แปลว่า \"แม้ว่า / แต่\" หลายคำ และ**แต่ละคำมีกฎไวยากรณ์ไม่เหมือนกัน** ลองดู 4 ประโยคที่ความหมายเกือบเหมือนกันทุกประโยค:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "It rained, **but** we went out.",
+              "th": "ฝนตก แต่เราก็ออกไปข้างนอก",
+              "note": "but อยู่กลาง เชื่อม 2 ประโยคที่เท่ากัน"
+            },
+            {
+              "en": "**Although** it rained, we went out.",
+              "th": "แม้ว่าฝนตก เราก็ออกไปข้างนอก",
+              "note": "although ตามด้วย ประธาน + กริยาแท้ (it rained)"
+            },
+            {
+              "en": "**Despite** the rain, we went out.",
+              "th": "แม้จะมีฝน เราก็ออกไปข้างนอก",
+              "note": "despite ตามด้วยคำนาม (the rain) เท่านั้น"
+            },
+            {
+              "en": "It rained. **However**, we went out.",
+              "th": "ฝนตก อย่างไรก็ตาม เราก็ออกไปข้างนอก",
+              "note": "however อยู่หลังจุด แล้วตามด้วย comma"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "ภาษาไทยดูแค่**ความหมาย** แต่ภาษาอังกฤษต้องดู**ว่าคำเชื่อมตามด้วยอะไร** และ**วางตรงไหน** ด้วย ถ้าเลือกผิดตระกูล ประโยคจะผิดไวยากรณ์ทันที แม้ความหมายจะถูก",
+          "title": "ต่างจากภาษาไทยตรงไหน"
+        },
+        {
+          "type": "p",
+          "text": "ก่อนไปต่อ ทบทวนศัพท์ 3 คำจากบท 0-27 และ 0-28 ก่อน:"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Clause",
+              "th": "อนุประโยค",
+              "meaning": "กลุ่มคำที่มี **ประธาน + กริยาแท้** (กริยาที่บอกเวลาได้)",
+              "example": "`it rained`, `she is tired`"
+            },
+            {
+              "term": "Phrase",
+              "th": "วลี",
+              "meaning": "กลุ่มคำที่**ไม่มี**ประธาน + กริยาแท้ครบคู่",
+              "example": "`the rain`, `after lunch`"
+            },
+            {
+              "term": "Connector",
+              "th": "คำเชื่อม",
+              "meaning": "คำที่บอกว่าความคิด 2 อย่างสัมพันธ์กันแบบไหน เช่น เพิ่ม ขัดแย้ง เหตุ ผล",
+              "example": "`and`, `although`, `however`"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "ตระกูล",
+            "ตัวอย่าง",
+            "ตามด้วยอะไร",
+            "วางตรงไหน"
+          ],
+          "rows": [
+            [
+              "1. ตระกูล `and` (เชื่อมเท่ากัน)",
+              "`and` `but` `or` `so`",
+              "อนุประโยค (ประธาน + กริยาแท้)",
+              "กลางประโยคเท่านั้น"
+            ],
+            [
+              "2. ตระกูล `although` (นำอนุประโยค)",
+              "`although` `because` `when` `if`",
+              "อนุประโยค (ประธาน + กริยาแท้)",
+              "หน้าหรือกลางก็ได้"
+            ],
+            [
+              "3. ตระกูล `despite` (บุพบท)",
+              "`despite` `because of` `during`",
+              "คำนาม / นามวลี / V-ing",
+              "หน้าหรือกลางก็ได้"
+            ],
+            [
+              "พิเศษ: กลุ่ม `however`",
+              "`however` `therefore`",
+              "อนุประโยค แต่ต้องมี . หรือ ; ข้างหน้า",
+              "ต้นประโยคใหม่ (หรือหลัง ;)"
+            ]
+          ],
+          "caption": "ภาพรวมทั้งบท"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "คำถามแรกเสมอ: **หลังคำเชื่อมมี ประธาน + กริยาแท้ ไหม?**\nมี → ตระกูล 1, 2 หรือกลุ่ม however\nไม่มี (มีแค่คำนาม) → ตระกูล 3 (despite)",
+          "title": "จำประโยคนี้ไว้"
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "ใน `Despite the rain, we went out.` คำว่า `the rain` คืออะไร",
+          "choices": [
+            "นามวลี (ไม่มีกริยาแท้)",
+            "อนุประโยค (มีประธาน + กริยาแท้)",
+            "กริยาแท้",
+            "คำเชื่อม"
+          ],
+          "answer": 1,
+          "explanation": "`the rain` = คำนำหน้านาม `the` + คำนาม `rain` ไม่มีกริยาแท้เลย จึงเป็น**นามวลี** (วลีที่มีคำนามเป็นหัว)\nนี่คือเหตุผลที่ต้องใช้ `despite` ซึ่งตามด้วยคำนาม ถ้าเป็นอนุประโยค `it rained` ต้องใช้ `although` แทน",
+          "choiceNotes": [
+            "ถูก — ไม่มีกริยาแท้ เป็นแค่คำนามกับ the",
+            "ผิด — อนุประโยคต้องมีประธาน + กริยาแท้ เช่น `it rained`",
+            "ผิด — `rain` ในที่นี้อยู่หลัง the จึงเป็นคำนาม ไม่ใช่กริยา",
+            "ผิด — คำเชื่อมคือ `despite` ไม่ใช่ `the rain`"
+          ],
+          "tip": "ใส่ the ข้างหน้าได้ = คำนาม"
+        }
+      ]
+    },
+    {
+      "id": "family-and",
+      "title": "ตระกูล 1: and / but / or / so เชื่อม 2 ส่วนที่เท่ากัน",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองนึกถึง**ตาชั่ง 2 ข้าง** ที่หนักเท่ากัน ตระกูลนี้เชื่อม 2 อนุประโยคที่**แต่ละข้างอยู่ลำพังเป็นประโยคได้**"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "studied",
+              "role": "V"
+            },
+            {
+              "text": "hard",
+              "role": "M"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "but",
+              "role": "x",
+              "label": "คำเชื่อม"
+            },
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "failed",
+              "role": "V"
+            },
+            {
+              "text": "the test",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ฉันอ่านหนังสือหนัก แต่สอบตก",
+          "note": "ข้างซ้าย `I studied hard.` จบได้เอง ข้างขวา `I failed the test.` ก็จบได้เอง — เท่ากัน"
+        },
+        {
+          "type": "table",
+          "head": [
+            "คำ",
+            "ความหมาย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`and`",
+              "และ (เพิ่มข้อมูล)",
+              "`She cooked, and he washed the dishes.`"
+            ],
+            [
+              "`but` / `yet`",
+              "แต่ (ขัดแย้ง)",
+              "`The room is small, but it is clean.`"
+            ],
+            [
+              "`or`",
+              "หรือ (ให้เลือก)",
+              "`You can walk, or you can take a bus.`"
+            ],
+            [
+              "`so`",
+              "ดังนั้น (บอก**ผล**)",
+              "`It was late, so we went home.`"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My phone was dead, **so** I couldn't call you.",
+              "th": "โทรศัพท์แบตหมด ฉันเลยโทรหาคุณไม่ได้",
+              "note": "so ตามด้วยผล"
+            },
+            {
+              "en": "The test was long, **but** it wasn't difficult.",
+              "th": "ข้อสอบยาว แต่ไม่ยาก",
+              "note": null
+            },
+            {
+              "en": "We can meet today, **or** we can meet tomorrow.",
+              "th": "เราเจอกันวันนี้ หรือพรุ่งนี้ก็ได้",
+              "note": null
+            },
+            {
+              "en": "Tom likes coffee, **and** his sister likes tea.",
+              "th": "ทอมชอบกาแฟ และน้องสาวของเขาชอบชา",
+              "note": null
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ถ้าเชื่อม 2 อนุประโยคเต็มๆ ให้ใส่ **comma หน้าคำเชื่อม** (`..., but ...`) ตามที่เรียนในบท 0-28 แต่ถ้าเชื่อมแค่คำ 2 คำ เช่น `tea and coffee` ไม่ต้องใส่",
+          "title": "comma"
+        },
+        {
+          "type": "p",
+          "text": "**ข้อสำคัญ:** ตระกูลนี้ต้องอยู่**ตรงกลาง**ระหว่าง 2 ข้างเสมอ ย้ายไปไว้หน้าสุดไม่ได้"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "❌ **So** it was late, we went home.",
+              "th": "ผิด — so ย้ายไปหน้าประโยคไม่ได้",
+              "note": null
+            },
+            {
+              "en": "✅ It was late, **so** we went home.",
+              "th": "ดึกแล้ว เราจึงกลับบ้าน",
+              "note": null
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "เติมคำ: `The bus didn't come, _____ we took a taxi.`",
+          "choices": [
+            "because",
+            "so",
+            "despite",
+            "however"
+          ],
+          "answer": 2,
+          "explanation": "ประโยคแรก \"รถเมล์ไม่มา\" เป็น**เหตุ** ประโยคหลัง \"เรานั่งแท็กซี่\" เป็น**ผล** และช่องว่างอยู่หลัง comma กลาง 2 อนุประโยคที่เท่ากัน จึงใช้ `so` (ตระกูล 1 บอกผล)",
+          "choiceNotes": [
+            "ผิด — because ตามด้วย**เหตุ** แต่ `we took a taxi` เป็นผล ความหมายกลับด้าน",
+            "ถูก — บอกผล และเชื่อม 2 อนุประโยคเท่ากัน",
+            "ผิด — despite ต้องตามด้วยคำนาม แต่ `we took a taxi` เป็นอนุประโยค",
+            "ผิด — however ใช้หลัง comma ตรงนี้ไม่ได้ (comma splice)"
+          ],
+          "tip": "so = ดังนั้น ตามด้วยผล"
+        }
+      ]
+    },
+    {
+      "id": "family-although",
+      "title": "ตระกูล 2: although / because / when / if นำอนุประโยคที่ต้องพึ่งคนอื่น",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ถ้ามีคนพูดกับเราว่า \"**ถ้าพรุ่งนี้ฝนตก...**\" แล้วหยุด เราจะรอฟังต่อใช่ไหม? เพราะประโยคยัง**ไม่จบ**"
+        },
+        {
+          "type": "p",
+          "text": "คำตระกูลนี้ทำแบบเดียวกัน: พอใส่หน้าอนุประโยค อนุประโยคนั้นจะ**ยังไม่จบ ต้องพึ่งประโยคหลัก**"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Dependent clause",
+              "th": "อนุประโยคที่ต้องพึ่ง",
+              "meaning": "อนุประโยคที่ขึ้นต้นด้วยคำตระกูลนี้ อยู่ลำพังไม่ได้ (เรียนแล้วในบท 0-27)",
+              "example": "`because I was tired`"
+            },
+            {
+              "term": "Main clause",
+              "th": "ประโยคหลัก",
+              "meaning": "อนุประโยคที่อยู่ลำพังได้ เป็นแกนของประโยค",
+              "example": "`I went to bed early`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Because",
+              "role": "x",
+              "label": "คำเชื่อม"
+            },
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "was",
+              "role": "V"
+            },
+            {
+              "text": "tired",
+              "role": "C"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "went",
+              "role": "V"
+            },
+            {
+              "text": "to bed",
+              "role": "M"
+            },
+            {
+              "text": "early",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เพราะฉันเหนื่อย ฉันจึงเข้านอนเร็ว",
+          "note": "ส่วนแรก (because...) พึ่งประโยคหลัก `I went to bed early` ที่อยู่หลัง comma"
+        },
+        {
+          "type": "table",
+          "head": [
+            "คำ",
+            "ความหมาย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`although` / `though` / `even though`",
+              "แม้ว่า",
+              "`Although he is rich, he lives simply.`"
+            ],
+            [
+              "`because` / `since` / `as`",
+              "เพราะ (ตามด้วย**เหตุ**)",
+              "`I stayed home because I was sick.`"
+            ],
+            [
+              "`when` / `while` / `before` / `after` / `until`",
+              "เมื่อ / ขณะที่ / ก่อน / หลัง / จนกระทั่ง",
+              "`Call me when you arrive.`"
+            ],
+            [
+              "`if` / `unless`",
+              "ถ้า / ถ้าไม่",
+              "`You will fail unless you study.`"
+            ],
+            [
+              "`while` / `whereas`",
+              "ในขณะที่ (เปรียบเทียบความต่าง)",
+              "`I like tea, while my brother likes coffee.`"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**วางได้ 2 ที่** และความหมายไม่เปลี่ยน:"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ไว้หน้า (ต้องมี comma)",
+              "text": "`If it rains, we will stay home.`"
+            },
+            {
+              "label": "ไว้หลัง (ปกติไม่ต้องมี comma)",
+              "text": "`We will stay home if it rains.`"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Although** the hotel was cheap, it was very comfortable.",
+              "th": "แม้ว่าโรงแรมจะถูก แต่ก็สบายมาก",
+              "note": null
+            },
+            {
+              "en": "She wears glasses **when** she reads.",
+              "th": "เธอใส่แว่นเวลาอ่านหนังสือ",
+              "note": null
+            },
+            {
+              "en": "**Unless** you leave now, you will be late.",
+              "th": "ถ้าไม่ออกตอนนี้ คุณจะไปสาย",
+              "note": "unless = if ... not"
+            },
+            {
+              "en": "I waited **until** the shop opened.",
+              "th": "ฉันรอจนร้านเปิด",
+              "note": null
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "อนุประโยคที่ขึ้นต้นด้วยตระกูลนี้ **อยู่ลำพังเป็นประโยคไม่ได้**\n❌ `Because I was tired.` (ยังไม่จบ — เพราะเหนื่อย แล้วยังไง?)\n✅ `I went to bed because I was tired.`",
+          "title": "ประโยคไม่ครบ (fragment)"
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "ข้อใดเป็นประโยคที่**สมบูรณ์**",
+          "choices": [
+            "When the movie ended.",
+            "Because everyone clapped.",
+            "When the movie ended, everyone clapped.",
+            "Although the movie was long."
+          ],
+          "answer": 3,
+          "explanation": "อนุประโยคที่ขึ้นต้นด้วย `when` `because` `although` ต้องพึ่งประโยคหลักเสมอ\nข้อที่ถูกมีทั้งส่วนที่พึ่ง (`When the movie ended`) และประโยคหลัก (`everyone clapped`) จึงสมบูรณ์ ส่วนข้ออื่นมีแค่ส่วนที่พึ่ง ยังไม่จบ",
+          "choiceNotes": [
+            "ผิด — มีแค่ส่วน when ยังไม่บอกว่าเกิดอะไร",
+            "ผิด — มีแค่ส่วน because อยู่ลำพังไม่ได้",
+            "ถูก — มีประโยคหลัก `everyone clapped` ครบ",
+            "ผิด — มีแค่ส่วน although อยู่ลำพังไม่ได้"
+          ],
+          "tip": "ขึ้นต้นด้วย when/because/although → ต้องมีอีกครึ่งหนึ่ง"
+        }
+      ]
+    },
+    {
+      "id": "no-double-connectors",
+      "title": "กับดักคนไทย: \"แม้ว่า...แต่...\" ใช้คำเชื่อมซ้อน 2 ตัว",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยชอบพูดคำเชื่อมเป็นคู่: \"**แม้ว่า**เขาจะรวย **แต่**เขาก็ใช้ชีวิตเรียบง่าย\" หรือ \"**เพราะ**ฝนตก **จึง**ไม่ได้ไป\" ฟังดูเป็นธรรมชาติมาก"
+        },
+        {
+          "type": "p",
+          "text": "แต่ภาษาอังกฤษ **1 จุดเชื่อม ใช้คำเชื่อมแค่ 1 ตัว** ถ้าใส่ทั้ง `although` และ `but` เท่ากับเชื่อม 2 ครั้ง ซึ่งผิด"
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "แม้ว่า...**แต่**... → ใช้แค่ `Although ...,` **หรือ** `..., but ...` อย่างใดอย่างหนึ่ง\nเพราะ...**จึง**... → ใช้แค่ `Because ...,` **หรือ** `..., so ...` อย่างใดอย่างหนึ่ง",
+          "title": "กฎ 1 จุด 1 คำ"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "❌ **Although** he is rich, **but** he lives simply.",
+              "th": "ผิด — คำเชื่อมซ้อน",
+              "note": null
+            },
+            {
+              "en": "✅ **Although** he is rich, he lives simply.",
+              "th": "แม้ว่าเขาจะรวย เขาก็ใช้ชีวิตเรียบง่าย",
+              "note": "ใช้ although ตัวเดียว"
+            },
+            {
+              "en": "✅ He is rich, **but** he lives simply.",
+              "th": "เขารวย แต่ใช้ชีวิตเรียบง่าย",
+              "note": "ใช้ but ตัวเดียว"
+            },
+            {
+              "en": "❌ **Because** it rained, **so** we stayed home.",
+              "th": "ผิด — คำเชื่อมซ้อน",
+              "note": null
+            },
+            {
+              "en": "✅ **Because** it rained, we stayed home.",
+              "th": "เพราะฝนตก เราจึงอยู่บ้าน",
+              "note": null
+            },
+            {
+              "en": "✅ It rained, **so** we stayed home.",
+              "th": "ฝนตก เราจึงอยู่บ้าน",
+              "note": null
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Although",
+              "role": "x",
+              "label": "คำเชื่อม"
+            },
+            {
+              "text": "the exam",
+              "role": "S"
+            },
+            {
+              "text": "was",
+              "role": "V"
+            },
+            {
+              "text": "hard",
+              "role": "C"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "most students",
+              "role": "S"
+            },
+            {
+              "text": "passed",
+              "role": "V"
+            },
+            {
+              "text": "it",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "แม้ว่าข้อสอบจะยาก นักเรียนส่วนใหญ่ก็สอบผ่าน",
+          "note": "หลัง comma ขึ้นประธานใหม่ `most students` ได้เลย ไม่ต้องมี but"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "วิธีตรวจ: นับคำเชื่อมระหว่าง 2 อนุประโยค ถ้ามี **2 ตัว** (เช่น although + but) ให้ลบออก 1 ตัว",
+          "title": "เช็กเร็ว"
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "ข้อใดถูกต้อง",
+          "choices": [
+            "Because the road was closed, so we took another way.",
+            "Although the road was closed, but we took another way.",
+            "The road was closed, so that because we took another way.",
+            "Because the road was closed, we took another way."
+          ],
+          "answer": 4,
+          "explanation": "กฎคือ **1 จุดเชื่อม ใช้คำเชื่อม 1 ตัว**\nข้อที่ถูกใช้ `because` ตัวเดียว นำส่วนเหตุ แล้วตามด้วยประโยคหลักหลัง comma\nข้ออื่นใส่คำเชื่อมซ้อนกัน 2 ตัวขึ้นไปตามแบบภาษาไทย \"เพราะ...จึง\" \"แม้ว่า...แต่\"",
+          "choiceNotes": [
+            "ผิด — because + so ซ้อนกัน (แบบ เพราะ...จึง)",
+            "ผิด — although + but ซ้อนกัน (แบบ แม้ว่า...แต่)",
+            "ผิด — so that + because ซ้อนกันและความหมายสับสน",
+            "ถูก — ใช้คำเชื่อมตัวเดียว"
+          ],
+          "tip": "เจอ 2 คำเชื่อมติดกัน → ลบ 1"
+        }
+      ]
+    },
+    {
+      "id": "family-despite",
+      "title": "ตระกูล 3: despite / because of / during เป็นบุพบท ตามด้วยคำนาม",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "`despite` แปลว่า \"แม้\" เหมือน `although` และ `because of` แปลว่า \"เพราะ\" เหมือน `because` แล้วทำไมต้องมี 2 ชุด?"
+        },
+        {
+          "type": "p",
+          "text": "เพราะคำตระกูลนี้เป็น**คำบุพบท (Preposition)** ซึ่งเรียนแล้วในบท 0-11 — คำบุพบทต้องตามด้วย **คำนาม นามวลี หรือ V-ing** เท่านั้น ห้ามตามด้วยอนุประโยค"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Despite",
+              "role": "prep"
+            },
+            {
+              "text": "the",
+              "role": "det"
+            },
+            {
+              "text": "heavy",
+              "role": "adj"
+            },
+            {
+              "text": "rain",
+              "role": "n"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "we",
+              "role": "pron"
+            },
+            {
+              "text": "went",
+              "role": "v"
+            },
+            {
+              "text": "out",
+              "role": "adv"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "แม้ฝนจะตกหนัก เราก็ออกไปข้างนอก",
+          "note": "หลัง despite มีแค่ the heavy rain (นามวลี) ไม่มีกริยา"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Although",
+              "role": "conj"
+            },
+            {
+              "text": "it",
+              "role": "pron"
+            },
+            {
+              "text": "rained",
+              "role": "v"
+            },
+            {
+              "text": "heavily",
+              "role": "adv"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "we",
+              "role": "pron"
+            },
+            {
+              "text": "went",
+              "role": "v"
+            },
+            {
+              "text": "out",
+              "role": "adv"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "แม้ว่าฝนจะตกหนัก เราก็ออกไปข้างนอก",
+          "note": "หลัง although มี it + rained (ประธาน + กริยาแท้)"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ความหมาย",
+            "คำเชื่อม + อนุประโยค",
+            "บุพบท + คำนาม / V-ing"
+          ],
+          "rows": [
+            [
+              "แม้ว่า",
+              "`although` / `even though` + `it rained`",
+              "`despite` / `in spite of` + `the rain`"
+            ],
+            [
+              "เพราะ",
+              "`because` / `since` + `it rained`",
+              "`because of` / `due to` + `the rain`"
+            ],
+            [
+              "ระหว่าง / ขณะที่",
+              "`while` + `I was eating`",
+              "`during` + `lunch`"
+            ]
+          ],
+          "caption": "คู่ที่ความหมายเหมือนกัน แต่ตามด้วยของต่างกัน"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Despite** his age, he runs every morning.",
+              "th": "แม้จะอายุมาก เขาก็วิ่งทุกเช้า",
+              "note": "his age = นามวลี"
+            },
+            {
+              "en": "The game was cancelled **because of** the storm.",
+              "th": "การแข่งขันถูกยกเลิกเพราะพายุ",
+              "note": null
+            },
+            {
+              "en": "**During** the meeting, my phone rang.",
+              "th": "ระหว่างการประชุม โทรศัพท์ของฉันดังขึ้น",
+              "note": null
+            },
+            {
+              "en": "**In spite of** feeling sick, she went to class.",
+              "th": "แม้จะรู้สึกป่วย เธอก็ไปเรียน",
+              "note": "V-ing ตามหลังบุพบทได้"
+            },
+            {
+              "en": "The delay was **due to** a technical problem.",
+              "th": "ความล่าช้าเกิดจากปัญหาทางเทคนิค",
+              "note": null
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `despite of the rain` → `despite` ไม่มี of (แต่ `in spite of` มี of)\n❌ `despite it rained` → หลัง despite ห้ามมีประธาน + กริยาแท้\n❌ `during I was eating` → ใช้ `while I was eating` หรือ `during lunch`",
+          "title": "ผิดบ่อย"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ถ้าอยากใช้ despite กับอนุประโยคจริงๆ ให้ใส่ `the fact that` คั่น: `Despite the fact that it rained, we went out.` (`the fact` เป็นคำนาม จึงตามหลัง despite ได้)",
+          "title": "ทางลัด"
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "เติมคำ: `She stayed calm _____ the noise around her.`",
+          "choices": [
+            "despite",
+            "although",
+            "even though",
+            "despite of"
+          ],
+          "answer": 1,
+          "explanation": "หลังช่องว่างคือ `the noise around her` = **นามวลี** ไม่มีกริยาแท้ จึงต้องใช้**บุพบท** ความหมาย \"แม้\" → `despite`\n`although` และ `even though` ต้องตามด้วยอนุประโยค ส่วน `despite of` ไม่มีในภาษาอังกฤษ",
+          "choiceNotes": [
+            "ถูก — บุพบท ตามด้วยนามวลี the noise",
+            "ผิด — although ต้องตามด้วยประธาน + กริยาแท้",
+            "ผิด — even though ต้องตามด้วยประธาน + กริยาแท้ เหมือน although",
+            "ผิด — despite ไม่มี of ตามหลัง"
+          ],
+          "tip": "หลังช่องเป็นคำนาม → despite"
+        }
+      ]
+    },
+    {
+      "id": "however-group",
+      "title": "กลุ่มพิเศษ: however / therefore เชื่อมข้ามประโยค",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "`however` แปลว่า \"อย่างไรก็ตาม\" ความหมายคล้าย `but` มาก แต่**ไม่ใช่คำเชื่อมจริง** มันเป็น**คำวิเศษณ์ (Adverb)** ที่บอกว่าประโยคนี้สัมพันธ์กับประโยคก่อนหน้าอย่างไร"
+        },
+        {
+          "type": "p",
+          "text": "ผลคือ `however` **เชื่อม 2 อนุประโยคด้วย comma อย่างเดียวไม่ได้** ต้องมีจุด (.) หรือ semicolon (;) ข้างหน้า"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Conjunctive adverb",
+              "th": "คำวิเศษณ์เชื่อมความ",
+              "meaning": "คำที่บอกความสัมพันธ์ระหว่าง 2 ประโยค แต่ไม่มีพลังเชื่อมประโยคเหมือน and/because",
+              "example": "`however`, `therefore`, `moreover`"
+            },
+            {
+              "term": "Semicolon ( ; )",
+              "th": "อัฒภาค",
+              "meaning": "เครื่องหมายคั่น 2 อนุประโยคที่สมบูรณ์ทั้งคู่ (เรียนในบท 0-28)",
+              "example": "`It rained; however, we went out.`"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "รูปแบบ",
+            "ตัวอย่าง",
+            "ถูก/ผิด"
+          ],
+          "rows": [
+            [
+              "ประโยค 1 **.** However**,** ประโยค 2",
+              "`It rained. However, we went out.`",
+              "✅"
+            ],
+            [
+              "ประโยค 1 **;** however**,** ประโยค 2",
+              "`It rained; however, we went out.`",
+              "✅"
+            ],
+            [
+              "ประโยค 1 **,** however ประโยค 2",
+              "`It rained, however we went out.`",
+              "❌ comma splice"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The plan",
+              "role": "S"
+            },
+            {
+              "text": "was",
+              "role": "V"
+            },
+            {
+              "text": "good",
+              "role": "C"
+            },
+            {
+              "text": ";"
+            },
+            {
+              "text": "however",
+              "role": "M",
+              "label": "คำเชื่อมความ"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "it",
+              "role": "S"
+            },
+            {
+              "text": "failed",
+              "role": "V"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "แผนดี อย่างไรก็ตาม มันล้มเหลว",
+          "note": "สังเกต ; หน้า however และ , หลัง however"
+        },
+        {
+          "type": "table",
+          "head": [
+            "คำ",
+            "ความหมาย",
+            "ใช้แทน"
+          ],
+          "rows": [
+            [
+              "`however` / `nevertheless`",
+              "อย่างไรก็ตาม",
+              "ความขัดแย้ง (เหมือน but)"
+            ],
+            [
+              "`therefore` / `as a result` / `consequently`",
+              "ดังนั้น / ผลก็คือ",
+              "ผล (เหมือน so)"
+            ],
+            [
+              "`moreover` / `in addition` / `furthermore`",
+              "นอกจากนี้",
+              "เพิ่มข้อมูล (เหมือน and)"
+            ],
+            [
+              "`for example`",
+              "ตัวอย่างเช่น",
+              "ยกตัวอย่าง"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The car is old. **However**, it still runs well.",
+              "th": "รถเก่าแล้ว อย่างไรก็ตาม มันยังวิ่งดีอยู่",
+              "note": null
+            },
+            {
+              "en": "He missed the bus; **therefore**, he was late.",
+              "th": "เขาตกรถเมล์ ดังนั้นเขาจึงมาสาย",
+              "note": null
+            },
+            {
+              "en": "The flat is cheap. **In addition**, it is near the station.",
+              "th": "ห้องนี้ราคาถูก นอกจากนี้ยังอยู่ใกล้สถานีด้วย",
+              "note": null
+            },
+            {
+              "en": "The results, **however**, were not clear.",
+              "th": "อย่างไรก็ตาม ผลลัพธ์ไม่ชัดเจน",
+              "note": "วางกลางประโยคก็ได้ โดยมี comma ล้อม 2 ข้าง"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "`but` ใช้หลัง comma ได้ แต่ `however` ใช้ไม่ได้\n`so` ใช้หลัง comma ได้ แต่ `therefore` ใช้ไม่ได้",
+          "title": "ข้อต่างที่ข้อสอบชอบถาม"
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "ข้อใดใช้ `therefore` ถูกต้อง",
+          "choices": [
+            "I lost my key, therefore I couldn't get in.",
+            "I lost my key; therefore, I couldn't get in.",
+            "Therefore I lost my key, I couldn't get in.",
+            "I lost my key therefore, I couldn't get in."
+          ],
+          "answer": 2,
+          "explanation": "`therefore` เป็นคำวิเศษณ์เชื่อมความ ไม่ใช่คำเชื่อมจริง จึงต้องมี**จุดหรือ semicolon ข้างหน้า** และ comma ข้างหลัง\nข้อที่ถูกใช้รูป `ประโยค 1; therefore, ประโยค 2` ข้อที่มีแค่ comma คั่นเป็น comma splice",
+          "choiceNotes": [
+            "ผิด — มีแค่ comma คั่น 2 อนุประโยค = comma splice",
+            "ถูก — มี ; ข้างหน้า และ , ข้างหลัง",
+            "ผิด — therefore อยู่หน้าเหตุ ความหมายกลับ และยังเป็น comma splice",
+            "ผิด — ไม่มีเครื่องหมายหน้า therefore และ comma วางผิดที่"
+          ],
+          "tip": "therefore / however → ; หรือ . ข้างหน้า"
+        }
+      ]
+    },
+    {
+      "id": "meaning-table",
+      "title": "ตารางรวม: เลือกตามความหมาย × ตระกูล",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ตอนนี้เรารู้แล้วว่าแต่ละตระกูลตามด้วยอะไร ต่อไปจัดคำทั้งหมดลงตารางตาม**ความหมาย** จะเห็นว่าความหมายเดียวมีให้เลือกหลายตระกูล"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ความหมาย",
+            "ตระกูล 1 (กลาง + comma)",
+            "ตระกูล 2 (+ อนุประโยค)",
+            "ตระกูล 3 (+ คำนาม)",
+            "กลุ่ม however (. หรือ ;)"
+          ],
+          "rows": [
+            [
+              "เพิ่ม",
+              "`and`",
+              "—",
+              "`in addition to`, `besides`",
+              "`moreover`, `in addition`"
+            ],
+            [
+              "ขัดแย้ง",
+              "`but`, `yet`",
+              "`although`, `though`, `even though`",
+              "`despite`, `in spite of`",
+              "`however`, `nevertheless`"
+            ],
+            [
+              "เหตุ",
+              "`for` (ใช้น้อย)",
+              "`because`, `since`, `as`",
+              "`because of`, `due to`",
+              "—"
+            ],
+            [
+              "ผล",
+              "`so`",
+              "—",
+              "—",
+              "`therefore`, `as a result`"
+            ],
+            [
+              "เวลา",
+              "—",
+              "`when`, `while`, `before`, `after`",
+              "`during`, `before`, `after`",
+              "`then`, `afterwards`"
+            ],
+            [
+              "เงื่อนไข / ทางเลือก",
+              "`or`",
+              "`if`, `unless`",
+              "—",
+              "`otherwise`"
+            ]
+          ],
+          "caption": "ความหมาย × ตระกูล"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "`before` และ `after` อยู่ได้ 2 ตระกูล: `before I left` (คำเชื่อม + อนุประโยค) และ `before lunch` (บุพบท + คำนาม) จึงไม่ค่อยเป็นตัวหลอกในข้อสอบ",
+          "title": "คำ 2 หน้าที่"
+        },
+        {
+          "type": "p",
+          "text": "ดูตัวอย่างความหมาย \"เหตุ\" ที่เขียนได้ 3 แบบ:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The roads were flooded, **so** schools closed.",
+              "th": "ถนนน้ำท่วม โรงเรียนจึงปิด",
+              "note": "ตระกูล 1 (เน้นผล)"
+            },
+            {
+              "en": "Schools closed **because** the roads were flooded.",
+              "th": "โรงเรียนปิดเพราะถนนน้ำท่วม",
+              "note": "ตระกูล 2"
+            },
+            {
+              "en": "Schools closed **because of** the floods.",
+              "th": "โรงเรียนปิดเพราะน้ำท่วม",
+              "note": "ตระกูล 3"
+            },
+            {
+              "en": "The roads were flooded. **As a result**, schools closed.",
+              "th": "ถนนน้ำท่วม ผลก็คือโรงเรียนปิด",
+              "note": "กลุ่ม however"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "ระวังทิศทางเหตุ-ผล: `because` ตามด้วย**เหตุ** แต่ `so` / `therefore` ตามด้วย**ผล**\n❌ `I was hungry because I ate a lot.` (กินเยอะเลยหิว? ความหมายกลับ)\n✅ `I was hungry, so I ate a lot.`",
+          "title": "ทิศทาง"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "คำใดอยู่ในตระกูลเดียวกับ `because of` (ตามด้วยคำนาม)",
+          "choices": [
+            "since",
+            "so",
+            "due to",
+            "therefore"
+          ],
+          "answer": 3,
+          "explanation": "`because of` เป็นบุพบท ความหมาย \"เพราะ\" ตามด้วยคำนาม คำที่อยู่ช่องเดียวกันในตารางคือ `due to` เช่น `due to the rain`\n`since` ก็แปลว่าเพราะ แต่ตามด้วยอนุประโยค ส่วน `so` กับ `therefore` บอกผล ไม่ใช่เหตุ",
+          "choiceNotes": [
+            "ผิด — since (เพราะ) ตามด้วยอนุประโยค เป็นตระกูล 2",
+            "ผิด — so บอกผล และเป็นตระกูล 1",
+            "ถูก — บุพบทบอกเหตุ ตามด้วยคำนาม",
+            "ผิด — therefore บอกผล และอยู่กลุ่ม however"
+          ],
+          "tip": "of / to ท้ายคำ มักเป็นบุพบท → ตามด้วยนาม"
+        }
+      ]
+    },
+    {
+      "id": "how-to-choose",
+      "title": "วิธีเลือกคำเชื่อมในข้อสอบ 3 ขั้น",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ในข้อสอบ KU-EPT ข้อเติมคำมักให้ช้อยส์ที่**ความหมายเหมือนกันหมด** เช่น although / despite / however / but ถ้าดูแค่คำแปลจะเลือกไม่ได้ ต้องดูไวยากรณ์ก่อน"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 1: ดูของที่ตามหลังช่องว่าง",
+              "text": "มี ประธาน + กริยาแท้ (อนุประโยค)? หรือมีแค่คำนาม / V-ing? ถ้ามีแค่คำนาม → ตัดช้อยส์เหลือแต่ตระกูล 3 (despite / because of / during)"
+            },
+            {
+              "title": "ขั้น 2: ดูตำแหน่งและเครื่องหมาย",
+              "text": "ช่องว่างอยู่**หน้าสุด**แล้วมี comma กลาง → ตระกูล 2 | ช่องว่างอยู่**หลัง comma กลาง** → ตระกูล 1 หรือ 2 | ช่องว่างอยู่**หลังจุดหรือ ;** → กลุ่ม however"
+            },
+            {
+              "title": "ขั้น 3: ดูความหมาย",
+              "text": "ประโยค 2 ส่วนขัดแย้งกัน? เป็นเหตุ? เป็นผล? เลือกคำที่ความหมายตรงจากช้อยส์ที่เหลือ"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "ลองทำตัวอย่าง: `_____ the high price, many people bought the new phone.`"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "[ _____",
+              "role": "x",
+              "label": "ช่องว่าง"
+            },
+            {
+              "text": "the high price ]",
+              "role": "M",
+              "label": "นามวลี"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "many people",
+              "role": "S"
+            },
+            {
+              "text": "bought",
+              "role": "V"
+            },
+            {
+              "text": "the new phone",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "แม้ราคาจะสูง หลายคนก็ซื้อโทรศัพท์รุ่นใหม่",
+          "note": "ขั้น 1: หลังช่องว่างมีแค่นามวลี → ตระกูล 3 | ขั้น 3: ราคาแพงแต่คนก็ซื้อ = ขัดแย้ง → `Despite`"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ช้อยส์",
+            "ผ่านขั้น 1?",
+            "ผ่านขั้น 3?"
+          ],
+          "rows": [
+            [
+              "`Although`",
+              "❌ ต้องตามด้วยอนุประโยค",
+              "—"
+            ],
+            [
+              "`Because of`",
+              "✅ ตามด้วยคำนามได้",
+              "❌ ความหมายเป็นเหตุ ไม่ใช่ขัดแย้ง"
+            ],
+            [
+              "`However`",
+              "❌ ต้องอยู่หลังจุด",
+              "—"
+            ],
+            [
+              "`Despite`",
+              "✅",
+              "✅ ขัดแย้ง"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**ไวยากรณ์ก่อน ความหมายทีหลัง** ขั้น 1–2 มักตัดช้อยส์ได้ 2 ตัวทันที แล้วขั้น 3 ช่วยเลือกระหว่าง 2 ตัวสุดท้าย",
+          "title": "หลักจำ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "`Sales went down last year. _____, the company hired more staff.` ควรเลือกอะไร",
+          "choices": [
+            "Although",
+            "Despite",
+            "But although",
+            "However"
+          ],
+          "answer": 4,
+          "explanation": "ขั้น 2: ช่องว่างอยู่**หลังจุด** และมี comma ตามหลัง → กลุ่ม however\nขั้น 3: ยอดขายลดลง แต่บริษัทกลับจ้างคนเพิ่ม = ขัดแย้ง → `However`\n`Although` จะทำให้ส่วนหลังเป็นอนุประโยคที่ต้องพึ่ง แต่ไม่มีประโยคหลัง `Despite` ต้องตามด้วยคำนาม",
+          "choiceNotes": [
+            "ผิด — ถ้าใช้ although ส่วนหลังจะไม่มีประโยคหลักให้พึ่ง",
+            "ผิด — despite ต้องตามด้วยคำนาม ไม่ใช่ comma",
+            "ผิด — ใช้คำเชื่อมซ้อน 2 ตัว",
+            "ถูก — อยู่หลังจุด + ความหมายขัดแย้ง"
+          ],
+          "tip": "หลังจุด + comma ตาม → however group"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "ความหมายเดียวกัน (แม้ว่า / เพราะ) มีหลายคำ แต่ไวยากรณ์ต่างกัน ต้องดูว่าตามด้วยอะไร",
+    "ตระกูล 1 `and / but / or / so` เชื่อม 2 อนุประโยคเท่ากัน อยู่กลางเท่านั้น มี comma ข้างหน้า",
+    "ตระกูล 2 `although / because / when / if` นำอนุประโยคที่ต้องพึ่ง วางหน้า (มี comma) หรือหลังก็ได้ อยู่ลำพังไม่ได้",
+    "1 จุดเชื่อม ใช้คำเชื่อม 1 ตัว ห้าม `Although..., but...` หรือ `Because..., so...`",
+    "ตระกูล 3 `despite / because of / due to / during` เป็นบุพบท ตามด้วยคำนาม นามวลี หรือ V-ing (despite ไม่มี of)",
+    "กลุ่ม `however / therefore / moreover` ต้องมี . หรือ ; ข้างหน้า และ comma ข้างหลัง",
+    "เลือกคำเชื่อม: ดูของที่ตามหลังช่อง → ดูตำแหน่ง/เครื่องหมาย → ดูความหมาย"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "เติมคำ: `_____ the heavy traffic, she arrived on time.`",
+        "choices": [
+          "Although",
+          "Despite",
+          "However",
+          "Because"
+        ],
+        "answer": 2,
+        "explanation": "ขั้น 1: หลังช่องว่างคือ `the heavy traffic` = **นามวลี** ไม่มีกริยาแท้ → ต้องใช้บุพบท (ตระกูล 3)\nขั้น 3: รถติดหนัก แต่เธอมาตรงเวลา = **ขัดแย้ง** → `Despite`\n`Although` ต้องตามด้วยอนุประโยค `However` ต้องอยู่หลังจุด",
+        "choiceNotes": [
+          "ผิด — although ต้องตามด้วยประธาน + กริยาแท้",
+          "ถูก — บุพบท + นามวลี ความหมายขัดแย้ง",
+          "ผิด — however ต้องอยู่หลังจุดหรือ ; และไม่ตามด้วยคำนามแบบนี้",
+          "ผิด — because ต้องตามด้วยอนุประโยค และความหมายเป็นเหตุ"
+        ],
+        "tip": "หลังช่องเป็นคำนาม → despite / because of"
+      },
+      {
+        "id": "q02",
+        "prompt": "เติมคำ: `I wanted to buy the phone, _____ it was too expensive.`",
+        "choices": [
+          "but",
+          "despite",
+          "however",
+          "because of"
+        ],
+        "answer": 1,
+        "explanation": "ช่องว่างอยู่หลัง comma กลาง 2 อนุประโยค (`I wanted...` และ `it was too expensive`) ทั้งสองข้างจบได้เอง → ตระกูล 1\nความหมาย อยากซื้อ **แต่** แพงเกินไป = ขัดแย้ง → `but`\n`however` หลัง comma จะเป็น comma splice",
+        "choiceNotes": [
+          "ถูก — เชื่อม 2 อนุประโยคเท่ากัน ความหมายขัดแย้ง",
+          "ผิด — despite ต้องตามด้วยคำนาม แต่ `it was...` เป็นอนุประโยค",
+          "ผิด — however ใช้หลัง comma ไม่ได้ (comma splice)",
+          "ผิด — because of ต้องตามด้วยคำนาม และความหมายผิด"
+        ],
+        "tip": "หลัง comma กลาง + อนุประโยค → and/but/so"
+      },
+      {
+        "id": "q03",
+        "prompt": "`because of` ต้องตามด้วยอะไร",
+        "choices": [
+          "ประธาน + กริยาแท้ (อนุประโยค)",
+          "V1 เช่น `go`",
+          "คำนาม นามวลี หรือ V-ing",
+          "to + V1 เช่น `to go`"
+        ],
+        "answer": 3,
+        "explanation": "`because of` เป็น**บุพบท** (ตระกูล 3) และบุพบทตามด้วย คำนาม นามวลี หรือ V-ing เท่านั้น เช่น `because of the rain`, `because of being late`\nถ้าอยากตามด้วยอนุประโยค ต้องใช้ `because` เฉยๆ เช่น `because it rained`",
+        "choiceNotes": [
+          "ผิด — นั่นคือ `because` (ไม่มี of)",
+          "ผิด — บุพบทห้ามตามด้วย V1",
+          "ถูก — บุพบทตามด้วยคำนามหรือ V-ing",
+          "ผิด — บุพบทไม่ตามด้วย to-V"
+        ],
+        "tip": "มี of → ตามด้วยนาม"
+      },
+      {
+        "id": "q04",
+        "prompt": "เติมคำ: `_____ it was raining, the children played outside.`",
+        "choices": [
+          "Despite",
+          "During",
+          "In spite of",
+          "Although"
+        ],
+        "answer": 4,
+        "explanation": "หลังช่องว่างคือ `it was raining` = ประธาน `it` + กริยาแท้ `was raining` → เป็น**อนุประโยค** จึงต้องใช้ตระกูล 2\nความหมาย ฝนตก แต่เด็กก็เล่นข้างนอก = ขัดแย้ง → `Although`\n`Despite` `During` `In spite of` เป็นบุพบททั้งหมด ตามด้วยอนุประโยคไม่ได้",
+        "choiceNotes": [
+          "ผิด — despite เป็นบุพบท ตามด้วยอนุประโยคไม่ได้",
+          "ผิด — during เป็นบุพบท และความหมายไม่ใช่ขัดแย้ง",
+          "ผิด — in spite of เป็นบุพบท ตามด้วยอนุประโยคไม่ได้",
+          "ถูก — ตระกูล 2 นำอนุประโยค ความหมายขัดแย้ง"
+        ],
+        "tip": "เห็น it was → ต้องใช้ although ไม่ใช่ despite"
+      },
+      {
+        "id": "q05",
+        "prompt": "เติมคำ: `The flight was delayed _____ the storm.`",
+        "choices": [
+          "because",
+          "because of",
+          "so",
+          "therefore"
+        ],
+        "answer": 2,
+        "explanation": "หลังช่องว่างคือ `the storm` = นามวลี → ต้องใช้บุพบท\nความหมาย เครื่องบินล่าช้า **เพราะ** พายุ = เหตุ → `because of`\n`because` ต้องตามด้วยอนุประโยค เช่น `because there was a storm`",
+        "choiceNotes": [
+          "ผิด — because ต้องตามด้วยประธาน + กริยาแท้",
+          "ถูก — บุพบทบอกเหตุ + คำนาม",
+          "ผิด — so ตามด้วยผลที่เป็นอนุประโยค",
+          "ผิด — therefore ต้องอยู่หลังจุดหรือ ;"
+        ],
+        "tip": "the + นาม → because of"
+      },
+      {
+        "id": "q06",
+        "prompt": "ข้อใดถูกต้อง",
+        "choices": [
+          "Although he was tired, he kept working.",
+          "Although he was tired, but he kept working.",
+          "Despite he was tired, he kept working.",
+          "He was tired, however he kept working."
+        ],
+        "answer": 1,
+        "explanation": "ข้อที่ถูกใช้ `although` ตัวเดียว ตามด้วยอนุประโยค `he was tired` แล้วตามด้วยประโยคหลัก\nข้ออื่น: ใช้คำเชื่อมซ้อน (although + but), ใช้ despite กับอนุประโยค และใช้ however หลัง comma (comma splice)",
+        "choiceNotes": [
+          "ถูก — although + อนุประโยค + ประโยคหลัก",
+          "ผิด — although + but ซ้อนกัน แบบ \"แม้ว่า...แต่\"",
+          "ผิด — despite ตามด้วยอนุประโยค `he was tired` ไม่ได้",
+          "ผิด — however หลัง comma = comma splice ต้องใช้ ; หรือ ."
+        ],
+        "tip": "ตรวจ 3 กับดัก: ซ้อน / despite+ประโยค / , however"
+      },
+      {
+        "id": "q07",
+        "prompt": "เติมคำ: `She fell asleep _____ the movie.`",
+        "choices": [
+          "while",
+          "although",
+          "during",
+          "and"
+        ],
+        "answer": 3,
+        "explanation": "หลังช่องว่างคือ `the movie` = นามวลี → บุพบท\nความหมาย \"ระหว่าง\" → `during`\n`while` ก็แปลว่าขณะที่ แต่เป็นตระกูล 2 ต้องตามด้วยอนุประโยค เช่น `while she was watching the movie`",
+        "choiceNotes": [
+          "ผิด — while ต้องตามด้วยอนุประโยค",
+          "ผิด — although ต้องตามด้วยอนุประโยค และความหมายไม่เข้า",
+          "ถูก — บุพบทบอกเวลา + คำนาม",
+          "ผิด — and ต้องเชื่อมของ 2 ชิ้นที่เท่ากัน"
+        ],
+        "tip": "during + นาม / while + ประโยค"
+      },
+      {
+        "id": "q08",
+        "prompt": "เติมคำ: `My laptop was broken. _____, I couldn't finish my report.`",
+        "choices": [
+          "Because",
+          "Although",
+          "Despite",
+          "Therefore"
+        ],
+        "answer": 4,
+        "explanation": "ช่องว่างอยู่**หลังจุด** และมี comma ตามหลัง → กลุ่ม however/therefore\nความหมาย: คอมพัง → **ผล** คือทำรายงานไม่เสร็จ → `Therefore`\n`Because` / `Although` จะทำให้ประโยคหลังเป็นส่วนที่ต้องพึ่งโดยไม่มีประโยคหลัก",
+        "choiceNotes": [
+          "ผิด — because ทำให้ประโยคไม่ครบ และความหมายเป็นเหตุ ไม่ใช่ผล",
+          "ผิด — although ทำให้ประโยคไม่ครบ และความหมายไม่ใช่ขัดแย้ง",
+          "ผิด — despite ต้องตามด้วยคำนาม",
+          "ถูก — หลังจุด + บอกผล"
+        ],
+        "tip": "หลังจุด + comma → however / therefore"
+      },
+      {
+        "id": "q09",
+        "prompt": "ใน `If you study, you will pass.` คำว่า `if` อยู่ตระกูลใด",
+        "choices": [
+          "ตระกูล 2: คำเชื่อมนำอนุประโยคที่ต้องพึ่ง",
+          "ตระกูล 1: เชื่อมเท่ากัน แบบ and",
+          "ตระกูล 3: บุพบท ตามด้วยคำนาม",
+          "กลุ่ม however: เชื่อมข้ามประโยค"
+        ],
+        "answer": 1,
+        "explanation": "`if` ตามด้วยอนุประโยค `you study` และทำให้ส่วนนั้น**อยู่ลำพังไม่ได้** (ถ้าเรียน... แล้วยังไง?) ต้องพึ่งประโยคหลัก `you will pass`\nอีกทั้งวางไว้หน้าประโยคได้ ซึ่งตระกูล 1 ทำไม่ได้ จึงเป็นตระกูล 2",
+        "choiceNotes": [
+          "ถูก — นำอนุประโยคที่ต้องพึ่ง วางหน้าได้",
+          "ผิด — ตระกูล 1 ต้องอยู่กลางเสมอ แต่ if อยู่หน้า",
+          "ผิด — if ตามด้วย `you study` ซึ่งเป็นอนุประโยค ไม่ใช่คำนาม",
+          "ผิด — if ไม่ได้อยู่หลังจุดหรือ ;"
+        ],
+        "tip": "วางหน้าประโยคได้ + ตามด้วยประโยค → ตระกูล 2"
+      },
+      {
+        "id": "q10",
+        "prompt": "หาที่ผิด: `Despite of the cold weather, we went swimming.`",
+        "choices": [
+          "`cold` ต้องเป็น `coldly`",
+          "`Despite of` ต้องเป็น `Despite` (ไม่มี of)",
+          "`went` ต้องเป็น `go`",
+          "ประโยคถูกแล้ว"
+        ],
+        "answer": 2,
+        "explanation": "`despite` เป็นบุพบทอยู่แล้ว ตามด้วยคำนามได้ทันที **ไม่มี of** ที่มี of คือ `in spite of`\nจึงแก้เป็น `Despite the cold weather, ...` หรือ `In spite of the cold weather, ...`",
+        "choiceNotes": [
+          "ผิด — cold ขยายคำนาม weather จึงต้องเป็นคุณศัพท์ ถูกแล้ว",
+          "ถูก — despite ไม่มี of",
+          "ผิด — เล่าเรื่องในอดีต went ถูกแล้ว",
+          "ผิด — มีที่ผิดคือ despite of"
+        ],
+        "tip": "despite / in spite of — of มีแค่ใน in spite of"
+      },
+      {
+        "id": "q11",
+        "prompt": "ข้อใดใช้เครื่องหมายวรรคตอนกับ `however` ถูกต้อง",
+        "choices": [
+          "The test was difficult, however most students passed it.",
+          "The test was difficult however, most students passed it.",
+          "However the test was difficult, most students passed it.",
+          "The test was difficult; however, most students passed it."
+        ],
+        "answer": 4,
+        "explanation": "`however` เป็นคำวิเศษณ์เชื่อมความ ไม่ใช่คำเชื่อมจริง จึงต้องมี **; หรือ . ข้างหน้า** และ **comma ข้างหลัง**\nข้อที่มีแค่ comma คั่น 2 อนุประโยคเป็น comma splice ส่วนข้อที่ขึ้นต้นด้วย However แบบ although ผิดหน้าที่",
+        "choiceNotes": [
+          "ผิด — comma อย่างเดียวคั่น 2 อนุประโยค = comma splice",
+          "ผิด — ไม่มีเครื่องหมายหน้า however เลย",
+          "ผิด — however ไม่ได้ทำหน้าที่แบบ although นำอนุประโยคที่ต้องพึ่ง",
+          "ถูก — ; however, ครบสูตร"
+        ],
+        "tip": "สูตร: ประโยค ; however, ประโยค"
+      },
+      {
+        "id": "q12",
+        "prompt": "เติมคำ: `_____ she studied very hard, she didn't pass the exam.`",
+        "choices": [
+          "Because",
+          "Despite",
+          "Although",
+          "So"
+        ],
+        "answer": 3,
+        "explanation": "หลังช่องว่างเป็นอนุประโยค `she studied very hard` และช่องว่างอยู่หน้าสุด → ตระกูล 2\nเหลือ `Although` กับ `Because` ดูความหมาย: เรียนหนักมาก **แต่** สอบไม่ผ่าน = ขัดแย้ง → `Although`\n`Because` ทำให้ความหมายแปลก (เพราะเรียนหนักจึงสอบไม่ผ่าน)",
+        "choiceNotes": [
+          "ผิด — ไวยากรณ์ได้ แต่ความหมายผิด: เรียนหนักไม่ใช่เหตุที่สอบตก",
+          "ผิด — despite ตามด้วยอนุประโยคไม่ได้",
+          "ถูก — ตระกูล 2 ความหมายขัดแย้ง",
+          "ผิด — so วางหน้าประโยคไม่ได้ และบอกผล"
+        ],
+        "tip": "ไวยากรณ์ตัดเหลือ 2 → ความหมายตัดสิน"
+      },
+      {
+        "id": "q13",
+        "prompt": "เติมคำ: `He couldn't sleep _____ the noise from the street.`",
+        "choices": [
+          "although",
+          "because of",
+          "despite",
+          "so"
+        ],
+        "answer": 2,
+        "explanation": "หลังช่องว่างคือ `the noise from the street` = นามวลี → บุพบท เหลือ `despite` กับ `because of`\nความหมาย: นอนไม่หลับ **เพราะ** เสียงดัง = เหตุ → `because of`\n`despite` ไวยากรณ์ถูก แต่ \"นอนไม่หลับแม้จะมีเสียงดัง\" ความหมายไม่เข้า",
+        "choiceNotes": [
+          "ผิด — although ต้องตามด้วยอนุประโยค",
+          "ถูก — บุพบทบอกเหตุ",
+          "ผิด — ไวยากรณ์ได้ แต่ความหมายขัดแย้งไม่เข้ากับประโยค",
+          "ผิด — so ต้องตามด้วยอนุประโยคที่เป็นผล"
+        ],
+        "tip": "ตัดด้วยไวยากรณ์ก่อน แล้วดูเหตุ/ขัดแย้ง"
+      },
+      {
+        "id": "q14",
+        "prompt": "เติมคำ: `The museum was closed, _____ we went to the park instead.`",
+        "choices": [
+          "so",
+          "because",
+          "although",
+          "however"
+        ],
+        "answer": 1,
+        "explanation": "ช่องว่างอยู่หลัง comma กลาง 2 อนุประโยค ความหมาย: พิพิธภัณฑ์ปิด → **ผล** คือเราไปสวนสาธารณะแทน → `so`\n`because` ไวยากรณ์ได้แต่ความหมายกลับด้าน (ปิดเพราะเราไปสวน?) `however` หลัง comma เป็น comma splice",
+        "choiceNotes": [
+          "ถูก — ตระกูล 1 บอกผล",
+          "ผิด — ความหมายกลับ: because ต้องตามด้วยเหตุ",
+          "ผิด — ความหมายไม่ขัดแย้ง",
+          "ผิด — however หลัง comma = comma splice"
+        ],
+        "tip": "ส่วนหลังเป็นผล → so"
+      },
+      {
+        "id": "q15",
+        "prompt": "ข้อใดอธิบาย `although` ถูกต้อง",
+        "choices": [
+          "ตามด้วยคำนามได้ทันที เช่น `although the rain`",
+          "ต้องใช้คู่กับ `but` เสมอ",
+          "วางได้เฉพาะกลางประโยคหลัง comma",
+          "นำอนุประโยคที่อยู่ลำพังไม่ได้ และวางหน้าหรือหลังประโยคหลักก็ได้"
+        ],
+        "answer": 4,
+        "explanation": "`although` เป็นตระกูล 2 ตามด้วย ประธาน + กริยาแท้ และทำให้อนุประโยคนั้นต้องพึ่งประโยคหลัก วางได้ทั้งหน้า (`Although..., ...`) และหลัง (`... although ...`)\nไม่ใช้คู่กับ but และไม่ตามด้วยคำนามเฉยๆ",
+        "choiceNotes": [
+          "ผิด — คำนามเฉยๆ ต้องใช้ despite",
+          "ผิด — ใช้คู่กับ but = คำเชื่อมซ้อน ผิด",
+          "ผิด — นั่นคือลักษณะของตระกูล 1 (and/but/so)",
+          "ถูก — สรุปตระกูล 2 ได้ครบ"
+        ]
+      },
+      {
+        "id": "q16",
+        "prompt": "เปลี่ยนประโยคให้ความหมายเดิม: `Although he was ill, he went to work.` → `_____, he went to work.`",
+        "choices": [
+          "Despite he was ill",
+          "Despite of his illness",
+          "Despite his illness",
+          "Although his illness"
+        ],
+        "answer": 3,
+        "explanation": "ถ้าจะใช้ `despite` ต้องเปลี่ยนอนุประโยค `he was ill` ให้เป็น**นามวลี** → `his illness` (illness เป็นคำนามจาก ill + -ness ตามบท 0-14)\nได้ `Despite his illness, he went to work.`",
+        "choiceNotes": [
+          "ผิด — despite ตามด้วยอนุประโยคไม่ได้",
+          "ผิด — despite ไม่มี of",
+          "ถูก — despite + นามวลี his illness",
+          "ผิด — although ต้องตามด้วยอนุประโยค ไม่ใช่นามวลี"
+        ],
+        "tip": "เปลี่ยน although → despite ต้องแปลงประโยคเป็นคำนาม"
+      },
+      {
+        "id": "q17",
+        "prompt": "เติมคำ: `_____ you hurry, you will miss the bus.`",
+        "choices": [
+          "Unless",
+          "If",
+          "Despite",
+          "Therefore"
+        ],
+        "answer": 1,
+        "explanation": "หลังช่องว่างเป็นอนุประโยค `you hurry` และอยู่หน้าสุด → ตระกูล 2 เหลือ `If` กับ `Unless`\nความหมาย: **ถ้าไม่**รีบ จะตกรถ → `Unless` (= if ... not)\n`If you hurry, you will miss the bus.` = ถ้ารีบจะตกรถ ความหมายแปลก",
+        "choiceNotes": [
+          "ถูก — unless = ถ้าไม่",
+          "ผิด — ไวยากรณ์ได้ แต่ความหมายกลับ (รีบแล้วตกรถ)",
+          "ผิด — despite ตามด้วยอนุประโยคไม่ได้",
+          "ผิด — therefore ต้องอยู่หลังจุด และวางแบบนี้ไม่ได้"
+        ],
+        "tip": "unless = if not"
+      },
+      {
+        "id": "q18",
+        "prompt": "เติมคำ: `We stayed at home _____ it was snowing heavily.`",
+        "choices": [
+          "because of",
+          "because",
+          "due to",
+          "despite"
+        ],
+        "answer": 2,
+        "explanation": "หลังช่องว่างคือ `it was snowing heavily` = ประธาน + กริยาแท้ → อนุประโยค จึงต้องใช้ตระกูล 2\nความหมาย: อยู่บ้าน **เพราะ** หิมะตกหนัก → `because`\nอีก 3 ข้อเป็นบุพบท ตามด้วยอนุประโยคไม่ได้",
+        "choiceNotes": [
+          "ผิด — because of เป็นบุพบท ต้องตามด้วยคำนาม",
+          "ถูก — ตระกูล 2 บอกเหตุ + อนุประโยค",
+          "ผิด — due to เป็นบุพบท ต้องตามด้วยคำนาม",
+          "ผิด — despite เป็นบุพบท และความหมายไม่ใช่เหตุ"
+        ],
+        "tip": "มี it was → because (ไม่มี of)"
+      },
+      {
+        "id": "q19",
+        "prompt": "ข้อใด**ไม่ใช่**ประโยคที่สมบูรณ์",
+        "choices": [
+          "The library was closed.",
+          "The library was closed, so we went home.",
+          "Because the library was closed.",
+          "We went home because the library was closed."
+        ],
+        "answer": 3,
+        "explanation": "อนุประโยคที่ขึ้นต้นด้วย `because` เป็นส่วนที่**ต้องพึ่งประโยคหลัก** ถ้าอยู่ลำพังจะเป็นประโยคไม่ครบ (fragment) ผู้ฟังจะถามว่า \"เพราะห้องสมุดปิด แล้วยังไง?\"\nข้ออื่นมีประโยคหลักครบ",
+        "choiceNotes": [
+          "ผิด — อนุประโยคอิสระ จบได้เอง",
+          "ผิด — 2 อนุประโยคเท่ากันเชื่อมด้วย , so",
+          "ถูก — มีแค่ส่วน because ไม่มีประโยคหลัก",
+          "ผิด — มีประโยคหลัก `We went home` ครบ"
+        ],
+        "tip": "ขึ้นต้น because แล้วจบจุด = ไม่ครบ"
+      },
+      {
+        "id": "q20",
+        "prompt": "`however` มีความหมายใกล้เคียงคำใดที่สุด",
+        "choices": [
+          "so",
+          "because",
+          "and",
+          "but"
+        ],
+        "answer": 4,
+        "explanation": "`however` = อย่างไรก็ตาม ใช้บอก**ความขัดแย้ง** เหมือน `but`\nความต่างคือไวยากรณ์: `but` ใช้หลัง comma ได้ ส่วน `however` ต้องอยู่หลังจุดหรือ ;",
+        "choiceNotes": [
+          "ผิด — so บอกผล ตรงกับ therefore",
+          "ผิด — because บอกเหตุ",
+          "ผิด — and บอกเพิ่ม ตรงกับ moreover",
+          "ถูก — ขัดแย้งเหมือนกัน"
+        ],
+        "tip": "however ≈ but / therefore ≈ so"
+      },
+      {
+        "id": "q21",
+        "prompt": "เติมคำ: `_____ the summer holiday, I worked at a coffee shop.`",
+        "choices": [
+          "While",
+          "During",
+          "When",
+          "Although"
+        ],
+        "answer": 2,
+        "explanation": "หลังช่องว่างคือ `the summer holiday` = นามวลี ไม่มีกริยา → ต้องเป็นบุพบท → `During` (ระหว่าง)\n`While` และ `When` ต้องตามด้วยอนุประโยค เช่น `While I was on holiday`",
+        "choiceNotes": [
+          "ผิด — while ต้องตามด้วยประธาน + กริยาแท้",
+          "ถูก — บุพบทบอกเวลา + นามวลี",
+          "ผิด — when ต้องตามด้วยประธาน + กริยาแท้",
+          "ผิด — although ต้องตามด้วยอนุประโยค และความหมายไม่เข้า"
+        ],
+        "tip": "during + นาม"
+      },
+      {
+        "id": "q22",
+        "prompt": "เติมคำ: `I was hungry. _____, I didn't eat anything because I was on a diet.`",
+        "choices": [
+          "However",
+          "Therefore",
+          "Because",
+          "Despite"
+        ],
+        "answer": 1,
+        "explanation": "ช่องว่างอยู่หลังจุดและมี comma ตาม → กลุ่ม however/therefore\nความหมาย: หิว **แต่** ไม่กินอะไร = ขัดแย้ง → `However`\n`Therefore` จะแปลว่า \"หิว ดังนั้นไม่กิน\" ความหมายไม่เข้า",
+        "choiceNotes": [
+          "ถูก — หลังจุด + ขัดแย้ง",
+          "ผิด — ตำแหน่งถูก แต่ความหมายเป็นผล ไม่เข้ากับประโยค",
+          "ผิด — because ทำให้ไม่มีประโยคหลัก และมี because ซ้ำอยู่แล้ว",
+          "ผิด — despite ต้องตามด้วยคำนาม"
+        ],
+        "tip": "หิว vs ไม่กิน = ขัดแย้ง"
+      },
+      {
+        "id": "q23",
+        "prompt": "ข้อใด**ผิด**",
+        "choices": [
+          "It was late, so we took a taxi.",
+          "Because it was late, we took a taxi.",
+          "We took a taxi because it was late.",
+          "So it was late, we took a taxi."
+        ],
+        "answer": 4,
+        "explanation": "`so` เป็นตระกูล 1 ต้องอยู่**กลาง** 2 อนุประโยคเสมอ ย้ายไปหน้าสุดแบบ `because` ไม่ได้\nข้ออื่นถูกทั้งหมด: so อยู่กลาง, because วางหน้าหรือหลังได้",
+        "choiceNotes": [
+          "ผิด — so อยู่กลางหลัง comma ถูกต้อง",
+          "ผิด — because วางหน้าพร้อม comma ถูกต้อง",
+          "ผิด — because วางหลังประโยคหลักถูกต้อง",
+          "ถูก — so วางหน้าประโยคไม่ได้"
+        ],
+        "tip": "and/but/so อยู่กลางเท่านั้น"
+      },
+      {
+        "id": "q24",
+        "prompt": "เติมคำ: `Prices went up _____ the increase in oil costs.`",
+        "choices": [
+          "because",
+          "although",
+          "due to",
+          "therefore"
+        ],
+        "answer": 3,
+        "explanation": "หลังช่องว่างคือ `the increase in oil costs` = นามวลี (หัวคือ increase ซึ่งอยู่หลัง the จึงเป็นคำนาม) → บุพบท\nความหมาย: ราคาขึ้น **เพราะ** ต้นทุนน้ำมันเพิ่ม = เหตุ → `due to`",
+        "choiceNotes": [
+          "ผิด — because ต้องตามด้วยอนุประโยค",
+          "ผิด — although ต้องตามด้วยอนุประโยค และความหมายไม่ใช่ขัดแย้ง",
+          "ถูก — บุพบทบอกเหตุ + นามวลี",
+          "ผิด — therefore ต้องอยู่หลังจุด และบอกผล"
+        ],
+        "tip": "due to = because of"
+      },
+      {
+        "id": "q25",
+        "prompt": "เติมคำ: `_____ the fact that he had little experience, he got the job.`",
+        "choices": [
+          "Despite",
+          "Although",
+          "However",
+          "Because"
+        ],
+        "answer": 1,
+        "explanation": "หลังช่องว่างคือ `the fact` ซึ่งเป็น**คำนาม** (มี the นำหน้า) ส่วน `that he had...` ขยาย the fact อีกที → ต้องใช้บุพบท\nความหมาย: ประสบการณ์น้อย แต่ได้งาน = ขัดแย้ง → `Despite`\nนี่คือสูตร `despite the fact that + อนุประโยค`",
+        "choiceNotes": [
+          "ถูก — despite + the fact that",
+          "ผิด — although ไม่ตามด้วย the fact that",
+          "ผิด — however ต้องอยู่หลังจุด และไม่ตามด้วยคำนาม",
+          "ผิด — because ไม่ตามด้วยคำนาม (ต้องเป็น because of) และความหมายเป็นเหตุ"
+        ],
+        "tip": "the fact = คำนาม → despite"
+      },
+      {
+        "id": "q26",
+        "prompt": "เติมคำ: `She is very smart; _____, she is kind to everyone.`",
+        "choices": [
+          "however",
+          "moreover",
+          "although",
+          "despite"
+        ],
+        "answer": 2,
+        "explanation": "ช่องว่างอยู่หลัง ; และมี comma ตาม → กลุ่ม however\nความหมาย: ฉลาด + ใจดี เป็นข้อดี 2 อย่าง ไม่ได้ขัดแย้งกัน = **เพิ่ม** → `moreover` (นอกจากนี้)\n`however` ตำแหน่งถูก แต่ความหมายขัดแย้งไม่เข้า",
+        "choiceNotes": [
+          "ผิด — ตำแหน่งถูก แต่ฉลาดกับใจดีไม่ได้ขัดแย้งกัน",
+          "ถูก — หลัง ; + เพิ่มข้อมูล",
+          "ผิด — although ไม่ใช้รูป ; although,",
+          "ผิด — despite ต้องตามด้วยคำนาม"
+        ],
+        "tip": "ข้อดี + ข้อดี = moreover / in addition"
+      },
+      {
+        "id": "q27",
+        "prompt": "เติมคำ: `The company lost money last year. _____, it had to close two branches.`",
+        "choices": [
+          "Because of",
+          "Although",
+          "As a result",
+          "Despite"
+        ],
+        "answer": 3,
+        "explanation": "ช่องว่างอยู่หลังจุดและมี comma ตาม → กลุ่ม however/therefore\nความหมาย: ขาดทุน → **ผล** คือต้องปิด 2 สาขา → `As a result` (ผลก็คือ)\n`Because of` และ `Despite` เป็นบุพบท ต้องตามด้วยคำนาม",
+        "choiceNotes": [
+          "ผิด — because of ต้องตามด้วยคำนาม ไม่ใช่ comma",
+          "ผิด — although ทำให้ไม่มีประโยคหลัก และความหมายไม่ขัดแย้ง",
+          "ถูก — หลังจุด + บอกผล",
+          "ผิด — despite ต้องตามด้วยคำนาม และความหมายไม่ขัดแย้ง"
+        ],
+        "tip": "as a result = therefore"
+      },
+      {
+        "id": "q28",
+        "prompt": "ข้อใดถูกต้อง",
+        "choices": [
+          "During I was cooking, the phone rang.",
+          "While I was cooking, but the phone rang.",
+          "I was cooking, during the phone rang.",
+          "While I was cooking, the phone rang."
+        ],
+        "answer": 4,
+        "explanation": "`while` เป็นตระกูล 2 ตามด้วยอนุประโยค `I was cooking` แล้วตามด้วยประโยคหลัก `the phone rang` ถูกต้อง\n`during` เป็นบุพบท ตามด้วยอนุประโยคไม่ได้ และ while + but เป็นคำเชื่อมซ้อน",
+        "choiceNotes": [
+          "ผิด — during ตามด้วยอนุประโยค `I was cooking` ไม่ได้",
+          "ผิด — while + but ซ้อนกัน",
+          "ผิด — during ตามด้วยอนุประโยคไม่ได้",
+          "ถูก — while + อนุประโยค + ประโยคหลัก"
+        ],
+        "tip": "while + ประโยค / during + นาม"
+      },
+      {
+        "id": "q29",
+        "prompt": "เติมคำ: `_____ being tired after the long trip, Tom went straight to the meeting.`",
+        "choices": [
+          "Although",
+          "Despite",
+          "But",
+          "However"
+        ],
+        "answer": 2,
+        "explanation": "หลังช่องว่างคือ `being tired` = **V-ing** ไม่มีประธาน → ใช้บุพบทได้ (บุพบทตามด้วย V-ing ได้ตามบท 0-11)\nความหมาย: เหนื่อย แต่ไปประชุมเลย = ขัดแย้ง → `Despite`\n`Although` ต้องมีประธาน เช่น `Although he was tired`",
+        "choiceNotes": [
+          "ผิด — although ต้องตามด้วยประธาน + กริยาแท้",
+          "ถูก — despite + V-ing",
+          "ผิด — but ต้องอยู่กลางระหว่าง 2 อนุประโยค",
+          "ผิด — however ต้องอยู่หลังจุด และไม่ตามด้วย V-ing แบบนี้"
+        ],
+        "tip": "despite + V-ing ได้"
+      },
+      {
+        "id": "q30",
+        "prompt": "เมื่อต้องเลือกคำเชื่อมในช่องว่าง คำถามแรกที่ควรถามตัวเองคืออะไร",
+        "choices": [
+          "หลังช่องว่างมีประธาน + กริยาแท้ หรือมีแค่คำนาม",
+          "ช้อยส์ไหนยาวที่สุด",
+          "ช้อยส์ไหนแปลว่า \"แม้ว่า\"",
+          "ช้อยส์ไหนเคยเห็นบ่อยที่สุด"
+        ],
+        "answer": 1,
+        "explanation": "ช้อยส์ในข้อสอบมักมี**ความหมายเหมือนกัน** (although / despite / however) ดูคำแปลอย่างเดียวจึงเลือกไม่ได้\nขั้นแรกต้องดูว่าตามด้วยอนุประโยค (ตระกูล 1, 2, however) หรือคำนาม (ตระกูล 3) แล้วค่อยดูตำแหน่งและความหมาย",
+        "choiceNotes": [
+          "ถูก — ไวยากรณ์ก่อน ความหมายทีหลัง",
+          "ผิด — ความยาวไม่ได้บอกอะไร",
+          "ผิด — หลายช้อยส์แปลว่าแม้ว่าเหมือนกัน",
+          "ผิด — ความคุ้นไม่ใช่เหตุผลทางไวยากรณ์"
+        ],
+        "tip": "ถามก่อน: ประโยค หรือ คำนาม?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1879 @@
+{
+  "id": "0-20",
+  "part": "0",
+  "unit": "ประโยค",
+  "order": 20,
+  "title": "หาประธานตัวจริงในประธานยาว",
+  "titleEn": "Finding the Real Subject",
+  "summary": "ขีดฆ่าส่วนขยาย หาคำนามหลักให้เจอ แล้วเลือกกริยาให้ตรง — หัวใจของโจทย์ประธานกับกริยา",
+  "minutes": 30,
+  "goals": [
+    "แยก \"คำนามหลัก\" กับ \"ส่วนขยาย\" ในประธานยาวได้",
+    "ขีดฆ่าวลีบุพบท อนุประโยค who/which/that และวลี V-ing/V3 ออกจากประธานได้",
+    "ใช้กริยาเอกพจน์กับ each / every / one of / everyone ได้ถูก",
+    "เช็กกริยาได้ทั้งตัวในอนุประโยคและกริยาหลัก",
+    "ทำโจทย์ข้อสอบ KU-EPT เรื่องประธานกับกริยาที่ประธานยาว 10–20 คำได้"
+  ],
+  "sections": [
+    {
+      "id": "why-long-subjects",
+      "title": "ประธานยาว ทำให้หลงกริยา",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "บทที่แล้วประธานสั้นมาก เช่น `The dog barks.` ดูปุ๊บรู้ปั๊บ แต่ในข้อสอบ ประธานมักยาวแบบนี้:"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The list",
+              "role": "S",
+              "label": "คำนามหลัก (เอกพจน์)"
+            },
+            {
+              "text": "of required documents",
+              "role": "M",
+              "label": "ส่วนขยาย (ขีดฆ่าได้)"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "on the website",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "รายการเอกสารที่ต้องใช้อยู่บนเว็บไซต์"
+        },
+        {
+          "type": "p",
+          "text": "คำที่อยู่ติดกริยาคือ `documents` (พหูพจน์) หลายคนจึงเลือก `are` — **ผิด!** เพราะสิ่งที่ \"อยู่บนเว็บไซต์\" คือ **รายการ** ซึ่งมีหนึ่งรายการ"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "**รายการ** ของเอกสาร…\n**บ้าน** ของเพื่อนฉัน…\n**ผู้ชาย** ที่นั่งข้างหน้า…\n→ คำหลักขึ้นก่อน คำขยายตามหลัง"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "The **list** of documents…\nThe **house** of my friend…\nThe **man** who sits in front…\n→ เหมือนภาษาไทยเลย!"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "ภาษาไทยก็วางคำหลักไว้**หน้า**ส่วนขยาย คนไทยจึงหาประธานตัวจริงได้ไม่ยาก แค่ต้องฝึกไม่ให้สายตาไปติดอยู่ที่คำนามที่อยู่ใกล้กริยา",
+          "title": "ข่าวดีสำหรับคนไทย"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Head noun",
+              "th": "คำนามหลัก",
+              "meaning": "คำนามตัวที่เป็น \"เจ้าของเรื่อง\" ตัวจริงในประธาน กริยาต้องเข้าคู่กับตัวนี้ (ตามกฎบท 0-19)",
+              "example": "The **list** of documents"
+            },
+            {
+              "term": "Modifier",
+              "th": "ส่วนขยาย (M)",
+              "meaning": "กลุ่มคำที่ต่อท้ายคำนามหลักเพื่อบอกว่า \"อันไหน / ของอะไร / แบบไหน\" ตัดออกแล้วประโยคยังสมบูรณ์ (บท 0-16)",
+              "example": "The list **of documents**"
+            },
+            {
+              "term": "Long subject",
+              "th": "ประธานยาว",
+              "meaning": "ประธานที่ประกอบด้วยคำนามหลัก + ส่วนขยายยาวๆ บางทียาว 10 คำขึ้นไป",
+              "example": "The list of documents for new students"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "ข้อสอบจงใจวาง**คำนามพหูพจน์ไว้ติดกริยา**เพื่อหลอกให้เลือก are/have/กริยาไม่เติม s (หรือกลับกัน) อย่าดูแค่คำที่อยู่ใกล้ที่สุด",
+          "title": "กับดัก \"คำนามที่อยู่ใกล้กริยา\""
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "ในประโยค `The color of these flowers _____ beautiful.` คำนามหลักของประธานคือคำใด",
+          "choices": [
+            "flowers",
+            "color",
+            "these",
+            "beautiful"
+          ],
+          "answer": 2,
+          "explanation": "ประธานคือ `The color of these flowers` คำนามตัวแรก (หลัง The) คือ **color** ส่วน `of these flowers` เป็นส่วนขยายบอกว่า \"สีของอะไร\" สิ่งที่สวยคือ**สี** ดังนั้นกริยาต้องตรงกับ color (เอกพจน์) → `is`",
+          "choiceNotes": [
+            "ผิด — flowers อยู่ในส่วนขยาย of these flowers",
+            "ถูก — color คือสิ่งที่ \"สวย\" — of these flowers เป็นส่วนขยาย",
+            "ผิด — these เป็นคำชี้ ไม่ใช่คำนาม",
+            "ผิด — beautiful อยู่หลังกริยา ไม่ใช่ประธาน"
+          ],
+          "tip": "คำนามตัวแรกหลัง The มักเป็นตัวจริง"
+        }
+      ]
+    },
+    {
+      "id": "cross-out-method",
+      "title": "วิธีหลัก: ใส่วงเล็บ ขีดฆ่า แล้วอ่านใหม่",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "แทนที่จะเดา เรามีวิธีที่ทำตามได้ทุกครั้ง ใช้ได้กับประธานยาวแค่ไหนก็ได้"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 1: หากริยาหลัก",
+              "text": "ปกติคือช่องว่างในโจทย์ หรือคำอย่าง is / are / has / have / กริยาที่เติมหรือไม่เติม s"
+            },
+            {
+              "title": "ขั้น 2: หาคำนามตัวแรกของประธาน",
+              "text": "มองไปทางซ้ายจนสุดต้นประโยค คำนามตัวแรก (มักอยู่หลัง the / a / my / this) คือผู้ต้องสงสัยอันดับหนึ่ง"
+            },
+            {
+              "title": "ขั้น 3: ใส่วงเล็บครอบส่วนขยาย",
+              "text": "ส่วนขยายมักเริ่มด้วย **บุพบท** (of, in, with…), **who / which / that** หรือ **กริยา -ing / กริยาช่อง 3** — ครอบตั้งแต่คำนั้นจนถึงก่อนกริยาหลัก"
+            },
+            {
+              "title": "ขั้น 4: อ่านใหม่โดยข้ามวงเล็บ",
+              "text": "The list (of documents) is → \"The list is\" อ่านแล้วต้องได้ความ"
+            },
+            {
+              "title": "ขั้น 5: แทนด้วย it หรือ they",
+              "text": "แทนคำนามหลักด้วย it → กริยาเติม s / is / has · แทนด้วย they → ไม่เติม s / are / have (บท 0-19)"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The price",
+              "role": "S",
+              "label": "คำนามหลัก (= it)"
+            },
+            {
+              "text": "of these shoes",
+              "role": "M",
+              "label": "ส่วนขยาย (ขีดฆ่าได้)"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "too high",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ราคาของรองเท้าคู่นี้แพงเกินไป"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ประโยคเต็ม",
+            "หลังขีดฆ่า",
+            "กริยา"
+          ],
+          "rows": [
+            [
+              "The price (of these shoes) ___ too high.",
+              "The price ___",
+              "`is`"
+            ],
+            [
+              "The windows (of the old house) ___ dirty.",
+              "The windows ___",
+              "`are`"
+            ],
+            [
+              "The teacher (of my two sons) ___ very kind.",
+              "The teacher ___",
+              "`is`"
+            ],
+            [
+              "My notes (from the lecture) ___ on the desk.",
+              "My notes ___",
+              "`are`"
+            ]
+          ],
+          "caption": "ลองปิดคอลัมน์ขวาแล้วตอบเอง"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "อ่านประธานแบบ \"ตัดหาง\": คำนามตัวแรก **ก่อน** บุพบท / who / which / that / -ing มักเป็นตัวจริง",
+          "title": "ตัวช่วยจำ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "The windows of the old house _____ dirty.",
+          "choices": [
+            "is",
+            "be",
+            "was",
+            "are"
+          ],
+          "answer": 4,
+          "explanation": "ขีดฆ่าส่วนขยาย `(of the old house)` ออก เหลือ `The windows ___ dirty` คำนามหลักคือ **windows** (หน้าต่างหลายบาน) แทนด้วย they → **are** อย่าหลงไปตาม house ที่อยู่ติดช่องว่าง",
+          "choiceNotes": [
+            "ผิด — house อยู่ในส่วนขยาย ไม่ใช่คำนามหลัก",
+            "ผิด — be รูปเดิมใช้เป็นกริยาหลักของประโยคปัจจุบันไม่ได้",
+            "ผิด — was ใช้กับเอกพจน์",
+            "ถูก — คำนามหลักคือ windows (พหูพจน์)"
+          ],
+          "tip": "ขีดฆ่า of... แล้วดูคำแรก"
+        }
+      ]
+    },
+    {
+      "id": "prepositional-phrase",
+      "title": "แบบที่ 1: วลีบุพบท (of, in, with, from …)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ส่วนขยายที่เจอบ่อยที่สุดคือ**วลีบุพบท (Prepositional phrase)** = คำบุพบท + คำนาม เช่น `of the students`, `in the box`, `with two pockets` (เรียนในบท 0-11)"
+        },
+        {
+          "type": "p",
+          "text": "วลีบุพบททุกตัว**ขีดฆ่าได้** และคำนามข้างในวลี**ไม่มีวันเป็นประธาน**"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The box",
+              "role": "S",
+              "label": "คำนามหลัก (= it)"
+            },
+            {
+              "text": "of chocolates",
+              "role": "M",
+              "label": "ส่วนขยาย (ขีดฆ่าได้)"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "on the table",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "กล่องช็อกโกแลตอยู่บนโต๊ะ",
+          "note": "สิ่งที่วางอยู่บนโต๊ะคือ \"กล่อง\" (หนึ่งกล่อง)"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The students",
+              "role": "S",
+              "label": "คำนามหลัก (= they)"
+            },
+            {
+              "text": "in this class",
+              "role": "M",
+              "label": "ส่วนขยาย (ขีดฆ่าได้)"
+            },
+            {
+              "text": "come",
+              "role": "V"
+            },
+            {
+              "text": "from ten countries",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นักเรียนในห้องนี้มาจาก 10 ประเทศ",
+          "note": "กลับด้าน: ส่วนขยายเป็นเอกพจน์ (class) แต่คำนามหลักเป็นพหูพจน์"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The cost **of the textbooks** is high.",
+              "th": "ราคาของหนังสือเรียนแพง",
+              "note": "the cost = it"
+            },
+            {
+              "en": "The houses **on this street** are old.",
+              "th": "บ้านบนถนนสายนี้เก่า",
+              "note": "the houses = they"
+            },
+            {
+              "en": "A bag **with two pockets** is useful.",
+              "th": "กระเป๋าที่มีสองช่องมีประโยชน์",
+              "note": "a bag = it"
+            },
+            {
+              "en": "The key **to these doors** is missing.",
+              "th": "กุญแจของประตูพวกนี้หายไป",
+              "note": "the key = it"
+            },
+            {
+              "en": "The people **from my village** work hard.",
+              "th": "คนจากหมู่บ้านฉันทำงานหนัก",
+              "note": "the people = they"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "ส่วนขยายเป็นพหูพจน์ **ไม่ได้**ทำให้ประธานเป็นพหูพจน์ — และกลับกัน\n❌ `The cost of the textbooks are high.`\n✅ `The cost of the textbooks is high.`"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "`as well as`, `along with`, `together with`, `in addition to` แปลว่า \"รวมทั้ง / พร้อมกับ\" **ทำตัวเหมือนบุพบท** → ขีดฆ่าได้ (มักอยู่ระหว่าง comma)\nต่างจาก `and` ที่รวมสองคนเป็นพหูพจน์จริงๆ",
+          "title": "กลุ่มคำที่หน้าตาไม่ใช่บุพบท แต่ขีดฆ่าได้"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "and = รวมกัน",
+              "text": "`The teacher and the students are excited.`\n(ครูกับนักเรียน = they)"
+            },
+            {
+              "label": "as well as = ขีดฆ่า",
+              "text": "`The teacher, as well as the students, is excited.`\n(ประธานจริง = the teacher)"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "The manager, along with her two assistants, _____ to Japan every month.",
+          "choices": [
+            "travels",
+            "travel",
+            "traveling",
+            "are travel"
+          ],
+          "answer": 1,
+          "explanation": "`along with her two assistants` (พร้อมกับผู้ช่วยสองคน) ทำตัวเหมือน**วลีบุพบท** ขีดฆ่าได้ เหลือ `The manager ___ to Japan` คำนามหลักคือ **manager** (= she) → `travels` ถ้าเป็น `The manager and her assistants` ถึงจะใช้ travel",
+          "choiceNotes": [
+            "ถูก — along with... ขีดฆ่าได้ เหลือ the manager = she",
+            "ผิด — along with ไม่ได้ทำให้ประธานเป็นพหูพจน์เหมือน and",
+            "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+            "ผิด — be + V1 ผิด"
+          ],
+          "tip": "along with / as well as → ขีดฆ่า"
+        }
+      ]
+    },
+    {
+      "id": "who-which-that",
+      "title": "แบบที่ 2: อนุประโยค who / which / that",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "บางทีส่วนขยายยาวจนมีประธานและกริยาของตัวเอง เหมือนภาษาไทยที่พูดว่า \"ผู้ชาย**ที่อาศัยอยู่ข้างบ้านพ่อแม่ฉัน**เป็นหมอ\""
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Clause",
+              "th": "อนุประโยค",
+              "meaning": "กลุ่มคำที่มีประธานกับกริยาของตัวเอง แต่เป็นแค่ส่วนหนึ่งของประโยคใหญ่ (เรียนละเอียดในบท 0-27)",
+              "example": "who **lives** next door"
+            },
+            {
+              "term": "Relative clause",
+              "th": "อนุประโยคขยายคำนาม",
+              "meaning": "อนุประโยคที่ขึ้นต้นด้วย who / which / that ทำหน้าที่เหมือน \"ที่…\" ในภาษาไทย คอยขยายคำนามข้างหน้า (เรียนเต็มในภาค 1)",
+              "example": "the man **who lives next door**"
+            },
+            {
+              "term": "who",
+              "th": "ที่ (ใช้กับคน)",
+              "meaning": "ขยายคำนามที่เป็นคน",
+              "example": "the student **who** won"
+            },
+            {
+              "term": "which",
+              "th": "ที่ (ใช้กับสิ่งของ สัตว์)",
+              "meaning": "ขยายคำนามที่ไม่ใช่คน",
+              "example": "the phone **which** broke"
+            },
+            {
+              "term": "that",
+              "th": "ที่ (ใช้ได้ทั้งคนและสิ่งของ)",
+              "meaning": "ใช้แทน who หรือ which ได้",
+              "example": "the book **that** I read"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "ผู้ชาย [ที่อาศัยอยู่ข้างบ้าน] เป็นหมอ"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "The man [who lives next door] is a doctor."
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The man",
+              "role": "S",
+              "label": "คำนามหลัก (= he)"
+            },
+            {
+              "text": "who lives next to my parents",
+              "role": "M",
+              "label": "อนุประโยคขยาย (ขีดฆ่าได้)"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "a doctor",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ผู้ชายที่อาศัยอยู่ข้างบ้านพ่อแม่ฉันเป็นหมอ",
+          "note": "ตัวหลอกคือ parents (พหูพจน์) ที่อยู่ติดกริยา"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The books",
+              "role": "S",
+              "label": "คำนามหลัก (= they)"
+            },
+            {
+              "text": "that our teacher recommended",
+              "role": "M",
+              "label": "อนุประโยคขยาย (ขีดฆ่าได้)"
+            },
+            {
+              "text": "are",
+              "role": "V"
+            },
+            {
+              "text": "in the library",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "หนังสือที่ครูของเราแนะนำอยู่ในห้องสมุด",
+          "note": "ตัวหลอกคือ our teacher (เอกพจน์)"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ประโยคแบบนี้มี**กริยา 2 ตัว**: ตัวในวงเล็บเป็นของอนุประโยค อีกตัว**หลังวงเล็บ**คือกริยาหลัก ที่ต้องเข้าคู่กับคำนามหลัก",
+          "title": "กริยาหลักอยู่หลังวงเล็บ"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "กริยา**ข้างใน** who / which / that ก็ต้องเข้าคู่ — กับคำนาม**ที่อยู่หน้า who** นั่นเอง\n`The student who **lives** here…` (student = he)\n`The students who **live** here…` (students = they)",
+          "title": "เช็กกริยาในวงเล็บด้วย"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The woman **who owns this café** is my aunt.",
+              "th": "ผู้หญิงที่เป็นเจ้าของคาเฟ่นี้เป็นป้าของฉัน"
+            },
+            {
+              "en": "The phones **which are on sale** are old models.",
+              "th": "โทรศัพท์ที่ลดราคาเป็นรุ่นเก่า",
+              "note": "are ตัวแรกเป็นของอนุประโยค ตัวที่สองคือกริยาหลัก"
+            },
+            {
+              "en": "The bus **that goes to the airport** leaves every hour.",
+              "th": "รถบัสที่ไปสนามบินออกทุกชั่วโมง"
+            },
+            {
+              "en": "The students **who work part-time** need good time management.",
+              "th": "นักศึกษาที่ทำงานพาร์ตไทม์ต้องบริหารเวลาเก่ง"
+            },
+            {
+              "en": "A city **that has many parks** is pleasant to live in.",
+              "th": "เมืองที่มีสวนเยอะน่าอยู่"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "The singer who performs with those dancers _____ very famous.",
+          "choices": [
+            "are",
+            "be",
+            "is",
+            "were"
+          ],
+          "answer": 3,
+          "explanation": "ใส่วงเล็บ `The singer (who performs with those dancers) ___ very famous` เหลือ `The singer ___` = **he/she** → **is** สังเกตว่ากริยาในวงเล็บ `performs` ก็เติม s เพราะเข้าคู่กับ singer เช่นกัน",
+          "choiceNotes": [
+            "ผิด — dancers อยู่ในอนุประโยค who... ไม่ใช่ประธานหลัก",
+            "ผิด — be รูปเดิมใช้เป็นกริยาหลักของประโยคไม่ได้",
+            "ถูก — คำนามหลักคือ singer (= she/he)",
+            "ผิด — were ใช้กับพหูพจน์ และเป็นอดีต"
+          ],
+          "tip": "who... ขีดฆ่า แล้วดูคำนามหน้า who"
+        }
+      ]
+    },
+    {
+      "id": "ing-v3-phrases",
+      "title": "แบบที่ 3: วลี V-ing และ V3",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาอังกฤษชอบย่อ `who is sitting` ให้เหลือแค่ `sitting` หรือ `which were built` ให้เหลือ `built` ทำให้ส่วนขยายสั้นลงแต่ยังขีดฆ่าได้เหมือนเดิม"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "V-ing",
+              "th": "กริยาเติม -ing",
+              "meaning": "เช่น `sitting`, `waiting`, `living` เมื่อตามหลังคำนามจะแปลว่า \"ที่กำลัง… / ที่…\"",
+              "example": "the woman **sitting** near the door"
+            },
+            {
+              "term": "V3 (past participle)",
+              "th": "กริยาช่องที่ 3",
+              "meaning": "รูปกริยาที่ใช้บอกว่า \"ถูกทำ\" เช่น `made`, `written`, `built`, `used` เมื่อตามหลังคำนามจะแปลว่า \"ที่ถูก…\" (ตารางกริยาช่อง 3 อยู่ในบท 0-21)",
+              "example": "the houses **built** in 1990"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "แบบเต็ม",
+              "text": "The woman **who is sitting** near the door…\nThe houses **which were built** in 1990…"
+            },
+            {
+              "label": "แบบย่อ (เจอบ่อยในข้อสอบ)",
+              "text": "The woman **sitting** near the door…\nThe houses **built** in 1990…"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The woman",
+              "role": "S",
+              "label": "คำนามหลัก (= she)"
+            },
+            {
+              "text": "sitting near the windows",
+              "role": "M",
+              "label": "วลี V-ing (ขีดฆ่าได้)"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "my teacher",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ผู้หญิงที่นั่งอยู่ใกล้หน้าต่างเป็นครูของฉัน"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The houses",
+              "role": "S",
+              "label": "คำนามหลัก (= they)"
+            },
+            {
+              "text": "built in the 1990s",
+              "role": "M",
+              "label": "วลี V3 (ขีดฆ่าได้)"
+            },
+            {
+              "text": "need",
+              "role": "V"
+            },
+            {
+              "text": "new roofs",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "บ้านที่ถูกสร้างในช่วงทศวรรษ 1990 ต้องการหลังคาใหม่"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "V-ing หรือ V3 ที่**อยู่ลำพัง** (ไม่มี is / are / has อยู่ข้างหน้า) **ไม่ใช่กริยาหลัก** ของประโยค มันเป็นแค่ส่วนขยาย (เรียนเรื่อง \"กริยาไม่แท้\" ในบท 0-22) กริยาหลักคือตัวที่ตามมาทีหลัง",
+          "title": "อย่าหยุดที่ V-ing / V3"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The report **written by the students** is very long.",
+              "th": "รายงานที่เขียนโดยนักเรียนยาวมาก",
+              "note": "report = it"
+            },
+            {
+              "en": "The people **waiting for the bus** look tired.",
+              "th": "คนที่รอรถบัสดูเหนื่อย",
+              "note": "people = they"
+            },
+            {
+              "en": "The car **parked outside** belongs to my neighbor.",
+              "th": "รถที่จอดอยู่ข้างนอกเป็นของเพื่อนบ้าน",
+              "note": "car = it"
+            },
+            {
+              "en": "Products **made in Thailand** are popular in many countries.",
+              "th": "สินค้าที่ผลิตในไทยเป็นที่นิยมในหลายประเทศ",
+              "note": "products = they"
+            },
+            {
+              "en": "A student **living far from campus** needs a car.",
+              "th": "นักศึกษาที่อาศัยไกลจากมหาวิทยาลัยต้องมีรถ",
+              "note": "a student = he/she"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "The letters sent to the director _____ answered within a week.",
+          "choices": [
+            "is",
+            "are",
+            "has",
+            "does"
+          ],
+          "answer": 2,
+          "explanation": "`sent to the director` เป็น**วลี V3** (ที่ถูกส่งถึงผู้อำนวยการ) ขีดฆ่าได้ เหลือ `The letters ___ answered` คำนามหลักคือ **letters** (จดหมายหลายฉบับ = they) → **are** แปลว่า \"จดหมายที่ส่งถึงผู้อำนวยการได้รับคำตอบภายในหนึ่งสัปดาห์\"",
+          "choiceNotes": [
+            "ผิด — director อยู่ในส่วนขยาย ไม่ใช่ประธานหลัก",
+            "ถูก — คำนามหลักคือ letters (พหูพจน์)",
+            "ผิด — has answered ผิดความหมายและผิดพจน์",
+            "ผิด — does + answered ผิดโครงสร้าง"
+          ],
+          "tip": "V3 หลังคำนาม = ส่วนขยาย"
+        }
+      ]
+    },
+    {
+      "id": "each-every-one-of",
+      "title": "each / every / one of: นับทีละหนึ่ง = เอกพจน์",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "\"นักเรียน**ทุกคน**\" ฟังดูเยอะ แต่ทำไมภาษาอังกฤษพูดว่า `Every student has a locker.` (ใช้ has)?"
+        },
+        {
+          "type": "p",
+          "text": "เพราะ `every` และ `each` มองคน**ทีละคน**: \"ทุกคน แต่ละคน\" มีล็อกเกอร์ของตัวเอง เวลามองทีละหนึ่งจึงนับเป็น**เอกพจน์**"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "each",
+              "th": "แต่ละ…",
+              "meaning": "มองทีละหนึ่ง ตามด้วยคำนามเอกพจน์",
+              "example": "`each student`"
+            },
+            {
+              "term": "every",
+              "th": "ทุก…",
+              "meaning": "มองทุกตัวทีละหนึ่ง ตามด้วยคำนามเอกพจน์",
+              "example": "`every room`"
+            },
+            {
+              "term": "one of",
+              "th": "หนึ่งใน…",
+              "meaning": "เลือกออกมาหนึ่งจากกลุ่ม คำนามหลักคือ one",
+              "example": "`one of my friends`"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "รูปแบบ",
+            "ตัวอย่าง",
+            "กริยา"
+          ],
+          "rows": [
+            [
+              "each + นามเอกพจน์",
+              "`Each student`",
+              "`has` (เอกพจน์)"
+            ],
+            [
+              "every + นามเอกพจน์",
+              "`Every room`",
+              "`has` (เอกพจน์)"
+            ],
+            [
+              "each of + the + นามพหูพจน์",
+              "`Each of the students`",
+              "`has` (เอกพจน์)"
+            ],
+            [
+              "one of + the/my + นามพหูพจน์",
+              "`One of my friends`",
+              "`lives` (เอกพจน์)"
+            ],
+            [
+              "many / most / all of + นามพหูพจน์",
+              "`Many of the students`",
+              "`live` (พหูพจน์) — เทียบ"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "One",
+              "role": "S",
+              "label": "คำนามหลัก = one (หนึ่ง)"
+            },
+            {
+              "text": "of my friends",
+              "role": "M",
+              "label": "ส่วนขยาย (ขีดฆ่าได้)"
+            },
+            {
+              "text": "lives",
+              "role": "V"
+            },
+            {
+              "text": "in Japan",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เพื่อนคนหนึ่งของฉันอาศัยอยู่ที่ญี่ปุ่น"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "`one of` มีจุดถูก**สองจุด**ที่ข้อสอบชอบหลอก:\n1) หลัง one of ต้องเป็น**พหูพจน์**: ❌ `one of my friend`\n2) กริยาต้องเป็น**เอกพจน์**: ❌ `One of my friends live…`\n✅ `One of my friends lives in Japan.`",
+          "title": "ระวัง one of"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `Every students has…` → ✅ `Every student has…` (every + นามเอกพจน์)\n❌ `Each of the room has…` → ✅ `Each of the rooms has…`"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Each player **gets** a T-shirt.",
+              "th": "ผู้เล่นแต่ละคนได้เสื้อยืด"
+            },
+            {
+              "en": "Every child **needs** love.",
+              "th": "เด็กทุกคนต้องการความรัก"
+            },
+            {
+              "en": "Each of the rooms **has** a balcony.",
+              "th": "ห้องแต่ละห้องมีระเบียง"
+            },
+            {
+              "en": "One of the problems **is** the cost.",
+              "th": "ปัญหาหนึ่งคือค่าใช้จ่าย"
+            },
+            {
+              "en": "Everyone in my family **likes** durian.",
+              "th": "ทุกคนในครอบครัวฉันชอบทุเรียน",
+              "note": "everyone = ทุกคน → เอกพจน์"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "คำที่ลงท้ายด้วย -one / -body / -thing เช่น `everyone`, `everybody`, `everything`, `someone`, `nobody` นับเป็น**เอกพจน์**เสมอ → `Everybody knows…`, `Nothing is…`",
+          "title": "everyone ก็เอกพจน์"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "`A number of students` = นักเรียน**จำนวนมาก** → พหูพจน์ (`are`)\n`The number of students` = **จำนวน**ของนักเรียน (ตัวเลข) → คำนามหลักคือ number → เอกพจน์ (`is`)\nเรื่องนี้จะลงลึกในบท 1-01",
+          "title": "แถม: a number of กับ the number of"
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "One of the students in my class _____ three languages.",
+          "choices": [
+            "speak",
+            "speaking",
+            "are speak",
+            "speaks"
+          ],
+          "answer": 4,
+          "explanation": "ขีดฆ่า `(of the students)` และ `(in my class)` ออก เหลือ `One ___ three languages` คำนามหลักคือ **one** (หนึ่งคน) เป็นเอกพจน์ → **speaks** แปลว่า \"นักเรียนคนหนึ่งในห้องฉันพูดได้สามภาษา\"",
+          "choiceNotes": [
+            "ผิด — students อยู่ในส่วนขยาย of the students",
+            "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+            "ผิด — be + V1 ผิด",
+            "ถูก — คำนามหลักคือ one → เอกพจน์"
+          ],
+          "tip": "one of + พหูพจน์ + กริยาเอกพจน์"
+        }
+      ]
+    },
+    {
+      "id": "multi-layer",
+      "title": "ประธานหลายชั้น: ขีดฆ่าทีละชั้น",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ข้อสอบจริงมักซ้อนส่วนขยาย 2–3 แบบไว้ในประธานเดียว ไม่ต้องตกใจ ใช้วิธีเดิมแค่ขีดฆ่าหลายรอบ"
+        },
+        {
+          "type": "p",
+          "text": "**ตัวอย่างที่ 1** — `The results of the survey conducted by the researchers in three universities _____ that students sleep less than seven hours.`"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "หากริยาหลัก",
+              "text": "ช่องว่างหลังคำว่า universities คือกริยาหลัก"
+            },
+            {
+              "title": "หาคำนามตัวแรก",
+              "text": "`The results`"
+            },
+            {
+              "title": "ขีดฆ่าทีละชั้น",
+              "text": "(of the survey) → วลีบุพบท\n(conducted by the researchers) → วลี V3\n(in three universities) → วลีบุพบท"
+            },
+            {
+              "title": "อ่านใหม่",
+              "text": "`The results ___ that…` → results = they → `show`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The results",
+              "role": "S",
+              "label": "คำนามหลัก (= they)"
+            },
+            {
+              "text": "of the survey",
+              "role": "M",
+              "label": "วลีบุพบท"
+            },
+            {
+              "text": "conducted by the researchers",
+              "role": "M",
+              "label": "วลี V3"
+            },
+            {
+              "text": "in three universities",
+              "role": "M",
+              "label": "วลีบุพบท"
+            },
+            {
+              "text": "show",
+              "role": "V"
+            },
+            {
+              "text": "that students sleep less than seven hours",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ผลของแบบสำรวจที่นักวิจัยทำในมหาวิทยาลัยสามแห่งแสดงว่านักศึกษานอนน้อยกว่าเจ็ดชั่วโมง"
+        },
+        {
+          "type": "p",
+          "text": "**ตัวอย่างที่ 2** — ประโยคนี้มีกริยาให้เช็ก 2 ตัว"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The development",
+              "role": "S",
+              "label": "คำนามหลัก (= it)"
+            },
+            {
+              "text": "of new technologies",
+              "role": "M",
+              "label": "วลีบุพบท"
+            },
+            {
+              "text": "that help farmers grow more rice",
+              "role": "M",
+              "label": "อนุประโยค that"
+            },
+            {
+              "text": "has changed",
+              "role": "V",
+              "label": "กริยาหลัก (has + V3)"
+            },
+            {
+              "text": "life",
+              "role": "O"
+            },
+            {
+              "text": "in many villages",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "การพัฒนาเทคโนโลยีใหม่ๆ ที่ช่วยให้ชาวนาปลูกข้าวได้มากขึ้นได้เปลี่ยนชีวิตในหลายหมู่บ้าน",
+          "note": "help ไม่เติม s เพราะเข้าคู่กับ technologies (คำนามหน้า that) / has เข้าคู่กับ development"
+        },
+        {
+          "type": "p",
+          "text": "**ตัวอย่างที่ 3** — `Each of the students who attend the evening classes _____ a certificate.`"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "ขีดฆ่า `(of the students)` และ `(who attend the evening classes)`",
+            "เหลือ `Each ___ a certificate` → each = เอกพจน์ → **receives**",
+            "attend ในวงเล็บไม่เติม s เพราะเข้าคู่กับ students"
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ประธานจะยาวแค่ไหน **คำนามหลักมีตัวเดียว** และอยู่**หน้าสุด**เสมอ (หลัง the / a / my / each / one…) ส่วนขยายทุกชั้นอยู่ข้างหลังมัน",
+          "title": "จำไว้"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "The quality of the products sold in these shops _____ very high.",
+          "choices": [
+            "is",
+            "are",
+            "be",
+            "were"
+          ],
+          "answer": 1,
+          "explanation": "ขีดฆ่าทีละชั้น: `(of the products)` วลีบุพบท, `(sold in these shops)` วลี V3 เหลือ `The quality ___ very high` คำนามหลักคือ **quality** (คุณภาพ เป็นนามนับไม่ได้ = it) → **is** ทั้ง products และ shops เป็นตัวหลอก",
+          "choiceNotes": [
+            "ถูก — คำนามหลักคือ quality (= it)",
+            "ผิด — products / shops อยู่ในส่วนขยาย",
+            "ผิด — be รูปเดิมใช้เป็นกริยาหลักของประโยคไม่ได้",
+            "ผิด — were ใช้กับพหูพจน์"
+          ],
+          "tip": "ขีดฆ่าหลายชั้น คำนามหลักอยู่หน้าสุด"
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "กับดักอื่นที่ข้อสอบชอบ",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "นอกจากส่วนขยายสามแบบ ยังมีกับดักอีกไม่กี่แบบที่ต้องรู้ทัน"
+        },
+        {
+          "type": "table",
+          "head": [
+            "กับดัก",
+            "ตัวอย่าง",
+            "วิธีคิด"
+          ],
+          "rows": [
+            [
+              "คำนามหลักเป็น**นามนับไม่ได้** แต่ส่วนขยายเป็นพหูพจน์",
+              "`The information in these reports is out of date.`",
+              "information = it → is"
+            ],
+            [
+              "ส่วนขยายอยู่ระหว่าง **comma**",
+              "`The manager, together with her assistants, is here.`",
+              "ข้อความใน comma ขีดฆ่าได้"
+            ],
+            [
+              "**V-ing ขึ้นต้นประโยค** แปลว่า \"การ…\"",
+              "`Reading English news every day improves your vocabulary.`",
+              "การอ่าน = เรื่องเดียว = it → improves"
+            ],
+            [
+              "คำนามหลักเป็นพหูพจน์ ส่วนขยายเป็นเอกพจน์",
+              "`The windows of the old house are broken.`",
+              "windows = they → are"
+            ],
+            [
+              "**A and B** ในประธาน",
+              "`The library and the gym close at 9 p.m.`",
+              "สองสิ่ง = they → close"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The equipment",
+              "role": "S",
+              "label": "คำนามหลัก (นามนับไม่ได้ = it)"
+            },
+            {
+              "text": "in the science labs",
+              "role": "M",
+              "label": "ส่วนขยาย (ขีดฆ่าได้)"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "new",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "อุปกรณ์ในห้องแล็บวิทยาศาสตร์เป็นของใหม่"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "V-ing ขึ้นต้นประโยค = \"การ…\"",
+              "text": "`Reading novels helps…`\n(การอ่านนิยาย = it → helps)"
+            },
+            {
+              "label": "V-ing ตามหลังคำนาม = ส่วนขยาย",
+              "text": "`The people reading novels look…`\n(คำนามหลักคือ people → look)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "`Reading English news…` ไม่ได้มีคำนามอยู่หน้า Reading เลย จึงไม่ใช่ส่วนขยาย แต่**ตัว V-ing เองคือประธาน**\n❌ `Reading English news improve your vocabulary.` (หลงไปตาม news)",
+          "title": "อย่าสับสนสองแบบ"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The advice from my teachers **is** always helpful.",
+              "th": "คำแนะนำจากครูของฉันมีประโยชน์เสมอ",
+              "note": "advice นับไม่ได้ = it"
+            },
+            {
+              "en": "The research on these diseases **takes** many years.",
+              "th": "งานวิจัยเกี่ยวกับโรคเหล่านี้ใช้เวลาหลายปี",
+              "note": "research = it"
+            },
+            {
+              "en": "Learning new words **requires** practice.",
+              "th": "การเรียนศัพท์ใหม่ต้องอาศัยการฝึก",
+              "note": "V-ing ขึ้นต้น = it"
+            },
+            {
+              "en": "The students, as well as their teacher, **are** on the bus.",
+              "th": "นักเรียนรวมถึงครูของพวกเขาอยู่บนรถบัส",
+              "note": "ขีดฆ่าใน comma → students = they"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "Using smartphones before bed _____ it harder to fall asleep.",
+          "choices": [
+            "make",
+            "making",
+            "makes",
+            "are make"
+          ],
+          "answer": 3,
+          "explanation": "ประธานคือ `Using smartphones before bed` ขึ้นต้นด้วย V-ing ไม่มีคำนามอยู่ข้างหน้า จึงแปลว่า \"**การ**ใช้สมาร์ตโฟนก่อนนอน\" = เรื่องเดียว = **it** → **makes** อย่าหลงตาม smartphones ที่เป็นพหูพจน์",
+          "choiceNotes": [
+            "ผิด — smartphones อยู่ในประธาน แต่ไม่ใช่คำนามหลัก",
+            "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+            "ถูก — V-ing ขึ้นต้นประโยค = การใช้ = it",
+            "ผิด — be + V1 ผิด"
+          ],
+          "tip": "V-ing ขึ้นต้นประโยค = it"
+        }
+      ]
+    },
+    {
+      "id": "exam-practice",
+      "title": "ฝึกแบบข้อสอบ KU-EPT",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ในข้อสอบ KU-EPT ส่วนเติมคำ (Part I และ Part II) โจทย์เรื่องประธานกับกริยามักหน้าตาแบบนี้: ประโยคยาว ช่องว่างอยู่ตรงกริยาหลัก และช้อยส์ต่างกันแค่เอกพจน์ / พหูพจน์ หรือรูปกริยา"
+        },
+        {
+          "type": "p",
+          "text": "**โจทย์ตัวอย่างที่ 1**\n`The number of international students who choose to study in Thailand _____ every year.`\n(A) increase (B) increases (C) are increasing (D) have increased"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ดูช้อยส์ก่อน",
+              "text": "ทุกตัวคือกริยา increase ต่างกันที่ s / are / have → ข้อนี้วัดเรื่องประธานกับกริยา"
+            },
+            {
+              "title": "ขีดฆ่าส่วนขยาย",
+              "text": "The number (of international students) (who choose to study in Thailand) ___"
+            },
+            {
+              "title": "หาคำนามหลัก",
+              "text": "**number** (จำนวน) = it → เอกพจน์"
+            },
+            {
+              "title": "ตัดช้อยส์",
+              "text": "(A) ไม่เติม s ✗ · (C) are ✗ · (D) have ✗ → เหลือ **(B) increases**"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**โจทย์ตัวอย่างที่ 2**\n`The instructions printed on the back of the boxes _____ how to use the machine safely.`\n(A) explains (B) explaining (C) explain (D) is explained"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขีดฆ่าส่วนขยาย",
+              "text": "The instructions (printed on the back) (of the boxes) ___"
+            },
+            {
+              "title": "หาคำนามหลัก",
+              "text": "**instructions** (คำแนะนำวิธีใช้ หลายข้อ) = they"
+            },
+            {
+              "title": "ตัดช้อยส์",
+              "text": "(A) เติม s ✗ · (B) V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้ ✗ · (D) is ✗ → **(C) explain**"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The instructions",
+              "role": "S",
+              "label": "คำนามหลัก (= they)"
+            },
+            {
+              "text": "printed on the back of the boxes",
+              "role": "M",
+              "label": "ส่วนขยาย (ขีดฆ่าได้)"
+            },
+            {
+              "text": "explain",
+              "role": "V"
+            },
+            {
+              "text": "how to use the machine safely",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "คำแนะนำที่พิมพ์อยู่ด้านหลังกล่องอธิบายวิธีใช้เครื่องอย่างปลอดภัย"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "นิสัย 3 วินาทีก่อนตอบ: **ใส่วงเล็บ → อ่านเฉพาะคำนามหลัก + กริยา → แทนด้วย it หรือ they** ถ้าอ่าน \"The instructions explains\" แล้วสะดุด แปลว่าผิดแน่นอน",
+          "title": "ทำให้เป็นนิสัย"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ทุกครั้งที่เห็นช่องว่างหลังประธานยาว อย่าดูคำที่อยู่ใกล้ช่องว่าง ให้ย้อนกลับไปหา**คำนามตัวแรก**ของประธานเสมอ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k09",
+          "prompt": "The cost of living in big cities like Bangkok and Tokyo _____ rising quickly.",
+          "choices": [
+            "are",
+            "is",
+            "be",
+            "have"
+          ],
+          "answer": 2,
+          "explanation": "ขีดฆ่า `(of living)` `(in big cities)` `(like Bangkok and Tokyo)` เหลือ `The cost ___ rising quickly` คำนามหลักคือ **cost** (ค่า) = it → **is** (is rising = กำลังสูงขึ้น) ตัวหลอกคือ `Bangkok and Tokyo` ที่อยู่ติดช่องว่าง แต่มันอยู่ในส่วนขยาย",
+          "choiceNotes": [
+            "ผิด — cities / Bangkok and Tokyo อยู่ในส่วนขยาย",
+            "ถูก — คำนามหลักคือ cost (= it)",
+            "ผิด — be รูปเดิมใช้เป็นกริยาหลักของประโยคไม่ได้",
+            "ผิด — have + rising ผิดโครงสร้าง"
+          ],
+          "tip": "ย้อนหาคำนามตัวแรกเสมอ"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "ประธานยาว = คำนามหลัก + ส่วนขยาย กริยาเข้าคู่กับคำนามหลักเท่านั้น",
+    "คำนามหลักอยู่หน้าสุด (หลัง the / a / my / each / one) — เหมือนภาษาไทย \"รายการ(ของเอกสาร)\"",
+    "ส่วนขยายที่ขีดฆ่าได้: วลีบุพบท (of, in, with…), who / which / that…, V-ing / V3 หลังคำนาม",
+    "as well as / along with / together with ขีดฆ่าได้ แต่ and รวมเป็นพหูพจน์",
+    "each / every / one of / everyone / the number of → เอกพจน์",
+    "V-ing ขึ้นต้นประโยค (การ…) = it และนามนับไม่ได้เป็นคำนามหลัก = it",
+    "กริยาใน who/which/that เข้าคู่กับคำนามหน้ามัน ส่วนกริยาหลักอยู่หลังวงเล็บ",
+    "นิสัยก่อนตอบ: ใส่วงเล็บ → อ่านคำนามหลัก + กริยา → แทนด้วย it หรือ they"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "The color of the walls _____ light blue.",
+        "choices": [
+          "is",
+          "are",
+          "be",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "ขีดฆ่า `(of the walls)` ออก เหลือ `The color ___ light blue` คำนามหลักคือ **color** (สี) = it → **is** แปลว่า \"สีของผนังเป็นสีฟ้าอ่อน\"",
+        "choiceNotes": [
+          "ถูก — คำนามหลักคือ color (= it)",
+          "ผิด — walls อยู่ในส่วนขยาย of the walls",
+          "ผิด — be รูปเดิมใช้เป็นกริยาหลักไม่ได้",
+          "ผิด — were ใช้กับพหูพจน์"
+        ],
+        "tip": "ขีดฆ่า of... ก่อน"
+      },
+      {
+        "id": "q02",
+        "prompt": "The books on the top shelf _____ to my father.",
+        "choices": [
+          "belongs",
+          "belonging",
+          "belong",
+          "is belong"
+        ],
+        "answer": 3,
+        "explanation": "`on the top shelf` เป็น**วลีบุพบท** ขีดฆ่าได้ เหลือ `The books ___ to my father` คำนามหลักคือ **books** = they → **belong** (ไม่เติม s) แปลว่า \"หนังสือบนชั้นบนสุดเป็นของพ่อ\"",
+        "choiceNotes": [
+          "ผิด — shelf อยู่ในส่วนขยาย ไม่ใช่ประธาน",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ถูก — คำนามหลักคือ books (= they)",
+          "ผิด — be + V1 ผิดโครงสร้าง"
+        ],
+        "tip": "วลีบุพบท = ขีดฆ่า"
+      },
+      {
+        "id": "q03",
+        "prompt": "ในประธาน `The keys to the front door` คำนามหลักคือคำใด",
+        "choices": [
+          "door",
+          "keys",
+          "front",
+          "to"
+        ],
+        "answer": 2,
+        "explanation": "คำนามตัวแรกหลัง The คือ **keys** ส่วน `to the front door` เป็น**วลีบุพบท** บอกว่ากุญแจของอะไร ดังนั้นประธานจริงคือ keys (พหูพจน์) กริยาจะเป็น are / have / ไม่เติม s",
+        "choiceNotes": [
+          "ผิด — door อยู่ในวลีบุพบท to the front door",
+          "ถูก — คำนามตัวแรก ก่อนบุพบท to",
+          "ผิด — front ขยาย door",
+          "ผิด — to เป็นบุพบท ไม่ใช่คำนาม"
+        ],
+        "tip": "คำนามตัวแรกก่อนบุพบท"
+      },
+      {
+        "id": "q04",
+        "prompt": "Each student _____ a laptop for this course.",
+        "choices": [
+          "need",
+          "needing",
+          "are need",
+          "needs"
+        ],
+        "answer": 4,
+        "explanation": "`each` แปลว่า \"แต่ละ\" มองทีละคน จึงนับเป็น**เอกพจน์** และตามด้วยคำนามเอกพจน์ (student) กริยาจึงเติม s → **needs** แปลว่า \"นักศึกษาแต่ละคนต้องมีแล็ปท็อปสำหรับวิชานี้\"",
+        "choiceNotes": [
+          "ผิด — each นับทีละหนึ่ง เป็นเอกพจน์",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิดโครงสร้าง",
+          "ถูก — each + นามเอกพจน์ = เอกพจน์"
+        ],
+        "tip": "each / every = เอกพจน์"
+      },
+      {
+        "id": "q05",
+        "prompt": "One of my classmates _____ in a hotel on weekends.",
+        "choices": [
+          "work",
+          "working",
+          "are work",
+          "works"
+        ],
+        "answer": 4,
+        "explanation": "`One of my classmates` = \"เพื่อนร่วมชั้น**คนหนึ่ง**\" คำนามหลักคือ **one** ส่วน `of my classmates` ขีดฆ่าได้ จึงเป็นเอกพจน์ → **works**",
+        "choiceNotes": [
+          "ผิด — classmates อยู่ในส่วนขยาย",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิดโครงสร้าง",
+          "ถูก — คำนามหลักคือ one"
+        ],
+        "tip": "one of ... → กริยาเอกพจน์"
+      },
+      {
+        "id": "q06",
+        "prompt": "Every room in this hotel _____ a sea view.",
+        "choices": [
+          "have",
+          "has",
+          "having",
+          "are have"
+        ],
+        "answer": 2,
+        "explanation": "`every` (ทุก) มองทีละห้อง ตามด้วยนามเอกพจน์ `room` จึงนับเป็น**เอกพจน์** และ `in this hotel` เป็นส่วนขยาย → **has** แปลว่า \"ทุกห้องในโรงแรมนี้มีวิวทะเล\"",
+        "choiceNotes": [
+          "ผิด — every + นามเอกพจน์ = เอกพจน์",
+          "ถูก — every room = เอกพจน์",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิดโครงสร้าง"
+        ],
+        "tip": "every + นามเอกพจน์ + has"
+      },
+      {
+        "id": "q07",
+        "prompt": "วิธีหาประธานตัวจริงในประธานยาวที่ได้ผลที่สุดคือข้อใด",
+        "choices": [
+          "ดูคำนามที่อยู่ติดกริยามากที่สุด",
+          "นับจำนวนคำในประธาน",
+          "ขีดฆ่าส่วนขยายออก แล้วดูคำนามหลักที่เหลือ",
+          "ดูคำนามตัวสุดท้ายของประโยค"
+        ],
+        "answer": 3,
+        "explanation": "ประธานยาว = **คำนามหลัก + ส่วนขยาย** วิธีที่ใช้ได้ทุกครั้งคือ ใส่วงเล็บครอบส่วนขยาย (วลีบุพบท, who/which/that, V-ing/V3) แล้วอ่านเฉพาะคำนามหลักกับกริยา คำนามที่อยู่ติดกริยามักเป็น**ตัวหลอก**",
+        "choiceNotes": [
+          "ผิด — นี่คือกับดักที่ข้อสอบตั้งใจหลอก",
+          "ผิด — ความยาวไม่บอกว่าเป็นเอกพจน์หรือพหูพจน์",
+          "ถูก — วิธีหลักของบทนี้",
+          "ผิด — คำนามท้ายประโยคไม่ใช่ประธาน"
+        ],
+        "tip": "วงเล็บ → ขีดฆ่า → อ่านใหม่"
+      },
+      {
+        "id": "q08",
+        "prompt": "The girl who sits next to my sisters _____ very kind.",
+        "choices": [
+          "is",
+          "are",
+          "be",
+          "am"
+        ],
+        "answer": 1,
+        "explanation": "ใส่วงเล็บ `The girl (who sits next to my sisters) ___ very kind` เหลือ `The girl ___` = **she** → **is** ตัวหลอกคือ sisters ที่อยู่ติดช่องว่าง สังเกต sits ในวงเล็บก็เติม s เพราะเข้าคู่กับ girl",
+        "choiceNotes": [
+          "ถูก — คำนามหลักคือ girl (= she)",
+          "ผิด — sisters อยู่ในอนุประโยค who...",
+          "ผิด — be รูปเดิมใช้เป็นกริยาหลักไม่ได้",
+          "ผิด — am ใช้กับ I เท่านั้น"
+        ],
+        "tip": "who... = ขีดฆ่า"
+      },
+      {
+        "id": "q09",
+        "prompt": "ในประโยค `The man who lives next door is a pilot.` ส่วน `who lives next door` คืออะไร",
+        "choices": [
+          "ประธานหลักของประโยค",
+          "ส่วนขยายของ the man",
+          "กริยาหลักของประโยค",
+          "กรรมของประโยค"
+        ],
+        "answer": 2,
+        "explanation": "`who lives next door` เป็น**อนุประโยคขยายคำนาม** (ขึ้นต้นด้วย who แปลว่า \"ที่\") บอกว่า \"ผู้ชายคน**ไหน**\" จึงเป็น**ส่วนขยาย**ของ the man ขีดฆ่าได้ กริยาหลักของประโยคคือ `is` ที่อยู่หลังวงเล็บ",
+        "choiceNotes": [
+          "ผิด — ประธานหลักคือ the man",
+          "ถูก — บอกว่าผู้ชายคนไหน",
+          "ผิด — กริยาหลักคือ is",
+          "ผิด — ประโยคนี้ไม่มีกรรม a pilot เป็นส่วนเติมเต็ม"
+        ],
+        "tip": "who/which/that = ที่… = ส่วนขยาย"
+      },
+      {
+        "id": "q10",
+        "prompt": "The students in Room 5 _____ a test today.",
+        "choices": [
+          "has",
+          "having",
+          "is have",
+          "have"
+        ],
+        "answer": 4,
+        "explanation": "`in Room 5` เป็นวลีบุพบท ขีดฆ่าได้ เหลือ `The students ___ a test today` คำนามหลักคือ **students** = they → **have** แปลว่า \"นักเรียนในห้อง 5 มีสอบวันนี้\"",
+        "choiceNotes": [
+          "ผิด — Room 5 อยู่ในส่วนขยาย",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิดโครงสร้าง",
+          "ถูก — คำนามหลักคือ students (= they)"
+        ],
+        "tip": "พหูพจน์ → have"
+      },
+      {
+        "id": "q11",
+        "prompt": "A box of old photos _____ under my bed.",
+        "choices": [
+          "is",
+          "are",
+          "be",
+          "have"
+        ],
+        "answer": 1,
+        "explanation": "ขีดฆ่า `(of old photos)` เหลือ `A box ___ under my bed` คำนามหลักคือ **box** (กล่องหนึ่งใบ) = it → **is** แปลว่า \"กล่องใส่รูปเก่าวางอยู่ใต้เตียงฉัน\"",
+        "choiceNotes": [
+          "ถูก — คำนามหลักคือ box (= it)",
+          "ผิด — photos อยู่ในส่วนขยาย",
+          "ผิด — be รูปเดิมใช้เป็นกริยาหลักไม่ได้",
+          "ผิด — have ไม่ได้ให้ความหมาย \"อยู่\" ที่นี่"
+        ],
+        "tip": "a box of... = it"
+      },
+      {
+        "id": "q12",
+        "prompt": "The people working in this office _____ lunch at noon.",
+        "choices": [
+          "eats",
+          "eating",
+          "eat",
+          "is eat"
+        ],
+        "answer": 3,
+        "explanation": "`working in this office` เป็น**วลี V-ing** ตามหลังคำนาม (= ที่ทำงานอยู่ในออฟฟิศนี้) ขีดฆ่าได้ เหลือ `The people ___ lunch` คำนามหลัก **people** เป็นพหูพจน์ = they → **eat**",
+        "choiceNotes": [
+          "ผิด — office อยู่ในส่วนขยาย และ people เป็นพหูพจน์",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ถูก — คำนามหลักคือ people (= they)",
+          "ผิด — be + V1 ผิดโครงสร้าง"
+        ],
+        "tip": "V-ing หลังคำนาม = ส่วนขยาย"
+      },
+      {
+        "id": "q13",
+        "prompt": "The cake made by my grandparents _____ delicious.",
+        "choices": [
+          "taste",
+          "tasting",
+          "tastes",
+          "are taste"
+        ],
+        "answer": 3,
+        "explanation": "`made by my grandparents` เป็น**วลี V3** (ที่ถูกทำโดยปู่ย่า) ขีดฆ่าได้ เหลือ `The cake ___ delicious` คำนามหลักคือ **cake** = it → **tastes** แปลว่า \"เค้กที่ปู่ย่าทำรสชาติอร่อย\"",
+        "choiceNotes": [
+          "ผิด — grandparents อยู่ในส่วนขยาย",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ถูก — คำนามหลักคือ cake (= it)",
+          "ผิด — be + V1 ผิดโครงสร้าง"
+        ],
+        "tip": "V3 หลังคำนาม = ส่วนขยาย"
+      },
+      {
+        "id": "q14",
+        "prompt": "The teacher, together with her students, _____ going to the museum today.",
+        "choices": [
+          "is",
+          "are",
+          "be",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "`together with her students` (พร้อมกับนักเรียนของเธอ) อยู่ระหว่าง comma และทำตัวเหมือนวลีบุพบท **ขีดฆ่าได้** เหลือ `The teacher ___ going` = she → **is** ต่างจาก `The teacher and her students are…`",
+        "choiceNotes": [
+          "ถูก — together with... ขีดฆ่าได้ เหลือ teacher",
+          "ผิด — together with ไม่ได้รวมเป็นพหูพจน์เหมือน and",
+          "ผิด — be รูปเดิมใช้เป็นกริยาหลักไม่ได้",
+          "ผิด — were ใช้กับพหูพจน์"
+        ],
+        "tip": "together with / as well as → ขีดฆ่า"
+      },
+      {
+        "id": "q15",
+        "prompt": "The teacher and her students _____ going to the museum today.",
+        "choices": [
+          "is",
+          "be",
+          "was",
+          "are"
+        ],
+        "answer": 4,
+        "explanation": "คราวนี้ใช้ **and** ซึ่งรวม \"ครู\" กับ \"นักเรียน\" เข้าด้วยกันจริงๆ เป็นประธานพหูพจน์ = they → **are** เทียบกับ `together with` หรือ `as well as` ที่ขีดฆ่าได้",
+        "choiceNotes": [
+          "ผิด — and รวมสองฝ่ายเป็นพหูพจน์",
+          "ผิด — be รูปเดิมใช้เป็นกริยาหลักไม่ได้",
+          "ผิด — was ใช้กับเอกพจน์",
+          "ถูก — A and B = they"
+        ],
+        "tip": "and = รวม → พหูพจน์"
+      },
+      {
+        "id": "q16",
+        "prompt": "Each of the rooms _____ air conditioning.",
+        "choices": [
+          "have",
+          "has",
+          "having",
+          "are have"
+        ],
+        "answer": 2,
+        "explanation": "`Each of the rooms` = \"ห้อง**แต่ละ**ห้อง\" คำนามหลักคือ **each** มองทีละห้อง จึงเป็นเอกพจน์ ส่วน `of the rooms` ขีดฆ่าได้ → **has**",
+        "choiceNotes": [
+          "ผิด — rooms อยู่ในส่วนขยาย",
+          "ถูก — each of = เอกพจน์",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิดโครงสร้าง"
+        ],
+        "tip": "each of + พหูพจน์ + กริยาเอกพจน์"
+      },
+      {
+        "id": "q17",
+        "prompt": "The information on these websites _____ not always correct.",
+        "choices": [
+          "are",
+          "be",
+          "were",
+          "is"
+        ],
+        "answer": 4,
+        "explanation": "ขีดฆ่า `(on these websites)` เหลือ `The information ___ not always correct` คำนามหลักคือ **information** ซึ่งเป็น**นามนับไม่ได้** = it → **is** แปลว่า \"ข้อมูลบนเว็บไซต์เหล่านี้ไม่ได้ถูกต้องเสมอไป\"",
+        "choiceNotes": [
+          "ผิด — websites อยู่ในส่วนขยาย และ information ไม่มีพหูพจน์",
+          "ผิด — be รูปเดิมใช้เป็นกริยาหลักไม่ได้",
+          "ผิด — were ใช้กับพหูพจน์",
+          "ถูก — information นับไม่ได้ = it"
+        ],
+        "tip": "นามนับไม่ได้ = it"
+      },
+      {
+        "id": "q18",
+        "prompt": "ประโยค `The list of names are on the notice board near the door.` ผิดที่คำใด",
+        "choices": [
+          "of",
+          "notice",
+          "are",
+          "near"
+        ],
+        "answer": 3,
+        "explanation": "ขีดฆ่า `(of names)` เหลือ `The list ___ on the notice board` คำนามหลักคือ **list** (รายชื่อหนึ่งรายการ) = it กริยาต้องเป็น **is** ไม่ใช่ are ตัวหลอกคือ names ที่อยู่ติดกริยา",
+        "choiceNotes": [
+          "ผิด — of names เป็นวลีบุพบท ถูกแล้ว",
+          "ผิด — notice board = ป้ายประกาศ ถูกแล้ว",
+          "ถูก — คำนามหลักคือ list → is",
+          "ผิด — near the door เป็นวลีบุพบท ถูกแล้ว"
+        ],
+        "tip": "The list of ... is"
+      },
+      {
+        "id": "q19",
+        "prompt": "Reading novels in English _____ your vocabulary.",
+        "choices": [
+          "improves",
+          "improve",
+          "improving",
+          "are improve"
+        ],
+        "answer": 1,
+        "explanation": "ประธานขึ้นต้นด้วย V-ing `Reading` โดยไม่มีคำนามอยู่หน้า แปลว่า \"**การ**อ่านนิยายภาษาอังกฤษ\" = เรื่องเดียว = **it** → **improves** แปลว่า \"การอ่านนิยายภาษาอังกฤษช่วยเพิ่มคลังศัพท์\"",
+        "choiceNotes": [
+          "ถูก — V-ing ขึ้นต้นประโยค = การอ่าน = it",
+          "ผิด — novels อยู่ในประธานแต่ไม่ใช่คำนามหลัก",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิดโครงสร้าง"
+        ],
+        "tip": "V-ing ขึ้นต้นประโยค = it"
+      },
+      {
+        "id": "q20",
+        "prompt": "The flowers which my mother planted last year _____ beautiful now.",
+        "choices": [
+          "looks",
+          "look",
+          "looking",
+          "is look"
+        ],
+        "answer": 2,
+        "explanation": "ใส่วงเล็บ `The flowers (which my mother planted last year) ___ beautiful now` เหลือ `The flowers ___` = they → **look** ตัวหลอกคือ my mother (เอกพจน์) ซึ่งเป็นประธานของอนุประโยคเท่านั้น",
+        "choiceNotes": [
+          "ผิด — my mother อยู่ในอนุประโยค which...",
+          "ถูก — คำนามหลักคือ flowers (= they)",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิดโครงสร้าง"
+        ],
+        "tip": "which... = ขีดฆ่า"
+      },
+      {
+        "id": "q21",
+        "prompt": "ในประโยค `One of the problems is the cost.` ทำไมกริยาเป็น `is`",
+        "choices": [
+          "เพราะ problems เป็นเอกพจน์",
+          "เพราะคำนามหลักคือ one ซึ่งเป็นเอกพจน์",
+          "เพราะ the cost อยู่หลังกริยา",
+          "เพราะ is ใช้ได้กับทุกประธาน"
+        ],
+        "answer": 2,
+        "explanation": "`One of the problems` = \"ปัญหา**หนึ่ง**\" คำนามหลักคือ **one** ส่วน `of the problems` เป็นวลีบุพบทขีดฆ่าได้ one เป็นเอกพจน์ กริยาจึงเป็น **is** สิ่งที่อยู่หลังกริยาไม่มีผลต่อรูปกริยา",
+        "choiceNotes": [
+          "ผิด — problems เป็นพหูพจน์ และไม่ใช่คำนามหลัก",
+          "ถูก — of the problems เป็นส่วนขยาย",
+          "ผิด — คำหลังกริยาไม่ได้กำหนดรูปกริยา",
+          "ผิด — is ใช้กับเอกพจน์เท่านั้น"
+        ],
+        "tip": "one of → เอกพจน์"
+      },
+      {
+        "id": "q22",
+        "prompt": "The houses built near the river _____ expensive.",
+        "choices": [
+          "are",
+          "is",
+          "be",
+          "was"
+        ],
+        "answer": 1,
+        "explanation": "`built near the river` เป็น**วลี V3** (ที่ถูกสร้างใกล้แม่น้ำ) ขีดฆ่าได้ เหลือ `The houses ___ expensive` คำนามหลัก **houses** = they → **are**",
+        "choiceNotes": [
+          "ถูก — คำนามหลักคือ houses (= they)",
+          "ผิด — river อยู่ในส่วนขยาย",
+          "ผิด — be รูปเดิมใช้เป็นกริยาหลักไม่ได้",
+          "ผิด — was ใช้กับเอกพจน์"
+        ],
+        "tip": "V3 หลังคำนาม = ส่วนขยาย"
+      },
+      {
+        "id": "q23",
+        "prompt": "Everyone in the two villages _____ the new road.",
+        "choices": [
+          "use",
+          "using",
+          "are use",
+          "uses"
+        ],
+        "answer": 4,
+        "explanation": "`everyone` (ทุกคน) ลงท้าย -one นับเป็น**เอกพจน์**เสมอ และ `in the two villages` เป็นวลีบุพบทขีดฆ่าได้ → **uses** แปลว่า \"ทุกคนในสองหมู่บ้านใช้ถนนสายใหม่\"",
+        "choiceNotes": [
+          "ผิด — villages อยู่ในส่วนขยาย และ everyone เป็นเอกพจน์",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิดโครงสร้าง",
+          "ถูก — everyone = เอกพจน์"
+        ],
+        "tip": "everyone / everybody = เอกพจน์"
+      },
+      {
+        "id": "q24",
+        "prompt": "The opinion of the managers _____ very important to the company.",
+        "choices": [
+          "are",
+          "be",
+          "is",
+          "were"
+        ],
+        "answer": 3,
+        "explanation": "ขีดฆ่า `(of the managers)` เหลือ `The opinion ___ very important` คำนามหลักคือ **opinion** (ความเห็น เอกพจน์) = it → **is** แปลว่า \"ความเห็นของผู้จัดการสำคัญต่อบริษัทมาก\"",
+        "choiceNotes": [
+          "ผิด — managers อยู่ในส่วนขยาย",
+          "ผิด — be รูปเดิมใช้เป็นกริยาหลักไม่ได้",
+          "ถูก — คำนามหลักคือ opinion (= it)",
+          "ผิด — were ใช้กับพหูพจน์"
+        ],
+        "tip": "ขีดฆ่า of... แล้วดูคำแรก"
+      },
+      {
+        "id": "q25",
+        "prompt": "The number of students who live in the dormitories _____ every year.",
+        "choices": [
+          "increases",
+          "increase",
+          "are increasing",
+          "have increased"
+        ],
+        "answer": 1,
+        "explanation": "ขีดฆ่า `(of students)` `(who live in the dormitories)` เหลือ `The number ___ every year` **The number of** = \"**จำนวน**ของ…\" คำนามหลักคือ number (ตัวเลขหนึ่งตัว) = it → **increases** ต่างจาก `A number of students` (นักเรียนจำนวนมาก) ที่เป็นพหูพจน์",
+        "choiceNotes": [
+          "ถูก — คำนามหลักคือ number (= it)",
+          "ผิด — students/dormitories อยู่ในส่วนขยาย",
+          "ผิด — are ใช้กับพหูพจน์",
+          "ผิด — have ใช้กับพหูพจน์"
+        ],
+        "tip": "The number of → เอกพจน์"
+      },
+      {
+        "id": "q26",
+        "prompt": "ประโยค `The equipment used in the science laboratories need to be checked every month.` ผิดที่คำใด",
+        "choices": [
+          "used",
+          "laboratories",
+          "checked",
+          "need"
+        ],
+        "answer": 4,
+        "explanation": "ขีดฆ่า `(used in the science laboratories)` ซึ่งเป็นวลี V3 เหลือ `The equipment need…` คำนามหลัก **equipment** เป็น**นามนับไม่ได้** = it กริยาต้องเติม s → `needs` ตัวหลอกคือ laboratories",
+        "choiceNotes": [
+          "ผิด — used in... เป็นวลี V3 ขยาย equipment ถูกแล้ว",
+          "ผิด — พหูพจน์ในส่วนขยาย ถูกแล้ว",
+          "ผิด — to be checked = ที่ต้องถูกตรวจ ถูกแล้ว",
+          "ถูก — คำนามหลักคือ equipment (= it) → needs"
+        ],
+        "tip": "equipment = it"
+      },
+      {
+        "id": "q27",
+        "prompt": "The development of new medicines that _____ cancer _____ a lot of money.",
+        "choices": [
+          "treats / costs",
+          "treat / costs",
+          "treat / cost",
+          "treats / cost"
+        ],
+        "answer": 2,
+        "explanation": "มีกริยา 2 ตัว ช่องแรกอยู่ใน**อนุประโยค that** จึงเข้าคู่กับคำนามหน้า that คือ **medicines** (they) → `treat` ช่องที่สองเป็นกริยาหลัก เข้าคู่กับคำนามหลัก **development** (it) → `costs`",
+        "choiceNotes": [
+          "ผิด — ช่องแรกเข้าคู่กับ medicines (พหูพจน์)",
+          "ถูก — medicines → treat / development → costs",
+          "ผิด — ช่องที่สองเข้าคู่กับ development (เอกพจน์)",
+          "ผิด — ผิดทั้งสองช่อง"
+        ],
+        "tip": "กริยาในวงเล็บ ↔ คำนามหน้า that / กริยาหลัก ↔ คำนามตัวแรก"
+      },
+      {
+        "id": "q28",
+        "prompt": "ประโยคใดถูกต้อง",
+        "choices": [
+          "The opinion of the managers are important.",
+          "The opinions of the manager is important.",
+          "The opinions of the manager are important.",
+          "The opinion of the managers have been important."
+        ],
+        "answer": 3,
+        "explanation": "ทุกข้อขีดฆ่า `of the ...` ได้ แล้วดูคำนามหลัก: ข้อที่ถูกมีคำนามหลัก **opinions** (พหูพจน์) คู่กับ **are** ส่วนข้ออื่น opinion (เอกพจน์) ต้องใช้ is / has และ opinions ต้องใช้ are",
+        "choiceNotes": [
+          "ผิด — opinion เอกพจน์ ต้องใช้ is",
+          "ผิด — opinions พหูพจน์ ต้องใช้ are",
+          "ถูก — opinions = they → are",
+          "ผิด — opinion เอกพจน์ ต้องใช้ has"
+        ],
+        "tip": "ตัดส่วนขยาย แล้วจับคู่ใหม่"
+      },
+      {
+        "id": "q29",
+        "prompt": "A survey of 500 university students _____ that most of them use their phones for more than six hours a day.",
+        "choices": [
+          "show",
+          "shows",
+          "showing",
+          "are show"
+        ],
+        "answer": 2,
+        "explanation": "ขีดฆ่า `(of 500 university students)` เหลือ `A survey ___ that…` คำนามหลักคือ **survey** (แบบสำรวจหนึ่งชุด) = it → **shows** แปลว่า \"แบบสำรวจนักศึกษา 500 คนแสดงว่าส่วนใหญ่ใช้โทรศัพท์วันละมากกว่าหกชั่วโมง\" ส่วน use หลัง that เข้าคู่กับ most of them",
+        "choiceNotes": [
+          "ผิด — students อยู่ในส่วนขยาย",
+          "ถูก — คำนามหลักคือ survey (= it)",
+          "ผิด — V-ing อยู่ลำพังเป็นกริยาหลักไม่ได้",
+          "ผิด — be + V1 ผิดโครงสร้าง"
+        ],
+        "tip": "a survey of... = it"
+      },
+      {
+        "id": "q30",
+        "prompt": "ประโยค `Students who lives far from the campus often take the bus.` ผิดที่คำใด",
+        "choices": [
+          "lives",
+          "who",
+          "often",
+          "take"
+        ],
+        "answer": 1,
+        "explanation": "กริยา**ข้างใน**อนุประโยค who ต้องเข้าคู่กับคำนามหน้า who คือ **Students** (พหูพจน์ = they) จึงต้องเป็น `live` ไม่ใช่ lives ส่วนกริยาหลัก `take` เข้าคู่กับ Students ถูกแล้ว",
+        "choiceNotes": [
+          "ถูก — เข้าคู่กับ students (they) → live",
+          "ผิด — who ใช้กับคน ถูกแล้ว",
+          "ผิด — often บอกความถี่ ถูกแล้ว",
+          "ผิด — take เข้าคู่กับ Students ถูกแล้ว"
+        ],
+        "tip": "กริยาใน who... ก็ต้องเช็ก"
+      }
+    ]
+  }
+}

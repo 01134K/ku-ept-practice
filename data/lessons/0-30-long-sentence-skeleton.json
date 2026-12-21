@@ -1,0 +1,2130 @@
+{
+  "id": "0-30",
+  "part": "0",
+  "unit": "ประโยคยาว",
+  "order": 30,
+  "title": "แยกประโยคยาวทีละชั้น: อ่านโครงก่อนดูช้อยส์",
+  "titleEn": "Breaking Down Long Sentences",
+  "summary": "5 ขั้นแยกประโยคยาว หากริยาแท้ คำเชื่อม ประธาน วงเล็บส่วนขยาย แล้วใช้ตัดช้อยส์",
+  "minutes": 35,
+  "goals": [
+    "แยกประโยคยาวด้วย 5 ขั้น: กริยาแท้ → คำเชื่อม → ประโยคหลัก → วงเล็บ → ช่องว่าง",
+    "หาประธานจริงและกริยาหลักได้ แม้มีส่วนขยายยาวคั่นกลาง",
+    "ใช้สูตร \"คำเชื่อม = กริยาแท้ − 1\" ตรวจว่าประโยคถูกโครงสร้างไหม",
+    "ตัดช้อยส์ผิดในข้อสอบ Structure ของ KU-EPT ได้โดยไม่ต้องแปลทั้งประโยค"
+  ],
+  "sections": [
+    {
+      "id": "why-skeleton",
+      "title": "ทำไมประโยคยาวทำให้งง และ \"โครง\" คืออะไร",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "เคยไหม? เจอประโยคยาว 2 บรรทัดในข้อสอบ อ่านคำแรกถึงคำสุดท้ายแล้วจำไม่ได้ว่าใครทำอะไร พอดูช้อยส์ก็รู้สึกว่า \"ทุกข้อก็ดูถูก\""
+        },
+        {
+          "type": "p",
+          "text": "ความลับคือ ประโยคยาวทุกประโยค = **โครงสั้นๆ** + **ส่วนขยายที่แปะเพิ่ม** ลองดูประโยคนี้ค่อยๆ ยาวขึ้น:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Students walk.",
+              "th": "นักศึกษาเดิน",
+              "note": "โครง: S + V"
+            },
+            {
+              "en": "Students **usually** walk **to class**.",
+              "th": "นักศึกษามักเดินไปเรียน",
+              "note": "+ ส่วนขยาย 2 ชิ้น"
+            },
+            {
+              "en": "**The** students **in my dormitory** usually walk to class **in the morning**.",
+              "th": "นักศึกษาในหอของฉันมักเดินไปเรียนตอนเช้า",
+              "note": "+ ส่วนขยายอีก"
+            },
+            {
+              "en": "The students **who live in my dormitory near the main gate** usually walk to class in the morning.",
+              "th": "นักศึกษาที่อยู่หอของฉันใกล้ประตูหลักมักเดินไปเรียนตอนเช้า",
+              "note": "ยาวแค่ไหน โครงก็ยังเป็น students walk"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Skeleton",
+              "th": "โครงประโยค",
+              "meaning": "ส่วนที่เหลือเมื่อตัดส่วนขยายออกหมด: ประธาน + กริยาแท้ (+ กรรม / ส่วนเติมเต็ม ถ้ามี) ตามรูปประโยค 5 แบบในบท 0-17",
+              "example": "`Students walk.`"
+            },
+            {
+              "term": "Bracket",
+              "th": "วงเล็บ [ ]",
+              "meaning": "เครื่องหมายที่เราใช้ครอบส่วนขยาย เพื่อ \"พักไว้ก่อน\" แล้วอ่านแค่โครง",
+              "example": "`The students [in my dorm] walk.`"
+            },
+            {
+              "term": "Structure item",
+              "th": "ข้อสอบโครงสร้างประโยค",
+              "meaning": "ข้อสอบ KU-EPT แบบเติมคำในช่องว่าง ให้เลือกคำที่ทำให้ประโยคถูกไวยากรณ์",
+              "example": "`The book _____ on the table is mine.`"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "ภาษาไทยวางส่วนขยายหลังคำนามเหมือนกัน (\"นักศึกษา**ที่อยู่หอนี้**\") แต่ภาษาไทยไม่มีกริยาเปลี่ยนรูป จึงไม่ต้องสนใจว่าตัวไหนคือกริยาหลัก ภาษาอังกฤษต้องหาให้เจอ เพราะข้อสอบถามที่ตรงนั้น",
+          "title": "เทียบกับภาษาไทย"
+        },
+        {
+          "type": "p",
+          "text": "บทนี้เป็นบทสุดท้ายของภาค 0 เราจะเอาทุกอย่างที่เรียนมา รวมเป็นวิธีอ่านประโยคยาว **5 ขั้น**:"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "1. หากริยาแท้",
+              "text": "ขีดเส้นใต้กริยาที่บอกเวลาได้ทุกตัว (บท 0-22)"
+            },
+            {
+              "title": "2. หาคำเชื่อม แบ่งอนุประโยค",
+              "text": "วางเส้น / หน้าคำเชื่อม แต่ละท่อนมีกริยาแท้ 1 ตัว"
+            },
+            {
+              "title": "3. หาประธานกับกริยาหลัก",
+              "text": "ท่อนที่ไม่มีคำเชื่อมนำหน้า = ประโยคหลัก"
+            },
+            {
+              "title": "4. ใส่วงเล็บครอบส่วนขยาย",
+              "text": "วลีบุพบท, who/which, V-ing, V3, วิเศษณ์"
+            },
+            {
+              "title": "5. ดูว่าช่องว่างขาดอะไร",
+              "text": "ขาดกริยาแท้? ขาดคำเชื่อม? หรือเป็นตำแหน่งส่วนขยาย?"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**อ่านโครงก่อน ดูช้อยส์ทีหลัง** ถ้ารู้ว่าโครงขาดอะไร ช้อยส์ผิดจะตัดตัวเองออกไปเอง",
+          "title": "หัวใจของบทนี้"
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "โครงประโยคของ `The young man in the blue shirt plays the guitar very well.` คือข้อใด",
+          "choices": [
+            "young man blue shirt",
+            "shirt plays guitar",
+            "man plays guitar",
+            "plays very well"
+          ],
+          "answer": 3,
+          "explanation": "ตัดส่วนขยายออก: `The young` (ขยาย man), `[in the blue shirt]` (วลีบุพบทขยาย man), `[very well]` (วิเศษณ์)\nที่เหลือคือ ประธาน `man` + กริยาแท้ `plays` + กรรม `the guitar` = รูป SVO",
+          "choiceNotes": [
+            "ผิด — ไม่มีกริยาเลย เป็นแค่คำนามกับส่วนขยาย",
+            "ผิด — shirt อยู่ในวลีบุพบท in the blue shirt จึงเป็นประธานไม่ได้",
+            "ถูก — S + V + O ที่เหลือหลังตัดส่วนขยาย",
+            "ผิด — ไม่มีประธาน และ very well เป็นส่วนขยาย"
+          ],
+          "tip": "ตัดวลีบุพบทออกก่อน ประธานจะโผล่"
+        }
+      ]
+    },
+    {
+      "id": "step1-finite-verbs",
+      "title": "ขั้น 1: หากริยาแท้ทุกตัว",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ทำไมเริ่มจากกริยา? เพราะกริยาแท้คือ**หัวใจ**ของอนุประโยค จำกฎจากบท 0-22 ได้ไหม: **1 อนุประโยค = กริยาแท้ 1 ตัว**"
+        },
+        {
+          "type": "p",
+          "text": "ดังนั้นถ้านับกริยาแท้ได้ 3 ตัว แปลว่าประโยคนี้มี 3 อนุประโยค เท่านี้ก็เห็นภาพรวมแล้ว"
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "กริยาแท้ (นับ)",
+            "กริยาไม่แท้ (ไม่นับ)"
+          ],
+          "rows": [
+            [
+              "หน้าตา",
+              "บอกเวลา เปลี่ยนตามประธานได้: `walks`, `walked`, `is`, `has eaten`, `can go`",
+              "`to` + V1, V-ing หรือ V3 ที่**อยู่ลำพัง** ไม่มีกริยาช่วย"
+            ],
+            [
+              "ตัวอย่าง",
+              "`She **is studying**.` / `He **was** late.`",
+              "`studying hard,...` / `to pass` / `built in 1990`"
+            ],
+            [
+              "หน้าที่",
+              "เป็นกริยาของอนุประโยค",
+              "เป็นส่วนขยาย หรือกรรม"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "วิธีทดสอบ: ลองเปลี่ยนเวลาของประโยค (เช่น ใส่ `yesterday` หรือ `now`) คำไหน**ต้องเปลี่ยนรูปตาม** = กริยาแท้\n`to pass` `studying` (ที่อยู่ลำพัง) ไม่ต้องเปลี่ยน = กริยาไม่แท้",
+          "title": "ทดสอบกริยาแท้"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Many students",
+              "role": "S"
+            },
+            {
+              "text": "work",
+              "role": "V"
+            },
+            {
+              "text": "part-time",
+              "role": "M"
+            },
+            {
+              "text": "[to pay for their studies]",
+              "role": "M",
+              "label": "to-V = ไม่แท้"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "but",
+              "role": "x",
+              "label": "คำเชื่อม"
+            },
+            {
+              "text": "they",
+              "role": "S"
+            },
+            {
+              "text": "need",
+              "role": "V"
+            },
+            {
+              "text": "more time",
+              "role": "O"
+            },
+            {
+              "text": "[to rest]",
+              "role": "M",
+              "label": "to-V = ไม่แท้"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นักศึกษาหลายคนทำงานพิเศษเพื่อจ่ายค่าเรียน แต่พวกเขาต้องการเวลาพักมากขึ้น",
+          "note": "กริยาแท้มี 2 ตัว: work, need → 2 อนุประโยค ส่วน to pay, to rest เป็นกริยาไม่แท้"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The man **wearing** a black hat **is** my uncle.",
+              "th": "ผู้ชายที่ใส่หมวกดำคือลุงของฉัน",
+              "note": "แท้ 1 ตัว: is | wearing อยู่ลำพัง = ไม่แท้"
+            },
+            {
+              "en": "She **has lived** here since she **was** ten.",
+              "th": "เธออยู่ที่นี่ตั้งแต่อายุ 10 ขวบ",
+              "note": "แท้ 2 ตัว: has lived, was"
+            },
+            {
+              "en": "**Written** in simple English, the book **is** easy **to read**.",
+              "th": "หนังสือเขียนด้วยภาษาอังกฤษง่ายๆ จึงอ่านง่าย",
+              "note": "แท้ 1 ตัว: is | Written, to read = ไม่แท้"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "กริยาช่วย + กริยาหลัก นับเป็น**กริยาแท้ 1 ตัว** เช่น `has been working`, `will be`, `can swim` อย่านับแยกเป็น 2–3 ตัว",
+          "title": "นับให้ถูก"
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "`The girl sitting by the window wants to become a doctor.` มีกริยาแท้กี่ตัว",
+          "choices": [
+            "2 ตัว (sitting, wants)",
+            "1 ตัว (wants)",
+            "3 ตัว (sitting, wants, become)",
+            "0 ตัว"
+          ],
+          "answer": 2,
+          "explanation": "`sitting` อยู่ลำพังไม่มี is/was นำหน้า → **กริยาไม่แท้** ทำหน้าที่ขยาย girl\n`to become` เป็น to-V → กริยาไม่แท้\nเหลือ `wants` ตัวเดียวที่บอกเวลาและเปลี่ยนตามประธาน (girl → wants) จึงมี 1 อนุประโยค",
+          "choiceNotes": [
+            "ผิด — sitting ไม่มีกริยาช่วยนำ จึงไม่แท้",
+            "ถูก — wants ตัวเดียวที่บอกเวลา",
+            "ผิด — sitting และ (to) become ไม่แท้ทั้งคู่",
+            "ผิด — wants เป็นกริยาแท้ เติม s ตามประธาน girl"
+          ],
+          "tip": "V-ing ลำพัง และ to-V ไม่นับ"
+        }
+      ]
+    },
+    {
+      "id": "step2-connectors",
+      "title": "ขั้น 2: หาคำเชื่อม แล้วแบ่งอนุประโยค",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ถ้ามีกริยาแท้ 2 ตัว ต้องมีอะไรสักอย่างมาเชื่อม 2 อนุประโยคเข้าด้วยกัน (ไม่อย่างนั้นจะเป็นประโยคชนกันแบบ run-on ที่เรียนในบท 0-28)"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**จำนวนคำเชื่อม = จำนวนกริยาแท้ − 1**\nกริยาแท้ 2 ตัว → ต้องมีคำเชื่อม 1 ตัว | กริยาแท้ 3 ตัว → คำเชื่อม 2 ตัว",
+          "title": "สูตรนับ"
+        },
+        {
+          "type": "p",
+          "text": "คำที่ใช้แบ่งอนุประโยคมี 3 กลุ่ม:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "กลุ่ม",
+            "ตัวอย่าง",
+            "เรียนที่"
+          ],
+          "rows": [
+            [
+              "ตระกูล 1 เชื่อมเท่ากัน",
+              "`and` `but` `or` `so`",
+              "บท 0-12, 0-29"
+            ],
+            [
+              "ตระกูล 2 นำอนุประโยคที่ต้องพึ่ง",
+              "`although` `because` `when` `if` `since`",
+              "บท 0-29"
+            ],
+            [
+              "คำนำอนุประโยคขยายคำนาม",
+              "`who` `which` `that` (ตามหลังคำนาม)",
+              "เกริ่นในบท 0-20 เรียนละเอียดในภาค 1"
+            ]
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Relative clause",
+              "th": "อนุประโยคขยายคำนาม",
+              "meaning": "อนุประโยคที่ขึ้นต้นด้วย who / which / that วางหลังคำนามเพื่อบอกว่า \"คำนามนั้นคือตัวไหน\" ทำหน้าที่เหมือนคุณศัพท์ยาวๆ",
+              "example": "`the book **that I bought**`"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "วิธีทำ: วางเส้น **/** หน้าคำเชื่อมแต่ละตัว แล้วเช็กว่าทุกท่อนมีกริยาแท้ท่อนละ 1 ตัว"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "When the rain stopped / we went out.",
+              "th": "เมื่อฝนหยุด เราก็ออกไป",
+              "note": "แท้ 2 (stopped, went) คำเชื่อม 1 (When)"
+            },
+            {
+              "en": "The phone / that I bought last week / is already broken.",
+              "th": "โทรศัพท์ที่ฉันซื้อเมื่อสัปดาห์ก่อนเสียแล้ว",
+              "note": "แท้ 2 (bought, is) คำเชื่อม 1 (that) — ท่อน that แทรกกลาง"
+            },
+            {
+              "en": "I called him / because I needed help / but he didn't answer.",
+              "th": "ฉันโทรหาเขาเพราะต้องการความช่วยเหลือ แต่เขาไม่รับ",
+              "note": "แท้ 3 (called, needed, didn't answer) คำเชื่อม 2"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The phone",
+              "role": "S"
+            },
+            {
+              "text": "[that I bought last week]",
+              "role": "M",
+              "label": "อนุประโยค that"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "already",
+              "role": "M"
+            },
+            {
+              "text": "broken",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "โทรศัพท์ที่ฉันซื้อเมื่อสัปดาห์ก่อนเสียแล้ว",
+          "note": "อนุประโยค that แทรกอยู่**กลาง**ประธานกับกริยา ไม่ได้อยู่ท้ายเสมอไป"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "`that` ไม่ได้แบ่งอนุประโยคทุกครั้ง: `that book` (that = นั้น เป็นคำนำหน้านาม) ไม่มีกริยาตาม ไม่นับ ให้ดูว่าหลัง that มีประธาน/กริยาแท้ตามมาไหม",
+          "title": "ระวัง that"
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "`The bag which I left on the bus was found by a driver.` มีกริยาแท้กี่ตัว และคำเชื่อมคืออะไร",
+          "choices": [
+            "1 ตัว (was found) ไม่มีคำเชื่อม",
+            "2 ตัว (left, was found) คำเชื่อมคือ by",
+            "3 ตัว (left, was, found) คำเชื่อมคือ on",
+            "2 ตัว (left, was found) คำเชื่อมคือ which"
+          ],
+          "answer": 4,
+          "explanation": "กริยาแท้: `left` (ฉันทิ้งไว้ บอกอดีต) และ `was found` (กริยาช่วย was + V3 นับเป็น 1 ตัว)\nมีกริยาแท้ 2 ตัว จึงต้องมีคำเชื่อม 1 ตัว คือ `which` ที่นำอนุประโยค `which I left on the bus` มาขยาย bag\n`on` และ `by` เป็นบุพบท ไม่ได้เชื่อมอนุประโยค",
+          "choiceNotes": [
+            "ผิด — left ก็เป็นกริยาแท้ (มีประธาน I)",
+            "ผิด — by เป็นบุพบท ไม่ใช่คำเชื่อมอนุประโยค",
+            "ผิด — was found นับเป็นกริยาแท้ตัวเดียว และ on เป็นบุพบท",
+            "ถูก — สูตร: แท้ 2 ตัว → คำเชื่อม 1 ตัว"
+          ],
+          "tip": "กริยาช่วย + กริยาหลัก = 1 ตัว"
+        }
+      ]
+    },
+    {
+      "id": "step3-main-clause",
+      "title": "ขั้น 3: หาประธานและกริยาของประโยคหลัก",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ตอนนี้ประโยคถูกแบ่งเป็นท่อนแล้ว คำถามคือ ท่อนไหนคือ**ประโยคหลัก** (main clause = ท่อนที่อยู่ลำพังได้)?"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ตัดท่อนที่ขึ้นต้นด้วยตระกูล 2",
+              "text": "`although` `because` `when` `if` ... เป็นส่วนที่ต้องพึ่ง ไม่ใช่ประโยคหลัก"
+            },
+            {
+              "title": "ตัดท่อน who / which / that ที่ขยายคำนาม",
+              "text": "มันเป็นแค่ส่วนขยายคำนามข้างหน้า"
+            },
+            {
+              "title": "ที่เหลือคือประโยคหลัก",
+              "text": "ถ้ามีตระกูล 1 (and / but / so) จะได้ประโยคหลัก 2 ท่อนที่เท่ากัน"
+            },
+            {
+              "title": "ในประโยคหลัก หาประธาน",
+              "text": "ประธาน = คำนาม/สรรพนามที่อยู่หน้ากริยาแท้ และ**ไม่ได้อยู่ในวลีบุพบท** (บท 0-20)"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Because",
+              "role": "x",
+              "label": "คำเชื่อม"
+            },
+            {
+              "text": "the bridge",
+              "role": "S"
+            },
+            {
+              "text": "was",
+              "role": "V"
+            },
+            {
+              "text": "closed",
+              "role": "C"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "the drivers",
+              "role": "S",
+              "label": "ประธานหลัก"
+            },
+            {
+              "text": "[on this road]",
+              "role": "M"
+            },
+            {
+              "text": "had to wait",
+              "role": "V",
+              "label": "กริยาหลัก"
+            },
+            {
+              "text": "[for two hours]",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เพราะสะพานปิด คนขับรถบนถนนสายนี้ต้องรอ 2 ชั่วโมง",
+          "note": "ท่อน because = ส่วนที่ต้องพึ่ง | ประโยคหลัก = the drivers had to wait (had to = ต้อง เป็นกริยาแท้กลุ่มเดียว)"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "คำนามที่**อยู่ติดกริยาที่สุด ไม่ใช่ประธานเสมอไป**\n`The drivers on this road **have** to wait.` — คำนามติดกริยาคือ road แต่ road อยู่ในวลีบุพบท on this road ประธานจริงคือ drivers",
+          "title": "กับดักใหญ่"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If you need help, **the staff** at the front desk **will** help you.",
+              "th": "ถ้าต้องการความช่วยเหลือ พนักงานที่เคาน์เตอร์จะช่วยคุณ",
+              "note": "ประโยคหลัก: the staff will help"
+            },
+            {
+              "en": "**The cake** that my mother made **was** delicious.",
+              "th": "เค้กที่แม่ฉันทำอร่อย",
+              "note": "ประโยคหลัก: the cake was delicious (ตัดท่อน that)"
+            },
+            {
+              "en": "**I** stayed home, but **my friends** went to the beach.",
+              "th": "ฉันอยู่บ้าน แต่เพื่อนไปทะเล",
+              "note": "but → ประโยคหลัก 2 ท่อนเท่ากัน"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "ประธานและกริยาของ**ประโยคหลัก**ใน `When I arrived, the students in the hall were singing.` คือข้อใด",
+          "choices": [
+            "students + were singing",
+            "I + arrived",
+            "hall + were singing",
+            "students + arrived"
+          ],
+          "answer": 1,
+          "explanation": "`When I arrived` ขึ้นต้นด้วย when (ตระกูล 2) จึงเป็นส่วนที่ต้องพึ่ง ตัดออก\nประโยคหลักคือ `the students [in the hall] were singing` — hall อยู่ในวลีบุพบท จึงไม่ใช่ประธาน ประธานจริงคือ `students`",
+          "choiceNotes": [
+            "ถูก — ตัดท่อน when และวลีบุพบทแล้วเหลือนี้",
+            "ผิด — อยู่ในท่อน when ซึ่งไม่ใช่ประโยคหลัก",
+            "ผิด — hall อยู่ในวลีบุพบท in the hall",
+            "ผิด — arrived เป็นกริยาของท่อน when ไม่ใช่ของ students"
+          ],
+          "tip": "ประธานไม่อยู่ในวลีบุพบท"
+        }
+      ]
+    },
+    {
+      "id": "step4-brackets",
+      "title": "ขั้น 4: ใส่วงเล็บครอบส่วนขยาย",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองคิดว่าส่วนขยายเหมือน**ของแต่งบ้าน** ถอดออกได้โดยบ้านไม่พัง ทดสอบจากบท 0-16: **ตัดส่วนขยายออกแล้ว ประโยคต้องยังอยู่ได้**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ส่วนขยายที่ต้องใส่วงเล็บ",
+            "ตัวอย่าง",
+            "ขยายอะไร"
+          ],
+          "rows": [
+            [
+              "วลีบุพบท",
+              "`[in the morning]`, `[of the city]`",
+              "คำนาม หรือทั้งประโยค"
+            ],
+            [
+              "อนุประโยค who / which / that",
+              "`[who lives next door]`",
+              "คำนามข้างหน้า"
+            ],
+            [
+              "วลี V-ing (ไม่มีกริยาช่วย)",
+              "`[waiting outside]`, `[Feeling tired],`",
+              "คำนาม / ประธาน"
+            ],
+            [
+              "วลี V3 (ไม่มีกริยาช่วย)",
+              "`[made in Japan]`, `[Built in 1900],`",
+              "คำนาม / ประธาน"
+            ],
+            [
+              "วลี to-V ที่บอกจุดประสงค์",
+              "`[to save money]`",
+              "ทั้งประโยค (เพื่อ...)"
+            ],
+            [
+              "คำวิเศษณ์",
+              "`[usually]`, `[very carefully]`",
+              "กริยา / ทั้งประโยค"
+            ],
+            [
+              "อนุประโยคตระกูล 2",
+              "`[Although it rained],`",
+              "ทั้งประโยค"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "[In many countries]",
+              "role": "M"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "the cost",
+              "role": "S"
+            },
+            {
+              "text": "[of living]",
+              "role": "M"
+            },
+            {
+              "text": "[in big cities]",
+              "role": "M"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "much higher",
+              "role": "C"
+            },
+            {
+              "text": "[than in the countryside]",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ในหลายประเทศ ค่าครองชีพในเมืองใหญ่สูงกว่าในชนบทมาก",
+          "note": "ตัดวงเล็บออก เหลือ: the cost is much higher"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "[Made from recycled paper]",
+              "role": "M",
+              "label": "วลี V3"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "these bags",
+              "role": "S"
+            },
+            {
+              "text": "are",
+              "role": "V"
+            },
+            {
+              "text": "cheap",
+              "role": "C"
+            },
+            {
+              "text": "and",
+              "role": "x",
+              "label": "คำเชื่อม"
+            },
+            {
+              "text": "strong",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ถุงเหล่านี้ทำจากกระดาษรีไซเคิล ราคาถูกและแข็งแรง",
+          "note": "Made อยู่ลำพัง ไม่มี are นำหน้า = ส่วนขยาย ไม่ใช่กริยาหลัก"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ใส่วงเล็บจาก**ชิ้นเล็กไปชิ้นใหญ่**: วลีบุพบทก่อน → วิเศษณ์ → V-ing/V3 → อนุประโยค who/which/that สุดท้ายสิ่งที่อยู่นอกวงเล็บคือโครง",
+          "title": "ลำดับการใส่วงเล็บ"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "ห้ามวงเล็บกรรมหรือส่วนเติมเต็มที่จำเป็น เช่น `She is [a doctor]` ❌ — ถ้าตัด a doctor ออก เหลือ `She is` ประโยคพัง แปลว่ามันคือ C ไม่ใช่ M",
+          "title": "อย่าตัดเกิน"
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "ส่วนใดใน `People living near the river often worry about floods.` ควรใส่วงเล็บเป็นส่วนขยาย",
+          "choices": [
+            "`People` และ `worry`",
+            "`living near the river` และ `often`",
+            "`worry about floods`",
+            "`People living`"
+          ],
+          "answer": 2,
+          "explanation": "`living` อยู่ลำพังไม่มี are นำหน้า → วลี V-ing ขยาย People ใส่วงเล็บได้\n`often` เป็นคำวิเศษณ์บอกความถี่ ใส่วงเล็บได้\nเหลือโครง `People worry (about floods)`",
+          "choiceNotes": [
+            "ผิด — นี่คือโครง S + V ห้ามตัด",
+            "ถูก — V-ing ลำพัง + วิเศษณ์ = ส่วนขยาย",
+            "ผิด — worry เป็นกริยาแท้ของประโยค ห้ามตัด",
+            "ผิด — People คือประธาน ห้ามรวมเข้าไปในวงเล็บ"
+          ],
+          "tip": "ตัดแล้วประโยคต้องยังอยู่ได้"
+        }
+      ]
+    },
+    {
+      "id": "step5-whats-missing",
+      "title": "ขั้น 5: ดูว่าช่องว่างขาดอะไร",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ขั้นสุดท้ายคือหัวใจของการทำข้อสอบ: หลังจากเห็นโครงแล้ว ถามว่า **\"โครงนี้ยังขาดชิ้นไหน?\"** ช่องว่างต้องเป็นชิ้นนั้น"
+        },
+        {
+          "type": "table",
+          "head": [
+            "สิ่งที่เห็นหลังขั้น 1–4",
+            "ช่องว่างต้องเป็น",
+            "ตัวอย่างช้อยส์ที่ถูก"
+          ],
+          "rows": [
+            [
+              "มีประธานแล้ว แต่**ไม่มีกริยาแท้**เลย",
+              "กริยาแท้ (และต้องตรงกับประธาน)",
+              "`is`, `have`, `increased`"
+            ],
+            [
+              "มีกริยาแท้ครบแล้ว ไม่มีคำเชื่อมเพิ่ม",
+              "ส่วนขยาย: V-ing / V3 / to-V / วลีบุพบท",
+              "`standing`, `built`, `to help`"
+            ],
+            [
+              "มีกริยาแท้ 2 ตัว แต่**ไม่มีคำเชื่อม**",
+              "คำเชื่อม",
+              "`because`, `which`, `although`"
+            ],
+            [
+              "หลังช่องว่างเป็นแค่คำนาม และอยู่หน้า comma",
+              "บุพบท",
+              "`despite`, `because of`, `during`"
+            ],
+            [
+              "มีกริยาแท้ แต่**ไม่มีประธาน**",
+              "ประธาน (คำนาม/สรรพนาม)",
+              "`the students`, `it`"
+            ]
+          ],
+          "caption": "ตารางวินิจฉัย"
+        },
+        {
+          "type": "p",
+          "text": "ดูตัวอย่างเดียวกันที่ช่องว่างอยู่คนละที่:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The woman _____ at the door is my aunt.",
+              "th": "ผู้หญิงที่ยืนอยู่ที่ประตูคือป้าของฉัน",
+              "note": "มีกริยาแท้ is แล้ว → ช่องว่าง = ส่วนขยาย → `standing`"
+            },
+            {
+              "en": "The woman standing at the door _____ my aunt.",
+              "th": "ผู้หญิงที่ยืนอยู่ที่ประตูคือป้าของฉัน",
+              "note": "ยังไม่มีกริยาแท้ → `is`"
+            },
+            {
+              "en": "The woman _____ is standing at the door is my aunt.",
+              "th": "ผู้หญิงที่กำลังยืนอยู่ที่ประตูคือป้าของฉัน",
+              "note": "กริยาแท้ 2 ตัว (is standing, is) → ขาดคำเชื่อม → `who`"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**กฎทองของข้อสอบ Structure:** ช้อยส์ที่ทำให้ประโยคมี**กริยาแท้มากกว่าคำเชื่อม + 1** ผิดเสมอ และช้อยส์ที่ทำให้ประโยค**ไม่มีกริยาแท้เลย**ก็ผิดเสมอ",
+          "title": "กฎทอง"
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "`The letter _____ yesterday was from my grandmother.` ช่องว่างควรเป็นอะไร",
+          "choices": [
+            "กริยาแท้ เช่น `arrives`",
+            "ประธานใหม่ + กริยา เช่น `it came`",
+            "ส่วนขยาย เช่น `delivered`",
+            "คำเชื่อมอย่างเดียว เช่น `because`"
+          ],
+          "answer": 3,
+          "explanation": "ขั้น 1: กริยาแท้ที่มีแล้วคือ `was` (The letter ... was from ...)\nไม่มีคำเชื่อมอื่น จึงใส่กริยาแท้เพิ่มไม่ได้ ช่องว่างต้องเป็น**ส่วนขยาย** เช่น `delivered yesterday` (V3 = ที่ถูกส่งมาเมื่อวาน)",
+          "choiceNotes": [
+            "ผิด — จะได้กริยาแท้ 2 ตัวโดยไม่มีคำเชื่อม",
+            "ผิด — จะได้ประโยคชนกัน มีกริยาแท้ 2 ตัวไม่มีคำเชื่อม",
+            "ถูก — มีกริยาแท้แล้ว → ช่องว่าง = ส่วนขยาย",
+            "ผิด — because ต้องตามด้วยอนุประโยคเต็ม หลังช่องมีแค่ yesterday"
+          ],
+          "tip": "มีกริยาแท้แล้ว → หา V-ing / V3"
+        }
+      ]
+    },
+    {
+      "id": "walkthrough-1",
+      "title": "ฝึกแยกทีละชั้น ชุดที่ 1 (ประโยค 1–3)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองทำตามไปพร้อมกัน แต่ละประโยคทำครบ 5 ขั้น (ขั้น 5 ข้ามไปก่อนเพราะยังไม่มีช่องว่าง)"
+        },
+        {
+          "type": "p",
+          "text": "**ประโยค 1:** `The students who live in the dormitory near the main gate usually walk to class in the morning.`"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 1 กริยาแท้",
+              "text": "`live`, `walk` → 2 ตัว = 2 อนุประโยค"
+            },
+            {
+              "title": "ขั้น 2 คำเชื่อม",
+              "text": "`who` (หลังคำนาม students) → The students / who live ... gate / usually walk ..."
+            },
+            {
+              "title": "ขั้น 3 ประโยคหลัก",
+              "text": "ตัดท่อน who ออก → `The students ... walk`"
+            },
+            {
+              "title": "ขั้น 4 วงเล็บ",
+              "text": "who..., near the main gate, usually, to class, in the morning"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The students",
+              "role": "S"
+            },
+            {
+              "text": "[who live in the dormitory near the main gate]",
+              "role": "M"
+            },
+            {
+              "text": "[usually]",
+              "role": "M"
+            },
+            {
+              "text": "walk",
+              "role": "V"
+            },
+            {
+              "text": "[to class]",
+              "role": "M"
+            },
+            {
+              "text": "[in the morning]",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นักศึกษาที่อยู่หอใกล้ประตูหลักมักเดินไปเรียนตอนเช้า",
+          "note": "โครง: The students walk. (รูป SV)"
+        },
+        {
+          "type": "p",
+          "text": "**ประโยค 2:** `Although the project was expensive, the results that the team published last year have helped many patients.`"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 1 กริยาแท้",
+              "text": "`was`, `published`, `have helped` → 3 ตัว"
+            },
+            {
+              "title": "ขั้น 2 คำเชื่อม",
+              "text": "`Although`, `that` → 2 ตัว (3 − 1 = 2 ✓)"
+            },
+            {
+              "title": "ขั้น 3 ประโยคหลัก",
+              "text": "ตัดท่อน Although และท่อน that → `the results have helped many patients`"
+            },
+            {
+              "title": "ขั้น 4 วงเล็บ",
+              "text": "Although ..., that the team published last year"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "[Although the project was expensive]",
+              "role": "M"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "the results",
+              "role": "S"
+            },
+            {
+              "text": "[that the team published last year]",
+              "role": "M"
+            },
+            {
+              "text": "have helped",
+              "role": "V"
+            },
+            {
+              "text": "many patients",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "แม้ว่าโครงการจะแพง ผลงานที่ทีมตีพิมพ์เมื่อปีที่แล้วได้ช่วยผู้ป่วยจำนวนมาก",
+          "note": "โครง: The results have helped many patients. (SVO) — have ตรงกับ results ที่เป็นพหูพจน์"
+        },
+        {
+          "type": "p",
+          "text": "**ประโยค 3:** `Plastic waste, which can stay in the ocean for hundreds of years, is a serious threat to sea animals.`"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 1 กริยาแท้",
+              "text": "`can stay`, `is` → 2 ตัว"
+            },
+            {
+              "title": "ขั้น 2 คำเชื่อม",
+              "text": "`which` → ท่อน which อยู่ระหว่าง comma 2 ตัว"
+            },
+            {
+              "title": "ขั้น 3 ประโยคหลัก",
+              "text": "`Plastic waste ... is a serious threat`"
+            },
+            {
+              "title": "ขั้น 4 วงเล็บ",
+              "text": "which ... years, to sea animals"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Plastic waste",
+              "role": "S"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "[which can stay in the ocean for hundreds of years]",
+              "role": "M"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "a serious threat",
+              "role": "C"
+            },
+            {
+              "text": "[to sea animals]",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ขยะพลาสติกซึ่งอยู่ในทะเลได้หลายร้อยปี เป็นภัยร้ายแรงต่อสัตว์ทะเล",
+          "note": "โครง: Plastic waste is a serious threat. (SVC) — คำว่า years อยู่ติด is แต่ไม่ใช่ประธาน"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "ถ้าเปลี่ยน `is` ในประโยคตัวอย่างข้างบนเป็นช่องว่าง ช้อยส์ใดถูก: `Plastic waste, which can stay in the ocean for hundreds of years, _____ a serious threat to sea animals.`",
+          "choices": [
+            "are",
+            "being",
+            "to be",
+            "is"
+          ],
+          "answer": 4,
+          "explanation": "ประธานจริงคือ `Plastic waste` (นามนับไม่ได้ = เอกพจน์) ส่วน `years` อยู่ในวงเล็บท่อน which จึงไม่ใช่ประธาน\nประโยคหลักยังไม่มีกริยาแท้ → ต้องใช้กริยาแท้รูปเอกพจน์ → `is`",
+          "choiceNotes": [
+            "ผิด — ตามคำว่า years ที่อยู่ในวงเล็บ ไม่ใช่ประธาน",
+            "ผิด — being อยู่ลำพังเป็นกริยาไม่แท้ ประโยคจะไม่มีกริยาแท้",
+            "ผิด — to be เป็นกริยาไม่แท้",
+            "ถูก — กริยาแท้ เอกพจน์ ตรงกับ waste"
+          ],
+          "tip": "ตัดท่อน which ออกก่อนดูประธาน"
+        }
+      ]
+    },
+    {
+      "id": "walkthrough-2",
+      "title": "ฝึกแยกทีละชั้น ชุดที่ 2 (ประโยค 4–7)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**ประโยค 4:** `Many first-year students find university life difficult because they have to manage their own time.`"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 1–2",
+              "text": "กริยาแท้ `find`, `have (to)` → 2 ตัว | คำเชื่อม `because` (`to manage` เป็น to-V ไม่นับ)"
+            },
+            {
+              "title": "ขั้น 3–4",
+              "text": "ประโยคหลักอยู่หน้า because | วงเล็บ: Many first-year, because ..."
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Many first-year students",
+              "role": "S"
+            },
+            {
+              "text": "find",
+              "role": "V"
+            },
+            {
+              "text": "university life",
+              "role": "O"
+            },
+            {
+              "text": "difficult",
+              "role": "C"
+            },
+            {
+              "text": "[because they have to manage their own time]",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นักศึกษาปี 1 หลายคนพบว่าชีวิตมหาวิทยาลัยยาก เพราะต้องจัดการเวลาเอง",
+          "note": "โครง: Students find university life difficult. (SVOC — difficult บอกว่า life เป็นอย่างไร)"
+        },
+        {
+          "type": "p",
+          "text": "**ประโยค 5:** `The number of people using public transport in Bangkok has increased since the new train lines opened.`"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 1–2",
+              "text": "กริยาแท้ `has increased`, `opened` | `using` ลำพัง = ไม่แท้ | คำเชื่อม `since`"
+            },
+            {
+              "title": "ขั้น 3–4",
+              "text": "ประธาน `The number` (ไม่ใช่ people!) | วงเล็บ: of people, using ..., in Bangkok, since ..."
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The number",
+              "role": "S"
+            },
+            {
+              "text": "[of people]",
+              "role": "M"
+            },
+            {
+              "text": "[using public transport in Bangkok]",
+              "role": "M"
+            },
+            {
+              "text": "has increased",
+              "role": "V"
+            },
+            {
+              "text": "[since the new train lines opened]",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "จำนวนคนที่ใช้ขนส่งสาธารณะในกรุงเทพฯ เพิ่มขึ้นตั้งแต่รถไฟสายใหม่เปิด",
+          "note": "โครง: The number has increased. — number เป็นเอกพจน์จึงใช้ has"
+        },
+        {
+          "type": "p",
+          "text": "**ประโยค 6:** `Built more than 700 years ago, the temple attracts thousands of visitors every year.`"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 1–2",
+              "text": "กริยาแท้ `attracts` ตัวเดียว | `Built` อยู่ลำพัง ไม่มี was = ไม่แท้ | ไม่มีคำเชื่อม"
+            },
+            {
+              "title": "ขั้น 3–4",
+              "text": "ประธาน `the temple` (อยู่หลัง comma) | วงเล็บ: Built ..., every year"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "[Built more than 700 years ago]",
+              "role": "M",
+              "label": "วลี V3"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "the temple",
+              "role": "S"
+            },
+            {
+              "text": "attracts",
+              "role": "V"
+            },
+            {
+              "text": "thousands of visitors",
+              "role": "O"
+            },
+            {
+              "text": "[every year]",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "วัดที่สร้างมากว่า 700 ปีแห่งนี้ดึงดูดนักท่องเที่ยวหลายพันคนทุกปี",
+          "note": "คำแรกของประโยคไม่ใช่ประธานเสมอไป วลี V3 หน้า comma ขยายประธานที่ตามมา"
+        },
+        {
+          "type": "p",
+          "text": "**ประโยค 7:** `One of the most important skills that employers look for in new graduates is the ability to communicate clearly.`"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 1–2",
+              "text": "กริยาแท้ `look (for)`, `is` | `to communicate` = ไม่แท้ | คำเชื่อม `that`"
+            },
+            {
+              "title": "ขั้น 3–4",
+              "text": "ประธาน `One` | วงเล็บ: of the most important skills, that ... graduates, to communicate clearly"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "One",
+              "role": "S"
+            },
+            {
+              "text": "[of the most important skills]",
+              "role": "M"
+            },
+            {
+              "text": "[that employers look for in new graduates]",
+              "role": "M"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "the ability",
+              "role": "C"
+            },
+            {
+              "text": "[to communicate clearly]",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ทักษะที่สำคัญที่สุดอย่างหนึ่งที่นายจ้างมองหาในบัณฑิตใหม่ คือความสามารถในการสื่อสารอย่างชัดเจน",
+          "note": "โครง: One is the ability. — `one of + พหูพจน์` ใช้กริยาเอกพจน์ (บท 0-20)"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "สังเกตว่าทั้ง 7 ประโยค โครงยาวแค่ 2–5 คำ ทั้งที่ประโยคจริงยาว 12–20 คำ ข้อสอบ Structure ส่วนใหญ่ถามที่**โครง**นี่แหละ",
+          "title": "สิ่งที่เห็น"
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "ประโยค `The number of people using public transport in Bangkok _____ since the new train lines opened.` ถ้าช้อยส์ให้เลือกระหว่าง `has increased` กับ `have increased` ควรเลือกข้อใด และเพราะอะไร",
+          "choices": [
+            "`has increased` เพราะประธานคือ `The number` (เอกพจน์)",
+            "`have increased` เพราะ `people` เป็นพหูพจน์",
+            "`have increased` เพราะ `lines` เป็นพหูพจน์",
+            "ได้ทั้งสองแบบ"
+          ],
+          "answer": 1,
+          "explanation": "ขั้น 3–4: ใส่วงเล็บ `[of people]` `[using public transport in Bangkok]` ออก ประธานที่เหลือคือ `The number` ซึ่งเป็นเอกพจน์ → `has increased`\n`people` อยู่ในวลีบุพบท ส่วน `lines` อยู่ในท่อน since จึงไม่ใช่ประธานของ has increased",
+          "choiceNotes": [
+            "ถูก — ประธานจริงคือ number",
+            "ผิด — people อยู่ในวลีบุพบท of people",
+            "ผิด — lines อยู่ในอนุประโยค since ซึ่งเป็นส่วนขยาย",
+            "ผิด — ต้องตรงกับประธาน number ได้แบบเดียว"
+          ],
+          "tip": "the number of + พหูพจน์ → กริยาเอกพจน์"
+        }
+      ]
+    },
+    {
+      "id": "eliminate-choices",
+      "title": "ใช้โครงตัดช้อยส์ในข้อสอบ Structure",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ข้อสอบ Structure ของ KU-EPT มักให้ช้อยส์ที่**มาจากคำเดียวกันแต่คนละรูป** (lies / lying / is lying) หรือคำเชื่อมความหมายเดียวกัน ถ้าอ่านแปลอย่างเดียวจะเลือกไม่ได้ แต่ถ้าเห็นโครงจะตัดได้ทันที"
+        },
+        {
+          "type": "p",
+          "text": "**ข้อ A:** `The book _____ on the table belongs to my sister.`  (a) is lying (b) lying (c) lies (d) was lain"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The book",
+              "role": "S"
+            },
+            {
+              "text": "[ _____ on the table ]",
+              "role": "M",
+              "label": "ช่องว่าง = ส่วนขยาย"
+            },
+            {
+              "text": "belongs",
+              "role": "V"
+            },
+            {
+              "text": "[to my sister]",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "หนังสือที่วางอยู่บนโต๊ะเป็นของพี่สาวฉัน",
+          "note": "ขั้น 1: มีกริยาแท้ belongs แล้ว ไม่มีคำเชื่อม → ช่องว่างห้ามเป็นกริยาแท้"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ช้อยส์",
+            "ผลลัพธ์",
+            "ตัด?"
+          ],
+          "rows": [
+            [
+              "(a) `is lying`",
+              "กริยาแท้ 2 ตัว (is lying, belongs) ไม่มีคำเชื่อม",
+              "❌"
+            ],
+            [
+              "(b) `lying`",
+              "V-ing ลำพัง = ส่วนขยาย book",
+              "✅"
+            ],
+            [
+              "(c) `lies`",
+              "กริยาแท้ 2 ตัว ไม่มีคำเชื่อม",
+              "❌"
+            ],
+            [
+              "(d) `was lain`",
+              "กริยาแท้ และรูปผิด",
+              "❌"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**ข้อ B:** `Students who want to join the field trip _____ their names to the office by Friday.`  (a) sending (b) to send (c) must send (d) having sent"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Students",
+              "role": "S"
+            },
+            {
+              "text": "[who want to join the field trip]",
+              "role": "M"
+            },
+            {
+              "text": "_____",
+              "role": "V",
+              "label": "ขาดกริยาแท้"
+            },
+            {
+              "text": "their names",
+              "role": "O"
+            },
+            {
+              "text": "[to the office]",
+              "role": "M"
+            },
+            {
+              "text": "[by Friday]",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นักศึกษาที่ต้องการไปทัศนศึกษาต้องส่งชื่อให้สำนักงานภายในวันศุกร์",
+          "note": "กริยาแท้มีแค่ want (อยู่ในท่อน who) ประโยคหลักยังไม่มีกริยาแท้ → ต้องเลือก `must send`"
+        },
+        {
+          "type": "p",
+          "text": "**ข้อ C:** `_____ the bad weather, the outdoor concert was not cancelled.`  (a) Although (b) Because (c) Despite (d) However"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 5",
+              "text": "หลังช่องว่างคือ `the bad weather` = นามวลี อยู่หน้า comma → ต้องเป็นบุพบท (บท 0-29) → ตัด (a) (b) (d)"
+            },
+            {
+              "title": "ตรวจความหมาย",
+              "text": "อากาศแย่ แต่คอนเสิร์ตไม่ถูกยกเลิก = ขัดแย้ง → `Despite` ✓"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**ข้อ D:** `The results of the survey _____ that most students prefer online classes.`  (a) shows (b) show (c) showing (d) to show"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ขั้น 3–4",
+              "text": "ใส่วงเล็บ `[of the survey]` → ประธาน = `results` (พหูพจน์)"
+            },
+            {
+              "title": "ขั้น 5",
+              "text": "ประโยคหลักยังไม่มีกริยาแท้ → ตัด (c) (d) | ประธานพหูพจน์ → ตัด (a) เหลือ `show` ✓"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ลำดับตัดช้อยส์: **(1) ต้องการกริยาแท้หรือไม่** → ตัดรูปที่ผิดประเภท **(2) ประธานจริงคือใคร** → ตัดรูปที่ไม่ตรงประธาน **(3) ความหมาย/เวลา** → เลือกตัวสุดท้าย",
+          "title": "สรุปวิธีตัด"
+        }
+      ],
+      "check": [
+        {
+          "id": "k09",
+          "prompt": "`The tourists _____ at the hotel last night came from Korea.` ช้อยส์ใดถูก",
+          "choices": [
+            "stayed",
+            "staying",
+            "were staying",
+            "stay"
+          ],
+          "answer": 2,
+          "explanation": "ขั้น 1: กริยาแท้ที่มีแล้วคือ `came` และไม่มีคำเชื่อม → ช่องว่างห้ามเป็นกริยาแท้อีก\nเหลือ `staying` (V-ing ลำพัง) ที่เป็นส่วนขยาย tourists: นักท่องเที่ยว**ที่พัก**ที่โรงแรมเมื่อคืน",
+          "choiceNotes": [
+            "ผิด — stayed ตรงนี้เป็นกริยาแท้อดีต จะเกิดกริยาแท้ 2 ตัวโดยไม่มีคำเชื่อม",
+            "ถูก — V-ing ลำพัง = ส่วนขยาย",
+            "ผิด — กริยาแท้ตัวที่ 2 โดยไม่มีคำเชื่อม",
+            "ผิด — กริยาแท้ตัวที่ 2 และผิดเวลา"
+          ],
+          "tip": "มี came แล้ว → เลือกรูปไม่แท้"
+        }
+      ]
+    },
+    {
+      "id": "common-traps",
+      "title": "กับดัก 4 แบบที่ข้อสอบชอบวาง",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ข้อสอบรู้ว่าคนอ่านประโยคยาวมักพลาดตรงไหน จึงวางกับดักซ้ำๆ 4 แบบ ถ้าเราใช้ 5 ขั้นจะไม่ติดกับดักเลย"
+        },
+        {
+          "type": "table",
+          "head": [
+            "กับดัก",
+            "ตัวอย่างผิด ❌",
+            "แก้ด้วยขั้น"
+          ],
+          "rows": [
+            [
+              "1. คำนามที่ติดกริยาไม่ใช่ประธาน",
+              "`The color of the walls **are** nice.`",
+              "ขั้น 4: วงเล็บ of the walls → color **is**"
+            ],
+            [
+              "2. V-ing / V3 ขึ้นต้นประโยค ไม่ใช่กริยาหลัก",
+              "`**Walking** to school, **it** was raining.`",
+              "ขั้น 3: ประธานหลัง comma ต้องเป็นคนเดิน → `Walking to school, I got wet.`"
+            ],
+            [
+              "3. กริยาแท้ 2 ตัว ไม่มีคำเชื่อม",
+              "`The man **lives** next door **is** a doctor.`",
+              "ขั้น 1–2: แท้ 2 ตัวต้องมีคำเชื่อม → `The man **who** lives next door is a doctor.`"
+            ],
+            [
+              "4. เอากริยาในท่อน who/which เป็นกริยาหลัก",
+              "`The girl who **sings** well.` (คิดว่าจบแล้ว)",
+              "ขั้น 3: ท่อน who เป็นส่วนขยาย ยังไม่มีกริยาหลัก → `The girl who sings well **is** my sister.`"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The man",
+              "role": "S"
+            },
+            {
+              "text": "[who lives next door]",
+              "role": "M"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "a doctor",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ผู้ชายที่อยู่บ้านข้างๆ เป็นหมอ",
+          "note": "กริยาแท้ 2 ตัว (lives, is) + คำเชื่อม 1 ตัว (who) ✓"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "❌ The list of books **are** on the board.",
+              "th": "ผิด — list เป็นประธาน",
+              "note": null
+            },
+            {
+              "en": "✅ The list of books **is** on the board.",
+              "th": "รายชื่อหนังสืออยู่บนกระดาน",
+              "note": null
+            },
+            {
+              "en": "❌ My friend **studies** in Japan **speaks** Japanese well.",
+              "th": "ผิด — แท้ 2 ตัวไม่มีคำเชื่อม",
+              "note": null
+            },
+            {
+              "en": "✅ My friend **who studies** in Japan speaks Japanese well.",
+              "th": "เพื่อนที่เรียนอยู่ญี่ปุ่นพูดภาษาญี่ปุ่นเก่ง",
+              "note": null
+            },
+            {
+              "en": "✅ My friend **studying** in Japan speaks Japanese well.",
+              "th": "เพื่อนที่เรียนอยู่ญี่ปุ่นพูดภาษาญี่ปุ่นเก่ง",
+              "note": "เปลี่ยนเป็น V-ing ก็ได้"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ก่อนตอบทุกข้อ เช็ก 2 คำถามสุดท้าย:\n1. ประโยคหลักมีกริยาแท้ไหม?\n2. นับกริยาแท้ − 1 = จำนวนคำเชื่อมไหม?\nถ้าตอบ \"ใช่\" ทั้งคู่ ช้อยส์นั้นผ่านด้านโครงแล้ว",
+          "title": "เช็กลิสต์ 2 ข้อ"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ยินดีด้วย! จบภาค 0 แล้ว ในภาค 1 เราจะใช้ 5 ขั้นนี้กับทุกหัวข้อไวยากรณ์ของข้อสอบ ทั้งความสอดคล้องประธาน-กริยา อนุประโยค who/which และวลี V-ing/V3",
+          "title": "ก้าวต่อไป"
+        }
+      ],
+      "check": [
+        {
+          "id": "k10",
+          "prompt": "ข้อใดถูกต้อง",
+          "choices": [
+            "The man repaired my car is very honest.",
+            "The man who repaired my car very honest.",
+            "The man who repaired my car is very honest.",
+            "The man who repaired my car, he is very honest."
+          ],
+          "answer": 3,
+          "explanation": "ขั้น 1–2: ข้อที่ถูกมีกริยาแท้ 2 ตัว (repaired, is) และคำเชื่อม 1 ตัว (who) ✓ ประโยคหลัก = The man is very honest\nข้ออื่น: ไม่มีคำเชื่อม / ไม่มีกริยาแท้ในประโยคหลัก / มีประธานซ้ำ he",
+          "choiceNotes": [
+            "ผิด — แท้ 2 ตัว (repaired, is) แต่ไม่มีคำเชื่อม",
+            "ผิด — ประโยคหลักไม่มีกริยาแท้ (ขาด is)",
+            "ถูก — แท้ 2 ตัว + คำเชื่อม who ครบ",
+            "ผิด — ใส่ he ซ้ำประธาน The man"
+          ],
+          "tip": "แท้ − 1 = คำเชื่อม"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "ประโยคยาวทุกประโยค = โครงสั้นๆ (S + V + O/C) + ส่วนขยาย",
+    "ขั้น 1: หากริยาแท้ (บอกเวลาได้) — V-ing, V3, to-V ที่อยู่ลำพังไม่นับ",
+    "ขั้น 2: คำเชื่อม = กริยาแท้ − 1 (and/but/so, although/because/when/if, who/which/that)",
+    "ขั้น 3: ประโยคหลัก = ท่อนที่ไม่มีตระกูล 2 หรือ who/which นำหน้า ประธานไม่อยู่ในวลีบุพบท",
+    "ขั้น 4: ใส่วงเล็บวลีบุพบท ท่อน who/which วลี V-ing/V3 to-V และวิเศษณ์ ที่เหลือคือโครง",
+    "ขั้น 5: ไม่มีกริยาแท้ → เติมกริยาแท้ | มีครบแล้ว → เติมส่วนขยาย | แท้เกิน → เติมคำเชื่อม",
+    "ตัดช้อยส์: ต้องการกริยาแท้ไหม → ตรงกับประธานจริงไหม → ความหมาย/เวลา",
+    "กับดักบ่อย: คำนามติดกริยาไม่ใช่ประธาน, V-ing/V3 ขึ้นต้นไม่ใช่กริยาหลัก, แท้ 2 ตัวไม่มีคำเชื่อม"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "ขั้นแรกของการแยกประโยคยาวตามบทนี้คืออะไร",
+        "choices": [
+          "แปลทุกคำให้ครบก่อน",
+          "หากริยาแท้ทุกตัว",
+          "อ่านช้อยส์ก่อน",
+          "หาคำศัพท์ที่ไม่รู้ความหมาย"
+        ],
+        "answer": 2,
+        "explanation": "5 ขั้นเริ่มจาก**หากริยาแท้** เพราะ 1 อนุประโยค = กริยาแท้ 1 ตัว พอรู้จำนวนกริยาแท้ก็รู้ว่าประโยคมีกี่ท่อน จากนั้นจึงหาคำเชื่อม ประธานหลัก ใส่วงเล็บ และดูว่าช่องว่างขาดอะไร",
+        "choiceNotes": [
+          "ผิด — แปลทุกคำช้าและยังไม่เห็นโครง",
+          "ถูก — กริยาแท้บอกจำนวนอนุประโยค",
+          "ผิด — บทนี้สอนให้อ่านโครงก่อนดูช้อยส์",
+          "ผิด — คำศัพท์ไม่ได้บอกโครงประโยค"
+        ],
+        "tip": "1 อนุประโยค = กริยาแท้ 1 ตัว"
+      },
+      {
+        "id": "q02",
+        "prompt": "`The girl who sits next to me speaks three languages.` มีกริยาแท้กี่ตัว",
+        "choices": [
+          "2 ตัว",
+          "1 ตัว",
+          "3 ตัว",
+          "4 ตัว"
+        ],
+        "answer": 1,
+        "explanation": "กริยาแท้คือ `sits` (ในท่อน who) และ `speaks` (ประโยคหลัก) ทั้งคู่เติม s ตามประธานเอกพจน์และบอกเวลาปัจจุบัน\nมีกริยาแท้ 2 ตัว จึงต้องมีคำเชื่อม 1 ตัว คือ `who` ✓",
+        "choiceNotes": [
+          "ถูก — sits + speaks",
+          "ผิด — ลืมนับ sits ในท่อน who",
+          "ผิด — next, languages ไม่ใช่กริยา",
+          "ผิด — มีกริยาแค่ 2 คำในประโยค"
+        ],
+        "tip": "ท่อน who ก็มีกริยาแท้ของตัวเอง"
+      },
+      {
+        "id": "q03",
+        "prompt": "ประธานและกริยาแท้ของ `The keys to the old car are in the kitchen drawer.` คือข้อใด",
+        "choices": [
+          "`car` + `are`",
+          "`the old car` + `in`",
+          "`keys` + `are`",
+          "`drawer` + `are`"
+        ],
+        "answer": 3,
+        "explanation": "ขั้น 4: ใส่วงเล็บ `[to the old car]` (วลีบุพบท) และ `[in the kitchen drawer]`\nเหลือโครง `The keys are` → ประธาน `keys` (พหูพจน์) จึงใช้ `are` ถูกต้อง\n`car` อยู่ในวลีบุพบท จึงไม่ใช่ประธาน",
+        "choiceNotes": [
+          "ผิด — car อยู่ในวลีบุพบท to the old car",
+          "ผิด — in เป็นบุพบท ไม่ใช่กริยา",
+          "ถูก — ตัดวลีบุพบทแล้วเหลือ keys are",
+          "ผิด — drawer อยู่ในวลีบุพบทและอยู่หลังกริยา"
+        ],
+        "tip": "ประธานไม่อยู่ในวลีบุพบท"
+      },
+      {
+        "id": "q04",
+        "prompt": "ใน `Feeling tired, Mina went to bed early.` กริยาแท้คือคำใด",
+        "choices": [
+          "Feeling",
+          "tired",
+          "bed",
+          "went"
+        ],
+        "answer": 4,
+        "explanation": "`Feeling` อยู่ลำพัง ไม่มี is/was นำหน้า → กริยาไม่แท้ เป็นวลี V-ing ขยายประธาน Mina\n`went` เป็นอดีตของ go บอกเวลาได้ → **กริยาแท้** ตัวเดียวของประโยค\nโครงคือ `Mina went to bed`",
+        "choiceNotes": [
+          "ผิด — V-ing ลำพัง = กริยาไม่แท้",
+          "ผิด — tired เป็นคุณศัพท์",
+          "ผิด — bed เป็นคำนาม",
+          "ถูก — บอกเวลาอดีต"
+        ],
+        "tip": "V-ing ขึ้นต้นประโยค ไม่ใช่กริยาหลัก"
+      },
+      {
+        "id": "q05",
+        "prompt": "เติมคำ: `The man _____ next to the window is my teacher.`",
+        "choices": [
+          "stands",
+          "standing",
+          "is standing",
+          "was stand"
+        ],
+        "answer": 2,
+        "explanation": "ขั้น 1: มีกริยาแท้ `is` แล้ว (The man ... is my teacher) และไม่มีคำเชื่อม\nช่องว่างจึงต้องเป็น**ส่วนขยาย** → `standing` (V-ing ลำพัง = ที่ยืนอยู่)\nถ้าใส่ stands หรือ is standing จะมีกริยาแท้ 2 ตัวโดยไม่มีคำเชื่อม",
+        "choiceNotes": [
+          "ผิด — กริยาแท้ตัวที่ 2 โดยไม่มีคำเชื่อม",
+          "ถูก — V-ing ขยาย the man",
+          "ผิด — กริยาแท้ตัวที่ 2 โดยไม่มีคำเชื่อม",
+          "ผิด — รูปผิด (was + V1) และยังเป็นกริยาแท้"
+        ],
+        "tip": "มี is แล้ว → เลือก V-ing"
+      },
+      {
+        "id": "q06",
+        "prompt": "เติมคำ: `My brother, who lives in Chiang Mai, _____ a small coffee shop.`",
+        "choices": [
+          "owns",
+          "owning",
+          "to own",
+          "own"
+        ],
+        "answer": 1,
+        "explanation": "ใส่วงเล็บท่อน `[who lives in Chiang Mai]` → โครง `My brother _____ a small coffee shop`\nประโยคหลักยังไม่มีกริยาแท้ → ต้องเป็นกริยาแท้ และประธาน brother เป็นเอกพจน์ → `owns`",
+        "choiceNotes": [
+          "ถูก — กริยาแท้ เติม s ตาม brother",
+          "ผิด — V-ing ลำพังไม่ใช่กริยาแท้",
+          "ผิด — to-V ไม่ใช่กริยาแท้",
+          "ผิด — ประธานเอกพจน์ต้องเติม s"
+        ],
+        "tip": "ตัดท่อน who แล้วดูว่าขาดกริยาไหม"
+      },
+      {
+        "id": "q07",
+        "prompt": "ส่วนใดใน `The price of fresh vegetables has risen this month.` เป็นส่วนขยายที่ควรใส่วงเล็บ",
+        "choices": [
+          "`The price`",
+          "`has risen`",
+          "`of fresh vegetables`",
+          "`The price ... has risen`"
+        ],
+        "answer": 3,
+        "explanation": "`of fresh vegetables` เป็น**วลีบุพบท**ขยาย price ตัดออกแล้วประโยคยังอยู่ได้: `The price has risen this month.`\n`The price` คือประธาน และ `has risen` คือกริยาแท้ = โครง ห้ามตัด",
+        "choiceNotes": [
+          "ผิด — นี่คือประธาน",
+          "ผิด — นี่คือกริยาแท้",
+          "ถูก — วลีบุพบท = ส่วนขยาย",
+          "ผิด — นี่คือโครงทั้งหมด"
+        ],
+        "tip": "ตัดแล้วประโยคยังอยู่ = ส่วนขยาย"
+      },
+      {
+        "id": "q08",
+        "prompt": "เติมคำ: `_____ she had a bad cold, Nina finished the race.`",
+        "choices": [
+          "Despite",
+          "Because of",
+          "However",
+          "Although"
+        ],
+        "answer": 4,
+        "explanation": "ขั้น 1: กริยาแท้มี `had` และ `finished` → 2 ตัว ต้องมีคำเชื่อม 1 ตัว\nช่องว่างจึงต้องเป็นคำเชื่อมที่นำอนุประโยค `she had a bad cold` → ตระกูล 2\nความหมาย เป็นหวัด **แต่**วิ่งจบ = ขัดแย้ง → `Although`",
+        "choiceNotes": [
+          "ผิด — despite เป็นบุพบท ตามด้วยอนุประโยคไม่ได้",
+          "ผิด — because of เป็นบุพบท และความหมายผิด",
+          "ผิด — however ไม่ใช่คำเชื่อมจริง ใช้หน้าท่อนนี้ไม่ได้",
+          "ถูก — คำเชื่อมตระกูล 2 ความหมายขัดแย้ง"
+        ],
+        "tip": "แท้ 2 ตัว → ต้องมีคำเชื่อมจริง"
+      },
+      {
+        "id": "q09",
+        "prompt": "โครงประโยคของ `In the past, many people in small villages grew their own food.` คือข้อใด",
+        "choices": [
+          "people grew food",
+          "the past grew food",
+          "villages grew food",
+          "people in small villages"
+        ],
+        "answer": 1,
+        "explanation": "ใส่วงเล็บ `[In the past]` `[in small villages]` และคำขยาย many, their own\nเหลือ ประธาน `people` + กริยาแท้ `grew` + กรรม `food` = รูป SVO",
+        "choiceNotes": [
+          "ถูก — S + V + O หลังตัดส่วนขยาย",
+          "ผิด — the past อยู่ในวลีบุพบท in the past",
+          "ผิด — villages อยู่ในวลีบุพบท in small villages",
+          "ผิด — ไม่มีกริยาแท้"
+        ]
+      },
+      {
+        "id": "q10",
+        "prompt": "ถ้าประโยคมีกริยาแท้ครบแล้วและไม่มีคำเชื่อม ช่องว่างที่เหลือควรเป็นอะไร",
+        "choices": [
+          "กริยาแท้อีกตัว เช่น `is`",
+          "ส่วนขยาย เช่น V-ing / V3 / to-V / วลีบุพบท",
+          "ประธานใหม่ + กริยาแท้ เช่น `it is`",
+          "กริยาช่วย + V1 เช่น `can go`"
+        ],
+        "answer": 2,
+        "explanation": "กฎ: จำนวนคำเชื่อม = จำนวนกริยาแท้ − 1 ถ้ามีกริยาแท้ 1 ตัวและไม่มีคำเชื่อม ก็ครบพอดีแล้ว\nใส่กริยาแท้เพิ่มไม่ได้ ช่องว่างจึงต้องเป็นส่วนขยาย",
+        "choiceNotes": [
+          "ผิด — จะได้กริยาแท้ 2 ตัวไม่มีคำเชื่อม",
+          "ถูก — กริยาแท้ครบแล้ว",
+          "ผิด — จะได้ประโยคชนกัน",
+          "ผิด — can go ก็เป็นกริยาแท้"
+        ]
+      },
+      {
+        "id": "q11",
+        "prompt": "เติมคำ: `The number of tourists visiting the island _____ every year.`",
+        "choices": [
+          "increase",
+          "increasing",
+          "to increase",
+          "increases"
+        ],
+        "answer": 4,
+        "explanation": "ใส่วงเล็บ `[of tourists]` `[visiting the island]` → ประธาน = `The number` (เอกพจน์)\nประโยคยังไม่มีกริยาแท้ (`visiting` ลำพัง = ไม่แท้) → ต้องเป็นกริยาแท้เอกพจน์ → `increases`",
+        "choiceNotes": [
+          "ผิด — ตาม tourists ที่อยู่ในวงเล็บ",
+          "ผิด — V-ing ลำพังไม่ใช่กริยาแท้",
+          "ผิด — to-V ไม่ใช่กริยาแท้",
+          "ถูก — กริยาแท้เอกพจน์ ตรงกับ number"
+        ],
+        "tip": "the number of ... → กริยาเอกพจน์"
+      },
+      {
+        "id": "q12",
+        "prompt": "เติมคำ: `Most of the food _____ at the festival was cooked by local students.`",
+        "choices": [
+          "was sold",
+          "sells",
+          "sold",
+          "is selling"
+        ],
+        "answer": 3,
+        "explanation": "ขั้น 1: กริยาแท้ที่มีแล้วคือ `was cooked` และไม่มีคำเชื่อม → ช่องว่างห้ามเป็นกริยาแท้\nอาหาร**ถูกขาย** จึงใช้ V3 ลำพัง `sold` เป็นส่วนขยาย food (= อาหารที่ขายในงาน)",
+        "choiceNotes": [
+          "ผิด — กริยาแท้ตัวที่ 2 โดยไม่มีคำเชื่อม",
+          "ผิด — กริยาแท้ และอาหารขายเองไม่ได้",
+          "ถูก — V3 ลำพัง = ส่วนขยาย (ถูกขาย)",
+          "ผิด — กริยาแท้ตัวที่ 2 และผิดเวลา"
+        ],
+        "tip": "มีกริยาแท้แล้ว → V3 ถ้าเป็นผู้ถูกกระทำ"
+      },
+      {
+        "id": "q13",
+        "prompt": "เติมคำ: `The library is closed today, _____ we can study at the café.`",
+        "choices": [
+          "because of",
+          "so",
+          "despite",
+          "however"
+        ],
+        "answer": 2,
+        "explanation": "ขั้น 1: กริยาแท้ `is closed` และ `can study` → 2 ตัว ต้องมีคำเชื่อมจริง 1 ตัว\nช่องว่างอยู่หลัง comma กลาง 2 อนุประโยค → ตระกูล 1 ความหมาย ห้องสมุดปิด → ผลคือไปอ่านที่คาเฟ่ → `so`",
+        "choiceNotes": [
+          "ผิด — บุพบทตามด้วยอนุประโยคไม่ได้",
+          "ถูก — คำเชื่อมจริง บอกผล",
+          "ผิด — บุพบทตามด้วยอนุประโยคไม่ได้ และความหมายผิด",
+          "ผิด — however หลัง comma = comma splice"
+        ],
+        "tip": "แท้ 2 ตัว หลัง comma → and/but/so"
+      },
+      {
+        "id": "q14",
+        "prompt": "`When the bell rang, the students left the room because they were hungry.` มีกี่อนุประโยค",
+        "choices": [
+          "3",
+          "1",
+          "2",
+          "4"
+        ],
+        "answer": 1,
+        "explanation": "นับกริยาแท้: `rang`, `left`, `were` → 3 ตัว = **3 อนุประโยค**\nตรวจคำเชื่อม: `When`, `because` → 2 ตัว (3 − 1 = 2 ✓) ประโยคหลักคือ `the students left the room`",
+        "choiceNotes": [
+          "ถูก — กริยาแท้ 3 ตัว",
+          "ผิด — มีกริยาแท้มากกว่า 1 ตัว",
+          "ผิด — ลืมนับท่อน when หรือ because",
+          "ผิด — มีกริยาแท้แค่ 3 ตัว"
+        ],
+        "tip": "นับกริยาแท้ = นับอนุประโยค"
+      },
+      {
+        "id": "q15",
+        "prompt": "ประโยคหลักของ `Although the café was small, it was always full of customers.` คือท่อนใด",
+        "choices": [
+          "`Although the café was small`",
+          "`the café was small, it`",
+          "`full of customers`",
+          "`it was always full of customers`"
+        ],
+        "answer": 4,
+        "explanation": "ท่อนที่ขึ้นต้นด้วย `Although` (ตระกูล 2) เป็นส่วนที่ต้องพึ่ง จึงไม่ใช่ประโยคหลัก\nท่อนที่เหลือ `it was always full of customers` อยู่ลำพังได้ → ประโยคหลัก",
+        "choiceNotes": [
+          "ผิด — ขึ้นต้นด้วย although = ส่วนที่ต้องพึ่ง",
+          "ผิด — ตัดข้ามท่อน ไม่ใช่อนุประโยคเดียว",
+          "ผิด — เป็นแค่ส่วนหนึ่งของส่วนเติมเต็ม ไม่มีประธานและกริยา",
+          "ถูก — ท่อนที่ไม่มีคำเชื่อมนำ"
+        ]
+      },
+      {
+        "id": "q16",
+        "prompt": "เติมคำ: `The teacher of these students _____ very strict.`",
+        "choices": [
+          "are",
+          "being",
+          "is",
+          "to be"
+        ],
+        "answer": 3,
+        "explanation": "ใส่วงเล็บ `[of these students]` → ประธาน = `The teacher` (เอกพจน์)\nประโยคยังไม่มีกริยาแท้ → ต้องเป็นกริยาแท้เอกพจน์ → `is`",
+        "choiceNotes": [
+          "ผิด — ตาม students ที่อยู่ในวลีบุพบท",
+          "ผิด — being ลำพังไม่ใช่กริยาแท้",
+          "ถูก — กริยาแท้ ตรงกับ teacher",
+          "ผิด — to be ไม่ใช่กริยาแท้"
+        ],
+        "tip": "คำนามติดกริยาไม่ใช่ประธานเสมอ"
+      },
+      {
+        "id": "q17",
+        "prompt": "เติมคำ: `Children who eat a lot of sugar _____ more likely to have tooth problems.`",
+        "choices": [
+          "are",
+          "is",
+          "being",
+          "to be"
+        ],
+        "answer": 1,
+        "explanation": "ใส่วงเล็บท่อน `[who eat a lot of sugar]` → โครง `Children _____ more likely...`\nประโยคหลักยังไม่มีกริยาแท้ และ Children เป็นพหูพจน์ → `are`\n`sugar` อยู่ในท่อน who จึงไม่ใช่ประธาน",
+        "choiceNotes": [
+          "ถูก — กริยาแท้พหูพจน์ ตรงกับ children",
+          "ผิด — ตาม sugar ที่อยู่ในวงเล็บ",
+          "ผิด — กริยาไม่แท้ ประโยคหลักจะไม่มีกริยาแท้",
+          "ผิด — กริยาไม่แท้"
+        ]
+      },
+      {
+        "id": "q18",
+        "prompt": "หาที่ผิด: `The students in my class is preparing for the final exam.`",
+        "choices": [
+          "`preparing` ต้องเป็น `prepare`",
+          "`is` ต้องเป็น `are`",
+          "`for` ต้องเป็น `to`",
+          "ไม่มีที่ผิด"
+        ],
+        "answer": 2,
+        "explanation": "ใส่วงเล็บ `[in my class]` → ประธาน = `The students` (พหูพจน์)\nกริยาช่วยต้องเป็น `are` → `are preparing`\n`class` อยู่ในวลีบุพบท จึงไม่ใช่ประธาน",
+        "choiceNotes": [
+          "ผิด — หลัง is/are ต้องเป็น V-ing ถูกแล้ว",
+          "ถูก — ประธาน students พหูพจน์",
+          "ผิด — prepare for ถูกแล้ว",
+          "ผิด — is ไม่ตรงกับ students"
+        ],
+        "tip": "ตัด in my class แล้วดูประธาน"
+      },
+      {
+        "id": "q19",
+        "prompt": "เติมคำ: `_____ the heavy rain last night, many roads in the city are still flooded.`",
+        "choices": [
+          "Because",
+          "Although",
+          "Because of",
+          "Despite"
+        ],
+        "answer": 3,
+        "explanation": "หลังช่องว่างคือ `the heavy rain last night` = นามวลี อยู่หน้า comma → ต้องเป็นบุพบท เหลือ `Because of` กับ `Despite`\nความหมาย: ฝนตกหนัก → ถนนยังน้ำท่วม = เหตุ → `Because of`",
+        "choiceNotes": [
+          "ผิด — because ต้องตามด้วยอนุประโยค",
+          "ผิด — although ต้องตามด้วยอนุประโยค",
+          "ถูก — บุพบทบอกเหตุ + นามวลี",
+          "ผิด — ไวยากรณ์ได้ แต่ความหมายขัดแย้งไม่เข้า"
+        ]
+      },
+      {
+        "id": "q20",
+        "prompt": "เติมให้ประโยคสมบูรณ์: `Built in 1782, _____.`",
+        "choices": [
+          "which attracts many tourists",
+          "attracting many tourists",
+          "and it attracts many tourists",
+          "the Grand Palace attracts many tourists"
+        ],
+        "answer": 4,
+        "explanation": "`Built in 1782` เป็นวลี V3 ลำพัง (ไม่แท้) จึงยังไม่มีประโยคหลัก หลัง comma ต้องมี**ประธาน + กริยาแท้** และประธานต้องเป็นสิ่งที่ \"ถูกสร้าง\" → `the Grand Palace attracts...`\nข้ออื่นไม่มีประโยคหลักที่อยู่ลำพังได้",
+        "choiceNotes": [
+          "ผิด — ท่อน which เป็นส่วนขยาย ยังไม่มีประโยคหลัก",
+          "ผิด — ไม่มีกริยาแท้เลย",
+          "ผิด — and ต้องเชื่อม 2 ส่วนที่เท่ากัน แต่ส่วนหน้าไม่ใช่อนุประโยค",
+          "ถูก — มีประธาน + กริยาแท้ และประธานคือสิ่งที่ถูกสร้าง"
+        ],
+        "tip": "V3 นำหน้า comma → ต้องตามด้วยประธาน"
+      },
+      {
+        "id": "q21",
+        "prompt": "ทำไมต้องใส่วงเล็บครอบส่วนขยาย",
+        "choices": [
+          "เพราะส่วนขยายไม่สำคัญ ไม่ต้องอ่านเลย",
+          "เพื่อให้เห็นโครง S + V ชัด และไม่สับสนว่าคำนามไหนเป็นประธาน",
+          "เพื่อนับจำนวนคำในประโยค",
+          "เพราะส่วนขยายผิดไวยากรณ์เสมอ"
+        ],
+        "answer": 2,
+        "explanation": "วงเล็บช่วย \"พักส่วนขยายไว้ก่อน\" เพื่อเห็นโครงชัด โดยเฉพาะประธานจริงที่มักถูกคำนามในวลีบุพบทหรือท่อน who/which บัง\nส่วนขยายยังสำคัญต่อความหมาย ต้องอ่านเมื่อจะเข้าใจเนื้อเรื่อง",
+        "choiceNotes": [
+          "ผิด — ส่วนขยายยังมีความหมาย แค่พักไว้ก่อน",
+          "ถูก — ช่วยเห็นโครงและประธานจริง",
+          "ผิด — ไม่ได้นับคำ",
+          "ผิด — ส่วนขยายถูกไวยากรณ์ได้ แค่ไม่ใช่โครง"
+        ]
+      },
+      {
+        "id": "q22",
+        "prompt": "เติมคำ: `One of my friends _____ in Japan now.`",
+        "choices": [
+          "works",
+          "work",
+          "working",
+          "are working"
+        ],
+        "answer": 1,
+        "explanation": "ใส่วงเล็บ `[of my friends]` → ประธาน = `One` (เอกพจน์)\nประโยคยังไม่มีกริยาแท้ → กริยาแท้เอกพจน์ → `works`",
+        "choiceNotes": [
+          "ถูก — one = เอกพจน์",
+          "ผิด — ตาม friends ที่อยู่ในวงเล็บ",
+          "ผิด — V-ing ลำพังไม่ใช่กริยาแท้",
+          "ผิด — are ไม่ตรงกับ one"
+        ],
+        "tip": "one of + พหูพจน์ → กริยาเอกพจน์"
+      },
+      {
+        "id": "q23",
+        "prompt": "เติมคำ: `The museum, _____ opened in 2010, has over 5,000 paintings.`",
+        "choices": [
+          "it",
+          "and",
+          "they",
+          "which"
+        ],
+        "answer": 4,
+        "explanation": "ขั้น 1: กริยาแท้มี `opened` และ `has` → 2 ตัว ต้องมีคำเชื่อม 1 ตัว\nช่องว่างอยู่หลังคำนาม museum ระหว่าง comma → ใช้ `which` นำอนุประโยคขยาย museum",
+        "choiceNotes": [
+          "ผิด — it ไม่ใช่คำเชื่อม จะมีแท้ 2 ตัวไม่มีคำเชื่อม",
+          "ผิด — and ต้องเชื่อม 2 ส่วนเท่ากัน ไม่แทรกระหว่างประธานกับกริยา",
+          "ผิด — they ไม่ใช่คำเชื่อม และไม่ตรงกับ museum",
+          "ถูก — คำเชื่อมนำท่อนขยาย museum"
+        ],
+        "tip": "แท้ 2 ตัว หลังคำนาม → which / who"
+      },
+      {
+        "id": "q24",
+        "prompt": "เติมคำ: `Last year, the students in Ms. Lee's class _____ a big recycling project.`",
+        "choices": [
+          "starting",
+          "to start",
+          "started",
+          "start"
+        ],
+        "answer": 3,
+        "explanation": "ใส่วงเล็บ `[Last year]` `[in Ms. Lee's class]` → โครง `the students _____ a big recycling project`\nยังไม่มีกริยาแท้ และมี `Last year` บอกอดีต → `started`",
+        "choiceNotes": [
+          "ผิด — V-ing ลำพังไม่ใช่กริยาแท้",
+          "ผิด — to-V ไม่ใช่กริยาแท้",
+          "ถูก — กริยาแท้ อดีต",
+          "ผิด — เป็นกริยาแท้แต่ผิดเวลา (มี last year)"
+        ]
+      },
+      {
+        "id": "q25",
+        "prompt": "เติมคำ: `The new students, _____ in the hall, were waiting for the welcome speech.`",
+        "choices": [
+          "sitting",
+          "they sat",
+          "are sitting",
+          "sit"
+        ],
+        "answer": 1,
+        "explanation": "ขั้น 1: มีกริยาแท้ `were waiting` แล้ว และไม่มีคำเชื่อม → ช่องว่างระหว่าง comma 2 ตัวต้องเป็น**ส่วนขยาย**\n`sitting` (V-ing ลำพัง) = ซึ่งนั่งอยู่ในห้องโถง ✓",
+        "choiceNotes": [
+          "ถูก — V-ing ส่วนขยายระหว่าง comma",
+          "ผิด — ประธาน + กริยาแท้ใหม่ โดยไม่มีคำเชื่อม",
+          "ผิด — กริยาแท้ตัวที่ 2 และผิดเวลา",
+          "ผิด — กริยาแท้ตัวที่ 2"
+        ]
+      },
+      {
+        "id": "q26",
+        "prompt": "เติมคำ: `_____ in the forest for three days, the hiker was finally found by a rescue team.`",
+        "choices": [
+          "He was lost",
+          "Lost",
+          "Losing",
+          "The hiker lost"
+        ],
+        "answer": 2,
+        "explanation": "หลัง comma มีประโยคหลักครบแล้ว `the hiker was finally found` → ส่วนหน้า comma ต้องเป็นส่วนขยาย ไม่ใช่อนุประโยค\nนักเดินป่า**หลงทาง** (ถูกทำให้หลง) → V3 ลำพัง `Lost` ✓\n`Losing` = ทำของหาย ความหมายผิด",
+        "choiceNotes": [
+          "ผิด — มีประธาน+กริยาแท้ ไม่มีคำเชื่อม = ประโยคชนกัน",
+          "ถูก — V3 ลำพัง ขยาย the hiker",
+          "ผิด — V-ing ความหมายเป็นผู้ทำ (ทำอะไรหาย) ไม่ใช่หลงทาง",
+          "ผิด — ประธาน+กริยาแท้ ไม่มีคำเชื่อม"
+        ],
+        "tip": "V3 นำหน้า = ประธานถูกกระทำ"
+      },
+      {
+        "id": "q27",
+        "prompt": "เติมคำ: `The reason most students failed the test _____ that the questions were too long.`",
+        "choices": [
+          "were",
+          "being",
+          "was",
+          "because"
+        ],
+        "answer": 3,
+        "explanation": "ขั้น 3–4: `most students failed the test` เป็นท่อนขยาย reason (ละ that/why ไว้) → ประธานหลัก = `The reason` (เอกพจน์)\nประโยคหลักยังไม่มีกริยาแท้ → `was`\n`The reason ... is because` เป็นข้อผิดที่พบบ่อย",
+        "choiceNotes": [
+          "ผิด — ตาม students ที่อยู่ในท่อนขยาย",
+          "ผิด — กริยาไม่แท้ ประโยคหลักขาดกริยา",
+          "ถูก — กริยาแท้เอกพจน์ ตรงกับ reason",
+          "ผิด — ประโยคหลักจะไม่มีกริยาแท้"
+        ],
+        "tip": "ประธาน reason → was"
+      },
+      {
+        "id": "q28",
+        "prompt": "เติมคำ: `Students _____ to apply for the scholarship must submit their forms before May 1.`",
+        "choices": [
+          "wish",
+          "are wishing",
+          "they wish",
+          "wishing"
+        ],
+        "answer": 4,
+        "explanation": "ขั้น 1: กริยาแท้ของประโยคหลักคือ `must submit` และไม่มีคำเชื่อม → ช่องว่างห้ามเป็นกริยาแท้\n`wishing to apply for the scholarship` = นักศึกษา**ที่ต้องการ**สมัครทุน (V-ing ขยาย Students)",
+        "choiceNotes": [
+          "ผิด — กริยาแท้ตัวที่ 2 ไม่มีคำเชื่อม",
+          "ผิด — กริยาแท้ตัวที่ 2 ไม่มีคำเชื่อม",
+          "ผิด — ประธาน+กริยาแท้ใหม่ ไม่มีคำเชื่อม",
+          "ถูก — V-ing ลำพัง = ส่วนขยาย"
+        ],
+        "tip": "มี must submit แล้ว → V-ing"
+      },
+      {
+        "id": "q29",
+        "prompt": "เติมคำ: `The amount of plastic that people throw away every day _____ shocking.`",
+        "choices": [
+          "are",
+          "is",
+          "being",
+          "it is"
+        ],
+        "answer": 2,
+        "explanation": "ใส่วงเล็บ `[of plastic]` `[that people throw away every day]` → ประธาน = `The amount` (เอกพจน์)\nประโยคหลักยังไม่มีกริยาแท้ → `is`\nกับดัก: `people` และ `day` อยู่ในวงเล็บ",
+        "choiceNotes": [
+          "ผิด — ตาม people ที่อยู่ในท่อน that",
+          "ถูก — กริยาแท้เอกพจน์ ตรงกับ amount",
+          "ผิด — กริยาไม่แท้",
+          "ผิด — it ซ้ำกับประธาน The amount"
+        ]
+      },
+      {
+        "id": "q30",
+        "prompt": "`Many tourists _____ Chiang Mai every winter.` โครงประโยคนี้ขาดอะไร",
+        "choices": [
+          "กริยาแท้",
+          "ประธาน",
+          "กรรม",
+          "คำเชื่อม"
+        ],
+        "answer": 1,
+        "explanation": "มีประธาน `Many tourists` แล้ว มีกรรม `Chiang Mai` แล้ว และ `every winter` เป็นส่วนขยาย\nสิ่งที่ขาดคือ**กริยาแท้** เช่น `visit` → `Many tourists visit Chiang Mai every winter.`",
+        "choiceNotes": [
+          "ถูก — มี S และ O แต่ไม่มี V",
+          "ผิด — Many tourists คือประธาน",
+          "ผิด — Chiang Mai คือกรรม",
+          "ผิด — มีอนุประโยคเดียว ไม่ต้องมีคำเชื่อม"
+        ],
+        "tip": "หา S V O ให้ครบก่อน"
+      }
+    ]
+  }
+}

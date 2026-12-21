@@ -1,7 +1,7 @@
 # KU-EPT Practice
 
-เว็บฝึกทำข้อสอบ **KU-EPT** (Kasetsart University English Proficiency Test) พร้อมเฉลยและเหตุผลภาษาไทยทุกข้อ
-A practice site for the **KU-EPT** with Thai answer explanations for every question.
+เว็บเรียนพื้นฐานและฝึกทำข้อสอบ **KU-EPT** (Kasetsart University English Proficiency Test) พร้อมเฉลยและเหตุผลภาษาไทยทุกข้อ
+Lessons from zero plus practice exams for the **KU-EPT**, with Thai explanations for every question.
 
 **[ภาษาไทย](#ภาษาไทย)** · **[English](#english)**
 
@@ -15,6 +15,15 @@ A practice site for the **KU-EPT** with Thai answer explanations for every quest
 
 ### ความสามารถ
 
+**บทเรียน** (หน้าแรก `/`)
+
+- **เรียนจากศูนย์** — ภาค 0 "ปูพื้นจากศูนย์" 30 บท ตั้งแต่ชนิดของคำ โครงประโยค ไปจนถึง tense และการแยกประโยคยาว (โครงหลักสูตรใน [`docs/CURRICULUM.md`](docs/CURRICULUM.md))
+- **ภาพประโยคระบายสี** ตามชนิดของคำหรือหน้าที่ในประโยค และคำถามเช็กความเข้าใจท้ายทุกหัวข้อ
+- **แบบทดสอบท้ายบท** — คลังบทละ 30 ข้อ สุ่มรอบละ 8 ข้อ ได้ 80% ขึ้นไปถือว่าผ่าน ทำใหม่จะได้ข้อที่ยังไม่เคยเจอก่อน
+- **บันทึกผลการเรียนรายบท** — สำรองเป็นไฟล์เดียวรวมกับผลสอบได้
+
+**ข้อสอบจำลอง** (`/mock/`)
+
 - **หน้าก่อนเข้าสอบ** — เลือกชุดข้อสอบ (ได้หลายชุด) กำหนดจำนวนข้อต่อพาร์ต ตั้งเวลา และสลับตัวเลือก
 - **สลับข้อทุกครั้ง** — พาร์ตเรียงเหมือนข้อสอบจริงเสมอ (Structure → Cloze → Reading) แต่ข้อในพาร์ตสุ่มใหม่ ถ้าเลือกน้อยกว่าที่มีจะสุ่มข้อจากคลังให้
 - **จับเวลา** — เทียบเวลาสอบจริง (2.25 นาที/ข้อ) กำหนดเอง หรือไม่จำกัด เมื่อหมดเวลามี popup ให้เลือก "ส่งเลย" หรือ "ทำต่อ" (บันทึกเวลาที่เกิน)
@@ -23,7 +32,7 @@ A practice site for the **KU-EPT** with Thai answer explanations for every quest
 - **บันทึกคะแนน** — ประวัติคะแนนแยกพาร์ต สำรอง/นำเข้าเป็นไฟล์ JSON ได้
 - รองรับมือถือ และโหมดมืดตามการตั้งค่าเครื่อง
 
-> **คะแนนเก็บใน localStorage ของเบราว์เซอร์ในเครื่องผู้ใช้เท่านั้น** ไม่มีเซิร์ฟเวอร์ ประวัติอาจหายถ้าล้างข้อมูลเบราว์เซอร์ ใช้โหมดไม่ระบุตัวตน หรือเปลี่ยนเครื่อง ใช้ปุ่ม "สำรองคะแนน" เก็บไฟล์ไว้
+> **คะแนนเก็บใน localStorage ของเบราว์เซอร์ในเครื่องผู้ใช้เท่านั้น** ไม่มีเซิร์ฟเวอร์ ประวัติอาจหายถ้าล้างข้อมูลเบราว์เซอร์ ใช้โหมดไม่ระบุตัวตน หรือเปลี่ยนเครื่อง ใช้ปุ่ม "สำรองข้อมูล" เก็บไฟล์ไว้ (มีทั้งผลเรียนและผลสอบ)
 
 ### เริ่มใช้งานในเครื่อง
 
@@ -132,7 +141,10 @@ PORT=4000 ./run.sh  # เปลี่ยนพอร์ต
 
 ```
 data/chapters/       ข้อสอบ (JSON)
-src/app/             หน้าเว็บ: / (เริ่มสอบ), /exam, /result
+data/lessons/        บทเรียน (JSON หนึ่งไฟล์ต่อบท) และ parts.json (รายการบททั้งหมด)
+src/app/             หน้าเว็บ: / (บทเรียน), /learn/[id], /learn/[id]/quiz, /mock (เริ่มสอบ), /exam, /result
+src/lib/lessons.ts   อ่านและตรวจไฟล์บทเรียนตอน build
+src/lib/learn.ts     สุ่มข้อท้ายบท บันทึกผลเรียน และไฟล์สำรอง
 src/components/ui/   คอมโพเนนต์ shadcn/ui
 src/lib/exam.ts      สุ่มข้อ คิดคะแนน และ localStorage
 src/lib/chapters.ts  อ่านและตรวจไฟล์ JSON ตอน build
@@ -144,6 +156,10 @@ src/lib/chapters.ts  อ่านและตรวจไฟล์ JSON ตอ�
 
 ### Features
 
+- **Lessons from zero** (`/`) — Part 0 has 30 beginner lessons (parts of speech → sentence structure → tenses → long sentences) with colour-coded sentence diagrams, in-lesson checks, and an end-of-lesson quiz (8 random questions from a 30-question pool, 80% to pass, unseen questions first). Progress is saved per lesson.
+
+**Practice exams** (`/mock/`):
+
 - **Pre-exam page** — pick one or more question sets, choose how many questions per part, set a time limit, optionally shuffle choices
 - **Shuffled every attempt** — parts stay in exam order (Structure → Cloze → Reading); questions inside each part are re-shuffled and randomly sampled when you use fewer than available
 - **Timer** — real-exam pace (2.25 min/question), custom, or untimed. When time is up a dialog lets you submit or keep going (overtime is recorded)
@@ -152,7 +168,7 @@ src/lib/chapters.ts  อ่านและตรวจไฟล์ JSON ตอ�
 - **Score history** — per-part scores, backup/restore as a JSON file
 - Mobile-friendly, follows system dark mode
 
-> **Scores live only in the browser's localStorage on the user's device.** There is no server. History is lost if browser data is cleared, in private mode, or on another device — use **"สำรองคะแนน" (Back up scores)** to save a file.
+> **Scores live only in the browser's localStorage on the user's device.** There is no server. History is lost if browser data is cleared, in private mode, or on another device — use **"สำรองข้อมูล" (Back up)** to save one file with lesson progress and exam scores.
 
 ### Run locally
 

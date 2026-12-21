@@ -1,0 +1,2080 @@
+{
+  "id": "0-05",
+  "part": "0",
+  "unit": "ชนิดของคำ",
+  "order": 5,
+  "title": "นามนับได้ นับไม่ได้ เอกพจน์ พหูพจน์",
+  "titleEn": "Countable & Uncountable Nouns, Singular & Plural",
+  "summary": "แยกนามนับได้/นับไม่ได้ เติม -s ให้ถูก ใช้ many/much และหน่วยนับ",
+  "minutes": 35,
+  "goals": [
+    "บอกได้ว่าคำนามเป็นเอกพจน์หรือพหูพจน์ และนับได้หรือนับไม่ได้",
+    "เติม -s / -es / -ies / -ves และใช้พหูพจน์อปกติ (children, data, criteria) ได้ถูก",
+    "ใช้นามนับไม่ได้ที่ออกสอบบ่อย (information, advice, equipment) โดยไม่เติม s ไม่ใส่ a",
+    "ใช้หน่วยนับ (a piece of) และเลือก many / much ได้",
+    "จับผิดประโยคที่มีนามนับได้เอกพจน์อยู่ลำพังได้"
+  ],
+  "sections": [
+    {
+      "id": "why-number",
+      "title": "ทำไมภาษาอังกฤษต้องบอกว่า 'หนึ่ง' หรือ 'หลาย'",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองพูดภาษาไทยดู: \"ฉันซื้อ**หนังสือ**\" — เราซื้อเล่มเดียวหรือหลายเล่ม? ภาษาไทยไม่บอก และไม่มีใครสงสัย"
+        },
+        {
+          "type": "p",
+          "text": "แต่ภาษาอังกฤษ**ต้องเลือก**ทุกครั้งที่พูดคำนาม (คำที่เป็นชื่อของคน สัตว์ สิ่งของ ที่เราเรียนในบท 0-04) ว่าเป็น `a book` (หนึ่งเล่ม) หรือ `books` (หลายเล่ม)"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "ฉันซื้อหนังสือ / ฉันซื้อหนังสือ 3 เล่ม\nคำว่า \"หนังสือ\" ไม่เปลี่ยนรูปเลย จะบอกจำนวนก็เติมตัวเลข + ลักษณนาม (เล่ม)"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "I bought **a book**. / I bought **three books**.\nตัวคำนามเองเปลี่ยนรูป: `book` → `books`"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Singular",
+              "th": "เอกพจน์",
+              "meaning": "รูปที่หมายถึง**สิ่งเดียว** (หนึ่งชิ้น หนึ่งคน หนึ่งตัว)",
+              "example": "`a book`, `one student`, `a dog`"
+            },
+            {
+              "term": "Plural",
+              "th": "พหูพจน์",
+              "meaning": "รูปที่หมายถึง**มากกว่าหนึ่ง** ส่วนใหญ่เติม -s ท้ายคำ",
+              "example": "`books`, `two students`, `dogs`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "I",
+              "role": "pron"
+            },
+            {
+              "text": "have",
+              "role": "v"
+            },
+            {
+              "text": "two",
+              "role": "det",
+              "label": "คำบอกจำนวน"
+            },
+            {
+              "text": "brothers",
+              "role": "n",
+              "label": "คำนามพหูพจน์ (+s)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ฉันมีพี่ชาย/น้องชายสองคน",
+          "note": "ภาษาไทยพูด \"พี่ชายสองคน\" โดยคำว่า \"พี่ชาย\" ไม่เปลี่ยน แต่ภาษาอังกฤษต้องเติม -s ที่ `brother` ด้วย"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I have **a cat**.",
+              "th": "ฉันมีแมว (หนึ่งตัว)"
+            },
+            {
+              "en": "I have **three cats**.",
+              "th": "ฉันมีแมวสามตัว"
+            },
+            {
+              "en": "She read **a book** last night.",
+              "th": "เมื่อคืนเธออ่านหนังสือ (หนึ่งเล่ม)"
+            },
+            {
+              "en": "**Students** in this class are friendly.",
+              "th": "นักเรียนในห้องนี้เป็นมิตร (หลายคน)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "คนไทยชอบลืม -s เพราะภาษาไทยไม่มี เช่น พูดว่า ❌ `I have two brother.` ทั้งที่ต้องเป็น ✅ `I have two brothers.` บทนี้จะฝึกให้ \"ได้ยิน\" ว่าขาด -s",
+          "title": "จุดที่คนไทยพลาดบ่อย"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "แต่**ไม่ใช่ทุกคำนามจะนับได้** บางคำนับเป็นชิ้นๆ ไม่ได้ (เช่น น้ำ ข้อมูล) คำพวกนี้มีกฎของมันเอง — เรียนหัวข้อถัดไป"
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "คำว่า `pens` ในประโยค `I bought two pens.` อยู่ในรูปใด",
+          "choices": [
+            "เอกพจน์ (Singular)",
+            "พหูพจน์ (Plural)"
+          ],
+          "answer": 2,
+          "explanation": "`pens` มี **-s** ท้ายคำ และมีคำว่า `two` (สอง) อยู่ข้างหน้า แปลว่าปากกามี**มากกว่าหนึ่ง** จึงเป็น**พหูพจน์ (Plural)**\nถ้าเป็นเอกพจน์จะเป็น `a pen` (ปากกาหนึ่งด้าม)",
+          "choiceNotes": [
+            "ผิด — เอกพจน์คือหนึ่งชิ้น เช่น `a pen` ไม่มี -s",
+            "ถูก — `two pens` = ปากกาสองด้าม มี -s แสดงว่ามากกว่าหนึ่ง"
+          ],
+          "tip": "เห็น -s ท้ายคำนาม + ตัวเลขมากกว่า 1 → พหูพจน์"
+        }
+      ]
+    },
+    {
+      "id": "countable-uncountable",
+      "title": "นามนับได้ กับ นามนับไม่ได้",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองนับดู: แอปเปิล 1 ลูก 2 ลูก 3 ลูก — นับได้สบาย แต่ถ้าเป็น **น้ำ** ล่ะ? \"น้ำ 1 น้ำ 2 น้ำ\" ฟังแปลกทันที เราต้องพูดว่า \"น้ำ 1 **แก้ว**\" แทน"
+        },
+        {
+          "type": "p",
+          "text": "ภาษาอังกฤษแบ่งคำนามเป็น 2 กลุ่มตามความคิดเดียวกันนี้:"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Countable noun [C]",
+              "th": "นามนับได้",
+              "meaning": "คำนามที่แยกเป็นชิ้นๆ ได้ นับ 1, 2, 3 ได้ตรงๆ มีทั้งรูปเอกพจน์และพหูพจน์",
+              "example": "`apple → apples`, `chair → chairs`, `idea → ideas`"
+            },
+            {
+              "term": "Uncountable noun [U]",
+              "th": "นามนับไม่ได้",
+              "meaning": "คำนามที่เป็นของเหลว ผง ก้อนรวม หรือสิ่งที่จับต้องไม่ได้ **ไม่มีรูปพหูพจน์** ไม่เติม -s",
+              "example": "`water`, `rice`, `money`, `information`"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "ในพจนานุกรม (บท 0-02) จะเห็นป้าย **[C]** = นับได้ และ **[U]** = นับไม่ได้ อยู่หลังคำนามเสมอ"
+        },
+        {
+          "type": "table",
+          "head": [
+            "นามนับได้ [C]",
+            "นามนับไม่ได้ [U]"
+          ],
+          "rows": [
+            [
+              "`a bottle` ขวด → `two bottles`",
+              "`water` น้ำ (ไม่มี waters)"
+            ],
+            [
+              "`a coin` เหรียญ → `coins`",
+              "`money` เงิน (ไม่มี moneys)"
+            ],
+            [
+              "`a grain` เมล็ด → `grains`",
+              "`rice` ข้าว (ไม่มี rices)"
+            ],
+            [
+              "`a fact` ข้อเท็จจริง → `facts`",
+              "`information` ข้อมูล (ไม่มี informations)"
+            ],
+            [
+              "`a job` งาน (ตำแหน่งงาน) → `jobs`",
+              "`work` งาน (สิ่งที่ทำ) (ไม่มี works ในความหมายนี้)"
+            ]
+          ],
+          "caption": "สังเกต: ความหมายคล้ายกัน แต่คนละกลุ่ม"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ลองใส่ตัวเลขหน้าคำ",
+              "text": "พูด `one ___`, `two ___` ได้ไหม เช่น `two chairs` ได้ → นับได้"
+            },
+            {
+              "title": "ลองเติม -s",
+              "text": "`chairs` มีจริง แต่ `waters`, `informations` ฟังผิด → นับไม่ได้"
+            },
+            {
+              "title": "ถ้าไม่แน่ใจ เปิดพจนานุกรม",
+              "text": "ดูป้าย [C] หรือ [U] หลังคำ — แม่นที่สุด"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "อย่าตัดสินจาก \"ความรู้สึกแบบไทย\" อย่างเดียว เช่น `information` (ข้อมูล) คนไทยรู้สึกว่านับได้ (\"ข้อมูล 3 ข้อ\") แต่ภาษาอังกฤษถือว่า**นับไม่ได้** ต้องจำเป็นคำๆ",
+          "title": "ระวัง"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I drink **water** every morning.",
+              "th": "ฉันดื่มน้ำทุกเช้า",
+              "note": "`water` นับไม่ได้ → ไม่มี -s ไม่มี a"
+            },
+            {
+              "en": "She ate **two apples**.",
+              "th": "เธอกินแอปเปิลสองลูก",
+              "note": "`apple` นับได้ → เติม -s"
+            },
+            {
+              "en": "We need **money** for the trip.",
+              "th": "เราต้องใช้เงินสำหรับการเดินทาง"
+            },
+            {
+              "en": "He has **three jobs**.",
+              "th": "เขามีงานสามงาน (สามตำแหน่ง)"
+            },
+            {
+              "en": "I have a lot of **work** today.",
+              "th": "วันนี้ฉันมีงานเยอะ",
+              "note": "`work` ในความหมาย 'สิ่งที่ต้องทำ' นับไม่ได้"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "คำนามใดเป็น**นามนับไม่ได้**",
+          "choices": [
+            "`chair`",
+            "`student`",
+            "`rice`",
+            "`bottle`"
+          ],
+          "answer": 3,
+          "explanation": "ลองใส่ตัวเลขดู: `two chairs`, `two students`, `two bottles` พูดได้หมด → นับได้\nแต่ `two rices` ผิด เราต้องพูดว่า `two bowls of rice` (ข้าวสองชาม) → `rice` เป็น**นามนับไม่ได้ [U]**",
+          "choiceNotes": [
+            "ผิด — `two chairs` ได้ → นับได้",
+            "ผิด — `two students` ได้ → นับได้",
+            "ถูก — `rices` ไม่มี ข้าวเป็นเมล็ดเล็กๆ รวมกัน นับไม่ได้",
+            "ผิด — `two bottles` ได้ → นับได้"
+          ],
+          "tip": "ลองพูด two ___s ถ้าฟังผิด → นับไม่ได้"
+        }
+      ]
+    },
+    {
+      "id": "adding-s",
+      "title": "วิธีเติม -s ให้เป็นพหูพจน์",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "นามนับได้ส่วนใหญ่แค่เติม -s ท้ายคำ แต่บางคำเติมแล้ว**ออกเสียงยาก**หรือ**สะกดแปลก** จึงมีกฎย่อย 4 แบบ"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Vowel",
+              "th": "สระ",
+              "meaning": "ตัวอักษร a e i o u",
+              "example": "`a`, `e`, `i`, `o`, `u`"
+            },
+            {
+              "term": "Consonant",
+              "th": "พยัญชนะ",
+              "meaning": "ตัวอักษรอื่นที่ไม่ใช่ a e i o u",
+              "example": "`b`, `c`, `d`, `t`, `y` ..."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "ท้ายคำ",
+            "วิธีเติม",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "ทั่วไป",
+              "+ **s**",
+              "`book → books`, `car → cars`, `student → students`"
+            ],
+            [
+              "-s, -ss, -sh, -ch, -x",
+              "+ **es** (เพราะ s ติดกันออกเสียงไม่ได้)",
+              "`bus → buses`, `class → classes`, `dish → dishes`, `watch → watches`, `box → boxes`"
+            ],
+            [
+              "-o (บางคำ)",
+              "+ **es**",
+              "`potato → potatoes`, `tomato → tomatoes`, `hero → heroes`\n(แต่ `photo → photos`, `piano → pianos`, `radio → radios`)"
+            ],
+            [
+              "พยัญชนะ + y",
+              "เปลี่ยน y เป็น **i** แล้ว + **es**",
+              "`city → cities`, `baby → babies`, `study → studies`, `country → countries`"
+            ],
+            [
+              "สระ + y",
+              "+ **s** ธรรมดา",
+              "`day → days`, `boy → boys`, `key → keys`, `toy → toys`"
+            ],
+            [
+              "-f, -fe",
+              "เปลี่ยนเป็น **v** แล้ว + **es**",
+              "`knife → knives`, `leaf → leaves`, `wife → wives`, `life → lives`, `half → halves`\n(ยกเว้น `roof → roofs`, `belief → beliefs`)"
+            ]
+          ],
+          "caption": "ตารางการเติม -s"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Many",
+              "role": "det"
+            },
+            {
+              "text": "cities",
+              "role": "n",
+              "label": "city → cities (y เป็น ies)"
+            },
+            {
+              "text": "have",
+              "role": "v"
+            },
+            {
+              "text": "buses",
+              "role": "n",
+              "label": "bus → buses (+es)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "หลายเมืองมีรถเมล์"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "ดูตัวสุดท้ายของคำ",
+              "text": "ลงท้าย s, sh, ch, x ไหม? ใช่ → +es"
+            },
+            {
+              "title": "ถ้าลงท้าย y ดูตัวหน้า y",
+              "text": "หน้า y เป็นพยัญชนะ (`city`) → ies / เป็นสระ (`day`) → +s"
+            },
+            {
+              "title": "ถ้าลงท้าย f/fe",
+              "text": "ส่วนใหญ่ → ves (`knife → knives`)"
+            },
+            {
+              "title": "นอกนั้น",
+              "text": "+s ธรรมดา"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The **babies** are sleeping.",
+              "th": "ทารกทั้งหลายกำลังนอน",
+              "note": "baby → babies"
+            },
+            {
+              "en": "I washed all the **dishes**.",
+              "th": "ฉันล้างจานทั้งหมดแล้ว",
+              "note": "dish → dishes"
+            },
+            {
+              "en": "We visited three **countries**.",
+              "th": "เราไปเที่ยวสามประเทศ",
+              "note": "country → countries"
+            },
+            {
+              "en": "Autumn **leaves** are beautiful.",
+              "th": "ใบไม้ฤดูใบไม้ร่วงสวยงาม",
+              "note": "leaf → leaves"
+            },
+            {
+              "en": "She takes a lot of **photos**.",
+              "th": "เธอถ่ายรูปเยอะมาก",
+              "note": "photo → photos (ข้อยกเว้นของ -o)"
+            },
+            {
+              "en": "I spent two **days** in Chiang Mai.",
+              "th": "ฉันอยู่เชียงใหม่สองวัน",
+              "note": "day: หน้า y เป็นสระ a → +s"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ไม่ต้องท่องทั้งตาราง จำแค่ 3 ข้อหลัก: **s/sh/ch/x → es**, **พยัญชนะ+y → ies**, **f → ves** ที่เหลือ +s เกือบทั้งหมด",
+          "title": "ทางลัด"
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "รูปพหูพจน์ของ `box` คือข้อใด",
+          "choices": [
+            "`boxs`",
+            "`boxes`",
+            "`boxies`",
+            "`boxen`"
+          ],
+          "answer": 2,
+          "explanation": "`box` ลงท้ายด้วย **x** ซึ่งอยู่ในกลุ่ม s, sh, ch, x → ต้องเติม **-es** เป็น `boxes`\nเหตุผล: ถ้าเติมแค่ s จะเป็น \"บอกซ์ส\" ออกเสียงยาก จึงเติม e ให้มีเสียง \"บ็อกซิส\"",
+          "choiceNotes": [
+            "ผิด — ท้ายคำเป็น x ต้องเติม -es ไม่ใช่ -s",
+            "ถูก — x อยู่ในกลุ่ม s/sh/ch/x → +es",
+            "ผิด — -ies ใช้กับคำที่ลงท้าย พยัญชนะ+y เท่านั้น",
+            "ผิด — ไม่มีรูปนี้ในภาษาอังกฤษปัจจุบัน"
+          ],
+          "tip": "s, sh, ch, x → +es"
+        }
+      ]
+    },
+    {
+      "id": "irregular-plurals",
+      "title": "พหูพจน์อปกติ: คำที่ไม่เติม -s",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "บางคำเก่าแก่มาก ใช้มาก่อนจะมีกฎเติม -s จึง**เปลี่ยนทั้งคำ**แทน เราเรียกว่า **พหูพจน์อปกติ (Irregular plural)** = รูปพหูพจน์ที่ไม่ทำตามกฎ ต้องจำเป็นคำๆ"
+        },
+        {
+          "type": "table",
+          "head": [
+            "เอกพจน์",
+            "พหูพจน์",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "`man`",
+              "`men`",
+              "ผู้ชาย"
+            ],
+            [
+              "`woman`",
+              "`women`",
+              "ผู้หญิง"
+            ],
+            [
+              "`child`",
+              "`children`",
+              "เด็ก"
+            ],
+            [
+              "`person`",
+              "`people`",
+              "คน"
+            ],
+            [
+              "`tooth`",
+              "`teeth`",
+              "ฟัน"
+            ],
+            [
+              "`foot`",
+              "`feet`",
+              "เท้า"
+            ],
+            [
+              "`mouse`",
+              "`mice`",
+              "หนู"
+            ]
+          ],
+          "caption": "กลุ่ม 1: คำในชีวิตประจำวัน"
+        },
+        {
+          "type": "table",
+          "head": [
+            "เอกพจน์",
+            "พหูพจน์",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "`sheep`",
+              "`sheep`",
+              "แกะ"
+            ],
+            [
+              "`fish`",
+              "`fish`",
+              "ปลา"
+            ],
+            [
+              "`deer`",
+              "`deer`",
+              "กวาง"
+            ],
+            [
+              "`series`",
+              "`series`",
+              "ชุด / ซีรีส์"
+            ],
+            [
+              "`species`",
+              "`species`",
+              "สายพันธุ์"
+            ]
+          ],
+          "caption": "กลุ่ม 2: รูปเดียวกันทั้งเอกพจน์และพหูพจน์"
+        },
+        {
+          "type": "p",
+          "text": "กลุ่มที่ 3 สำคัญมากสำหรับข้อสอบ เพราะเป็น**คำวิชาการ**ที่ยืมมาจากภาษาละตินและกรีก เจอบ่อยในบทความ Reading"
+        },
+        {
+          "type": "table",
+          "head": [
+            "เอกพจน์",
+            "พหูพจน์",
+            "ความหมาย",
+            "รูปแบบ"
+          ],
+          "rows": [
+            [
+              "`datum`",
+              "`data`",
+              "ข้อมูล",
+              "-um → -a"
+            ],
+            [
+              "`medium`",
+              "`media`",
+              "สื่อ",
+              "-um → -a"
+            ],
+            [
+              "`criterion`",
+              "`criteria`",
+              "เกณฑ์",
+              "-on → -a"
+            ],
+            [
+              "`phenomenon`",
+              "`phenomena`",
+              "ปรากฏการณ์",
+              "-on → -a"
+            ],
+            [
+              "`analysis`",
+              "`analyses`",
+              "การวิเคราะห์",
+              "-is → -es"
+            ],
+            [
+              "`crisis`",
+              "`crises`",
+              "วิกฤต",
+              "-is → -es"
+            ],
+            [
+              "`hypothesis`",
+              "`hypotheses`",
+              "สมมติฐาน",
+              "-is → -es"
+            ]
+          ],
+          "caption": "กลุ่ม 3: คำวิชาการ"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The",
+              "role": "det"
+            },
+            {
+              "text": "children",
+              "role": "n",
+              "label": "child → children"
+            },
+            {
+              "text": "brushed",
+              "role": "v"
+            },
+            {
+              "text": "their",
+              "role": "det"
+            },
+            {
+              "text": "teeth",
+              "role": "n",
+              "label": "tooth → teeth"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เด็กๆ แปรงฟัน"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Three **women** work in this office.",
+              "th": "ผู้หญิงสามคนทำงานในออฟฟิศนี้"
+            },
+            {
+              "en": "Many **people** visit Bangkok every year.",
+              "th": "ผู้คนจำนวนมากมาเที่ยวกรุงเทพฯ ทุกปี",
+              "note": "ไม่ใช่ peoples"
+            },
+            {
+              "en": "My **feet** hurt after the long walk.",
+              "th": "เท้าฉันเจ็บหลังเดินไกล"
+            },
+            {
+              "en": "There are two main **criteria** for the scholarship.",
+              "th": "ทุนนี้มีเกณฑ์หลักสองข้อ"
+            },
+            {
+              "en": "Scientists study natural **phenomena**.",
+              "th": "นักวิทยาศาสตร์ศึกษาปรากฏการณ์ทางธรรมชาติ"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `childrens`, `peoples`, `mens` — รูปพวกนี้เป็นพหูพจน์อยู่แล้ว **ห้ามเติม s ซ้ำ**\n✅ `children`, `people`, `men`",
+          "title": "เติม s ซ้ำ"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "`data` ทุกวันนี้คนมักใช้แบบนามนับไม่ได้ (`data is`) ก็ได้ ส่วนในบทความวิชาการมักใช้แบบพหูพจน์ (`data are`) — ทั้งสองแบบยอมรับได้ แต่ ❌ `datas` ผิดเสมอ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "ข้อใดเป็นรูปพหูพจน์ที่**ถูกต้อง**",
+          "choices": [
+            "`childs`",
+            "`childrens`",
+            "`children`",
+            "`childes`"
+          ],
+          "answer": 3,
+          "explanation": "`child` (เด็ก) เป็น**พหูพจน์อปกติ** ไม่เติม -s แต่เปลี่ยนเป็น `children` ทั้งคำ\n`children` เป็นพหูพจน์อยู่แล้ว จึง**ห้ามเติม s ซ้ำ**เป็น childrens",
+          "choiceNotes": [
+            "ผิด — `child` ไม่ทำตามกฎเติม -s",
+            "ผิด — เติม s ซ้ำบนคำที่เป็นพหูพจน์อยู่แล้ว",
+            "ถูก — `child → children` เป็นพหูพจน์อปกติ",
+            "ผิด — ไม่มีรูปนี้"
+          ],
+          "tip": "men, women, children, people เป็นพหูพจน์แล้ว ห้ามเติม s"
+        }
+      ]
+    },
+    {
+      "id": "common-uncountable",
+      "title": "นามนับไม่ได้ที่ออกข้อสอบบ่อย",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "คำในตารางนี้คนไทย**ใช้ผิดบ่อยที่สุด** เพราะภาษาไทยรู้สึกว่านับได้ (\"คำแนะนำ 2 ข้อ\", \"ข่าว 3 ข่าว\") แต่ภาษาอังกฤษนับไม่ได้"
+        },
+        {
+          "type": "table",
+          "head": [
+            "คำ",
+            "ความหมาย",
+            "❌ ห้ามเขียน"
+          ],
+          "rows": [
+            [
+              "`information`",
+              "ข้อมูล",
+              "informations, an information"
+            ],
+            [
+              "`advice`",
+              "คำแนะนำ",
+              "advices, an advice"
+            ],
+            [
+              "`equipment`",
+              "อุปกรณ์",
+              "equipments, an equipment"
+            ],
+            [
+              "`research`",
+              "งานวิจัย",
+              "researches, a research (ในความหมาย 'งานวิจัย')"
+            ],
+            [
+              "`evidence`",
+              "หลักฐาน",
+              "evidences, an evidence"
+            ],
+            [
+              "`news`",
+              "ข่าว",
+              "a news (มี s อยู่แล้วแต่เป็นเอกพจน์)"
+            ],
+            [
+              "`furniture`",
+              "เฟอร์นิเจอร์",
+              "furnitures"
+            ],
+            [
+              "`homework`",
+              "การบ้าน",
+              "homeworks"
+            ],
+            [
+              "`knowledge`",
+              "ความรู้",
+              "knowledges"
+            ],
+            [
+              "`luggage` / `baggage`",
+              "กระเป๋าเดินทาง (สัมภาระ)",
+              "luggages"
+            ],
+            [
+              "`traffic`",
+              "การจราจร",
+              "traffics"
+            ],
+            [
+              "`feedback`",
+              "ความคิดเห็นติชม",
+              "feedbacks"
+            ]
+          ],
+          "caption": "นามนับไม่ได้ที่ต้องจำ"
+        },
+        {
+          "type": "p",
+          "text": "นามนับไม่ได้มี**กฎ 3 ข้อ**ที่ต้องทำตามเสมอ:"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**ไม่เติม -s** — ❌ `informations` ✅ `information`",
+            "**ไม่ใช้ a / an** (เพราะ a แปลว่า 'หนึ่ง' แต่มันนับไม่ได้) — ❌ `an advice` ✅ `some advice`",
+            "**ถือเป็นเอกพจน์** — ใช้คู่กับ `is` ไม่ใช่ `are` (`is` = 'เป็น/คือ' สำหรับสิ่งเดียว, `are` สำหรับหลายสิ่ง จะเรียนละเอียดในบท 0-18 และ 0-19)"
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "This",
+              "role": "det"
+            },
+            {
+              "text": "information",
+              "role": "n",
+              "label": "นามนับไม่ได้ (ไม่มี s)"
+            },
+            {
+              "text": "is",
+              "role": "v",
+              "label": "is (เอกพจน์)"
+            },
+            {
+              "text": "useful",
+              "role": "adj"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ข้อมูลนี้มีประโยชน์"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The",
+              "role": "det"
+            },
+            {
+              "text": "news",
+              "role": "n",
+              "label": "นามนับไม่ได้ (s ไม่ได้แปลว่าพหูพจน์)"
+            },
+            {
+              "text": "is",
+              "role": "v",
+              "label": "is (เอกพจน์)"
+            },
+            {
+              "text": "good",
+              "role": "adj"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ข่าวดี",
+          "note": "`news` ลงท้ายด้วย s ก็จริง แต่เป็นนามนับไม่ได้ จึงใช้ `is`"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "❌ She gave me many advices. → ✅ She gave me a lot of **advice**.",
+              "th": "เธอให้คำแนะนำฉันเยอะมาก"
+            },
+            {
+              "en": "❌ We need more informations. → ✅ We need more **information**.",
+              "th": "เราต้องการข้อมูลเพิ่ม"
+            },
+            {
+              "en": "❌ The lab has new equipments. → ✅ The lab has new **equipment**.",
+              "th": "ห้องแล็บมีอุปกรณ์ใหม่"
+            },
+            {
+              "en": "✅ There is no **evidence** for this idea.",
+              "th": "ไม่มีหลักฐานสนับสนุนความคิดนี้"
+            },
+            {
+              "en": "✅ I have a lot of **homework** tonight.",
+              "th": "คืนนี้ฉันมีการบ้านเยอะ"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ถ้าอยากพูดแบบนับได้ ใช้คำนับได้ที่ความหมายใกล้กัน เช่น `advice` → `a suggestion / two suggestions`, `research` → `a study / three studies`, `luggage` → `a bag / two bags`",
+          "title": "เลี่ยงได้"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ในข้อสอบ KU-EPT แบบ \"หาจุดผิด\" ถ้าเห็น `informations`, `advices`, `equipments`, `evidences` ให้สงสัยไว้ก่อนเลยว่านี่คือจุดผิด",
+          "title": "ข้อสอบ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "เติมคำในช่องว่าง: `The teacher gave us some useful _____.`",
+          "choices": [
+            "`advices`",
+            "`an advice`",
+            "`advice`",
+            "`advicees`"
+          ],
+          "answer": 3,
+          "explanation": "`advice` (คำแนะนำ) เป็น**นามนับไม่ได้** จึง\n1) **ไม่เติม -s** → ตัด advices\n2) **ไม่ใช้ a/an** → ตัด an advice\nเหลือ `advice` เปล่าๆ ซึ่งไปกับ `some` ได้พอดี: `some useful advice`",
+          "choiceNotes": [
+            "ผิด — นามนับไม่ได้ไม่เติม -s",
+            "ผิด — นามนับไม่ได้ใช้ a/an ไม่ได้ และหน้าคำมี some อยู่แล้ว",
+            "ถูก — `advice` นับไม่ได้ ใช้รูปเปล่า",
+            "ผิด — ไม่มีการสะกดแบบนี้"
+          ],
+          "tip": "advice, information, equipment → ไม่มี s เสมอ"
+        }
+      ]
+    },
+    {
+      "id": "units",
+      "title": "หน่วยนับ: a piece of, a cup of ...",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ถ้านามนับไม่ได้ แล้วจะพูดว่า \"น้ำ**สองแก้ว**\" หรือ \"คำแนะนำ**หนึ่งข้อ**\" ได้อย่างไร? คำตอบคือ ใช้**หน่วยนับ**มาช่วย"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "ใช้**ลักษณนาม**กับคำนาม**แทบทุกคำ**: หนังสือ 2 **เล่ม**, หมา 3 **ตัว**, น้ำ 2 **แก้ว**"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "นามนับได้ ใส่ตัวเลขตรงๆ: `two books`, `three dogs`\nนามนับไม่ได้ จึงจะใช้หน่วยนับ: `two glasses of water`"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**หน่วยนับ** = คำนามนับได้ที่บอกภาชนะ ชิ้น หรือรูปทรง ใช้รูปแบบ **ตัวเลข/a + หน่วย + of + นามนับไม่ได้**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "หน่วย",
+            "ใช้กับ",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`a piece of` (ชิ้น/ข้อ)",
+              "ใช้ได้กับเกือบทุกคำ",
+              "`a piece of advice`, `a piece of information`, `a piece of furniture`, `a piece of equipment`, `a piece of evidence`"
+            ],
+            [
+              "`a cup of` (ถ้วย)",
+              "เครื่องดื่มร้อน",
+              "`a cup of coffee`, `a cup of tea`"
+            ],
+            [
+              "`a glass of` (แก้ว)",
+              "เครื่องดื่มเย็น",
+              "`a glass of water`, `a glass of milk`"
+            ],
+            [
+              "`a bottle of` (ขวด)",
+              "ของเหลว",
+              "`a bottle of water`, `a bottle of oil`"
+            ],
+            [
+              "`a bowl of` (ชาม)",
+              "อาหารในชาม",
+              "`a bowl of rice`, `a bowl of soup`"
+            ],
+            [
+              "`a slice of` (แผ่น/ชิ้นบาง)",
+              "ของที่หั่น",
+              "`a slice of bread`, `a slice of cake`"
+            ],
+            [
+              "`a sheet of` (แผ่น)",
+              "กระดาษ",
+              "`a sheet of paper`"
+            ]
+          ],
+          "caption": "หน่วยนับที่ใช้บ่อย"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "two",
+              "role": "det",
+              "label": "จำนวน"
+            },
+            {
+              "text": "pieces",
+              "role": "n",
+              "label": "หน่วย (เติม s)"
+            },
+            {
+              "text": "of",
+              "role": "prep"
+            },
+            {
+              "text": "advice",
+              "role": "n",
+              "label": "นามนับไม่ได้ (ไม่เติม s)"
+            }
+          ],
+          "th": "คำแนะนำสองข้อ",
+          "note": "เวลาเป็นพหูพจน์ ให้เติม -s ที่**หน่วยนับ** ไม่ใช่ที่นามนับไม่ได้"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Can I have **a glass of water**, please?",
+              "th": "ขอน้ำหนึ่งแก้วได้ไหมคะ"
+            },
+            {
+              "en": "She drinks **two cups of coffee** every day.",
+              "th": "เธอดื่มกาแฟวันละสองถ้วย"
+            },
+            {
+              "en": "Let me give you **a piece of advice**.",
+              "th": "ขอให้คำแนะนำสักข้อนะ"
+            },
+            {
+              "en": "We bought **three pieces of furniture**.",
+              "th": "เราซื้อเฟอร์นิเจอร์สามชิ้น"
+            },
+            {
+              "en": "Please take **a sheet of paper**.",
+              "th": "กรุณาหยิบกระดาษไปหนึ่งแผ่น"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `two piece of advice` (ลืม s ที่หน่วย)\n❌ `two pieces of advices` (เติม s ผิดที่)\n✅ `two pieces of advice`",
+          "title": "เติม s ให้ถูกที่"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "บางครั้งในร้านอาหาร คนพูด `two coffees, please` (กาแฟสองแก้ว) ได้ เพราะหมายถึง 'สองแก้ว' — แต่ในการเขียนและในข้อสอบ ใช้ `two cups of coffee` ปลอดภัยที่สุด"
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "ข้อใดถูกต้อง",
+          "choices": [
+            "`a piece of informations`",
+            "`two piece of information`",
+            "`two pieces of information`",
+            "`two informations`"
+          ],
+          "answer": 3,
+          "explanation": "`information` เป็นนามนับไม่ได้ ถ้าจะนับต้องใช้หน่วย `piece`\nพหูพจน์ให้เติม -s ที่**หน่วย** (`pieces`) และ**ห้าม**เติม s ที่ `information`\nจึงได้ `two pieces of information`",
+          "choiceNotes": [
+            "ผิด — เติม s ผิดที่ information นับไม่ได้",
+            "ผิด — เป็นสองชิ้นแล้วต้องเติม s ที่ piece",
+            "ถูก — s อยู่ที่หน่วย นามนับไม่ได้รูปเดิม",
+            "ผิด — information ไม่มีรูปพหูพจน์"
+          ],
+          "tip": "s ไปอยู่ที่หน่วยนับ (pieces) เสมอ"
+        }
+      ]
+    },
+    {
+      "id": "both-types",
+      "title": "คำเดียว แต่เป็นได้ทั้งนับได้และนับไม่ได้",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "บางคำเปลี่ยนกลุ่มได้ตาม**ความหมาย** ถ้าพูดถึง 'วัสดุ/สิ่งทั่วไป' มักนับไม่ได้ ถ้าพูดถึง 'ชิ้น/ครั้ง' มักนับได้"
+        },
+        {
+          "type": "table",
+          "head": [
+            "คำ",
+            "นับไม่ได้ [U]",
+            "นับได้ [C]"
+          ],
+          "rows": [
+            [
+              "`paper`",
+              "`paper` กระดาษ (วัสดุ)",
+              "`a paper` หนังสือพิมพ์ หรือบทความวิชาการ"
+            ],
+            [
+              "`time`",
+              "`time` เวลา",
+              "`three times` สามครั้ง"
+            ],
+            [
+              "`room`",
+              "`room` ที่ว่าง/พื้นที่",
+              "`a room` ห้อง"
+            ],
+            [
+              "`experience`",
+              "`experience` ประสบการณ์ (ความชำนาญ)",
+              "`an experience` เหตุการณ์ที่เคยเจอ"
+            ],
+            [
+              "`chicken`",
+              "`chicken` เนื้อไก่",
+              "`a chicken` ไก่ทั้งตัว (สัตว์)"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I need some **paper** to print this.",
+              "th": "ฉันต้องการกระดาษเพื่อพิมพ์งานนี้",
+              "note": "กระดาษ (วัสดุ) → นับไม่ได้"
+            },
+            {
+              "en": "She wrote **a paper** about climate change.",
+              "th": "เธอเขียนบทความเรื่องการเปลี่ยนแปลงสภาพภูมิอากาศ",
+              "note": "บทความหนึ่งชิ้น → นับได้"
+            },
+            {
+              "en": "I don't have much **time**.",
+              "th": "ฉันมีเวลาไม่มาก"
+            },
+            {
+              "en": "I have been to Japan **three times**.",
+              "th": "ฉันเคยไปญี่ปุ่นสามครั้ง"
+            },
+            {
+              "en": "She has five years of **experience** in teaching.",
+              "th": "เธอมีประสบการณ์สอนห้าปี"
+            },
+            {
+              "en": "The trip was **an amazing experience**.",
+              "th": "การเดินทางครั้งนั้นเป็นประสบการณ์ที่ยอดเยี่ยม"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ถ้าเจอคำที่ไม่แน่ใจ ให้ถามตัวเองว่า \"กำลังพูดถึงเป็น**ชิ้น/ครั้ง**ที่แยกนับได้ หรือพูดถึง**เนื้อของมัน**รวมๆ\" — ชิ้น/ครั้ง = นับได้, เนื้อรวม = นับไม่ได้"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "คำว่า `times` ในประโยค `I called him three times.` แปลว่าอะไร",
+          "choices": [
+            "เวลา",
+            "ครั้ง",
+            "นาฬิกา",
+            "ยุคสมัย"
+          ],
+          "answer": 2,
+          "explanation": "`time` ในความหมาย **'เวลา'** เป็นนามนับไม่ได้ จึงเติม -s ไม่ได้\nแต่ในประโยคนี้มี `three` และ `times` มี -s แปลว่าเป็น**นามนับได้** ความหมายจึงเปลี่ยนเป็น **'ครั้ง'**: ฉันโทรหาเขาสามครั้ง",
+          "choiceNotes": [
+            "ผิด — 'เวลา' นับไม่ได้ เติม s ไม่ได้",
+            "ถูก — time ที่นับได้ = ครั้ง",
+            "ผิด — นาฬิกา คือ clock/watch",
+            "ผิด — ไม่เข้ากับบริบท 'โทรหา'"
+          ],
+          "tip": "time [U] = เวลา / times [C] = ครั้ง"
+        }
+      ]
+    },
+    {
+      "id": "many-much",
+      "title": "many กับ much: 'มาก' สองแบบ",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยพูดว่า \"เพื่อน**เยอะ**\" กับ \"เงิน**เยอะ**\" ด้วยคำเดียวกัน แต่ภาษาอังกฤษต้องเลือกตามกลุ่มของคำนาม"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Quantifier",
+              "th": "คำบอกปริมาณ",
+              "meaning": "คำที่วางหน้าคำนามเพื่อบอกว่า 'มาก/น้อย/เท่าไร' (เป็นคำนำหน้านามแบบหนึ่ง)",
+              "example": "`many`, `much`, `a lot of`, `some`"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "คำ",
+            "ใช้กับ",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`many` (มาก)",
+              "นามนับได้ **พหูพจน์**",
+              "`many friends`, `many books`, `many students`"
+            ],
+            [
+              "`much` (มาก)",
+              "นาม**นับไม่ได้**",
+              "`much money`, `much time`, `much information`"
+            ],
+            [
+              "`a lot of` (มาก)",
+              "ใช้ได้**ทั้งสองกลุ่ม**",
+              "`a lot of friends`, `a lot of money`"
+            ],
+            [
+              "`How many ...?` (กี่...)",
+              "ถามจำนวน นามนับได้",
+              "`How many books do you have?`"
+            ],
+            [
+              "`How much ...?` (เท่าไร)",
+              "ถามปริมาณ นามนับไม่ได้",
+              "`How much water do you drink?`"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "pron"
+            },
+            {
+              "text": "has",
+              "role": "v"
+            },
+            {
+              "text": "many",
+              "role": "det",
+              "label": "many + นามนับได้"
+            },
+            {
+              "text": "friends",
+              "role": "n",
+              "label": "นามนับได้ พหูพจน์"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอมีเพื่อนเยอะ"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "We",
+              "role": "pron"
+            },
+            {
+              "text": "don't",
+              "role": "v"
+            },
+            {
+              "text": "have",
+              "role": "v"
+            },
+            {
+              "text": "much",
+              "role": "det",
+              "label": "much + นามนับไม่ได้"
+            },
+            {
+              "text": "time",
+              "role": "n",
+              "label": "นามนับไม่ได้"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เรามีเวลาไม่มาก"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "How **many** brothers do you have?",
+              "th": "คุณมีพี่น้องผู้ชายกี่คน"
+            },
+            {
+              "en": "How **much** money do you need?",
+              "th": "คุณต้องการเงินเท่าไร"
+            },
+            {
+              "en": "There isn't **much** traffic today.",
+              "th": "วันนี้รถไม่ค่อยติด"
+            },
+            {
+              "en": "**Many** students use the library.",
+              "th": "นักศึกษาหลายคนใช้ห้องสมุด"
+            },
+            {
+              "en": "He reads **a lot of** books and drinks **a lot of** coffee.",
+              "th": "เขาอ่านหนังสือเยอะและดื่มกาแฟเยอะ",
+              "note": "a lot of ใช้ได้ทั้งสองกลุ่ม"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "`much` มักใช้ในประโยคปฏิเสธ (`not much`) และคำถาม (`How much?`) ในประโยคบอกเล่าธรรมดา เจ้าของภาษามักใช้ `a lot of` แทน เช่น `I have a lot of homework.` ฟังเป็นธรรมชาติกว่า `I have much homework.`",
+          "title": "เป็นธรรมชาติกว่า"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `many information`, `many advice`, `much books`\n✅ `much information` / `a lot of advice` / `many books`",
+          "title": "จับคู่ผิด"
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "เติมคำ: `How _____ students are in your class?`",
+          "choices": [
+            "`much`",
+            "`many`"
+          ],
+          "answer": 2,
+          "explanation": "`students` เป็น**นามนับได้ พหูพจน์** (มี -s) จึงใช้ `many`\n`How many ...?` = กี่คน/กี่อัน ใช้ถามจำนวนของสิ่งที่นับได้",
+          "choiceNotes": [
+            "ผิด — much ใช้กับนามนับไม่ได้ แต่ students นับได้",
+            "ถูก — many + นามนับได้พหูพจน์"
+          ],
+          "tip": "นับได้ → many / นับไม่ได้ → much"
+        }
+      ]
+    },
+    {
+      "id": "singular-rule",
+      "title": "กฎทอง: นามนับได้เอกพจน์ห้ามอยู่ลำพัง",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยพูดได้ว่า \"ฉันมี**รถ**\" \"เธอเป็น**ครู**\" โดยไม่ต้องมีอะไรนำหน้า แต่ภาษาอังกฤษ ถ้าเป็น**นามนับได้ + เอกพจน์** ต้องมี**คำนำหน้านาม (Determiner)** เสมอ"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Determiner (det)",
+              "th": "คำนำหน้านาม",
+              "meaning": "คำเล็กๆ ที่วางหน้าคำนามเพื่อบอกว่า 'อันไหน' หรือ 'กี่อัน' (เรียนในบท 0-03)",
+              "example": "`a`, `an`, `the`, `my`, `your`, `this`, `that`, `one`"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "❌ ผิด",
+              "text": "`I have car.`\n`She is teacher.`\n`Book is on the table.`"
+            },
+            {
+              "label": "✅ ถูก",
+              "text": "`I have a car.`\n`She is a teacher.`\n`The book is on the table.`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "I",
+              "role": "pron"
+            },
+            {
+              "text": "bought",
+              "role": "v"
+            },
+            {
+              "text": "a",
+              "role": "det",
+              "label": "ต้องมี!"
+            },
+            {
+              "text": "new",
+              "role": "adj"
+            },
+            {
+              "text": "phone",
+              "role": "n",
+              "label": "นามนับได้ เอกพจน์"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ฉันซื้อโทรศัพท์เครื่องใหม่"
+        },
+        {
+          "type": "p",
+          "text": "แต่**พหูพจน์**และ**นามนับไม่ได้** อยู่ลำพังได้ (เมื่อพูดถึงสิ่งนั้นแบบทั่วไป)"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ชนิดคำนาม",
+            "อยู่ลำพังได้ไหม",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "นับได้ เอกพจน์",
+              "❌ ไม่ได้ ต้องมี a/an/the/my/this ...",
+              "✅ `a dog`, `the dog`, `my dog`  ❌ `dog`"
+            ],
+            [
+              "นับได้ พหูพจน์",
+              "✅ ได้",
+              "`I like dogs.`"
+            ],
+            [
+              "นับไม่ได้",
+              "✅ ได้",
+              "`I like music.`, `Water is important.`"
+            ]
+          ],
+          "caption": "ตารางนี้ใช้ต่อในบท 0-06 (a / an / the)"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "หาคำนามในประโยค",
+              "text": "เช่น `I have car.` → คำนามคือ `car`"
+            },
+            {
+              "title": "ถามว่านับได้ไหม",
+              "text": "`two cars` ได้ → นับได้"
+            },
+            {
+              "title": "ถามว่าเอกพจน์ไหม",
+              "text": "`car` ไม่มี s → เอกพจน์"
+            },
+            {
+              "title": "ถ้านับได้ + เอกพจน์ → มีคำนำหน้าหรือยัง?",
+              "text": "ยังไม่มี → ผิด! เติม `a`/`the`/`my` หรือเปลี่ยนเป็นพหูพจน์"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "❌ He is student. → ✅ He is **a student**.",
+              "th": "เขาเป็นนักเรียน"
+            },
+            {
+              "en": "❌ I left phone at home. → ✅ I left **my phone** at home.",
+              "th": "ฉันลืมโทรศัพท์ไว้ที่บ้าน"
+            },
+            {
+              "en": "❌ Computer is useful. → ✅ **Computers** are useful.",
+              "th": "คอมพิวเตอร์มีประโยชน์",
+              "note": "เปลี่ยนเป็นพหูพจน์ก็ได้"
+            },
+            {
+              "en": "✅ **Students** need sleep.",
+              "th": "นักเรียนต้องการการนอน",
+              "note": "พหูพจน์ + นามนับไม่ได้ อยู่ลำพังได้"
+            },
+            {
+              "en": "✅ **Information** is power.",
+              "th": "ข้อมูลคือพลัง"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "นามนับได้เอกพจน์ = ต้องมี**เพื่อน**ข้างหน้าเสมอ (a / an / the / my / this ...)\nวิธีเลือกระหว่าง a, an, the เรียนต่อในบท 0-06",
+          "title": "จำให้ขึ้นใจ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k09",
+          "prompt": "ประโยคใด**ผิด**",
+          "choices": [
+            "`I like cats.`",
+            "`Milk is good for you.`",
+            "`She has bike.`",
+            "`They have a house.`"
+          ],
+          "answer": 3,
+          "explanation": "ไล่ดูคำนามทีละข้อ:\n- `cats` พหูพจน์ → อยู่ลำพังได้\n- `milk` นับไม่ได้ → อยู่ลำพังได้\n- `bike` **นับได้ + เอกพจน์** แต่ไม่มีคำนำหน้า → **ผิด** ต้องเป็น `She has a bike.`\n- `a house` มี a แล้ว → ถูก",
+          "choiceNotes": [
+            "ผิด — cats พหูพจน์ อยู่ลำพังได้",
+            "ผิด — milk นับไม่ได้ อยู่ลำพังได้",
+            "ถูก — bike นับได้เอกพจน์ ต้องมี a",
+            "ผิด — มี a นำหน้าแล้ว ถูกต้อง"
+          ],
+          "tip": "นับได้ + เอกพจน์ + ไม่มีคำนำหน้า = ผิด"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "ภาษาอังกฤษต้องบอกเสมอว่าคำนามเป็น**เอกพจน์** (หนึ่ง) หรือ**พหูพจน์** (มากกว่าหนึ่ง)",
+    "**นามนับได้ [C]** มีทั้งรูปเอกพจน์และพหูพจน์ **นามนับไม่ได้ [U]** ไม่เติม s ไม่ใช้ a/an และถือเป็นเอกพจน์",
+    "เติม -s: ทั่วไป +s / s, sh, ch, x → +es / พยัญชนะ+y → ies / f, fe → ves",
+    "พหูพจน์อปกติ: men, women, children, people, teeth, feet, mice และคำวิชาการ data, criteria, phenomena, analyses",
+    "จำนามนับไม่ได้: information, advice, equipment, research, evidence, news, furniture, homework, luggage",
+    "นับนามนับไม่ได้ด้วยหน่วย: `two pieces of advice` (s อยู่ที่หน่วย)",
+    "`many` + นามนับได้พหูพจน์ / `much` + นามนับไม่ได้ / `a lot of` ใช้ได้ทั้งคู่",
+    "**นามนับได้เอกพจน์ห้ามอยู่ลำพัง** ต้องมี a/an/the/my/this ... นำหน้า"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "รูปพหูพจน์ของ `bus` คือข้อใด",
+        "choices": [
+          "`buss`",
+          "`buses`",
+          "`busies`",
+          "`bus`"
+        ],
+        "answer": 2,
+        "explanation": "`bus` ลงท้ายด้วย **s** อยู่ในกลุ่ม s, sh, ch, x ซึ่งต้องเติม **-es**\nจึงได้ `buses` (อ่านว่า บัสซิส) ถ้าเติม s ตัวเดียวจะเป็น ss ออกเสียงไม่ต่างจากเดิม",
+        "choiceNotes": [
+          "ผิด — s ซ้อน s ไม่ใช่วิธีทำพหูพจน์",
+          "ถูก — ลงท้าย s → +es",
+          "ผิด — -ies ใช้กับพยัญชนะ + y",
+          "ผิด — bus ไม่ใช่คำที่รูปเดียวกันทั้งสองแบบ"
+        ],
+        "tip": "s, sh, ch, x → +es"
+      },
+      {
+        "id": "q02",
+        "prompt": "รูปพหูพจน์ของ `country` คือข้อใด",
+        "choices": [
+          "`countrys`",
+          "`countryes`",
+          "`countries`",
+          "`countris`"
+        ],
+        "answer": 3,
+        "explanation": "`country` ลงท้ายด้วย **y** และตัวหน้า y คือ **r** ซึ่งเป็น**พยัญชนะ**\nกฎ: พยัญชนะ + y → เปลี่ยน y เป็น **i** แล้วเติม **es** → `countries`",
+        "choiceNotes": [
+          "ผิด — หน้า y เป็นพยัญชนะ ต้องเปลี่ยน y เป็น i",
+          "ผิด — ไม่ได้เปลี่ยน y เป็น i",
+          "ถูก — พยัญชนะ + y → ies",
+          "ผิด — ขาด e"
+        ],
+        "tip": "พยัญชนะ + y → ies"
+      },
+      {
+        "id": "q03",
+        "prompt": "รูปพหูพจน์ของ `key` คือข้อใด",
+        "choices": [
+          "`keys`",
+          "`keies`",
+          "`kies`",
+          "`keyes`"
+        ],
+        "answer": 1,
+        "explanation": "`key` ลงท้ายด้วย **y** แต่ตัวหน้า y คือ **e** ซึ่งเป็น**สระ**\nกฎ: สระ + y → เติม **s** ธรรมดา ไม่ต้องเปลี่ยน y → `keys`\n(เหมือน `day → days`, `boy → boys`)",
+        "choiceNotes": [
+          "ถูก — สระ + y → +s",
+          "ผิด — เปลี่ยน y เป็น ie ใช้กับพยัญชนะ + y เท่านั้น",
+          "ผิด — ตัด e ทิ้งไม่ได้",
+          "ผิด — ไม่มีการเติม es หลัง y"
+        ],
+        "tip": "สระ + y → +s ธรรมดา"
+      },
+      {
+        "id": "q04",
+        "prompt": "รูปพหูพจน์ของ `knife` (มีด) คือข้อใด",
+        "choices": [
+          "`knifes`",
+          "`knifies`",
+          "`knive`",
+          "`knives`"
+        ],
+        "answer": 4,
+        "explanation": "คำที่ลงท้ายด้วย **-f / -fe** ส่วนใหญ่ให้เปลี่ยนเป็น **v** แล้วเติม **es**\n`knife → knives` เหมือน `wife → wives`, `life → lives`",
+        "choiceNotes": [
+          "ผิด — -fe ส่วนใหญ่เปลี่ยนเป็น ves",
+          "ผิด — ไม่มีรูปนี้",
+          "ผิด — ขาด s",
+          "ถูก — -fe → -ves"
+        ],
+        "tip": "f / fe → ves"
+      },
+      {
+        "id": "q05",
+        "prompt": "รูปพหูพจน์ของ `woman` คือข้อใด",
+        "choices": [
+          "`womans`",
+          "`womens`",
+          "`womanes`",
+          "`women`"
+        ],
+        "answer": 4,
+        "explanation": "`woman` เป็น**พหูพจน์อปกติ** ไม่เติม -s แต่เปลี่ยนสระ a เป็น e → `women` (เหมือน `man → men`)\n`women` เป็นพหูพจน์อยู่แล้ว **ห้ามเติม s ซ้ำ**",
+        "choiceNotes": [
+          "ผิด — woman ไม่ทำตามกฎ -s",
+          "ผิด — เติม s ซ้ำบนคำที่เป็นพหูพจน์แล้ว",
+          "ผิด — ไม่มีรูปนี้",
+          "ถูก — woman → women เป็นพหูพจน์อปกติ"
+        ],
+        "tip": "man → men, woman → women"
+      },
+      {
+        "id": "q06",
+        "prompt": "ข้อใดเป็นรูปพหูพจน์ที่**ผิด**",
+        "choices": [
+          "`teeth`",
+          "`feet`",
+          "`mouses`",
+          "`people`"
+        ],
+        "answer": 3,
+        "explanation": "`tooth → teeth`, `foot → feet`, `person → people` ถูกทั้งหมด (พหูพจน์อปกติ)\nแต่ `mouse` (หนู) พหูพจน์คือ **`mice`** ไม่ใช่ mouses",
+        "choiceNotes": [
+          "ผิด — tooth → teeth ถูก",
+          "ผิด — foot → feet ถูก",
+          "ถูก — mouse → mice ไม่ใช่ mouses",
+          "ผิด — person → people ถูก"
+        ],
+        "tip": "mouse → mice"
+      },
+      {
+        "id": "q07",
+        "prompt": "รูปพหูพจน์ของ `phenomenon` (ปรากฏการณ์) คือข้อใด",
+        "choices": [
+          "`phenomenons`",
+          "`phenomenas`",
+          "`phenomenon`",
+          "`phenomena`"
+        ],
+        "answer": 4,
+        "explanation": "`phenomenon` เป็นคำวิชาการจากภาษากรีก ใช้รูปแบบ **-on → -a**\nจึงได้ `phenomena` (เหมือน `criterion → criteria`)\n`phenomenas` ผิดเพราะเติม s ซ้ำบนรูปพหูพจน์",
+        "choiceNotes": [
+          "ผิด — คำวิชาการนี้ไม่เติม -s",
+          "ผิด — phenomena เป็นพหูพจน์แล้ว ห้ามเติม s ซ้ำ",
+          "ผิด — นี่คือรูปเอกพจน์",
+          "ถูก — -on → -a"
+        ],
+        "tip": "-on → -a: criterion/criteria, phenomenon/phenomena"
+      },
+      {
+        "id": "q08",
+        "prompt": "รูปพหูพจน์ของ `analysis` (การวิเคราะห์) คือข้อใด",
+        "choices": [
+          "`analysises`",
+          "`analyses`",
+          "`analysis`",
+          "`analysies`"
+        ],
+        "answer": 2,
+        "explanation": "คำที่ลงท้าย **-is** จากภาษากรีก เปลี่ยนเป็น **-es** ในรูปพหูพจน์\n`analysis → analyses` เหมือน `crisis → crises`, `hypothesis → hypotheses`",
+        "choiceNotes": [
+          "ผิด — ไม่ต่อ es ท้าย is",
+          "ถูก — -is → -es",
+          "ผิด — นี่คือรูปเอกพจน์",
+          "ผิด — ไม่มีรูปนี้"
+        ],
+        "tip": "-is → -es"
+      },
+      {
+        "id": "q09",
+        "prompt": "คำใดมี**รูปเดียวกัน**ทั้งเอกพจน์และพหูพจน์",
+        "choices": [
+          "`sheep`",
+          "`cow`",
+          "`horse`",
+          "`goat`"
+        ],
+        "answer": 1,
+        "explanation": "`sheep` (แกะ) หนึ่งตัวก็ `a sheep` หลายตัวก็ `ten sheep` ไม่เติม s\nส่วน cow, horse, goat เติม s ตามปกติ: `cows`, `horses`, `goats`",
+        "choiceNotes": [
+          "ถูก — sheep เหมือนกันทั้งสองรูป",
+          "ผิด — cow → cows",
+          "ผิด — horse → horses",
+          "ผิด — goat → goats"
+        ],
+        "tip": "sheep, fish, deer, series, species ไม่เปลี่ยนรูป"
+      },
+      {
+        "id": "q10",
+        "prompt": "คำนามใดเป็น**นามนับได้**",
+        "choices": [
+          "`equipment`",
+          "`furniture`",
+          "`information`",
+          "`suggestion`"
+        ],
+        "answer": 4,
+        "explanation": "ลองพูด `two ___s`:\n- `two equipments` ❌ `two furnitures` ❌ `two informations` ❌ → ทั้งสามเป็นนามนับไม่ได้\n- `two suggestions` ✅ (ข้อเสนอแนะสองข้อ) → **นับได้**",
+        "choiceNotes": [
+          "ผิด — equipment นับไม่ได้",
+          "ผิด — furniture นับไม่ได้",
+          "ผิด — information นับไม่ได้",
+          "ถูก — suggestion นับได้ เติม s ได้"
+        ],
+        "tip": "อยากนับคำแนะนำ ใช้ suggestion แทน advice"
+      },
+      {
+        "id": "q11",
+        "prompt": "คำนามใดเป็น**นามนับไม่ได้**",
+        "choices": [
+          "`table`",
+          "`luggage`",
+          "`suitcase`",
+          "`ticket`"
+        ],
+        "answer": 2,
+        "explanation": "`luggage` (สัมภาระ) เป็นคำรวมของกระเป๋าทั้งหมด จึง**นับไม่ได้** ไม่มี luggages\nส่วน `table`, `suitcase` (กระเป๋าเดินทางหนึ่งใบ), `ticket` นับได้: `two suitcases`, `two tickets`",
+        "choiceNotes": [
+          "ผิด — two tables ได้",
+          "ถูก — luggage นับไม่ได้",
+          "ผิด — suitcase นับได้",
+          "ผิด — two tickets ได้"
+        ],
+        "tip": "luggage [U] แต่ suitcase / bag [C]"
+      },
+      {
+        "id": "q12",
+        "prompt": "เติมคำ: `Scientists have found new _____ that this drug works.`",
+        "choices": [
+          "`evidence`",
+          "`evidences`",
+          "`an evidence`",
+          "`evidence's`"
+        ],
+        "answer": 1,
+        "explanation": "`evidence` (หลักฐาน) เป็น**นามนับไม่ได้**\n- ไม่เติม -s → ตัด evidences\n- ไม่ใช้ an → ตัด an evidence\n- `evidence's` เป็นรูปแสดงความเป็นเจ้าของ ไม่ใช่พหูพจน์\nจึงเหลือ `new evidence`",
+        "choiceNotes": [
+          "ถูก — evidence นับไม่ได้ ใช้รูปเปล่า",
+          "ผิด — นามนับไม่ได้ไม่เติม s",
+          "ผิด — นามนับไม่ได้ใช้ a/an ไม่ได้",
+          "ผิด — 's ไม่ใช่การทำพหูพจน์"
+        ],
+        "tip": "evidence, research, information ไม่มี s"
+      },
+      {
+        "id": "q13",
+        "prompt": "ข้อใดถูกต้อง",
+        "choices": [
+          "`The news are very bad today.`",
+          "`A news is very bad today.`",
+          "`The news is very bad today.`",
+          "`The newses are very bad today.`"
+        ],
+        "answer": 3,
+        "explanation": "`news` ลงท้ายด้วย s ก็จริง แต่เป็น**นามนับไม่ได้** และถือเป็น**เอกพจน์** จึงใช้คู่กับ `is`\n- ใส่ a ไม่ได้ (นับไม่ได้)\n- ไม่มีรูป newses",
+        "choiceNotes": [
+          "ผิด — news นับไม่ได้ ใช้ is ไม่ใช่ are",
+          "ผิด — นามนับไม่ได้ใช้ a ไม่ได้",
+          "ถูก — news + is ถูกต้อง",
+          "ผิด — ไม่มีรูป newses"
+        ],
+        "tip": "news มี s แต่เป็นเอกพจน์"
+      },
+      {
+        "id": "q14",
+        "prompt": "เติมคำ: `I can't go out tonight. I have a lot of _____.`",
+        "choices": [
+          "`homeworks`",
+          "`homework`",
+          "`homework's`",
+          "`a homework`"
+        ],
+        "answer": 2,
+        "explanation": "`homework` (การบ้าน) เป็น**นามนับไม่ได้** ไม่เติม s และไม่ใช้ a\n`a lot of` ใช้ได้ทั้งนามนับได้และนับไม่ได้ จึงตามด้วย `homework` รูปเปล่า",
+        "choiceNotes": [
+          "ผิด — homework ไม่มีรูปพหูพจน์",
+          "ถูก — นามนับไม่ได้ใช้รูปเปล่า",
+          "ผิด — 's ไม่ใช่พหูพจน์",
+          "ผิด — a lot of + a ซ้อนกันไม่ได้ และ homework นับไม่ได้"
+        ],
+        "tip": "homework, housework → ไม่มี s"
+      },
+      {
+        "id": "q15",
+        "prompt": "ข้อใดอธิบาย**นามนับไม่ได้**ได้ถูกต้อง",
+        "choices": [
+          "เติม -s ได้ แต่ใช้ a/an ไม่ได้",
+          "ใช้ a/an ได้ แต่เติม -s ไม่ได้",
+          "ไม่เติม -s และไม่ใช้ a/an",
+          "ต้องมี a/an นำหน้าเสมอ"
+        ],
+        "answer": 3,
+        "explanation": "นามนับไม่ได้ (Uncountable) แยกเป็นชิ้นนับไม่ได้ จึง\n1) **ไม่มีรูปพหูพจน์** → ไม่เติม -s\n2) **ไม่ใช้ a/an** เพราะ a แปลว่า 'หนึ่ง'\n3) ถือเป็นเอกพจน์ ใช้ `is`",
+        "choiceNotes": [
+          "ผิด — นามนับไม่ได้เติม s ไม่ได้",
+          "ผิด — a/an แปลว่าหนึ่ง ใช้กับนามนับไม่ได้ไม่ได้",
+          "ถูก — ถูกทั้งสองข้อ",
+          "ผิด — นี่คือกฎของนามนับได้เอกพจน์"
+        ],
+        "tip": "นับไม่ได้ = ไม่มี s ไม่มี a"
+      },
+      {
+        "id": "q16",
+        "prompt": "เติมคำ: `We bought a _____ of furniture for the new apartment.`",
+        "choices": [
+          "`cup`",
+          "`glass`",
+          "`slice`",
+          "`piece`"
+        ],
+        "answer": 4,
+        "explanation": "`furniture` เป็นนามนับไม่ได้ ต้องใช้หน่วยนับ\n`cup`, `glass` ใช้กับเครื่องดื่ม, `slice` ใช้กับของที่หั่นเป็นแผ่น (ขนมปัง เค้ก)\n`a piece of` ใช้ได้กับเกือบทุกคำ: `a piece of furniture` = เฟอร์นิเจอร์หนึ่งชิ้น",
+        "choiceNotes": [
+          "ผิด — cup ใช้กับเครื่องดื่มร้อน",
+          "ผิด — glass ใช้กับเครื่องดื่มเย็น",
+          "ผิด — slice ใช้กับของหั่นบาง เช่น bread",
+          "ถูก — a piece of furniture ถูกต้อง"
+        ],
+        "tip": "ไม่แน่ใจหน่วย → a piece of"
+      },
+      {
+        "id": "q17",
+        "prompt": "เติมคำ: `She drank two _____ of milk.`",
+        "choices": [
+          "`glass`",
+          "`glasses`",
+          "`glasss`",
+          "`glassies`"
+        ],
+        "answer": 2,
+        "explanation": "เป็น **two** (สอง) จึงต้องทำ**หน่วยนับ**ให้เป็นพหูพจน์\n`glass` ลงท้ายด้วย **ss** → เติม **es** → `glasses`\nส่วน `milk` ไม่เปลี่ยน: `two glasses of milk`",
+        "choiceNotes": [
+          "ผิด — two แล้วต้องเป็นพหูพจน์",
+          "ถูก — glass ลงท้าย ss → +es",
+          "ผิด — ไม่เติม s ต่อท้าย ss",
+          "ผิด — -ies ใช้กับพยัญชนะ + y"
+        ],
+        "tip": "s ไปที่หน่วยนับ: two glasses of ..."
+      },
+      {
+        "id": "q18",
+        "prompt": "ข้อใดถูกต้อง",
+        "choices": [
+          "`three pieces of equipments`",
+          "`three piece of equipment`",
+          "`three pieces of equipment`",
+          "`three equipments`"
+        ],
+        "answer": 3,
+        "explanation": "`equipment` นับไม่ได้ ต้องใช้ `piece` เป็นหน่วย\nสามชิ้น → หน่วยเป็นพหูพจน์ `pieces` ส่วน `equipment` คงรูปเดิม\n→ `three pieces of equipment`",
+        "choiceNotes": [
+          "ผิด — เติม s ผิดที่ที่ equipment",
+          "ผิด — ลืมเติม s ที่ piece",
+          "ถูก — s อยู่ที่หน่วย equipment คงรูป",
+          "ผิด — equipment ไม่มีรูปพหูพจน์"
+        ],
+        "tip": "pieces ✅ equipments ❌"
+      },
+      {
+        "id": "q19",
+        "prompt": "เติมคำ: `Hurry up! We don't have _____ time.`",
+        "choices": [
+          "`many`",
+          "`much`"
+        ],
+        "answer": 2,
+        "explanation": "`time` ในความหมาย **'เวลา'** เป็น**นามนับไม่ได้** จึงใช้ `much`\nประโยคปฏิเสธ `not much` ใช้บ่อยมาก: เราเวลาไม่มากแล้ว",
+        "choiceNotes": [
+          "ผิด — many ใช้กับนามนับได้พหูพจน์",
+          "ถูก — time (เวลา) นับไม่ได้ → much"
+        ],
+        "tip": "เวลา/เงิน/น้ำ → much"
+      },
+      {
+        "id": "q20",
+        "prompt": "เติมคำ: `How _____ books did you read last year?`",
+        "choices": [
+          "`many`",
+          "`much`",
+          "`lot`",
+          "`a lot`"
+        ],
+        "answer": 1,
+        "explanation": "`books` เป็นนามนับได้พหูพจน์ → ถามจำนวนด้วย `How many`\n`How much` ใช้กับนามนับไม่ได้ ส่วน `lot` / `a lot` ใช้ต่อจาก How ไม่ได้",
+        "choiceNotes": [
+          "ถูก — books นับได้ → How many",
+          "ผิด — much ใช้กับนามนับไม่ได้",
+          "ผิด — How lot ไม่มีในภาษาอังกฤษ",
+          "ผิด — How a lot ไม่มีในภาษาอังกฤษ"
+        ],
+        "tip": "How many + นามนับได้พหูพจน์"
+      },
+      {
+        "id": "q21",
+        "prompt": "เติมคำให้ถูกทั้งสองช่อง: `I don't have _____ money, but I have _____ good friends.`",
+        "choices": [
+          "`many` / `much`",
+          "`much` / `much`",
+          "`many` / `many`",
+          "`much` / `many`"
+        ],
+        "answer": 4,
+        "explanation": "ช่องแรก `money` (เงิน) เป็น**นามนับไม่ได้** → `much`\nช่องสอง `friends` เป็น**นามนับได้พหูพจน์** (มี s) → `many`\nคำตอบ: `much` / `many`",
+        "choiceNotes": [
+          "ผิด — สลับกัน",
+          "ผิด — friends นับได้ ต้องใช้ many",
+          "ผิด — money นับไม่ได้ ต้องใช้ much",
+          "ถูก — much money, many friends"
+        ],
+        "tip": "ดูคำนามหลังช่องว่างก่อนเลือก"
+      },
+      {
+        "id": "q22",
+        "prompt": "ประโยคใด**ผิด**",
+        "choices": [
+          "`I saw dog in the park.`",
+          "`I saw dogs in the park.`",
+          "`I saw a dog in the park.`",
+          "`I saw my dog in the park.`"
+        ],
+        "answer": 1,
+        "explanation": "`dog` เป็น**นามนับได้เอกพจน์** ต้องมีคำนำหน้านามเสมอ\n- `dog` ลอยๆ → **ผิด**\n- `dogs` พหูพจน์ → อยู่ลำพังได้\n- `a dog`, `my dog` → มีคำนำหน้าแล้ว",
+        "choiceNotes": [
+          "ถูก — dog นับได้เอกพจน์ อยู่ลำพังไม่ได้",
+          "ผิด — พหูพจน์อยู่ลำพังได้",
+          "ผิด — มี a นำหน้า",
+          "ผิด — มี my นำหน้า"
+        ],
+        "tip": "นับได้ + เอกพจน์ → ต้องมี a/the/my"
+      },
+      {
+        "id": "q23",
+        "prompt": "ข้อใดถูกต้อง",
+        "choices": [
+          "`My sister is nurse.`",
+          "`My sister is a nurse.`",
+          "`My sister is nurses.`",
+          "`My sister is the nurses.`"
+        ],
+        "answer": 2,
+        "explanation": "ภาษาไทยพูด \"พี่สาวฉันเป็นพยาบาล\" ได้ แต่ภาษาอังกฤษ `nurse` เป็น**นามนับได้เอกพจน์** ต้องมีคำนำหน้า\nพี่สาวเป็นคนเดียว จึงใช้เอกพจน์ `a nurse` ไม่ใช่ nurses",
+        "choiceNotes": [
+          "ผิด — nurse เอกพจน์อยู่ลำพังไม่ได้",
+          "ถูก — มี a นำหน้า ถูกต้อง",
+          "ผิด — พี่สาวคนเดียว ใช้พหูพจน์ไม่ได้",
+          "ผิด — คนเดียวแต่ใช้พหูพจน์"
+        ],
+        "tip": "บอกอาชีพ → a + อาชีพ"
+      },
+      {
+        "id": "q24",
+        "prompt": "คำใดเติมลงช่องว่างได้โดย**ไม่ต้องมีคำนำหน้า**: `_____ is important for good health.`",
+        "choices": [
+          "`Sleep`",
+          "`Apple`",
+          "`Vegetable`",
+          "`Banana`"
+        ],
+        "answer": 1,
+        "explanation": "ช่องว่างไม่มี a/the ให้ จึงต้องเป็นคำที่อยู่ลำพังได้ = **นามนับไม่ได้** หรือพหูพจน์\n`sleep` (การนอน) นับไม่ได้ → ✅\n`apple`, `vegetable`, `banana` เป็นนามนับได้เอกพจน์ อยู่ลำพังไม่ได้",
+        "choiceNotes": [
+          "ถูก — sleep นับไม่ได้ อยู่ลำพังได้",
+          "ผิด — apple นับได้เอกพจน์ ต้องมี an/the",
+          "ผิด — vegetable นับได้เอกพจน์",
+          "ผิด — banana นับได้เอกพจน์"
+        ],
+        "tip": "อยู่ลำพังได้ = นับไม่ได้ หรือ พหูพจน์"
+      },
+      {
+        "id": "q25",
+        "prompt": "ในพจนานุกรม คำว่า `advice` มีป้าย **[U]** หมายความว่าอย่างไร",
+        "choices": [
+          "เป็นคำกริยา",
+          "เป็นนามนับได้",
+          "เป็นนามนับไม่ได้",
+          "เป็นคำพหูพจน์"
+        ],
+        "answer": 3,
+        "explanation": "**[U] = Uncountable** = นามนับไม่ได้\nแปลว่า `advice` ไม่เติม -s และไม่ใช้ a/an (ส่วน **[C] = Countable** = นับได้)\nถ้าไม่แน่ใจว่าคำไหนนับได้ ให้ดูป้ายนี้",
+        "choiceNotes": [
+          "ผิด — [U] ไม่ได้บอกว่าเป็นกริยา",
+          "ผิด — นับได้ใช้ป้าย [C]",
+          "ถูก — [U] = Uncountable",
+          "ผิด — [U] ไม่ได้แปลว่าพหูพจน์"
+        ],
+        "tip": "[C] นับได้ / [U] นับไม่ได้"
+      },
+      {
+        "id": "q26",
+        "prompt": "เหตุใด `two informations` จึงผิด",
+        "choices": [
+          "เพราะ information ต้องใช้ many",
+          "เพราะ information เป็นนามนับไม่ได้ ไม่มีรูปพหูพจน์",
+          "เพราะต้องเติม -es เป็น informationes",
+          "เพราะ information ต้องมี the นำหน้าเสมอ"
+        ],
+        "answer": 2,
+        "explanation": "`information` เป็น**นามนับไม่ได้** จึงไม่มีรูปพหูพจน์ และใส่ตัวเลขตรงๆ ไม่ได้\nถ้าอยากนับ ต้องใช้หน่วย: `two pieces of information`",
+        "choiceNotes": [
+          "ผิด — information ใช้ much ไม่ใช่ many และปัญหาคือการเติม s",
+          "ถูก — นับไม่ได้ ไม่มีรูปพหูพจน์",
+          "ผิด — ไม่มีการเติม -es ให้นามนับไม่ได้",
+          "ผิด — นามนับไม่ได้อยู่ลำพังได้ ไม่จำเป็นต้องมี the"
+        ],
+        "tip": "อยากนับ information → pieces of information"
+      },
+      {
+        "id": "q27",
+        "prompt": "ส่วนที่ผิดในประโยค `Our lab has a lot of new equipments for students.` คือข้อใด",
+        "choices": [
+          "`has`",
+          "`a lot of`",
+          "`equipments`",
+          "`for students`"
+        ],
+        "answer": 3,
+        "explanation": "`equipment` (อุปกรณ์) เป็น**นามนับไม่ได้** จึงเติม -s ไม่ได้ ต้องเป็น `equipment`\nส่วนอื่นถูก: `a lot of` ใช้ได้กับนามนับไม่ได้ และ `students` พหูพจน์อยู่ลำพังได้",
+        "choiceNotes": [
+          "ผิด — has ถูกต้อง",
+          "ผิด — a lot of ใช้กับนามนับไม่ได้ได้",
+          "ถูก — equipment ไม่มีรูปพหูพจน์",
+          "ผิด — students พหูพจน์ อยู่ลำพังได้"
+        ],
+        "tip": "เห็น equipments / informations / advices → จุดผิด"
+      },
+      {
+        "id": "q28",
+        "prompt": "ส่วนที่ผิดในประโยค `She has two cat and a small dog.` คือข้อใด",
+        "choices": [
+          "`two cat`",
+          "`has`",
+          "`a small dog`",
+          "`and`"
+        ],
+        "answer": 1,
+        "explanation": "มี `two` (สอง) แต่ `cat` ไม่มี -s → ต้องเป็น**พหูพจน์** `two cats`\nนี่คือจุดที่คนไทยลืมบ่อยที่สุด เพราะภาษาไทยพูด \"แมวสองตัว\" โดยคำว่าแมวไม่เปลี่ยน",
+        "choiceNotes": [
+          "ถูก — two + พหูพจน์ ต้องเป็น cats",
+          "ผิด — has ถูกต้อง",
+          "ผิด — a + small + dog ถูกต้อง",
+          "ผิด — and ถูกต้อง"
+        ],
+        "tip": "ตัวเลข > 1 → คำนามต้องมี s"
+      },
+      {
+        "id": "q29",
+        "prompt": "`a paper` ในประโยค `The professor published a paper on climate change.` หมายถึงอะไร",
+        "choices": [
+          "กระดาษหนึ่งแผ่น",
+          "บทความวิชาการ",
+          "กระดาษจำนวนมาก",
+          "ใบเสร็จ"
+        ],
+        "answer": 2,
+        "explanation": "`paper` ที่**นับไม่ได้**แปลว่า 'กระดาษ' (วัสดุ) แต่เมื่อเป็น**นับได้** (`a paper`) ความหมายเปลี่ยนเป็น 'หนังสือพิมพ์' หรือ 'บทความวิชาการ'\nบริบท `professor published ... on climate change` = ศาสตราจารย์**ตีพิมพ์บทความ**",
+        "choiceNotes": [
+          "ผิด — กระดาษหนึ่งแผ่นคือ a sheet of paper",
+          "ถูก — a paper ในบริบทตีพิมพ์ = บทความ",
+          "ผิด — a แปลว่าหนึ่ง ไม่ใช่จำนวนมาก",
+          "ผิด — ใบเสร็จคือ receipt"
+        ],
+        "tip": "คำที่มีทั้ง [C] และ [U] ความหมายเปลี่ยนได้"
+      },
+      {
+        "id": "q30",
+        "prompt": "ข้อใดถูกต้อง**ทั้งประโยค**",
+        "choices": [
+          "`The childrens need a lot of advices.`",
+          "`The children need a lot of advices.`",
+          "`The childrens need a lot of advice.`",
+          "`The children need a lot of advice.`"
+        ],
+        "answer": 4,
+        "explanation": "ตรวจสองจุด:\n1) `child` → `children` (พหูพจน์อปกติ) **ห้ามเติม s ซ้ำ** → ตัด childrens\n2) `advice` นับไม่ได้ **ไม่เติม s** → ตัด advices\nเหลือ `The children need a lot of advice.`",
+        "choiceNotes": [
+          "ผิด — ผิดทั้งสองจุด",
+          "ผิด — advices ผิด",
+          "ผิด — childrens ผิด",
+          "ถูก — children + advice ถูกทั้งคู่"
+        ],
+        "tip": "ตรวจคำนามทีละคำ"
+      }
+    ]
+  }
+}

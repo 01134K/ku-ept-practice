@@ -34,6 +34,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+import { downloadBackup, importBackup } from "@/lib/learn";
 import { buildPlan, formatDate, formatDuration, overtimeMs, partsOf, percent, setsOf, storage } from "@/lib/exam";
 import type { Attempt, Chapter, InProgress, PartInfo, StartSettings } from "@/lib/types";
 
@@ -119,24 +120,17 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
     router.push("/exam/");
   }
 
-  function exportHistory() {
-    const blob = new Blob([JSON.stringify(history, null, 2)], { type: "application/json" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = `ku-ept-scores-${new Date().toISOString().slice(0, 10)}.json`;
-    a.click();
-    URL.revokeObjectURL(a.href);
-  }
-
-  async function importHistory(file: File) {
+  async function importFile(file: File) {
     try {
-      const list = JSON.parse(await file.text());
-      if (!Array.isArray(list)) throw new Error();
-      const n = storage.importHistory(list);
+      const n = await importBackup(file);
       setHistory(storage.getHistory());
-      toast.success(n ? `นำเข้าผลสอบ ${n} รายการ` : "ไม่มีรายการใหม่ (มีอยู่แล้วทั้งหมด)");
+      toast.success(
+        n.exams || n.lessons
+          ? `นำเข้าผลสอบ ${n.exams} รายการ · ผลเรียน ${n.lessons} บท`
+          : "ไม่มีรายการใหม่ (มีอยู่แล้วทั้งหมด)",
+      );
     } catch {
-      toast.error("ไฟล์นี้ไม่ใช่ไฟล์สำรองคะแนนที่ถูกต้อง");
+      toast.error("ไฟล์นี้ไม่ใช่ไฟล์สำรองที่ถูกต้อง");
     }
   }
 
@@ -181,7 +175,7 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
     },
     clear: {
       title: "ล้างประวัติคะแนนทั้งหมด?",
-      description: "ผลสอบทุกครั้งจะถูกลบออกจากเครื่องนี้ แนะนำให้กด “สำรองคะแนน” ก่อน",
+      description: "ผลสอบทุกครั้งจะถูกลบออกจากเครื่องนี้ แนะนำให้กด “สำรองข้อมูล” ก่อน",
       confirmLabel: "ล้างทั้งหมด",
       destructive: true,
     },
@@ -443,11 +437,11 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
           <AlertDescription>
             <p>
               ไม่ได้ส่งขึ้นเซิร์ฟเวอร์ ประวัติอาจหายได้ถ้าล้างข้อมูลเบราว์เซอร์ (Clear browsing data) ใช้โหมดไม่ระบุตัวตน
-              หรือเปลี่ยนเครื่อง/เปลี่ยนเบราว์เซอร์ ควรกด “สำรองคะแนน” เก็บไฟล์ไว้เป็นระยะ
+              หรือเปลี่ยนเครื่อง/เปลี่ยนเบราว์เซอร์ ควรกด “สำรองข้อมูล” เก็บไฟล์ไว้เป็นระยะ (ไฟล์เดียวมีทั้งผลสอบและผลการเรียน)
             </p>
             <div className="mt-2 flex flex-wrap gap-2">
-              <Button variant="outline" onClick={exportHistory} disabled={history.length === 0}>
-                <Download /> สำรองคะแนน
+              <Button variant="outline" onClick={downloadBackup}>
+                <Download /> สำรองข้อมูล
               </Button>
               <Button variant="outline" onClick={() => fileInput.current?.click()}>
                 <Upload /> นำเข้าจากไฟล์สำรอง
@@ -464,7 +458,7 @@ export function StartScreen({ chapters }: { chapters: Chapter[] }) {
                 hidden
                 onChange={(e) => {
                   const f = e.target.files?.[0];
-                  if (f) importHistory(f);
+                  if (f) importFile(f);
                   e.target.value = "";
                 }}
               />

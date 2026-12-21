@@ -52,7 +52,7 @@ export function ResultView({ chapters }: { chapters: Chapter[] }) {
           ผลสอบเก็บในเบราว์เซอร์ของเครื่องที่ใช้ทำเท่านั้น อาจถูกลบไปแล้วหรือเปิดจากเครื่องอื่น
         </p>
         <Button asChild size="lg" className="mt-4">
-          <Link href="/">กลับหน้าแรก</Link>
+          <Link href="/mock/">กลับหน้าแรก</Link>
         </Button>
       </main>
     );
@@ -80,7 +80,7 @@ export function ResultView({ chapters }: { chapters: Chapter[] }) {
   return (
     <main className="mx-auto w-full max-w-4xl px-4 py-8">
       <Button asChild variant="ghost" className="-ml-2.5 text-primary">
-        <Link href="/">
+        <Link href="/mock/">
           <ArrowLeft /> หน้าแรก
         </Link>
       </Button>
@@ -131,7 +131,7 @@ export function ResultView({ chapters }: { chapters: Chapter[] }) {
             <RotateCcw /> ทำชุดนี้อีกครั้ง (สลับข้อใหม่)
           </Button>
           <Button asChild size="lg" variant="outline">
-            <Link href="/">
+            <Link href="/mock/">
               <ListChecks /> เลือกบทใหม่
             </Link>
           </Button>

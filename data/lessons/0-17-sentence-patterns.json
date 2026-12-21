@@ -1,0 +1,2129 @@
+{
+  "id": "0-17",
+  "part": "0",
+  "unit": "ประโยค",
+  "order": 17,
+  "title": "รูปประโยคพื้นฐาน 5 แบบ",
+  "titleEn": "The Five Basic Sentence Patterns",
+  "summary": "กริยาเป็นตัวกำหนดว่าหลังมันต้องมีอะไร: SV, SVO, SVC, SVOO, SVOC",
+  "minutes": 30,
+  "goals": [
+    "แยกกริยาที่ต้องมีกรรม กับกริยาที่ไม่ต้องมีกรรมได้",
+    "บอกได้ว่าประโยคเป็นแบบ SV, SVO, SVC, SVOO หรือ SVOC โดยทำตามขั้นตอน",
+    "แยกกรรม (O) กับส่วนเติมเต็ม (C) ด้วยการทดสอบ = ได้",
+    "เรียงกรรม 2 ตัวถูก และรู้ว่าเมื่อไรใช้ to หรือ for",
+    "ใช้แบบประโยคเลือก adj หรือ adv และรู้ว่าประโยคไหนเป็น passive ไม่ได้"
+  ],
+  "sections": [
+    {
+      "id": "why-patterns",
+      "title": "ทำไมกริยาตัวเดียวถึงกำหนดทั้งประโยค",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองพูดภาษาไทยว่า \"ฉันชอบ\" แล้วหยุด… คนฟังจะถามทันทีว่า \"ชอบอะไร?\" แต่ถ้าพูดว่า \"ฉันนอน\" แล้วหยุด ไม่มีใครถามต่อ เพราะประโยคจบแล้ว"
+        },
+        {
+          "type": "p",
+          "text": "ภาษาอังกฤษก็เป็นแบบนี้ แต่**เข้มกว่า** `I like.` ผิดไวยากรณ์ทันที ต้องพูดว่า `I like music.` ส่วน `I sleep.` ถูกและจบได้เลย"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "ละคำที่เข้าใจกันได้บ่อยๆ เช่น \"ชอบไหม\" — \"ชอบ\" ไม่ต้องบอกว่าชอบอะไร"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "กริยาบางตัว**ต้องมีคำตามหลังเสมอ** ละไม่ได้ เช่น `Do you like it?` — `Yes, I like it.` (ต้องมี `it`)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**กริยาเป็นตัวกำหนดว่าหลังมันต้องมีอะไรต่อ** ถ้ารู้ว่ากริยาตัวนี้ \"ต้องการ\" อะไร เราจะรู้ทันทีว่าประโยคครบหรือขาด",
+          "title": "หัวใจของบทนี้"
+        },
+        {
+          "type": "p",
+          "text": "ทบทวนจากบท 0-16 ก่อน ประโยคหนึ่งประโยคมีส่วนประกอบได้ 5 อย่าง"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "S (Subject)",
+              "th": "ประธาน",
+              "meaning": "ผู้ทำ หรือสิ่งที่ประโยคพูดถึง อยู่หน้ากริยา",
+              "example": "`My dog` barks."
+            },
+            {
+              "term": "V (Verb)",
+              "th": "กริยา",
+              "meaning": "คำที่บอกการกระทำหรือสภาพ เปลี่ยนรูปตามเวลาได้",
+              "example": "My dog `barks`."
+            },
+            {
+              "term": "O (Object)",
+              "th": "กรรม",
+              "meaning": "ผู้ถูกกระทำ ตอบคำถาม \"…อะไร / …ใคร\" หลังกริยา",
+              "example": "I love `my dog`."
+            },
+            {
+              "term": "C (Complement)",
+              "th": "ส่วนเติมเต็ม",
+              "meaning": "คำที่บอกว่าประธาน (หรือกรรม) \"เป็นอะไร / เป็นอย่างไร\"",
+              "example": "My dog is `cute`."
+            },
+            {
+              "term": "M (Modifier)",
+              "th": "ส่วนขยาย",
+              "meaning": "ข้อมูลเสริม เช่น เวลา สถานที่ อย่างไร ตัดออกได้ ประโยคยังอยู่",
+              "example": "My dog sleeps `on the sofa`."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "S กับ V ต้องมี**เสมอ** ส่วน O กับ C จะมีหรือไม่มี และมีกี่ตัว **ขึ้นกับกริยา** เมื่อจัดกลุ่มแล้วจะได้แค่ **5 แบบ** เท่านั้น"
+        },
+        {
+          "type": "table",
+          "head": [
+            "แบบ",
+            "โครง",
+            "ตัวอย่าง",
+            "แปล"
+          ],
+          "rows": [
+            [
+              "1",
+              "S + V",
+              "`Birds fly.`",
+              "นกบิน"
+            ],
+            [
+              "2",
+              "S + V + O",
+              "`She reads books.`",
+              "เธออ่านหนังสือ"
+            ],
+            [
+              "3",
+              "S + V + C",
+              "`He is a doctor.`",
+              "เขาเป็นหมอ"
+            ],
+            [
+              "4",
+              "S + V + O + O",
+              "`I gave him a pen.`",
+              "ฉันให้ปากกาเขา"
+            ],
+            [
+              "5",
+              "S + V + O + C",
+              "`They made me happy.`",
+              "พวกเขาทำให้ฉันมีความสุข"
+            ]
+          ],
+          "caption": "รูปประโยคพื้นฐาน 5 แบบ"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "**M (ส่วนขยาย) ไม่นับ** จะเติมเวลา สถานที่ หรือคำบอกว่า \"อย่างไร\" กี่ตัวก็ได้ แบบประโยคไม่เปลี่ยน เช่น `Birds fly south in winter.` ก็ยังเป็นแบบ S + V"
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "ประโยคใด**ยังไม่ครบ** ต้องเติมคำต่อท้ายกริยา",
+          "choices": [
+            "`The baby cried.`",
+            "`My brother likes.`",
+            "`The sun rose.`",
+            "`We laughed.`"
+          ],
+          "answer": 2,
+          "explanation": "กริยา `like` (ชอบ) เป็นกริยาที่**ต้องมีกรรม** ต้องบอกว่าชอบอะไร เช่น `My brother likes football.`\nส่วน `cry` (ร้องไห้), `rise` (ขึ้น), `laugh` (หัวเราะ) จบประโยคได้เลยโดยไม่ต้องมีคำตามหลัง",
+          "choiceNotes": [
+            "ผิด — `cry` ไม่ต้องมีกรรม ประโยคจบได้",
+            "ถูก — `like` ต้องบอกว่าชอบอะไร ขาดกรรมจึงไม่ครบ",
+            "ผิด — `rise` ไม่ต้องมีกรรม ประโยคครบแล้ว",
+            "ผิด — `laugh` ไม่ต้องมีกรรม ประโยคครบแล้ว"
+          ],
+          "tip": "ถามต่อท้ายกริยาว่า \"…อะไร?\" ถ้าต้องตอบให้ได้ แปลว่ายังขาดกรรม"
+        }
+      ]
+    },
+    {
+      "id": "transitive-intransitive",
+      "title": "กริยาที่ต้องมีกรรม กับ กริยาที่ไม่ต้องมีกรรม",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ทำไม `She arrived the station.` ถึงผิด แต่ `She reached the station.` ถูก? ทั้งสองแปลว่า \"เธอถึงสถานี\" เหมือนกันเลย"
+        },
+        {
+          "type": "p",
+          "text": "คำตอบอยู่ที่ตัวกริยา: `reach` **ต้องมีกรรม** ตามหลังทันที แต่ `arrive` **ไม่รับกรรม** ถ้าจะบอกสถานที่ต้องมีคำบุพบทคั่น: `She arrived at the station.`"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Transitive verb",
+              "th": "กริยาที่ต้องมีกรรม",
+              "meaning": "กริยาที่ต้องมีคำนามมารับการกระทำต่อท้าย ไม่งั้นประโยคขาด ในพจนานุกรมเขียน [T]",
+              "example": "`like`, `need`, `reach`, `make`"
+            },
+            {
+              "term": "Intransitive verb",
+              "th": "กริยาที่ไม่ต้องมีกรรม",
+              "meaning": "กริยาที่ประโยคจบได้เลย ไม่มีคำนามรับการกระทำต่อท้ายโดยตรง ในพจนานุกรมเขียน [I]",
+              "example": "`sleep`, `arrive`, `happen`, `laugh`"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "1. หากริยา",
+              "text": "หาคำที่บอกการกระทำในประโยค"
+            },
+            {
+              "title": "2. ถามต่อท้ายว่า \"…อะไร? / …ใคร?\"",
+              "text": "เช่น \"ชอบ…อะไร?\" \"นอน…อะไร?\""
+            },
+            {
+              "title": "3. ดูว่าคำถามนั้นจำเป็นไหม",
+              "text": "ถ้าไม่ตอบแล้วประโยคฟังดูค้าง → **ต้องมีกรรม** ถ้าคำถามฟังดูแปลก (นอนอะไร?) → **ไม่ต้องมีกรรม**"
+            },
+            {
+              "title": "4. ไม่แน่ใจ ให้เปิดพจนานุกรม",
+              "text": "ดูสัญลักษณ์ [T] หรือ [I] ที่เรียนในบท 0-02"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "ต้องมีกรรม [T]",
+            "ไม่ต้องมีกรรม [I]"
+          ],
+          "rows": [
+            [
+              "`like` ชอบ",
+              "`sleep` นอนหลับ"
+            ],
+            [
+              "`need` ต้องการ",
+              "`arrive` มาถึง"
+            ],
+            [
+              "`reach` ไปถึง",
+              "`happen` เกิดขึ้น"
+            ],
+            [
+              "`enjoy` สนุกกับ",
+              "`occur` เกิดขึ้น"
+            ],
+            [
+              "`discuss` อภิปราย / คุยเรื่อง",
+              "`exist` มีอยู่"
+            ],
+            [
+              "`use` ใช้",
+              "`die` ตาย"
+            ],
+            [
+              "`make` ทำ / สร้าง",
+              "`go` / `come` ไป / มา"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "กริยาหลายตัว**เป็นได้ทั้งสองแบบ** ขึ้นกับประโยค"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She is reading.",
+              "th": "เธอกำลังอ่าน (ไม่มีกรรม)"
+            },
+            {
+              "en": "She is reading **a novel**.",
+              "th": "เธอกำลังอ่านนิยาย (มีกรรม)"
+            },
+            {
+              "en": "The door opened.",
+              "th": "ประตูเปิด (ไม่มีกรรม)"
+            },
+            {
+              "en": "He opened **the door**.",
+              "th": "เขาเปิดประตู (มีกรรม)"
+            },
+            {
+              "en": "Prices grew quickly.",
+              "th": "ราคาเพิ่มขึ้นอย่างรวดเร็ว (ไม่มีกรรม)"
+            },
+            {
+              "en": "Farmers grow **rice**.",
+              "th": "ชาวนาปลูกข้าว (มีกรรม)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `She arrived the station.` → ✅ `She arrived at the station.`\n❌ `We discussed about the plan.` → ✅ `We discussed the plan.`\n❌ `An accident happened me.` → ✅ `An accident happened to me.`\n❌ `I really enjoyed.` → ✅ `I really enjoyed the party.`",
+          "title": "คนไทยผิดบ่อย"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "กริยาที่ไม่ต้องมีกรรม ถ้าอยากพูดถึงสิ่งใดต่อ ต้องใช้**คำบุพบท**คั่นก่อน เช่น `arrive at`, `listen to`, `look at`, `wait for` ส่วน `discuss` ต้องมีกรรมอยู่แล้ว จึง**ไม่ต้อง**ใส่ `about`"
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "ประโยคใดถูกไวยากรณ์",
+          "choices": [
+            "`We discussed the problem.`",
+            "`We discussed about the problem.`",
+            "`The problem happened us.`",
+            "`They reached at the hotel.`"
+          ],
+          "answer": 1,
+          "explanation": "`discuss` เป็น**กริยาที่ต้องมีกรรม** ตามด้วยคำนามได้ทันที ไม่ต้องมี `about`\n`happen` **ไม่มีกรรม** ต้องเป็น `happened to us` ส่วน `reach` ต้องมีกรรมทันที จึงไม่ใส่ `at`",
+          "choiceNotes": [
+            "ถูก — `discuss` + กรรมได้ทันที",
+            "ผิด — `discuss` ไม่ต้องมี `about`",
+            "ผิด — `happen` ไม่มีกรรม ต้องเป็น `happened to us`",
+            "ผิด — `reach` ตามด้วยกรรมทันที ไม่ใส่ `at`"
+          ],
+          "tip": "discuss ตรงๆ / arrive at / reach ตรงๆ"
+        }
+      ]
+    },
+    {
+      "id": "pattern-sv",
+      "title": "แบบที่ 1: S + V (ประธาน + กริยา)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "แบบที่สั้นที่สุด ใช้กับ**กริยาที่ไม่ต้องมีกรรม** มีแค่ประธานกับกริยาก็จบประโยคได้"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Birds",
+              "role": "S"
+            },
+            {
+              "text": "fly",
+              "role": "V"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นกบิน"
+        },
+        {
+          "type": "p",
+          "text": "ประโยคแบบนี้มักเติม**ส่วนขยาย (M)** เพื่อบอกว่า \"อย่างไร / ที่ไหน / เมื่อไร\" แต่ยังนับเป็นแบบ S + V อยู่ดี"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The children",
+              "role": "S"
+            },
+            {
+              "text": "laughed",
+              "role": "V"
+            },
+            {
+              "text": "loudly",
+              "role": "M",
+              "label": "ส่วนขยาย (อย่างไร)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เด็กๆ หัวเราะเสียงดัง"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Prices",
+              "role": "S"
+            },
+            {
+              "text": "rose",
+              "role": "V"
+            },
+            {
+              "text": "sharply",
+              "role": "M",
+              "label": "ส่วนขยาย (อย่างไร)"
+            },
+            {
+              "text": "last year",
+              "role": "M",
+              "label": "ส่วนขยาย (เมื่อไร)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ราคาสูงขึ้นอย่างมากเมื่อปีที่แล้ว"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "My grandfather",
+              "role": "S"
+            },
+            {
+              "text": "lives",
+              "role": "V"
+            },
+            {
+              "text": "in Chiang Mai",
+              "role": "M",
+              "label": "ส่วนขยาย (ที่ไหน)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ปู่ของฉันอาศัยอยู่ที่เชียงใหม่",
+          "note": "`in Chiang Mai` เป็นวลีบุพบท (คำบุพบท + คำนาม จากบท 0-11) จึงเป็นส่วนขยาย ไม่ใช่กรรม"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ประโยคแบบ S + V จะยาวแค่ไหนก็ยังเป็น S + V ถ้าทุกอย่างที่ตามหลังกริยาเป็นแค่ **M** (ตัดออกได้)"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The plane landed safely.",
+              "th": "เครื่องบินลงจอดอย่างปลอดภัย"
+            },
+            {
+              "en": "Accidents happen every day.",
+              "th": "อุบัติเหตุเกิดขึ้นทุกวัน"
+            },
+            {
+              "en": "The meeting started at nine.",
+              "th": "การประชุมเริ่มตอนเก้าโมง"
+            },
+            {
+              "en": "The baby is sleeping.",
+              "th": "เด็กทารกกำลังนอนหลับ",
+              "note": "`is sleeping` เป็นกลุ่มกริยา (บท 0-08) นับเป็น V ก้อนเดียว"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "`The old man walked slowly along the river.` เป็นรูปประโยคแบบใด",
+          "choices": [
+            "S + V",
+            "S + V + O",
+            "S + V + C",
+            "S + V + O + C"
+          ],
+          "answer": 1,
+          "explanation": "ประธานคือ `The old man` กริยาคือ `walked`\nที่เหลือ `slowly` (อย่างไร) และ `along the river` (ที่ไหน) เป็น**ส่วนขยาย (M)** ตัดออกได้หมด → เหลือ `The old man walked.` ซึ่งครบแล้ว จึงเป็นแบบ **S + V**",
+          "choiceNotes": [
+            "ถูก — หลังกริยามีแต่ส่วนขยาย",
+            "ผิด — `the river` อยู่หลังคำบุพบท `along` จึงเป็นส่วนหนึ่งของส่วนขยาย ไม่ใช่กรรม",
+            "ผิด — ไม่มีคำที่บอกว่าประธานเป็นอะไร",
+            "ผิด — ไม่มีทั้งกรรมและส่วนเติมเต็ม"
+          ],
+          "tip": "คำนามที่อยู่หลังคำบุพบท ไม่ใช่กรรมของกริยา"
+        }
+      ]
+    },
+    {
+      "id": "pattern-svo",
+      "title": "แบบที่ 2: S + V + O (มีกรรม 1 ตัว)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ใช้กับ**กริยาที่ต้องมีกรรม** หลังกริยาต้องมีคำนามที่ตอบคำถาม \"…อะไร? / …ใคร?\""
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "S"
+            },
+            {
+              "text": "reads",
+              "role": "V"
+            },
+            {
+              "text": "novels",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธออ่านนิยาย",
+          "note": "อ่าน…อะไร? → `novels`"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The company",
+              "role": "S"
+            },
+            {
+              "text": "hired",
+              "role": "V"
+            },
+            {
+              "text": "twenty new workers",
+              "role": "O"
+            },
+            {
+              "text": "last month",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "บริษัทจ้างพนักงานใหม่ 20 คนเมื่อเดือนที่แล้ว",
+          "note": "กรรมยาวได้หลายคำ `twenty new workers` ทั้งก้อนคือกรรม"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Scientists",
+              "role": "S"
+            },
+            {
+              "text": "study",
+              "role": "V"
+            },
+            {
+              "text": "climate change",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นักวิทยาศาสตร์ศึกษาการเปลี่ยนแปลงสภาพภูมิอากาศ"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "don't understand",
+              "role": "V",
+              "label": "กริยา (กลุ่ม)"
+            },
+            {
+              "text": "this question",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ฉันไม่เข้าใจคำถามนี้"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "**กรรมเป็นคำนาม หรือสรรพนามรูปกรรม** (`me`, `him`, `her`, `us`, `them` จากบท 0-07) ไม่ใช่คำคุณศัพท์"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "\"ฉันรักเขา\" — คำว่า \"เขา\" ใช้รูปเดียวทั้งเป็นประธานและกรรม"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "`I love him.` ✅ ไม่ใช่ `I love he.` ❌ เพราะตำแหน่งกรรมต้องใช้รูปกรรม"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "**กรรมต้องอยู่ติดกริยา** ห้ามเอาส่วนขยายมาคั่นกลาง\n❌ `She speaks very well English.`\n✅ `She speaks English very well.`\n❌ `He opened carefully the box.`\n✅ `He opened the box carefully.`",
+          "title": "คนไทยผิดบ่อย"
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "ในประโยค `Our teacher gave a difficult test yesterday.` ส่วนใดเป็น**กรรม (O)**",
+          "choices": [
+            "`Our teacher`",
+            "`gave`",
+            "`a difficult test`",
+            "`yesterday`"
+          ],
+          "answer": 3,
+          "explanation": "ถามว่า \"ครูให้…อะไร?\" คำตอบคือ `a difficult test` (ข้อสอบยาก) ทั้งก้อนจึงเป็น**กรรม**\n`Our teacher` คือประธาน `gave` คือกริยา และ `yesterday` บอกเวลา เป็นส่วนขยาย",
+          "choiceNotes": [
+            "ผิด — นี่คือประธาน (ผู้ทำ)",
+            "ผิด — นี่คือกริยา",
+            "ถูก — ตอบคำถาม \"ให้อะไร?\"",
+            "ผิด — บอกเวลา เป็นส่วนขยาย"
+          ],
+          "tip": "กรรม = คำตอบของ \"กริยา + อะไร?\""
+        }
+      ]
+    },
+    {
+      "id": "pattern-svc",
+      "title": "แบบที่ 3: S + V + C (ประธานเป็นอะไร / เป็นอย่างไร)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "`She is a nurse.` กับ `She helped a nurse.` มี `a nurse` เหมือนกัน แต่ทำไมเป็นคนละแบบ?"
+        },
+        {
+          "type": "p",
+          "text": "ประโยคแรก \"เธอ\" **คือ** พยาบาลคนนั้นเอง (คนเดียวกัน) ส่วนประโยคที่สอง เธอช่วยพยาบาล**อีกคน** (คนละคน) ประโยคแรกจึงเป็น S + V + C ส่วนประโยคที่สองเป็น S + V + O"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Linking verb",
+              "th": "กริยาเชื่อม",
+              "meaning": "กริยาที่ไม่ได้บอกการกระทำ แต่ \"เชื่อม\" ประธานกับคำที่บอกว่าประธานเป็นอะไรหรือเป็นอย่างไร",
+              "example": "`is`, `become`, `seem`, `look`"
+            },
+            {
+              "term": "Complement (C)",
+              "th": "ส่วนเติมเต็ม",
+              "meaning": "คำที่ตามหลังกริยาเชื่อม บอกตัวตนหรือสภาพของประธาน เป็น**คำนาม**หรือ**คำคุณศัพท์**",
+              "example": "He is `a doctor`. / He is `tired`."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "กริยาเชื่อม",
+            "ความหมาย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`be` (am/is/are)",
+              "เป็น / อยู่ / คือ",
+              "`She is kind.`"
+            ],
+            [
+              "`become`, `get`",
+              "กลายเป็น",
+              "`It got dark.`"
+            ],
+            [
+              "`seem`, `appear`",
+              "ดูเหมือน",
+              "`He seems busy.`"
+            ],
+            [
+              "`look`",
+              "ดู (จากภายนอก)",
+              "`You look tired.`"
+            ],
+            [
+              "`feel`",
+              "รู้สึก",
+              "`I feel sick.`"
+            ],
+            [
+              "`sound`",
+              "ฟังดู",
+              "`That sounds great.`"
+            ],
+            [
+              "`taste`, `smell`",
+              "มีรส / มีกลิ่น",
+              "`This milk smells bad.`"
+            ],
+            [
+              "`remain`, `stay`",
+              "ยังคง",
+              "`Please stay calm.`"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "My sister",
+              "role": "S"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "a nurse",
+              "role": "C",
+              "label": "ส่วนเติมเต็ม (คำนาม)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "พี่สาวของฉันเป็นพยาบาล"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The soup",
+              "role": "S"
+            },
+            {
+              "text": "tastes",
+              "role": "V"
+            },
+            {
+              "text": "salty",
+              "role": "C",
+              "label": "ส่วนเติมเต็ม (คุณศัพท์)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ซุปมีรสเค็ม"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The students",
+              "role": "S"
+            },
+            {
+              "text": "became",
+              "role": "V"
+            },
+            {
+              "text": "tired",
+              "role": "C"
+            },
+            {
+              "text": "after lunch",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นักเรียนเริ่มเหนื่อยหลังอาหารกลางวัน"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**ทดสอบ S = C** ลองวางเครื่องหมาย = ระหว่างประธานกับคำหลังกริยา\n• `She is a nurse.` → She = a nurse ✓ (คนเดียวกัน) → **C**\n• `The soup tastes salty.` → soup = salty ✓ (บอกสภาพซุป) → **C**\n• `She helped a nurse.` → She ≠ a nurse (คนละคน) → **O**",
+          "title": "วิธีแยก C กับ O"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "C ต้องเป็น**คำคุณศัพท์** ไม่ใช่คำวิเศษณ์ (-ly) เพราะมันบอกสภาพของ**ประธาน** ไม่ได้บอกว่ากริยาทำอย่างไร\n❌ `You look beautifully.` → ✅ `You look beautiful.`\n❌ `This fish smells badly.` → ✅ `This fish smells bad.`",
+          "title": "คนไทยผิดบ่อย"
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "ภาษาไทยพูดว่า \"เขาเหนื่อย\" ไม่มีกริยาเลย แต่ภาษาอังกฤษต้องมีกริยาเชื่อม `He is tired.` (เรียนละเอียดในบท 0-18)"
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "ในประโยค `The weather became cold.` คำว่า `cold` ทำหน้าที่อะไร",
+          "choices": [
+            "กรรม (O)",
+            "ส่วนเติมเต็ม (C)",
+            "ส่วนขยาย (M)",
+            "กริยา (V)"
+          ],
+          "answer": 2,
+          "explanation": "`became` เป็น**กริยาเชื่อม** (กลายเป็น) คำที่ตามหลังจึงบอกสภาพของประธาน\nทดสอบ: weather = cold ✓ อากาศ \"เป็น\" หนาว → `cold` คือ**ส่วนเติมเต็ม (C)** ประโยคเป็นแบบ S + V + C",
+          "choiceNotes": [
+            "ผิด — กรรมต้องเป็นคนละสิ่งกับประธาน แต่ cold บอกสภาพของอากาศเอง",
+            "ถูก — บอกว่าอากาศเป็นอย่างไร",
+            "ผิด — ตัด cold ออกแล้วประโยคไม่ครบ จึงไม่ใช่ส่วนขยาย",
+            "ผิด — กริยาคือ became"
+          ],
+          "tip": "หลังกริยาเชื่อม = C (นามหรือคุณศัพท์)"
+        }
+      ]
+    },
+    {
+      "id": "pattern-svoo",
+      "title": "แบบที่ 4: S + V + O + O (มีกรรม 2 ตัว)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยพูดว่า \"แม่ให้เงินฉัน\" ภาษาอังกฤษพูดว่า `My mother gave me some money.` สังเกตว่าหลัง `gave` มีคำนาม**สองก้อน**: คนที่ได้รับ (`me`) และของที่ให้ (`some money`)"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Indirect object",
+              "th": "กรรมรอง",
+              "meaning": "คนหรือสิ่งที่ \"ได้รับ\" ตอบคำถาม \"ให้ใคร? / ทำให้ใคร?\"",
+              "example": "gave `me` some money"
+            },
+            {
+              "term": "Direct object",
+              "th": "กรรมตรง",
+              "meaning": "สิ่งที่ถูกให้ ถูกส่ง ถูกทำ ตอบคำถาม \"ให้อะไร?\"",
+              "example": "gave me `some money`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "My mother",
+              "role": "S"
+            },
+            {
+              "text": "gave",
+              "role": "V"
+            },
+            {
+              "text": "me",
+              "role": "O",
+              "label": "กรรมรอง (คนรับ)"
+            },
+            {
+              "text": "some money",
+              "role": "O",
+              "label": "กรรมตรง (ของ)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "แม่ให้เงินฉัน"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The teacher",
+              "role": "S"
+            },
+            {
+              "text": "showed",
+              "role": "V"
+            },
+            {
+              "text": "us",
+              "role": "O",
+              "label": "กรรมรอง (คนรับ)"
+            },
+            {
+              "text": "a short video",
+              "role": "O",
+              "label": "กรรมตรง (ของ)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ครูเปิดวิดีโอสั้นให้พวกเราดู"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Tom",
+              "role": "S"
+            },
+            {
+              "text": "bought",
+              "role": "V"
+            },
+            {
+              "text": "his girlfriend",
+              "role": "O",
+              "label": "กรรมรอง (คนรับ)"
+            },
+            {
+              "text": "flowers",
+              "role": "O",
+              "label": "กรรมตรง (ของ)"
+            },
+            {
+              "text": "yesterday",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ทอมซื้อดอกไม้ให้แฟนเมื่อวาน"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ลำดับคือ **กริยา + คน + ของ** (ไม่ต้องมีคำบุพบท)\nถ้าอยากเอา**ของขึ้นก่อน** ต้องใส่ `to` หรือ `for` หน้าคน: **กริยา + ของ + to/for + คน**",
+          "title": "ลำดับกรรม 2 ตัว"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ใช้ to",
+            "ใช้ for"
+          ],
+          "rows": [
+            [
+              "`give` ให้",
+              "`buy` ซื้อให้"
+            ],
+            [
+              "`send` ส่งให้",
+              "`make` ทำให้"
+            ],
+            [
+              "`show` แสดงให้ดู",
+              "`cook` ทำอาหารให้"
+            ],
+            [
+              "`tell` บอก",
+              "`find` หาให้"
+            ],
+            [
+              "`lend` ให้ยืม",
+              "`get` เอามาให้"
+            ],
+            [
+              "`teach`, `pay`, `offer`",
+              "`book` จองให้"
+            ]
+          ],
+          "caption": "เมื่อเอาของขึ้นก่อน ใช้ to หรือ for"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She sent her friend a message. = She sent a message **to** her friend.",
+              "th": "เธอส่งข้อความให้เพื่อน"
+            },
+            {
+              "en": "He cooked us dinner. = He cooked dinner **for** us.",
+              "th": "เขาทำอาหารเย็นให้พวกเรา"
+            },
+            {
+              "en": "Can you lend me your notes? = Can you lend your notes **to** me?",
+              "th": "ให้ฉันยืมโน้ตได้ไหม"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `She gave to me a book.` → ✅ `She gave me a book.` หรือ `She gave a book to me.`\n❌ `He explained me the rule.` → ✅ `He explained the rule to me.`\nกริยา `explain` (อธิบาย), `describe` (บรรยาย), `suggest` (แนะนำ) **ใช้แบบกรรม 2 ตัวไม่ได้** ต้องใช้ `to` เสมอ",
+          "title": "คนไทยผิดบ่อย"
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "ประโยคใดถูกไวยากรณ์",
+          "choices": [
+            "`My uncle bought for me a new bag.`",
+            "`My uncle bought me a new bag.`",
+            "`My uncle bought a new bag me.`",
+            "`My uncle bought to me a new bag.`"
+          ],
+          "answer": 2,
+          "explanation": "แบบกรรม 2 ตัวเรียง **กริยา + คน + ของ** โดยไม่มีคำบุพบท → `bought me a new bag`\nถ้าเอาของขึ้นก่อนต้องเป็น `bought a new bag for me` ห้ามใส่ `for`/`to` หน้าคนแล้วตามด้วยของ",
+          "choiceNotes": [
+            "ผิด — ถ้ามี `for` คนต้องไปอยู่ท้าย: `bought a new bag for me`",
+            "ถูก — กริยา + คน + ของ",
+            "ผิด — ของมาก่อนต้องมี `for` หน้าคน",
+            "ผิด — `buy` ใช้ `for` ไม่ใช่ `to` และตำแหน่งผิด"
+          ],
+          "tip": "คนก่อน = ไม่มีบุพบท / ของก่อน = มี to/for"
+        }
+      ]
+    },
+    {
+      "id": "pattern-svoc",
+      "title": "แบบที่ 5: S + V + O + C (กรรมเป็นอะไร / เป็นอย่างไร)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "`The news made her sad.` \"ข่าวนั้นทำให้เธอเศร้า\" — ใคร**เศร้า**? ไม่ใช่ข่าว แต่เป็น**เธอ** คำว่า `sad` จึงบอกสภาพของ**กรรม**"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Object complement",
+              "th": "ส่วนเติมเต็มของกรรม",
+              "meaning": "คำนามหรือคุณศัพท์ที่ตามหลังกรรม บอกว่ากรรม \"เป็นอะไร / เป็นอย่างไร\" หลังการกระทำ",
+              "example": "made her `sad` / call him `Ken`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The news",
+              "role": "S"
+            },
+            {
+              "text": "made",
+              "role": "V"
+            },
+            {
+              "text": "her",
+              "role": "O"
+            },
+            {
+              "text": "sad",
+              "role": "C",
+              "label": "ส่วนเติมเต็มของกรรม"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ข่าวนั้นทำให้เธอเศร้า"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "We",
+              "role": "S"
+            },
+            {
+              "text": "call",
+              "role": "V"
+            },
+            {
+              "text": "our cat",
+              "role": "O"
+            },
+            {
+              "text": "Mali",
+              "role": "C",
+              "label": "ส่วนเติมเต็มของกรรม (คำนาม)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "พวกเราเรียกแมวของเราว่ามะลิ"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Exercise",
+              "role": "S"
+            },
+            {
+              "text": "keeps",
+              "role": "V"
+            },
+            {
+              "text": "your body",
+              "role": "O"
+            },
+            {
+              "text": "strong",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "การออกกำลังกายทำให้ร่างกายแข็งแรง"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Many people",
+              "role": "S"
+            },
+            {
+              "text": "find",
+              "role": "V"
+            },
+            {
+              "text": "grammar",
+              "role": "O"
+            },
+            {
+              "text": "difficult",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "หลายคนรู้สึกว่าไวยากรณ์ยาก"
+        },
+        {
+          "type": "table",
+          "head": [
+            "กริยา",
+            "ความหมายในแบบนี้",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`make`",
+              "ทำให้ (กรรม) เป็น…",
+              "`The gift made her happy.`"
+            ],
+            [
+              "`keep`",
+              "ทำให้ (กรรม) คงอยู่ในสภาพ…",
+              "`Keep the door closed.`"
+            ],
+            [
+              "`find`",
+              "พบว่า / รู้สึกว่า (กรรม) …",
+              "`I found the book useful.`"
+            ],
+            [
+              "`call`, `name`",
+              "เรียก / ตั้งชื่อ (กรรม) ว่า…",
+              "`They named the baby Ploy.`"
+            ],
+            [
+              "`elect`",
+              "เลือก (กรรม) ให้เป็น…",
+              "`We elected her leader.`"
+            ],
+            [
+              "`consider`",
+              "ถือว่า (กรรม) …",
+              "`I consider him a friend.`"
+            ],
+            [
+              "`leave`",
+              "ปล่อยให้ (กรรม) อยู่ในสภาพ…",
+              "`Don't leave the window open.`"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**ทดสอบ O = C** วาง = ระหว่างกรรมกับคำที่ตามมา\n• `made her sad` → her = sad ✓ → **S + V + O + C**\n• `gave me some money` → me ≠ money ✗ → **S + V + O + O** (กรรม 2 ตัว)",
+          "title": "วิธีแยกแบบที่ 4 กับแบบที่ 5"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "`She made him a cake.`",
+              "text": "ทำเค้ก**ให้**เขา — him ≠ cake → กรรม 2 ตัว (S + V + O + O)"
+            },
+            {
+              "label": "`She made him angry.`",
+              "text": "ทำให้เขา**โกรธ** — him = angry → (S + V + O + C)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "C ของกรรมต้องเป็น**คำคุณศัพท์** ไม่ใช่คำวิเศษณ์\n❌ `Keep the room cleanly.` → ✅ `Keep the room clean.`\n❌ `The movie made me sadly.` → ✅ `The movie made me sad.`",
+          "title": "คนไทยผิดบ่อย"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "ในประโยค `They painted the wall white.` คำว่า `white` ทำหน้าที่อะไร",
+          "choices": [
+            "กรรม (O)",
+            "กรรมตัวที่สอง (แบบ S + V + O + O)",
+            "ส่วนเติมเต็มของกรรม (แบบ S + V + O + C)",
+            "ส่วนขยาย (M)"
+          ],
+          "answer": 3,
+          "explanation": "กรรมคือ `the wall` (ทาสีอะไร? → กำแพง)\nแล้ว `white` บอกว่า**กำแพงเป็นสีอะไร**หลังทาเสร็จ ทดสอบ wall = white ✓ จึงเป็น**ส่วนเติมเต็มของกรรม** ประโยคเป็นแบบ S + V + O + C",
+          "choiceNotes": [
+            "ผิด — กรรมคือ the wall",
+            "ผิด — กรรม 2 ตัวต้องเป็นคนละสิ่งกัน แต่ wall = white",
+            "ถูก — บอกสภาพของกรรม",
+            "ผิด — ตัดทิ้งแล้วความหมายหลักหายไป และมันบอกสภาพของกำแพง ไม่ใช่เวลา/สถานที่"
+          ],
+          "tip": "O = C → แบบที่ 5"
+        }
+      ]
+    },
+    {
+      "id": "identify-pattern",
+      "title": "วิธีหาว่าประโยคเป็นแบบไหน (ทำทีละขั้น)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "เจอประโยคยาวๆ ไม่ต้องตกใจ ทำตามขั้นตอนนี้ทุกครั้ง"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "1. หากริยา (V)",
+              "text": "หาคำที่บอกการกระทำหรือสภาพ และเปลี่ยนรูปตามเวลาได้"
+            },
+            {
+              "title": "2. หาประธาน (S)",
+              "text": "ถามว่า \"ใคร / อะไร\" ทำกริยานั้น"
+            },
+            {
+              "title": "3. ตัดส่วนขยาย (M) ทิ้ง",
+              "text": "ตัดวลีบุพบท (`in…`, `at…`, `after…`) คำวิเศษณ์ (`quickly`, `usually`) และคำบอกเวลา/สถานที่"
+            },
+            {
+              "title": "4. นับสิ่งที่เหลือหลังกริยา",
+              "text": "ไม่มีเลย → **S + V**"
+            },
+            {
+              "title": "5. ถ้าเหลือ 1 ก้อน",
+              "text": "S = ก้อนนั้น? ใช่ → **S + V + C** / ไม่ใช่ → **S + V + O**"
+            },
+            {
+              "title": "6. ถ้าเหลือ 2 ก้อน",
+              "text": "ก้อนแรก = ก้อนที่สอง? ใช่ → **S + V + O + C** / ไม่ใช่ → **S + V + O + O**"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "In the morning",
+              "role": "M"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "my father",
+              "role": "S"
+            },
+            {
+              "text": "usually",
+              "role": "M"
+            },
+            {
+              "text": "drinks",
+              "role": "V"
+            },
+            {
+              "text": "hot coffee",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ตอนเช้าพ่อของฉันมักดื่มกาแฟร้อน",
+          "note": "ตัด In the morning และ usually → my father drinks hot coffee → เหลือ 1 ก้อน, father ≠ coffee → S + V + O"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The library",
+              "role": "S"
+            },
+            {
+              "text": "was",
+              "role": "V"
+            },
+            {
+              "text": "very quiet",
+              "role": "C"
+            },
+            {
+              "text": "during the exam",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ห้องสมุดเงียบมากระหว่างช่วงสอบ",
+          "note": "ตัด during the exam → เหลือ 1 ก้อน, library = quiet ✓ → S + V + C"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Last week",
+              "role": "M"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "the students",
+              "role": "S"
+            },
+            {
+              "text": "chose",
+              "role": "V"
+            },
+            {
+              "text": "Nida",
+              "role": "O"
+            },
+            {
+              "text": "class leader",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "สัปดาห์ที่แล้วนักเรียนเลือกนิดาเป็นหัวหน้าห้อง",
+          "note": "เหลือ 2 ก้อน, Nida = class leader ✓ → S + V + O + C"
+        },
+        {
+          "type": "table",
+          "head": [
+            "แบบ",
+            "หลังกริยามี",
+            "ทดสอบ",
+            "กริยาที่พบบ่อย"
+          ],
+          "rows": [
+            [
+              "S + V",
+              "ไม่มีอะไร (มีแต่ M)",
+              "ประโยคจบที่กริยาได้",
+              "`arrive`, `happen`, `sleep`, `rise`"
+            ],
+            [
+              "S + V + O",
+              "คำนาม 1 ก้อน",
+              "S ≠ O",
+              "`like`, `need`, `make`, `discuss`"
+            ],
+            [
+              "S + V + C",
+              "นาม/คุณศัพท์ 1 ก้อน",
+              "S = C",
+              "`be`, `become`, `seem`, `look`, `feel`"
+            ],
+            [
+              "S + V + O + O",
+              "คำนาม 2 ก้อน",
+              "O ≠ O",
+              "`give`, `send`, `show`, `buy`, `tell`"
+            ],
+            [
+              "S + V + O + C",
+              "คำนาม + นาม/คุณศัพท์",
+              "O = C",
+              "`make`, `keep`, `find`, `call`, `consider`"
+            ]
+          ],
+          "caption": "สรุปทั้ง 5 แบบ"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "กริยาตัวเดียวกันอาจอยู่ได้หลายแบบ เช่น `make`: `She made a cake.` (S+V+O), `She made me a cake.` (S+V+O+O), `She made me happy.` (S+V+O+C) **ดูที่สิ่งที่ตามหลังเสมอ** ไม่ใช่ดูแค่กริยา"
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "`After the long meeting, the manager sent everyone an email.` เป็นรูปประโยคแบบใด",
+          "choices": [
+            "S + V",
+            "S + V + O",
+            "S + V + C",
+            "S + V + O + O"
+          ],
+          "answer": 4,
+          "explanation": "ตัดส่วนขยาย `After the long meeting` ออก → `the manager sent everyone an email`\nหลังกริยา `sent` เหลือ 2 ก้อน: `everyone` (คนรับ) และ `an email` (ของที่ส่ง) ซึ่ง everyone ≠ email จึงเป็น**กรรม 2 ตัว** แบบ S + V + O + O",
+          "choiceNotes": [
+            "ผิด — หลังกริยายังมีคำนามเหลืออยู่",
+            "ผิด — มีกรรม 2 ก้อน ไม่ใช่ก้อนเดียว",
+            "ผิด — ไม่มีคำที่บอกว่าผู้จัดการเป็นอะไร",
+            "ถูก — ส่ง (ให้ใคร) everyone (อะไร) an email"
+          ],
+          "tip": "send + คน + ของ = กรรม 2 ตัว"
+        }
+      ]
+    },
+    {
+      "id": "why-useful",
+      "title": "รู้แบบประโยคแล้วเอาไปใช้ทำอะไร",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "การรู้ 5 แบบนี้ไม่ได้มีไว้ท่องชื่อ แต่ช่วยตอบคำถามที่เจอบ่อยในข้อสอบได้ 2 เรื่องใหญ่"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**ประโยชน์ที่ 1: เลือกคุณศัพท์ (adj) หรือวิเศษณ์ (adv)**\nถ้าช่องว่างเป็น **C** (บอกสภาพของประธานหรือกรรม) → ใช้ **adj**\nถ้าช่องว่างเป็น **M** (บอกว่ากริยาทำอย่างไร) → ใช้ **adv**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ตำแหน่งของช่องว่าง",
+            "ใช้",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "หลังกริยาเชื่อม (S + V + C)",
+              "adj",
+              "`She looks calm.`"
+            ],
+            [
+              "หลังกรรม ในแบบ S + V + O + C",
+              "adj",
+              "`Keep your desk tidy.`"
+            ],
+            [
+              "หลังกริยาที่ไม่มีกรรม (S + V)",
+              "adv",
+              "`She spoke calmly.`"
+            ],
+            [
+              "หลังกรรม ในแบบ S + V + O",
+              "adv",
+              "`She answered the question calmly.`"
+            ]
+          ]
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "`The cake smells good.`",
+              "text": "smell = กริยาเชื่อม (มีกลิ่น) → `good` เป็น C บอกสภาพเค้ก → adj"
+            },
+            {
+              "label": "`The dog smelled the cake carefully.`",
+              "text": "smell = ดม (มีกรรม `the cake`) → `carefully` บอกว่าดมอย่างไร → adv"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**ประโยชน์ที่ 2: รู้ว่าประโยคไหนเปลี่ยนเป็นรูปถูกกระทำได้**"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Passive voice",
+              "th": "รูปถูกกระทำ",
+              "meaning": "ประโยคที่ประธานเป็น \"ผู้ถูกกระทำ\" ใช้ be + กริยาช่อง 3 (รูปกริยาแบบหนึ่ง เช่น `stolen`, `eaten` เรียนในบท 0-21) เรื่อง passive เรียนละเอียดในบท 1-08",
+              "example": "`My bike was stolen.` (จักรยานถูกขโมย)"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "หลักคือ ต้อง**มีกรรม**ก่อน กรรมถึงจะย้ายขึ้นไปเป็นประธานได้ ดังนั้นเฉพาะแบบ S + V + O, S + V + O + O และ S + V + O + C เท่านั้นที่เป็น passive ได้"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Someone stole my bike. → My bike was stolen.",
+              "th": "มีคนขโมยจักรยานฉัน → จักรยานฉันถูกขโมย ✅",
+              "note": "มีกรรม `my bike` จึงเปลี่ยนได้"
+            },
+            {
+              "en": "They elected her leader. → She was elected leader.",
+              "th": "พวกเขาเลือกเธอเป็นหัวหน้า → เธอได้รับเลือกเป็นหัวหน้า ✅"
+            },
+            {
+              "en": "The accident happened at night. → ❌ The accident was happened at night.",
+              "th": "อุบัติเหตุเกิดตอนกลางคืน",
+              "note": "`happen` ไม่มีกรรม จึงเป็น passive ไม่ได้"
+            },
+            {
+              "en": "She became a teacher. → ❌ A teacher was become by her.",
+              "th": "เธอกลายเป็นครู",
+              "note": "แบบ S + V + C ไม่มีกรรม"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ `The earthquake was occurred in 2015.` → ✅ `The earthquake occurred in 2015.`\n`occur`, `happen`, `arrive`, `exist`, `die` ไม่มีกรรม **ห้ามใช้ was/were + กริยาช่อง 3** กับคำเหล่านี้",
+          "title": "ข้อสอบชอบหลอก"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ในข้อสอบ KU-EPT ถ้าเห็น `was happened` / `was occurred` ให้รู้ทันทีว่าผิด และถ้าช่องว่างตามหลัง `look`, `seem`, `become` หรือตามหลังกรรมของ `keep`/`make` ให้นึกถึง adj ก่อน"
+        }
+      ],
+      "check": [
+        {
+          "id": "k09",
+          "prompt": "ประโยคใด**เปลี่ยนเป็นรูปถูกกระทำ (passive) ได้**",
+          "choices": [
+            "`The baby slept.`",
+            "`Prices fell.`",
+            "`The chef cooked the meal.`",
+            "`She seems tired.`"
+          ],
+          "answer": 3,
+          "explanation": "จะเป็นรูปถูกกระทำได้ ประโยคต้อง**มีกรรม** ให้ย้ายขึ้นไปเป็นประธาน\n`The chef cooked the meal.` มีกรรม `the meal` → `The meal was cooked by the chef.` ✅\nข้อที่เหลือเป็นแบบ S + V หรือ S + V + C ไม่มีกรรม",
+          "choiceNotes": [
+            "ผิด — `sleep` ไม่มีกรรม",
+            "ผิด — `fall` ไม่มีกรรม",
+            "ถูก — มีกรรม `the meal`",
+            "ผิด — `tired` เป็น C ไม่ใช่กรรม"
+          ],
+          "tip": "ไม่มีกรรม = เป็น passive ไม่ได้"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "กริยาเป็นตัวกำหนดว่าหลังมันต้องมีอะไร: ไม่มีเลย, กรรม, ส่วนเติมเต็ม หรือ 2 อย่าง",
+    "กริยาที่ต้องมีกรรม [T] เช่น like, need, discuss ส่วนกริยาที่ไม่ต้องมีกรรม [I] เช่น arrive, happen, sleep",
+    "5 แบบ: S+V / S+V+O / S+V+C / S+V+O+O / S+V+O+C และส่วนขยาย (M) ไม่นับ",
+    "ทดสอบ = : S = C → ส่วนเติมเต็ม, S ≠ O → กรรม, O = C → แบบที่ 5, O ≠ O → กรรม 2 ตัว",
+    "กรรม 2 ตัวเรียง คน + ของ ถ้าเอาของขึ้นก่อนใส่ to (give, send) หรือ for (buy, make); explain ต้องใช้ to เสมอ",
+    "หลังกริยาเชื่อม (look, seem, become) และหลังกรรมในแบบ S+V+O+C ใช้ adj; บอกว่ากริยาทำอย่างไรใช้ adv",
+    "เฉพาะประโยคที่มีกรรมเท่านั้นที่เป็น passive ได้: was happened / was occurred ผิดเสมอ"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "ข้อใดอธิบาย**กริยาที่ไม่ต้องมีกรรม (intransitive verb)** ได้ถูกต้อง",
+        "choices": [
+          "กริยาที่ต้องมีคำนามตามหลังเสมอ",
+          "กริยาที่ประโยคจบได้เลยโดยไม่ต้องมีกรรม",
+          "กริยาที่ต้องตามด้วยคำคุณศัพท์เสมอ",
+          "กริยาที่มีกรรมได้ 2 ตัว"
+        ],
+        "answer": 2,
+        "explanation": "**กริยาที่ไม่ต้องมีกรรม** คือกริยาที่ประโยคจบได้ทันที ไม่ต้องมีคำนามมารับการกระทำ เช่น `She smiled.` `The bus left.`\nในพจนานุกรมจะเขียนสัญลักษณ์ [I] ส่วนกริยาที่ต้องมีกรรมเขียน [T]",
+        "choiceNotes": [
+          "ผิด — นี่คือกริยาที่ต้องมีกรรม [T]",
+          "ถูก — ประโยคจบที่กริยาได้",
+          "ผิด — นี่คือลักษณะของกริยาเชื่อม",
+          "ผิด — นี่คือกริยาแบบกรรม 2 ตัว เช่น give"
+        ],
+        "tip": "[I] = จบได้เลย / [T] = ต้องมีกรรม"
+      },
+      {
+        "id": "q02",
+        "prompt": "`The train left early.` เป็นรูปประโยคแบบใด",
+        "choices": [
+          "S + V",
+          "S + V + O",
+          "S + V + C",
+          "S + V + O + C"
+        ],
+        "answer": 1,
+        "explanation": "ประธาน `The train` กริยา `left` (ออกไป)\n`early` บอกว่าออก**เมื่อไร/อย่างไร** เป็นคำวิเศษณ์ จึงเป็น**ส่วนขยาย** ตัดออกแล้ว `The train left.` ยังครบ → แบบ **S + V**",
+        "choiceNotes": [
+          "ถูก — หลังกริยามีแค่ส่วนขยาย",
+          "ผิด — early ไม่ใช่คำนาม จึงไม่ใช่กรรม",
+          "ผิด — early ไม่ได้บอกว่ารถไฟเป็นอะไร แต่บอกเวลาที่ออก",
+          "ผิด — ไม่มีกรรม"
+        ],
+        "tip": "ตัด M ก่อน แล้วนับสิ่งที่เหลือ"
+      },
+      {
+        "id": "q03",
+        "prompt": "`My cousin plays the guitar.` เป็นรูปประโยคแบบใด",
+        "choices": [
+          "S + V + C",
+          "S + V + O + O",
+          "S + V + O",
+          "S + V"
+        ],
+        "answer": 3,
+        "explanation": "ถามว่า \"เล่น…อะไร?\" → `the guitar` ซึ่งเป็นคนละสิ่งกับประธาน (cousin ≠ guitar)\nจึงเป็น**กรรม** 1 ตัว ประโยคเป็นแบบ **S + V + O**",
+        "choiceNotes": [
+          "ผิด — cousin ≠ guitar จึงไม่ใช่ C",
+          "ผิด — มีคำนามหลังกริยาแค่ก้อนเดียว",
+          "ถูก — มีกรรม 1 ตัว",
+          "ผิด — ยังมีกรรมอยู่หลังกริยา"
+        ],
+        "tip": "S ≠ คำหลังกริยา → O"
+      },
+      {
+        "id": "q04",
+        "prompt": "`Your idea sounds interesting.` เป็นรูปประโยคแบบใด",
+        "choices": [
+          "S + V + O",
+          "S + V",
+          "S + V + O + C",
+          "S + V + C"
+        ],
+        "answer": 4,
+        "explanation": "`sound` ในที่นี้แปลว่า \"ฟังดู\" เป็น**กริยาเชื่อม**\n`interesting` บอกสภาพของ `your idea` (idea = interesting ✓) จึงเป็น**ส่วนเติมเต็ม (C)** → แบบ **S + V + C**",
+        "choiceNotes": [
+          "ผิด — interesting เป็นคุณศัพท์ บอกสภาพของประธาน ไม่ใช่กรรม",
+          "ผิด — ตัด interesting ออกแล้วประโยคไม่สมบูรณ์",
+          "ผิด — ไม่มีกรรม",
+          "ถูก — sound เป็นกริยาเชื่อม ตามด้วย C"
+        ],
+        "tip": "look/sound/seem/feel + adj = S + V + C"
+      },
+      {
+        "id": "q05",
+        "prompt": "`The coach gave the players a short break.` เป็นรูปประโยคแบบใด",
+        "choices": [
+          "S + V + O + C",
+          "S + V + O + O",
+          "S + V + O",
+          "S + V + C"
+        ],
+        "answer": 2,
+        "explanation": "หลัง `gave` มีคำนาม 2 ก้อน: `the players` (ให้ใคร) และ `a short break` (ให้อะไร)\nplayers ≠ break จึงเป็น**กรรม 2 ตัว** → แบบ **S + V + O + O**",
+        "choiceNotes": [
+          "ผิด — players ≠ break จึงไม่ใช่ O + C",
+          "ถูก — กริยา + คน + ของ",
+          "ผิด — มีกรรม 2 ก้อน",
+          "ผิด — ไม่มีคำบอกว่าโค้ชเป็นอะไร"
+        ],
+        "tip": "give + คน + ของ"
+      },
+      {
+        "id": "q06",
+        "prompt": "`The loud music kept the neighbors awake.` เป็นรูปประโยคแบบใด",
+        "choices": [
+          "S + V + O + C",
+          "S + V + O + O",
+          "S + V + C",
+          "S + V + O"
+        ],
+        "answer": 1,
+        "explanation": "กรรมคือ `the neighbors` และ `awake` (ตื่นอยู่) บอกสภาพของเพื่อนบ้าน\nทดสอบ neighbors = awake ✓ จึงเป็น**ส่วนเติมเต็มของกรรม** → แบบ **S + V + O + C** (keep = ทำให้คงอยู่ในสภาพ…)",
+        "choiceNotes": [
+          "ถูก — กรรม = awake",
+          "ผิด — awake เป็นคุณศัพท์ ไม่ใช่กรรมตัวที่สอง",
+          "ผิด — the neighbors เป็นกรรม ไม่ใช่ C ของประธาน",
+          "ผิด — ขาด awake ไป ซึ่งเป็น C"
+        ],
+        "tip": "keep + กรรม + adj"
+      },
+      {
+        "id": "q07",
+        "prompt": "The flowers in the garden smell _____.",
+        "choices": [
+          "sweetly",
+          "sweet",
+          "sweetness",
+          "sweeten"
+        ],
+        "answer": 2,
+        "explanation": "`smell` ในที่นี้แปลว่า \"มีกลิ่น\" เป็น**กริยาเชื่อม** คำที่ตามหลังบอกสภาพของดอกไม้ → ต้องเป็น**คำคุณศัพท์** (ส่วนเติมเต็ม C)\nจึงใช้ `sweet` (หอมหวาน) ไม่ใช่ `sweetly`",
+        "choiceNotes": [
+          "ผิด — คำวิเศษณ์ใช้บอกว่าทำอย่างไร แต่ตรงนี้บอกสภาพดอกไม้",
+          "ถูก — คุณศัพท์หลังกริยาเชื่อม",
+          "ผิด — เป็นคำนาม flowers ≠ sweetness ไม่สมเหตุผล",
+          "ผิด — เป็นคำกริยา วางหลังกริยาอีกตัวไม่ได้"
+        ],
+        "tip": "หลังกริยาเชื่อม ใช้ adj ไม่ใช่ -ly"
+      },
+      {
+        "id": "q08",
+        "prompt": "The driver stopped the car _____ when a dog ran into the road.",
+        "choices": [
+          "sudden",
+          "suddenness",
+          "suddenly",
+          "more sudden"
+        ],
+        "answer": 3,
+        "explanation": "`stop` ที่นี่มีกรรม `the car` → ประโยคเป็นแบบ **S + V + O** ครบแล้ว\nช่องว่างบอกว่า**หยุดอย่างไร** จึงเป็นส่วนขยาย ต้องใช้**คำวิเศษณ์** `suddenly` (อย่างกะทันหัน)",
+        "choiceNotes": [
+          "ผิด — คุณศัพท์ บอกสภาพรถไม่ได้ในความหมายนี้",
+          "ผิด — คำนาม วางหลังกรรมแบบนี้ไม่ได้",
+          "ถูก — บอกว่าหยุดอย่างไร",
+          "ผิด — เป็นคุณศัพท์ขั้นกว่า ไม่ใช่วิเศษณ์"
+        ],
+        "tip": "หลัง S + V + O ที่ครบแล้ว → adv"
+      },
+      {
+        "id": "q09",
+        "prompt": "The heavy rain made the roads _____.",
+        "choices": [
+          "dangerously",
+          "danger",
+          "endanger",
+          "dangerous"
+        ],
+        "answer": 4,
+        "explanation": "`make` + กรรม + คำบอกสภาพ = \"ทำให้ (กรรม) เป็น…\" → แบบ **S + V + O + C**\nroads = dangerous ✓ ช่องว่างจึงเป็น**ส่วนเติมเต็มของกรรม** ต้องใช้**คุณศัพท์** `dangerous`",
+        "choiceNotes": [
+          "ผิด — คำวิเศษณ์บอกสภาพของถนนไม่ได้",
+          "ผิด — roads ≠ danger (ถนนไม่ใช่อันตราย แต่ถนนอันตราย)",
+          "ผิด — เป็นคำกริยา",
+          "ถูก — คุณศัพท์บอกสภาพของกรรม"
+        ],
+        "tip": "make + กรรม + adj"
+      },
+      {
+        "id": "q10",
+        "prompt": "ข้อใดถูกไวยากรณ์",
+        "choices": [
+          "`We arrived the airport at noon.`",
+          "`We arrived at the airport at noon.`",
+          "`We arrived to the airport at noon.`",
+          "`We arrived at noon the airport.`"
+        ],
+        "answer": 2,
+        "explanation": "`arrive` เป็น**กริยาที่ไม่ต้องมีกรรม** จึงตามด้วยคำนามทันทีไม่ได้ ต้องใช้คำบุพบท `at` (สถานที่เจาะจง) คั่นก่อน\n→ `arrived at the airport`",
+        "choiceNotes": [
+          "ผิด — arrive ไม่รับกรรมโดยตรง",
+          "ถูก — arrive at + สถานที่",
+          "ผิด — arrive ไม่ใช้ to",
+          "ผิด — the airport ลอยอยู่ ไม่มีคำบุพบท"
+        ],
+        "tip": "arrive at / reach (ไม่มีบุพบท)"
+      },
+      {
+        "id": "q11",
+        "prompt": "`They discussed about the new rules in class.` ส่วนใด**ผิด**",
+        "choices": [
+          "`They`",
+          "`discussed about`",
+          "`the new rules`",
+          "`in class`"
+        ],
+        "answer": 2,
+        "explanation": "`discuss` เป็น**กริยาที่ต้องมีกรรม** ตามด้วยสิ่งที่คุยได้ทันที ไม่ต้องมี `about`\nที่ถูก: `They discussed the new rules in class.` คนไทยผิดบ่อยเพราะแปลมาจาก \"คุย**เกี่ยวกับ**\"",
+        "choiceNotes": [
+          "ผิด — ประธานถูกต้อง",
+          "ถูก — ต้องตัด about ออก",
+          "ผิด — เป็นกรรมที่ถูกต้อง",
+          "ผิด — เป็นส่วนขยายบอกสถานที่ ถูกต้อง"
+        ],
+        "tip": "discuss + กรรมตรงๆ"
+      },
+      {
+        "id": "q12",
+        "prompt": "ประโยคใด**ไม่สมบูรณ์**",
+        "choices": [
+          "`She needs.`",
+          "`She waited.`",
+          "`She smiled.`",
+          "`She fell.`"
+        ],
+        "answer": 1,
+        "explanation": "`need` (ต้องการ) เป็น**กริยาที่ต้องมีกรรม** ต้องบอกว่าต้องการอะไร เช่น `She needs help.`\nส่วน `wait`, `smile`, `fall` จบประโยคได้โดยไม่ต้องมีกรรม",
+        "choiceNotes": [
+          "ถูก — ขาดกรรม ต้องการอะไร?",
+          "ผิด — wait จบได้",
+          "ผิด — smile จบได้",
+          "ผิด — fall จบได้"
+        ],
+        "tip": "ถาม \"…อะไร?\" ถ้าต้องตอบ แปลว่าต้องมีกรรม"
+      },
+      {
+        "id": "q13",
+        "prompt": "วิธีใดช่วยแยก**กรรม (O)** กับ**ส่วนเติมเต็ม (C)** ที่อยู่หลังกริยาได้",
+        "choices": [
+          "ดูว่าคำนั้นยาวหรือสั้น",
+          "ดูว่าคำนั้นขึ้นต้นด้วย a หรือ the",
+          "ลองวาง = ระหว่างประธานกับคำนั้น ถ้าเป็นสิ่งเดียวกันหรือบอกสภาพของประธาน แปลว่าเป็น C",
+          "ดูว่าคำนั้นอยู่ท้ายประโยคหรือไม่"
+        ],
+        "answer": 3,
+        "explanation": "**C** บอกว่าประธาน \"เป็นอะไร/เป็นอย่างไร\" จึงเท่ากับประธาน เช่น `He is a pilot.` (He = pilot)\n**O** เป็นอีกสิ่งที่ถูกกระทำ เช่น `He met a pilot.` (He ≠ pilot)\nความยาว คำนำหน้า หรือตำแหน่งท้ายประโยค ใช้แยกไม่ได้",
+        "choiceNotes": [
+          "ผิด — ทั้ง O และ C ยาวหรือสั้นก็ได้",
+          "ผิด — ทั้งคู่มี a/the ได้",
+          "ถูก — ทดสอบ S = C",
+          "ผิด — ทั้งคู่อยู่ท้ายประโยคได้"
+        ],
+        "tip": "S = ? → C / S ≠ ? → O"
+      },
+      {
+        "id": "q14",
+        "prompt": "เปรียบเทียบ `Ben became a lawyer.` กับ `Ben met a lawyer.` ข้อใดถูก",
+        "choices": [
+          "`a lawyer` เป็น C ทั้งสองประโยค",
+          "`a lawyer` เป็น O ทั้งสองประโยค",
+          "ประโยคแรก `a lawyer` เป็น O ประโยคที่สองเป็น C",
+          "ประโยคแรก `a lawyer` เป็น C ประโยคที่สองเป็น O"
+        ],
+        "answer": 4,
+        "explanation": "`became` (กลายเป็น) เป็นกริยาเชื่อม → Ben = a lawyer ✓ → **C**\n`met` (พบ) เป็นกริยาที่มีกรรม → Ben ≠ a lawyer (คนละคน) → **O**\nคำนามเดียวกันทำหน้าที่ต่างกันได้ ขึ้นกับกริยา",
+        "choiceNotes": [
+          "ผิด — ประโยคที่สอง Ben กับทนายเป็นคนละคน",
+          "ผิด — ประโยคแรก Ben คือทนายเอง",
+          "ผิด — สลับกัน",
+          "ถูก — became = C, met = O"
+        ],
+        "tip": "ดูกริยา: เชื่อม → C / กระทำ → O"
+      },
+      {
+        "id": "q15",
+        "prompt": "`She made her son a sandwich.` กับ `She made her son happy.` ต่างกันอย่างไร",
+        "choices": [
+          "ประโยคแรกเป็น S + V + O + O ประโยคที่สองเป็น S + V + O + C",
+          "ประโยคแรกเป็น S + V + O + C ประโยคที่สองเป็น S + V + O + O",
+          "ทั้งสองเป็น S + V + O + O",
+          "ทั้งสองเป็น S + V + O"
+        ],
+        "answer": 1,
+        "explanation": "ประโยคแรก: son ≠ sandwich → ลูกชายเป็นคนรับ แซนด์วิชเป็นของ → **กรรม 2 ตัว** (ทำแซนด์วิชให้ลูก)\nประโยคที่สอง: son = happy ✓ → `happy` บอกสภาพของกรรม → **S + V + O + C** (ทำให้ลูกมีความสุข)",
+        "choiceNotes": [
+          "ถูก — ทดสอบ O = ? แยกได้",
+          "ผิด — สลับกัน",
+          "ผิด — happy เป็นคุณศัพท์ ไม่ใช่กรรม",
+          "ผิด — ทั้งสองมีมากกว่ากรรม 1 ตัว"
+        ],
+        "tip": "O ≠ O → กรรม 2 ตัว / O = C → แบบที่ 5"
+      },
+      {
+        "id": "q16",
+        "prompt": "ข้อใดมีความหมายเท่ากับ `I sent my professor an email.` และถูกไวยากรณ์",
+        "choices": [
+          "`I sent an email my professor.`",
+          "`I sent to my professor an email.`",
+          "`I sent an email to my professor.`",
+          "`I sent my professor to an email.`"
+        ],
+        "answer": 3,
+        "explanation": "เมื่อเอา**ของ** (`an email`) ขึ้นก่อน ต้องใส่ `to` หน้า**คน** → `sent an email to my professor`\n`send` อยู่ในกลุ่มที่ใช้ `to` (เหมือน give, show, tell)",
+        "choiceNotes": [
+          "ผิด — ของมาก่อนต้องมี to",
+          "ผิด — ถ้าคนมาก่อน ไม่ต้องมี to",
+          "ถูก — ของ + to + คน",
+          "ผิด — ความหมายเพี้ยน (ส่งอาจารย์ไปที่อีเมล)"
+        ],
+        "tip": "ของมาก่อน = ใส่ to/for หน้าคน"
+      },
+      {
+        "id": "q17",
+        "prompt": "เติมคำให้มีความหมายเท่ากับ `He bought his mother a gift.`\nHe bought a gift _____ his mother.",
+        "choices": [
+          "to",
+          "at",
+          "by",
+          "for"
+        ],
+        "answer": 4,
+        "explanation": "`buy` (ซื้อให้) เป็นกริยากลุ่มที่ใช้ `for` เมื่อเอาของขึ้นก่อน เพราะเป็นการทำอะไร**เพื่อ**คนนั้น\nกลุ่ม for: buy, make, cook, find, get / กลุ่ม to: give, send, show, tell, lend",
+        "choiceNotes": [
+          "ผิด — buy ไม่ใช้ to",
+          "ผิด — at ใช้บอกสถานที่/เวลา",
+          "ผิด — by his mother = โดยแม่ ความหมายเปลี่ยน",
+          "ถูก — buy something for someone"
+        ],
+        "tip": "ซื้อ/ทำ/หา ให้ = for"
+      },
+      {
+        "id": "q18",
+        "prompt": "ประโยคใด**ผิด**ไวยากรณ์",
+        "choices": [
+          "`Please explain me this word.`",
+          "`Please explain this word to me.`",
+          "`Please show me this word.`",
+          "`Please tell me the meaning of this word.`"
+        ],
+        "answer": 1,
+        "explanation": "`explain` (อธิบาย) **ใช้แบบกรรม 2 ตัวไม่ได้** ต้องเป็น `explain + สิ่งที่อธิบาย + to + คน`\nส่วน `show` และ `tell` ใช้แบบ กริยา + คน + ของ ได้ตามปกติ",
+        "choiceNotes": [
+          "ถูก — explain ต้องใช้ to me",
+          "ผิด — ประโยคนี้ถูก",
+          "ผิด — show me this word ถูก",
+          "ผิด — tell me the meaning ถูก"
+        ],
+        "tip": "explain / describe / suggest + ของ + to + คน"
+      },
+      {
+        "id": "q19",
+        "prompt": "กริยาในประโยคใดทำหน้าที่เป็น**กริยาเชื่อม** (เชื่อมประธานกับส่วนเติมเต็ม)",
+        "choices": [
+          "`She tasted the soup.`",
+          "`The soup tasted salty.`",
+          "`He smelled the flowers.`",
+          "`They looked at the map.`"
+        ],
+        "answer": 2,
+        "explanation": "`The soup tasted salty.` แปลว่า \"ซุป**มีรส**เค็ม\" → soup = salty ✓ `taste` จึงเป็น**กริยาเชื่อม**\nข้ออื่นเป็นการกระทำ: ชิมซุป ดมดอกไม้ มองแผนที่",
+        "choiceNotes": [
+          "ผิด — tasted = ชิม มีกรรม the soup",
+          "ถูก — tasted = มีรส ตามด้วยคุณศัพท์",
+          "ผิด — smelled = ดม มีกรรม",
+          "ผิด — looked at = มอง เป็นการกระทำ"
+        ],
+        "tip": "ตามด้วย adj บอกสภาพประธาน = กริยาเชื่อม"
+      },
+      {
+        "id": "q20",
+        "prompt": "ประโยคใด**เปลี่ยนเป็นรูปถูกกระทำ (passive) ไม่ได้**",
+        "choices": [
+          "`The police caught the thief.`",
+          "`The students cleaned the room.`",
+          "`The guests arrived late.`",
+          "`My friend wrote this poem.`"
+        ],
+        "answer": 3,
+        "explanation": "รูปถูกกระทำต้องย้าย**กรรม**ขึ้นเป็นประธาน ประโยคจึงต้องมีกรรม\n`arrive` ไม่มีกรรม (แบบ S + V) จึงเปลี่ยนไม่ได้ ส่วนข้ออื่นมีกรรม เช่น `The thief was caught.`",
+        "choiceNotes": [
+          "ผิด — มีกรรม the thief",
+          "ผิด — มีกรรม the room",
+          "ถูก — arrive ไม่มีกรรม",
+          "ผิด — มีกรรม this poem"
+        ],
+        "tip": "ไม่มีกรรม = ไม่มี passive"
+      },
+      {
+        "id": "q21",
+        "prompt": "`The fire was happened at midnight.` ส่วนใด**ผิด**",
+        "choices": [
+          "`The fire`",
+          "`was happened`",
+          "`at`",
+          "`midnight`"
+        ],
+        "answer": 2,
+        "explanation": "`happen` (เกิดขึ้น) เป็น**กริยาที่ไม่ต้องมีกรรม** จึงใช้ในรูปถูกกระทำ (was + กริยาช่อง 3) ไม่ได้\nที่ถูก: `The fire happened at midnight.`",
+        "choiceNotes": [
+          "ผิด — ประธานถูกต้อง",
+          "ถูก — happen เป็น passive ไม่ได้",
+          "ผิด — at + เวลาเจาะจง ถูกต้อง",
+          "ผิด — คำนามบอกเวลาถูกต้อง"
+        ],
+        "tip": "was happened / was occurred = ผิดเสมอ"
+      },
+      {
+        "id": "q22",
+        "prompt": "`Most students consider this course useful.` คำว่า `useful` ทำหน้าที่อะไร",
+        "choices": [
+          "กรรม (O)",
+          "ส่วนขยาย (M)",
+          "ส่วนเติมเต็มของประธาน (แบบ S + V + C)",
+          "ส่วนเติมเต็มของกรรม (แบบ S + V + O + C)"
+        ],
+        "answer": 4,
+        "explanation": "`consider` (ถือว่า) มีกรรมคือ `this course`\nแล้ว `useful` บอกว่าคอร์สนี้**เป็นอย่างไร** ทดสอบ course = useful ✓ จึงเป็น**ส่วนเติมเต็มของกรรม**",
+        "choiceNotes": [
+          "ผิด — กรรมคือ this course",
+          "ผิด — ตัดออกแล้วความหมายหลักหาย",
+          "ผิด — useful ไม่ได้บอกสภาพของ students",
+          "ถูก — บอกสภาพของกรรม"
+        ],
+        "tip": "consider/find/keep + กรรม + adj"
+      },
+      {
+        "id": "q23",
+        "prompt": "`During the holidays, the small town becomes very busy.` หลังตัดส่วนขยายออกแล้ว เป็นรูปประโยคแบบใด",
+        "choices": [
+          "S + V + C",
+          "S + V + O",
+          "S + V",
+          "S + V + O + C"
+        ],
+        "answer": 1,
+        "explanation": "ตัด `During the holidays` ออก → `the small town becomes very busy`\n`becomes` เป็นกริยาเชื่อม และ town = busy ✓ → `very busy` คือ**ส่วนเติมเต็ม** → แบบ **S + V + C**",
+        "choiceNotes": [
+          "ถูก — become + คุณศัพท์",
+          "ผิด — busy เป็นคุณศัพท์บอกสภาพเมือง ไม่ใช่กรรม",
+          "ผิด — ตัด very busy ออกไม่ได้",
+          "ผิด — มีก้อนเดียวหลังกริยา"
+        ],
+        "tip": "become + adj = S + V + C"
+      },
+      {
+        "id": "q24",
+        "prompt": "She speaks _____.",
+        "choices": [
+          "very well English",
+          "well very English",
+          "English well very",
+          "English very well"
+        ],
+        "answer": 4,
+        "explanation": "`speak` ในที่นี้มีกรรม `English` → **กรรมต้องอยู่ติดกริยา** ห้ามมีส่วนขยายคั่น\nส่วนขยาย `very well` จึงไปอยู่หลังกรรม → `She speaks English very well.`",
+        "choiceNotes": [
+          "ผิด — ส่วนขยายคั่นระหว่างกริยากับกรรม",
+          "ผิด — ลำดับ very well สลับกัน และคั่นกรรม",
+          "ผิด — very ต้องอยู่หน้า well",
+          "ถูก — กริยา + กรรม + ส่วนขยาย"
+        ],
+        "tip": "V + O ติดกัน แล้วค่อยตามด้วย M"
+      },
+      {
+        "id": "q25",
+        "prompt": "The manager seemed _____ about the sales results.",
+        "choices": [
+          "worry",
+          "worriedly",
+          "worried",
+          "worries"
+        ],
+        "answer": 3,
+        "explanation": "`seem` (ดูเหมือน) เป็น**กริยาเชื่อม** ต้องตามด้วย**คุณศัพท์**ที่บอกสภาพของผู้จัดการ\n`worried` (กังวล) เป็นคุณศัพท์ → `The manager seemed worried.` (manager = worried ✓)",
+        "choiceNotes": [
+          "ผิด — worry เป็นกริยา/คำนาม",
+          "ผิด — คำวิเศษณ์ใช้หลังกริยาเชื่อมไม่ได้",
+          "ถูก — คุณศัพท์หลัง seem",
+          "ผิด — เป็นกริยาเติม s หรือคำนามพหูพจน์"
+        ],
+        "tip": "seem + adj"
+      },
+      {
+        "id": "q26",
+        "prompt": "กริยาข้อใด**ต้องมีกรรมเสมอ**",
+        "choices": [
+          "`sleep`",
+          "`arrive`",
+          "`happen`",
+          "`enjoy`"
+        ],
+        "answer": 4,
+        "explanation": "`enjoy` (สนุกกับ) ต้องบอกว่าสนุกกับอะไร เช่น `I enjoyed the trip.` พูดว่า `I enjoyed.` เฉยๆ ไม่ได้\n`sleep`, `arrive`, `happen` เป็นกริยาที่ไม่ต้องมีกรรม",
+        "choiceNotes": [
+          "ผิด — sleep จบประโยคได้",
+          "ผิด — arrive ไม่รับกรรม",
+          "ผิด — happen ไม่รับกรรม",
+          "ถูก — enjoy ต้องมีกรรม"
+        ],
+        "tip": "enjoy ต้องมีกรรมเสมอ (enjoy it / enjoy the party)"
+      },
+      {
+        "id": "q27",
+        "prompt": "`The children grew quickly.` กับ `The farmers grow vegetables.` ข้อใดถูกต้อง",
+        "choices": [
+          "`grow` ในประโยคแรกไม่มีกรรม ประโยคที่สองมีกรรม ถูกทั้งคู่",
+          "`grow` ต้องมีกรรมเสมอ ประโยคแรกจึงผิด",
+          "`grow` ไม่มีกรรมเสมอ ประโยคที่สองจึงผิด",
+          "ทั้งสองประโยคเป็นแบบ S + V + C"
+        ],
+        "answer": 1,
+        "explanation": "กริยาบางตัว**เป็นได้ทั้งสองแบบ** `grow` แปลว่า \"โต\" (ไม่มีกรรม: เด็กโตเร็ว) หรือ \"ปลูก\" (มีกรรม: ปลูกผัก)\nประโยคแรกเป็น S + V (quickly เป็นส่วนขยาย) ประโยคที่สองเป็น S + V + O",
+        "choiceNotes": [
+          "ถูก — grow เป็นได้ทั้ง [I] และ [T]",
+          "ผิด — grow ไม่มีกรรมได้",
+          "ผิด — grow มีกรรมได้",
+          "ผิด — quickly เป็นคำวิเศษณ์ และ vegetables เป็นกรรม"
+        ],
+        "tip": "กริยาตัวเดียวอาจเป็นได้ทั้ง [I] และ [T]"
+      },
+      {
+        "id": "q28",
+        "prompt": "Regular exercise keeps your heart _____.",
+        "choices": [
+          "healthily",
+          "health",
+          "healthy",
+          "healthiness"
+        ],
+        "answer": 3,
+        "explanation": "`keep` + กรรม + คำบอกสภาพ = \"ทำให้ (กรรม) คงอยู่ในสภาพ…\" → แบบ **S + V + O + C**\nช่องว่างบอกสภาพของหัวใจ (heart = healthy ✓) จึงต้องเป็น**คุณศัพท์** `healthy`",
+        "choiceNotes": [
+          "ผิด — คำวิเศษณ์ บอกสภาพของกรรมไม่ได้",
+          "ผิด — คำนาม heart ≠ health",
+          "ถูก — คุณศัพท์บอกสภาพของกรรม",
+          "ผิด — คำนาม heart ≠ healthiness"
+        ],
+        "tip": "keep + O + adj"
+      },
+      {
+        "id": "q29",
+        "prompt": "ประโยคใดถูกไวยากรณ์",
+        "choices": [
+          "`The baby is sleeping peacefully.`",
+          "`This medicine tastes badly.`",
+          "`The room looks nicely.`",
+          "`She gave to her sister a dress.`"
+        ],
+        "answer": 1,
+        "explanation": "`sleep` ไม่มีกรรม (S + V) คำที่ตามหลังจึงเป็นส่วนขยาย ใช้วิเศษณ์ `peacefully` ได้ถูกต้อง\n`taste` และ `look` ในข้อ 2–3 เป็นกริยาเชื่อม ต้องใช้คุณศัพท์ `bad`, `nice` ส่วนข้อ 4 ต้องเป็น `gave her sister a dress`",
+        "choiceNotes": [
+          "ถูก — S + V + วิเศษณ์บอกอย่างไร",
+          "ผิด — tastes ต้องตามด้วย adj: tastes bad",
+          "ผิด — looks ต้องตามด้วย adj: looks nice",
+          "ผิด — คนมาก่อนไม่ต้องมี to"
+        ],
+        "tip": "กริยาเชื่อม → adj / กริยาการกระทำ → adv"
+      },
+      {
+        "id": "q30",
+        "prompt": "`The committee named the new building Green Hall.` เป็นรูปประโยคแบบใด",
+        "choices": [
+          "S + V + O + O",
+          "S + V + O",
+          "S + V + C",
+          "S + V + O + C"
+        ],
+        "answer": 4,
+        "explanation": "หลัง `named` (ตั้งชื่อ) มี 2 ก้อน: `the new building` และ `Green Hall`\nทดสอบ building = Green Hall ✓ (ตึกนั้นคือ Green Hall) → ก้อนที่สองเป็น**ส่วนเติมเต็มของกรรม** → **S + V + O + C**",
+        "choiceNotes": [
+          "ผิด — กรรม 2 ตัวต้องเป็นคนละสิ่งกัน แต่ที่นี่เป็นสิ่งเดียวกัน",
+          "ผิด — ยังมี Green Hall ตามหลังกรรม",
+          "ผิด — the new building ไม่ใช่ตัวคณะกรรมการ",
+          "ถูก — O = C"
+        ],
+        "tip": "name/call + O + ชื่อ = แบบที่ 5"
+      }
+    ]
+  }
+}

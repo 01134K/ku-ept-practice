@@ -35,6 +35,15 @@
   --bad-soft: #fbe7e4;
   --warn: #8a5a00;
   --warn-soft: #fdf3dc;
+
+  /* สีแผนภาพประโยคในบทเรียน */
+  --role-blue: #1f5fbf;
+  --role-red: #c0392b;
+  --role-purple: #7b3fb5;
+  --role-teal: #0f7f7a;
+  --role-amber: #9a6100;
+  --role-pink: #b8327a;
+  --role-gray: #5f6b62;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -65,6 +74,14 @@
     --bad-soft: #3a1f1c;
     --warn: #f0b94f;
     --warn-soft: #362b14;
+
+    --role-blue: #7fb0ff;
+    --role-red: #ff8a7a;
+    --role-purple: #c39bff;
+    --role-teal: #5fd6cf;
+    --role-amber: #f0b94f;
+    --role-pink: #ff8cc6;
+    --role-gray: #9aa69c;
   }
 }
 

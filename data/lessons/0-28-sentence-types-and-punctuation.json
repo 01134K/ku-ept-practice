@@ -1,0 +1,1889 @@
+{
+  "id": "0-28",
+  "part": "0",
+  "unit": "ประโยคยาว",
+  "order": 28,
+  "title": "ประโยค 3 แบบ และเครื่องหมายวรรคตอน",
+  "titleEn": "Sentence Types and Punctuation",
+  "summary": "ความเดียว ความรวม ความซ้อน ใช้ comma กับ FANBOYS, semicolon และเลี่ยง comma splice",
+  "minutes": 30,
+  "goals": [
+    "บอกได้ว่าประโยคเป็นความเดียว ความรวม หรือความซ้อน โดยนับและดูชนิดของอนุประโยค",
+    "ใช้ FANBOYS ได้ถูกความหมาย และรู้ว่าเมื่อไรต้องใส่ comma หน้าคำเชื่อม",
+    "ใช้ semicolon เชื่อมอนุประโยคอิสระ 2 ตัวได้ถูกต้อง",
+    "หาและแก้ run-on, comma splice และประโยคไม่สมบูรณ์ได้ 4 วิธี",
+    "ใส่ comma หลังวลีหรืออนุประโยคที่นำหน้าประโยค และไม่ใส่ comma ระหว่างประธานกับกริยา"
+  ],
+  "sections": [
+    {
+      "id": "why-punctuation",
+      "title": "ทำไมภาษาอังกฤษต้องมีจุดและจุลภาค",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยเขียนว่า \"ฉันเหนื่อย ฉันเลยไปนอน\" ใช้แค่เว้นวรรคก็อ่านรู้เรื่อง แต่ถ้าเขียนภาษาอังกฤษแบบเดียวกัน จะผิดทันที"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "\"ฉันเหนื่อย ฉันไปนอน\"\nเว้นวรรคแบ่งความได้ ไม่มีใครว่าผิด"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "❌ `I was tired I went to bed.`\n✅ `I was tired, so I went to bed.`\n✅ `I was tired. I went to bed.`"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "ภาษาอังกฤษไม่ใช้การเว้นวรรคแบ่งประโยค แต่ใช้**เครื่องหมายวรรคตอน (punctuation)** คือเครื่องหมายเล็กๆ ที่บอกว่าความจบตรงไหน หรือแค่พักตรงไหน"
+        },
+        {
+          "type": "table",
+          "head": [
+            "เครื่องหมาย",
+            "ชื่อ",
+            "ชื่อไทย",
+            "ใช้ทำอะไร (ในบทนี้)"
+          ],
+          "rows": [
+            [
+              "`.`",
+              "period (full stop)",
+              "มหัพภาค / จุด",
+              "จบประโยค"
+            ],
+            [
+              "`,`",
+              "comma",
+              "จุลภาค",
+              "พักสั้นๆ ภายในประโยค"
+            ],
+            [
+              "`;`",
+              "semicolon",
+              "อัฒภาค",
+              "เชื่อมอนุประโยคอิสระ 2 ตัวที่เกี่ยวข้องกัน"
+            ],
+            [
+              "`?`",
+              "question mark",
+              "ปรัศนี",
+              "จบประโยคคำถาม"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "ทบทวนบท 0-27: **อนุประโยคอิสระ** ยืนเองได้ ส่วน**อนุประโยคที่ต้องพึ่ง** มีคำเชื่อมนำ (because, when, if…) ต้องเกาะตัวหลัก บทนี้เราจะเอาอนุประโยคมาประกอบเป็นประโยค 3 แบบ"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ประโยคแบ่งเป็น 3 แบบตาม**ชนิดและจำนวนอนุประโยค**:\n**ความเดียว** = อิสระ 1 ตัว\n**ความรวม** = อิสระ + อิสระ\n**ความซ้อน** = อิสระ + พึ่ง\nแต่ละแบบมีกฎเครื่องหมายของตัวเอง",
+          "title": "แผนที่ของบทนี้"
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "ทำไม `I was tired I went to bed.` จึงผิด",
+          "choices": [
+            "เพราะ tired ต้องเป็น tiredly",
+            "เพราะอนุประโยคอิสระ 2 ตัวชนกันโดยไม่มีเครื่องหมายหรือคำเชื่อม",
+            "เพราะ went ต้องเป็น go",
+            "เพราะประโยคยาวเกินไป"
+          ],
+          "answer": 2,
+          "explanation": "ข้อความนี้มีกริยาแท้ 2 ตัว (was, went) = อนุประโยคอิสระ 2 ตัว\nภาษาอังกฤษไม่ใช้การเว้นวรรคแบ่งความแบบภาษาไทย จึงต้องมี**จุด** **คำเชื่อม** หรือ**เครื่องหมาย**มาคั่น เช่น `I was tired, so I went to bed.`",
+          "choiceNotes": [
+            "ผิด — tired เป็นคุณศัพท์ตามหลัง was ถูกแล้ว",
+            "ถูก — 2 อนุประโยคอิสระไม่มีอะไรคั่น",
+            "ผิด — went เป็นอดีตถูกแล้ว",
+            "ผิด — ความยาวไม่ใช่ปัญหา"
+          ],
+          "tip": "นับกริยาแท้ก่อน ถ้ามี 2 ต้องมีตัวคั่น"
+        }
+      ]
+    },
+    {
+      "id": "simple-sentence",
+      "title": "ประโยคความเดียว (Simple sentence)",
+      "blocks": [
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Simple sentence",
+              "th": "ประโยคความเดียว",
+              "meaning": "ประโยคที่มี**อนุประโยคอิสระเพียง 1 ตัว** (กริยาแท้ 1 ชุด) จะมีวลีขยายยาวแค่ไหนก็ได้",
+              "example": "`My cat sleeps.`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "My cat",
+              "role": "S"
+            },
+            {
+              "text": "sleeps",
+              "role": "V"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "แมวของฉันนอน"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Every morning",
+              "role": "M",
+              "label": "วลี"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "my neighbor's old cat",
+              "role": "S",
+              "label": "นามวลี"
+            },
+            {
+              "text": "sleeps",
+              "role": "V"
+            },
+            {
+              "text": "in the sun",
+              "role": "M",
+              "label": "วลีบุพบท"
+            },
+            {
+              "text": "near our door",
+              "role": "M",
+              "label": "วลีบุพบท"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ทุกเช้า แมวแก่ของเพื่อนบ้านนอนอาบแดดใกล้ประตูบ้านเรา",
+          "note": "ยาวขึ้นมาก แต่มีกริยาแท้ชุดเดียว (sleeps) → ยังเป็นประโยคความเดียว"
+        },
+        {
+          "type": "p",
+          "text": "ประโยคความเดียวอาจมี**ประธาน 2 ตัว**หรือ**กริยา 2 ตัว**ที่ใช้ประธานร่วมกัน ต่อด้วย and/or ได้ ยังนับเป็นความเดียว เพราะมีประธานชุดเดียวกับกริยาชุดเดียวกัน"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Tom and Amy** study in the library.",
+              "th": "ทอมกับเอมี่อ่านหนังสือในห้องสมุด",
+              "note": "ประธาน 2 คน กริยาชุดเดียว"
+            },
+            {
+              "en": "She **cooked dinner and washed the dishes**.",
+              "th": "เธอทำอาหารเย็นและล้างจาน",
+              "note": "กริยา 2 ตัวใช้ประธาน she ร่วมกัน"
+            },
+            {
+              "en": "Students in this program must complete two projects.",
+              "th": "นักศึกษาในหลักสูตรนี้ต้องทำโปรเจกต์ 2 ชิ้น"
+            },
+            {
+              "en": "Without enough sleep, people make more mistakes.",
+              "th": "ถ้านอนไม่พอ คนเราจะทำผิดพลาดมากขึ้น"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "ยาวไม่ได้แปลว่าเป็นความรวมหรือความซ้อน ให้**นับอนุประโยค** (นับกริยาแท้) เท่านั้น",
+          "title": "อย่าตัดสินจากความยาว"
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "ประโยค `The students in my class enjoy reading novels in English.` เป็นประโยคแบบใด",
+          "choices": [
+            "ความเดียว",
+            "ความรวม",
+            "ความซ้อน"
+          ],
+          "answer": 1,
+          "explanation": "หากริยาแท้: `enjoy` เท่านั้น ส่วน `reading` เป็นกริยาไม่แท้ (วลี -ing เป็นกรรม) และ `in my class`, `in English` เป็นวลีบุพบท\nกริยาแท้ 1 ชุด = อนุประโยคอิสระ 1 ตัว = **ประโยคความเดียว**",
+          "choiceNotes": [
+            "ถูก — มีกริยาแท้ชุดเดียว enjoy",
+            "ผิด — ไม่มีอนุประโยคอิสระตัวที่ 2",
+            "ผิด — ไม่มีอนุประโยคพึ่ง"
+          ],
+          "tip": "V-ing ที่อยู่ลำพังไม่นับเป็นกริยาแท้"
+        }
+      ]
+    },
+    {
+      "id": "compound-sentence",
+      "title": "ประโยคความรวม (Compound sentence)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยพูดว่า \"ฉันชอบชา **แต่**พี่ชอบกาแฟ\" ทั้งสองฝั่งพูดแยกกันได้ครบความทั้งคู่ ภาษาอังกฤษเรียกประโยคแบบนี้ว่า**ความรวม**"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Compound sentence",
+              "th": "ประโยคความรวม",
+              "meaning": "ประโยคที่มี**อนุประโยคอิสระ 2 ตัวขึ้นไป**ที่สำคัญเท่ากัน ต่อกันด้วย comma + คำเชื่อมแบบเท่ากัน (and, but, so…) หรือด้วย semicolon",
+              "example": "`I like tea, but my brother likes coffee.`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "like",
+              "role": "V"
+            },
+            {
+              "text": "tea",
+              "role": "O"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "but",
+              "role": "x",
+              "label": "คำเชื่อม"
+            },
+            {
+              "text": "my brother",
+              "role": "S"
+            },
+            {
+              "text": "likes",
+              "role": "V"
+            },
+            {
+              "text": "coffee",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ฉันชอบชา แต่พี่ชายชอบกาแฟ",
+          "note": "ฝั่งซ้ายและขวายืนเป็นประโยคเองได้ทั้งคู่"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**อนุประโยคอิสระ `,` + คำเชื่อม + อนุประโยคอิสระ**\n`It was late, so we took a taxi.`",
+          "title": "สูตรความรวม"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The test was hard, but I passed.",
+              "th": "ข้อสอบยาก แต่ฉันสอบผ่าน"
+            },
+            {
+              "en": "My phone died, so I couldn't call you.",
+              "th": "โทรศัพท์แบตหมด ฉันเลยโทรหาเธอไม่ได้"
+            },
+            {
+              "en": "You can pay by card, or you can pay in cash.",
+              "th": "คุณจ่ายด้วยบัตรก็ได้ หรือจะจ่ายเงินสดก็ได้"
+            },
+            {
+              "en": "Lisa studied biology, and her sister studied art.",
+              "th": "ลิซ่าเรียนชีววิทยา ส่วนน้องสาวเรียนศิลปะ"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "**วิธีเช็กว่าเป็นความรวม**: เอานิ้วปิดคำเชื่อม แล้วอ่านแต่ละฝั่ง ถ้า**ทั้งสองฝั่ง**มีประธาน + กริยาแท้ และยืนเองได้ = ความรวม"
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "ข้อใดเป็น**ประโยคความรวม**",
+          "choices": [
+            "`She sings and dances well.`",
+            "`She sings well, and her brother plays the guitar.`",
+            "`She sings well because she practices.`",
+            "`Singing is her hobby.`"
+          ],
+          "answer": 2,
+          "explanation": "ประโยคความรวมต้องมีอนุประโยค**อิสระ 2 ตัว**\nข้อ 2: `She sings well` + `her brother plays the guitar` ทั้งสองฝั่งมี S + V ยืนเองได้ ต่อด้วย `, and`\nข้อ 1 กริยา 2 ตัวใช้ประธานร่วม (ความเดียว) ข้อ 3 มี because (ความซ้อน) ข้อ 4 มีกริยาแท้ตัวเดียว",
+          "choiceNotes": [
+            "ผิด — sings, dances ใช้ประธานร่วม = ความเดียว",
+            "ถูก — อิสระ 2 ตัว + , and",
+            "ผิด — because ทำให้ฝั่งหลังต้องพึ่ง = ความซ้อน",
+            "ผิด — กริยาแท้ is ตัวเดียว = ความเดียว"
+          ],
+          "tip": "ปิดคำเชื่อม แล้วดูว่า 2 ฝั่งยืนเองได้ไหม"
+        }
+      ]
+    },
+    {
+      "id": "fanboys",
+      "title": "FANBOYS: คำเชื่อมเท่ากัน 7 คำ กับ comma",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "คำเชื่อมที่ใช้ในประโยคความรวมมี 7 คำ จำง่ายๆ ด้วยตัวอักษรแรกที่สะกดได้ว่า **FANBOYS**"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Coordinating conjunction",
+              "th": "คำเชื่อมแบบเท่ากัน",
+              "meaning": "คำเชื่อมที่ต่อสองส่วนที่ \"มีน้ำหนักเท่ากัน\" ไม่ทำให้ฝั่งไหนต้องพึ่งอีกฝั่ง มีแค่ 7 คำ (FANBOYS)",
+              "example": "`and`, `but`, `so`"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "ตัวอักษร",
+            "คำ",
+            "ความหมาย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "F",
+              "`for`",
+              "เพราะ (ภาษาทางการ)",
+              "`She was happy, for she had passed.`"
+            ],
+            [
+              "A",
+              "`and`",
+              "และ (เพิ่มข้อมูล)",
+              "`I cooked, and he cleaned.`"
+            ],
+            [
+              "N",
+              "`nor`",
+              "และก็ไม่ (ปฏิเสธต่อ)",
+              "`He doesn't eat meat, nor does he eat fish.`"
+            ],
+            [
+              "B",
+              "`but`",
+              "แต่ (ขัดแย้ง)",
+              "`It was cheap, but it broke quickly.`"
+            ],
+            [
+              "O",
+              "`or`",
+              "หรือ (ทางเลือก)",
+              "`Hurry up, or we'll be late.`"
+            ],
+            [
+              "Y",
+              "`yet`",
+              "แต่ถึงอย่างนั้น (ขัดแย้ง)",
+              "`He is rich, yet he is not happy.`"
+            ],
+            [
+              "S",
+              "`so`",
+              "ดังนั้น (ผล)",
+              "`It rained, so we stayed home.`"
+            ]
+          ],
+          "caption": "FANBOYS = for, and, nor, but, or, yet, so"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "`nor` ต้องสลับกริยาช่วยมาไว้หน้าประธาน เหมือนประโยคคำถาม (บท 0-26): `nor **does he** eat fish` ไม่ใช่ `nor he eats fish` ส่วน `for` ที่แปลว่า \"เพราะ\" เป็นภาษาเขียนทางการ ในชีวิตประจำวันใช้ because มากกว่า"
+        },
+        {
+          "type": "p",
+          "text": "**กฎ comma กับ FANBOYS**: ใส่ comma หน้าคำเชื่อม**เมื่อเชื่อมอนุประโยคอิสระ 2 ตัว** แต่ถ้าเชื่อมแค่คำหรือวลี (เช่น กริยา 2 ตัวที่ใช้ประธานร่วมกัน) **ไม่ต้อง**ใส่ comma"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "went",
+              "role": "V"
+            },
+            {
+              "text": "to the shop",
+              "role": "M"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "and",
+              "role": "x",
+              "label": "คำเชื่อม"
+            },
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "bought",
+              "role": "V"
+            },
+            {
+              "text": "some milk",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ฉันไปร้าน และฉันซื้อนมมา",
+          "note": "ฝั่งขวามีประธาน I ของตัวเอง → อนุประโยคอิสระ → ใส่ comma"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "went",
+              "role": "V"
+            },
+            {
+              "text": "to the shop",
+              "role": "M"
+            },
+            {
+              "text": "and",
+              "role": "x",
+              "label": "คำเชื่อม"
+            },
+            {
+              "text": "bought",
+              "role": "V"
+            },
+            {
+              "text": "some milk",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ฉันไปร้านแล้วซื้อนมมา",
+          "note": "ฝั่งขวาไม่มีประธาน (ใช้ I ร่วม) → ไม่ใช่อนุประโยค → ไม่ใส่ comma"
+        },
+        {
+          "type": "table",
+          "head": [
+            "เชื่อมอะไร",
+            "comma หน้าคำเชื่อม",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "อนุประโยคอิสระ + อนุประโยคอิสระ",
+              "ใส่",
+              "`She was tired, but she kept working.`"
+            ],
+            [
+              "กริยา 2 ตัว ประธานร่วม",
+              "ไม่ใส่",
+              "`She was tired but kept working.`"
+            ],
+            [
+              "คำนาม 2 คำ",
+              "ไม่ใส่",
+              "`I like apples and oranges.`"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "คนไทยมักใส่ comma ทุกที่ที่หยุดหายใจ แต่ภาษาอังกฤษมีกฎชัดเจน: comma หน้า FANBOYS ใช้เมื่อ**ทั้งสองฝั่งเป็นอนุประโยคอิสระ**เท่านั้น"
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "ข้อใดใช้ comma **ถูกต้อง**",
+          "choices": [
+            "`I like apples, and oranges.`",
+            "`We missed the bus, so we walked to school.`",
+            "`He opened the box, and took out a pen.`",
+            "`She is smart, and kind.`"
+          ],
+          "answer": 2,
+          "explanation": "ใส่ comma หน้า FANBOYS ก็ต่อเมื่อ**ทั้งสองฝั่งเป็นอนุประโยคอิสระ**\nข้อ 2: `We missed the bus` + `we walked to school` มีประธานและกริยาแท้ทั้งสองฝั่ง → ใส่ comma ถูก\nข้ออื่นฝั่งหลังเป็นแค่คำหรือวลี ไม่มีประธานของตัวเอง จึงไม่ต้องใส่ comma",
+          "choiceNotes": [
+            "ผิด — เชื่อมคำนาม 2 คำ ไม่ต้องใส่ comma",
+            "ถูก — อิสระ 2 ตัว ใส่ comma หน้า so",
+            "ผิด — took ใช้ประธาน He ร่วม ไม่ต้องใส่ comma",
+            "ผิด — เชื่อมคุณศัพท์ 2 คำ ไม่ต้องใส่ comma"
+          ],
+          "tip": "ฝั่งหลังมีประธานของตัวเองไหม → มี จึงใส่ comma"
+        }
+      ]
+    },
+    {
+      "id": "semicolon",
+      "title": "Semicolon (;): เชื่อมสองประโยคโดยไม่ต้องมีคำเชื่อม",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ถ้าอนุประโยคอิสระ 2 ตัวมีความหมายเกี่ยวกันมาก แต่เราไม่อยากใช้ and/but/so และไม่อยากตัดเป็นสองประโยค ให้ใช้ **semicolon**"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Semicolon",
+              "th": "อัฒภาค (;)",
+              "meaning": "เครื่องหมายที่ \"หนักกว่า comma แต่เบากว่าจุด\" ใช้เชื่อมอนุประโยคอิสระ 2 ตัวที่ความหมายเกี่ยวกัน โดยไม่ต้องมีคำเชื่อม",
+              "example": "`My sister loves cats; she has three.`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "My sister",
+              "role": "S"
+            },
+            {
+              "text": "loves",
+              "role": "V"
+            },
+            {
+              "text": "cats",
+              "role": "O"
+            },
+            {
+              "text": ";"
+            },
+            {
+              "text": "she",
+              "role": "S"
+            },
+            {
+              "text": "has",
+              "role": "V"
+            },
+            {
+              "text": "three of them",
+              "role": "O"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "พี่สาวฉันรักแมว เธอเลี้ยงไว้ 3 ตัว",
+          "note": "ทั้งสองฝั่งเป็นอนุประโยคอิสระ ความหมายต่อเนื่องกัน"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "**อนุประโยคอิสระ `;` อนุประโยคอิสระ**\nคำหลัง semicolon **ขึ้นต้นด้วยตัวเล็ก** (เว้นแต่เป็นชื่อเฉพาะหรือ I)",
+          "title": "สูตร semicolon"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The library was full; we studied in a café.",
+              "th": "ห้องสมุดเต็ม เราเลยไปอ่านหนังสือที่ร้านกาแฟ"
+            },
+            {
+              "en": "Some students like mornings; others prefer to study at night.",
+              "th": "นักศึกษาบางคนชอบตอนเช้า บางคนชอบอ่านตอนกลางคืน"
+            },
+            {
+              "en": "I have a test tomorrow; I can't go out tonight.",
+              "th": "พรุ่งนี้ฉันมีสอบ คืนนี้ออกไปไหนไม่ได้"
+            },
+            {
+              "en": "The experiment failed; the temperature was too high.",
+              "th": "การทดลองล้มเหลว อุณหภูมิสูงเกินไป"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "semicolon ใช้ได้**เฉพาะ**ระหว่างอนุประโยคอิสระ 2 ตัวเท่านั้น\n❌ `Although it rained; we played football.` (ฝั่งแรกเป็นอนุประโยคพึ่ง)\n✅ `Although it rained, we played football.`\n❌ `I bought; apples and oranges.` (ฝั่งหลังไม่ใช่อนุประโยค)",
+          "title": "ใช้ผิดบ่อย"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "เราจะเห็น semicolon คู่กับคำอย่าง `however` `therefore` บ่อยๆ เช่น `It was late; however, we kept working.` ซึ่งจะเรียนในบท 0-29"
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "ข้อใดใช้ semicolon **ถูกต้อง**",
+          "choices": [
+            "`Because I was busy; I didn't call you.`",
+            "`The shop was closed; we went home.`",
+            "`She bought; a new phone.`",
+            "`The man; who lives here is a doctor.`"
+          ],
+          "answer": 2,
+          "explanation": "semicolon ต้องอยู่ระหว่าง**อนุประโยคอิสระ 2 ตัว**\nข้อ 2: `The shop was closed` และ `we went home` ยืนเองได้ทั้งคู่ และความหมายต่อเนื่องกัน → ถูก\nข้อ 1 ฝั่งแรกมี because (พึ่ง) ข้อ 3 และ 4 ฝั่งใดฝั่งหนึ่งไม่ใช่อนุประโยคเลย",
+          "choiceNotes": [
+            "ผิด — ฝั่งแรกเป็นอนุประโยคพึ่ง ต้องใช้ comma",
+            "ถูก — อิสระ ; อิสระ",
+            "ผิด — a new phone เป็นแค่นามวลี (กรรม)",
+            "ผิด — ตัดประธานออกจากกริยา is"
+          ],
+          "tip": "ปิด ; แล้วดูว่าทั้งสองฝั่งยืนเองได้ไหม"
+        }
+      ]
+    },
+    {
+      "id": "complex-sentence",
+      "title": "ประโยคความซ้อน (Complex sentence)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทย \"**ถ้า**ฝนตก เราจะอยู่บ้าน\" ส่วน \"ถ้าฝนตก\" พูดเดี่ยวๆ ไม่จบ ต้องพึ่งอีกฝั่ง ประโยคแบบนี้ภาษาอังกฤษเรียกว่า**ความซ้อน**"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Complex sentence",
+              "th": "ประโยคความซ้อน",
+              "meaning": "ประโยคที่มี**อนุประโยคอิสระ 1 ตัว + อนุประโยคพึ่งอย่างน้อย 1 ตัว** (ฝั่งที่มี because, when, if, although, who, that… นำ)",
+              "example": "`If it rains, we will stay home.`"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**กฎ comma ของความซ้อน** ขึ้นกับว่าอนุประโยคพึ่งอยู่หน้าหรือหลัง"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "If it rains",
+              "role": "M",
+              "label": "อนุประโยคพึ่ง (อยู่หน้า)"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "we",
+              "role": "S"
+            },
+            {
+              "text": "will stay",
+              "role": "V"
+            },
+            {
+              "text": "home",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ถ้าฝนตก เราจะอยู่บ้าน",
+          "note": "อนุประโยคพึ่งขึ้นก่อน → ใส่ comma คั่น"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "We",
+              "role": "S"
+            },
+            {
+              "text": "will stay",
+              "role": "V"
+            },
+            {
+              "text": "home",
+              "role": "M"
+            },
+            {
+              "text": "if it rains",
+              "role": "M",
+              "label": "อนุประโยคพึ่ง (อยู่หลัง)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เราจะอยู่บ้านถ้าฝนตก",
+          "note": "อนุประโยคพึ่งตามหลัง → ปกติไม่ต้องใส่ comma"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ตำแหน่งอนุประโยคพึ่ง",
+            "comma",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "อยู่**หน้า**",
+              "ใส่ comma หลังอนุประโยคพึ่ง",
+              "`When I arrived, the class had started.`"
+            ],
+            [
+              "อยู่**หลัง**",
+              "ปกติไม่ใส่",
+              "`The class had started when I arrived.`"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Although the room was small, it was very comfortable.",
+              "th": "แม้ห้องจะเล็ก แต่ก็สบายมาก"
+            },
+            {
+              "en": "I stayed up late because I had an exam.",
+              "th": "ฉันนอนดึกเพราะมีสอบ"
+            },
+            {
+              "en": "After she graduated, she moved to Chiang Mai.",
+              "th": "หลังเรียนจบ เธอย้ายไปเชียงใหม่"
+            },
+            {
+              "en": "The professor who teaches this course is very kind.",
+              "th": "อาจารย์ที่สอนวิชานี้ใจดีมาก",
+              "note": "อนุประโยคพึ่ง who แทรกกลาง ก็ยังเป็นความซ้อน"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "ภาษาไทยพูดว่า \"**แม้ว่า**ห้องจะเล็ก **แต่**ก็สบาย\" ใช้คำเชื่อมคู่ แต่ภาษาอังกฤษใช้**คำเชื่อมตัวเดียว**พอ\n❌ `Although the room was small, but it was comfortable.`\n✅ `Although the room was small, it was comfortable.`",
+          "title": "คำเชื่อมซ้ำ"
+        },
+        {
+          "type": "table",
+          "head": [
+            "แบบ",
+            "ส่วนประกอบ",
+            "เครื่องหมาย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "ความเดียว",
+              "อิสระ 1",
+              "จุดท้าย",
+              "`I stayed home.`"
+            ],
+            [
+              "ความรวม",
+              "อิสระ + อิสระ",
+              "`, FANBOYS` หรือ `;`",
+              "`It rained, so I stayed home.`"
+            ],
+            [
+              "ความซ้อน",
+              "อิสระ + พึ่ง",
+              "พึ่งอยู่หน้า → `,`",
+              "`Because it rained, I stayed home.`"
+            ]
+          ],
+          "caption": "สรุปประโยค 3 แบบ"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ถ้าประโยคมีทั้ง 2 แบบรวมกัน (อิสระ 2 ตัว + พึ่งอย่างน้อย 1 ตัว) เรียกว่า **ความรวมซ้อน (compound-complex)** เช่น `When it rained, I stayed home, but my brother went out.` ใช้กฎ comma ทั้งสองชุดตามปกติ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "ข้อใดใส่ comma **ถูกต้อง**",
+          "choices": [
+            "`I will call you, when I get home.`",
+            "`When I get home I will call you, .`",
+            "`When I get home, I will call you.`",
+            "`When, I get home I will call you.`"
+          ],
+          "answer": 3,
+          "explanation": "อนุประโยคพึ่ง `When I get home` อยู่**หน้า** → ใส่ comma หลังอนุประโยคพึ่งก่อนเริ่มตัวหลัก\nข้อ 1 อนุประโยคพึ่งอยู่หลัง ปกติไม่ต้องใส่ comma ข้อ 2 และ 4 วาง comma ผิดตำแหน่ง",
+          "choiceNotes": [
+            "ผิด — พึ่งอยู่หลัง ปกติไม่ใส่ comma",
+            "ผิด — comma อยู่ผิดที่ ท้ายประโยค",
+            "ถูก — พึ่งอยู่หน้า ใส่ comma คั่นก่อนตัวหลัก",
+            "ผิด — comma แยก when ออกจากอนุประโยคของมัน"
+          ],
+          "tip": "พึ่งขึ้นก่อน → comma คั่น"
+        }
+      ]
+    },
+    {
+      "id": "run-on-comma-splice",
+      "title": "ข้อผิดยอดฮิต: ประโยคชนกัน, comma splice และประโยคไม่สมบูรณ์",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "เมื่อรู้แล้วว่าอนุประโยคอิสระต้องต่อกันอย่างไร เราจะเห็นข้อผิด 3 แบบที่คนไทยทำบ่อยที่สุด"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Run-on sentence",
+              "th": "ประโยคชนกัน",
+              "meaning": "อนุประโยคอิสระ 2 ตัวต่อกันเฉยๆ **ไม่มีอะไรคั่นเลย**",
+              "example": "❌ `The class was boring I fell asleep.`"
+            },
+            {
+              "term": "Comma splice",
+              "th": "comma ต่อประโยค",
+              "meaning": "อนุประโยคอิสระ 2 ตัวคั่นด้วย **comma อย่างเดียว** (comma ไม่แข็งแรงพอจะเชื่อมสองประโยค)",
+              "example": "❌ `The class was boring, I fell asleep.`"
+            },
+            {
+              "term": "Sentence fragment",
+              "th": "ประโยคไม่สมบูรณ์",
+              "meaning": "ก้อนที่ใส่จุดปิดเหมือนประโยค แต่ไม่มีอนุประโยคอิสระ (เช่น มีแต่อนุประโยคพึ่ง หรือไม่มีกริยาแท้)",
+              "example": "❌ `Because the class was boring.`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The class",
+              "role": "S"
+            },
+            {
+              "text": "was",
+              "role": "V"
+            },
+            {
+              "text": "boring",
+              "role": "C"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "I",
+              "role": "S"
+            },
+            {
+              "text": "fell",
+              "role": "V"
+            },
+            {
+              "text": "asleep",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "❌ คาบเรียนน่าเบื่อ ฉันหลับไป",
+          "note": "S + V , S + V โดยไม่มีคำเชื่อม = comma splice"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "แก้ด้วยจุด",
+              "text": "`The class was boring. I fell asleep.`"
+            },
+            {
+              "title": "แก้ด้วย comma + FANBOYS",
+              "text": "`The class was boring, so I fell asleep.`"
+            },
+            {
+              "title": "แก้ด้วย semicolon",
+              "text": "`The class was boring; I fell asleep.`"
+            },
+            {
+              "title": "แก้ด้วยคำเชื่อมนำ (ทำให้ฝั่งหนึ่งต้องพึ่ง)",
+              "text": "`Because the class was boring, I fell asleep.` หรือ `I fell asleep because the class was boring.`"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "comma splice เกิดจากภาษาไทยที่ใช้การเว้นวรรคต่อประโยคได้ เราจึงเอา comma มาใช้แทนเว้นวรรค แต่ในภาษาอังกฤษ **comma อย่างเดียวเชื่อมอนุประโยคอิสระไม่ได้**",
+          "title": "ทำไมคนไทยผิดบ่อย"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ข้อความ",
+            "ปัญหา",
+            "แก้เป็น"
+          ],
+          "rows": [
+            [
+              "`It was hot we opened the window.`",
+              "run-on",
+              "`It was hot, so we opened the window.`"
+            ],
+            [
+              "`It was hot, we opened the window.`",
+              "comma splice",
+              "`It was hot; we opened the window.`"
+            ],
+            [
+              "`Because it was hot.`",
+              "fragment",
+              "`We opened the window because it was hot.`"
+            ],
+            [
+              "`The man standing at the door.`",
+              "fragment (ไม่มีกริยาแท้)",
+              "`The man standing at the door is my uncle.`"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ในข้อสอบ KU-EPT ช้อยส์ที่ทำให้เกิด S + V , S + V โดยไม่มีคำเชื่อม เป็นตัวลวงที่พบบ่อยมาก เห็นปุ๊บตัดทิ้งได้เลย"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "ข้อความ `My brother loves sports, he plays tennis every weekend.` มีปัญหาอะไร",
+          "choices": [
+            "เป็นประโยคไม่สมบูรณ์ (fragment)",
+            "ไม่มีปัญหา",
+            "ใช้ semicolon ผิด",
+            "เป็น comma splice"
+          ],
+          "answer": 4,
+          "explanation": "ฝั่งซ้าย `My brother loves sports` และฝั่งขวา `he plays tennis every weekend` เป็นอนุประโยคอิสระทั้งคู่ แต่คั่นด้วย **comma อย่างเดียว** = **comma splice**\nแก้ได้ เช่น `My brother loves sports, **and** he plays tennis every weekend.` หรือใช้ semicolon แทน comma",
+          "choiceNotes": [
+            "ผิด — มีอนุประโยคอิสระครบ ไม่ใช่ fragment",
+            "ผิด — comma อย่างเดียวเชื่อมอิสระ 2 ตัวไม่ได้",
+            "ผิด — ไม่มี semicolon ในข้อความนี้",
+            "ถูก — S + V , S + V โดยไม่มีคำเชื่อม"
+          ],
+          "tip": "S + V , S + V = comma splice"
+        }
+      ]
+    },
+    {
+      "id": "intro-comma",
+      "title": "comma หลังวลีหรืออนุประโยคที่นำหน้าประโยค",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "สังเกตว่าเวลาภาษาอังกฤษเริ่มประโยคด้วยส่วนขยาย (ยังไม่ใช่ประธาน) จะมี comma คั่นก่อนเข้าประธาน เหมือนบอกผู้อ่านว่า \"อารัมภบทจบแล้ว ตัวหลักเริ่มตรงนี้\""
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Introductory element",
+              "th": "ส่วนนำหน้าประโยค",
+              "meaning": "วลีหรืออนุประโยคพึ่งที่วางไว้หน้าประธานของอนุประโยคหลัก เพื่อบอกเวลา สถานที่ เหตุผล ฯลฯ",
+              "example": "`In the morning,` `After the meeting,`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "In the morning",
+              "role": "M",
+              "label": "วลีบุพบทนำหน้า"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "the park",
+              "role": "S"
+            },
+            {
+              "text": "is",
+              "role": "V"
+            },
+            {
+              "text": "very quiet",
+              "role": "C"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ตอนเช้า สวนสาธารณะเงียบมาก"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "To pass the exam",
+              "role": "M",
+              "label": "วลี to-V นำหน้า"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "you",
+              "role": "S"
+            },
+            {
+              "text": "should practice",
+              "role": "V"
+            },
+            {
+              "text": "every day",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เพื่อจะสอบผ่าน เธอควรฝึกทุกวัน"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ส่วนนำหน้า",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "วลีบุพบท",
+              "`After the meeting, we had lunch.`"
+            ],
+            [
+              "วลี -ing",
+              "`Walking home, I saw an old friend.`"
+            ],
+            [
+              "วลี to-V",
+              "`To save money, she cooks at home.`"
+            ],
+            [
+              "อนุประโยคพึ่ง",
+              "`If you are free, please call me.`"
+            ],
+            [
+              "คำเชื่อมข้ามประโยค (บท 0-29)",
+              "`However, the plan failed.`"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ถ้าวลีบุพบทนำหน้าสั้นมาก (2–3 คำ) จะไม่ใส่ comma ก็ได้ เช่น `In 2020 I moved to Bangkok.` แต่**ใส่ไว้ก็ไม่ผิด** ถ้าไม่แน่ใจให้ใส่"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "อย่าใส่ comma คั่นระหว่างประธานกับกริยา แม้ประธานจะยาวแค่ไหน\n❌ `The students in my class, are friendly.`\n✅ `The students in my class are friendly.`\n(ส่วน `in my class` อยู่**หลัง**คำนามและเป็นส่วนหนึ่งของประธาน ไม่ใช่ส่วนนำหน้าประโยค)",
+          "title": "comma ผิดที่"
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "ควรใส่ comma ตรงไหนใน `After the long meeting the manager went home.`",
+          "choices": [
+            "หลัง `After`",
+            "หลัง `meeting`",
+            "หลัง `manager`",
+            "ไม่ต้องใส่ที่ไหนเลย"
+          ],
+          "answer": 2,
+          "explanation": "`After the long meeting` เป็น**วลีบุพบทที่นำหน้าประโยค** ประธานของอนุประโยคหลักคือ `the manager`\nจึงใส่ comma หลัง meeting เพื่อคั่นส่วนนำหน้ากับตัวหลัก: `After the long meeting, the manager went home.`\nห้ามใส่หลัง manager เพราะจะคั่นประธานกับกริยา",
+          "choiceNotes": [
+            "ผิด — แยกบุพบทออกจากนามวลีของมัน",
+            "ถูก — จบส่วนนำหน้าตรงนี้ ก่อนประธาน",
+            "ผิด — คั่นประธานกับกริยา ผิด",
+            "ผิด — วลีนำหน้ายาวพอที่ควรมี comma"
+          ],
+          "tip": "ส่วนนำหน้าจบตรงไหน ใส่ comma ตรงนั้น"
+        }
+      ]
+    },
+    {
+      "id": "punctuate-steps",
+      "title": "รวมขั้นตอน: ใส่เครื่องหมายให้ถูกทุกครั้ง",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "นับกริยาแท้",
+              "text": "1 ชุด = ความเดียว ใส่จุดท้ายก็จบ / 2 ชุดขึ้นไป ไปขั้นต่อไป"
+            },
+            {
+              "title": "ดูคำเชื่อม",
+              "text": "มีคำเชื่อมนำ (because, when, if…) → ความซ้อน / มี FANBOYS → ความรวม / ไม่มีอะไรเลย → ต้องเติมตัวเชื่อม"
+            },
+            {
+              "title": "ใส่เครื่องหมายตามสูตร",
+              "text": "ความรวม: `, FANBOYS` หรือ `;` / ความซ้อน: พึ่งอยู่หน้า → `,`"
+            },
+            {
+              "title": "ตรวจส่วนนำหน้า",
+              "text": "มีวลีหรืออนุประโยคพึ่งนำหน้าประธาน → ใส่ `,` ก่อนประธาน"
+            },
+            {
+              "title": "ตรวจข้อห้าม",
+              "text": "ไม่มี comma splice, ไม่มี comma ระหว่างประธานกับกริยา, ไม่มีคำเชื่อมซ้ำ (although…but)"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "When the rain stopped",
+              "role": "M",
+              "label": "อนุประโยคพึ่ง"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "the children",
+              "role": "S"
+            },
+            {
+              "text": "ran",
+              "role": "V"
+            },
+            {
+              "text": "outside",
+              "role": "M"
+            },
+            {
+              "text": ","
+            },
+            {
+              "text": "but",
+              "role": "x",
+              "label": "FANBOYS"
+            },
+            {
+              "text": "their mother",
+              "role": "S"
+            },
+            {
+              "text": "stayed",
+              "role": "V"
+            },
+            {
+              "text": "inside",
+              "role": "M"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "พอฝนหยุด เด็กๆ ก็วิ่งออกไปข้างนอก แต่แม่ของพวกเขาอยู่ข้างใน",
+          "note": "กริยาแท้ 3 ตัว: stopped (พึ่ง นำหน้า → comma), ran และ stayed (อิสระ 2 ตัว → , but)"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ข้อความ",
+            "ถูก/ผิด",
+            "เหตุผล"
+          ],
+          "rows": [
+            [
+              "`My laptop is old, but it still works.`",
+              "✅",
+              "อิสระ + `, but` + อิสระ"
+            ],
+            [
+              "`My laptop is old, it still works.`",
+              "❌",
+              "comma splice"
+            ],
+            [
+              "`Although my laptop is old, it still works.`",
+              "✅",
+              "พึ่งนำหน้า + comma"
+            ],
+            [
+              "`Although my laptop is old, but it still works.`",
+              "❌",
+              "คำเชื่อมซ้ำ although + but"
+            ],
+            [
+              "`My laptop is old; it still works.`",
+              "✅",
+              "อิสระ ; อิสระ"
+            ]
+          ],
+          "caption": "เทียบประโยคเดียวกัน 5 แบบ"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "comma คนเดียว**ไม่มีแรงพอ**จะเชื่อมอนุประโยคอิสระ 2 ตัว ต้องมีคำเชื่อมช่วย หรือเปลี่ยนเป็น semicolon / จุด",
+          "title": "จำประโยคเดียวนี้ไว้"
+        }
+      ],
+      "check": [
+        {
+          "id": "k09",
+          "prompt": "ข้อใดถูกต้องทั้งเครื่องหมายและคำเชื่อม",
+          "choices": [
+            "`Although it was expensive, but I bought it.`",
+            "`It was expensive, I bought it.`",
+            "`It was expensive I bought it.`",
+            "`Although it was expensive, I bought it.`"
+          ],
+          "answer": 4,
+          "explanation": "ข้อ 4: อนุประโยคพึ่ง `Although it was expensive` อยู่หน้า ตามด้วย comma แล้วต่อด้วยอนุประโยคอิสระ = ความซ้อนที่ถูกต้อง\nข้อ 1 ใช้คำเชื่อมซ้ำ (although + but) ข้อ 2 เป็น comma splice ข้อ 3 เป็น run-on",
+          "choiceNotes": [
+            "ผิด — คำเชื่อมซ้ำ ใช้ although หรือ but อย่างเดียว",
+            "ผิด — comma splice",
+            "ผิด — run-on ไม่มีอะไรคั่น",
+            "ถูก — พึ่งนำหน้า + comma + อิสระ"
+          ],
+          "tip": "although กับ but ห้ามอยู่ด้วยกัน"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "**ความเดียว** = อนุประโยคอิสระ 1 ตัว (ยาวแค่ไหนก็ได้ ประธานหรือกริยาซ้อน 2 ตัวก็ยังเป็นความเดียว)",
+    "**ความรวม** = อิสระ + อิสระ เชื่อมด้วย `, FANBOYS` หรือ `;`",
+    "**FANBOYS** = for, and, nor, but, or, yet, so ใส่ comma หน้าเมื่อเชื่อม 2 อนุประโยคอิสระเท่านั้น",
+    "**ความซ้อน** = อิสระ + พึ่ง; พึ่งอยู่หน้า → ใส่ comma, พึ่งอยู่หลัง → ปกติไม่ใส่",
+    "**semicolon** เชื่อมได้เฉพาะอิสระ ; อิสระ และคำหลัง ; ขึ้นต้นด้วยตัวเล็ก",
+    "**run-on** = ไม่มีอะไรคั่น / **comma splice** = มีแค่ comma / **fragment** = ไม่มีอนุประโยคอิสระ แก้ได้ด้วย จุด, , + FANBOYS, ; หรือคำเชื่อมนำ",
+    "ใส่ comma หลังส่วนนำหน้าประโยค แต่**ห้าม**ใส่ comma ระหว่างประธานกับกริยา",
+    "ห้ามใช้คำเชื่อมซ้ำแบบไทย เช่น although … but"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "ประโยค `My friends and I studied in the library after class.` เป็นประโยคแบบใด",
+        "choices": [
+          "ความรวม",
+          "ความซ้อน",
+          "ความเดียว",
+          "ประโยคไม่สมบูรณ์"
+        ],
+        "answer": 3,
+        "explanation": "นับกริยาแท้: มีแค่ `studied` 1 ชุด → อนุประโยคอิสระ 1 ตัว = **ความเดียว**\n`My friends and I` คือประธาน 2 คนที่ใช้กริยาร่วมกัน ไม่ได้ทำให้เป็นความรวม ส่วน `in the library` `after class` เป็นวลีบุพบท",
+        "choiceNotes": [
+          "ผิด — มี and แต่เชื่อมแค่ประธาน 2 คน ไม่ใช่ 2 อนุประโยค",
+          "ผิด — ไม่มีอนุประโยคพึ่ง",
+          "ถูก — กริยาแท้ studied ชุดเดียว",
+          "ผิด — มี S + V ครบ สมบูรณ์แล้ว"
+        ],
+        "tip": "and ที่เชื่อมคำนาม ไม่ได้ทำให้เป็นความรวม"
+      },
+      {
+        "id": "q02",
+        "prompt": "ประโยค `I wanted to go out, but it was raining.` เป็นประโยคแบบใด",
+        "choices": [
+          "ความรวม",
+          "ความเดียว",
+          "ความซ้อน",
+          "comma splice"
+        ],
+        "answer": 1,
+        "explanation": "กริยาแท้ 2 ชุด: `wanted` และ `was raining`\nทั้ง `I wanted to go out` และ `it was raining` ยืนเองได้ ต่อด้วย `, but` (FANBOYS) = **ความรวม**\nไม่ใช่ comma splice เพราะมีคำเชื่อม but อยู่แล้ว",
+        "choiceNotes": [
+          "ถูก — อิสระ + , but + อิสระ",
+          "ผิด — มีกริยาแท้ 2 ชุด",
+          "ผิด — but ไม่ทำให้ฝั่งไหนต้องพึ่ง",
+          "ผิด — มี but เชื่อมอยู่ ไม่ใช่ comma อย่างเดียว"
+        ],
+        "tip": "FANBOYS เชื่อม 2 อิสระ = ความรวม"
+      },
+      {
+        "id": "q03",
+        "prompt": "ประโยค `When the movie ended, everyone clapped.` เป็นประโยคแบบใด",
+        "choices": [
+          "ความรวม",
+          "ความซ้อน",
+          "ความเดียว",
+          "comma splice"
+        ],
+        "answer": 2,
+        "explanation": "กริยาแท้ 2 ชุด: `ended`, `clapped`\n`When the movie ended` มี when นำ = **อนุประโยคพึ่ง** ส่วน `everyone clapped` = อนุประโยคอิสระ\nอิสระ + พึ่ง = **ความซ้อน** และเพราะพึ่งอยู่หน้า จึงใส่ comma ถูกแล้ว",
+        "choiceNotes": [
+          "ผิด — when ไม่ใช่ FANBOYS",
+          "ถูก — อิสระ + พึ่ง (when)",
+          "ผิด — มีกริยาแท้ 2 ชุด",
+          "ผิด — ฝั่งแรกมี when นำ ไม่ใช่อิสระ 2 ตัวชนกัน"
+        ],
+        "tip": "มีคำเชื่อมนำ = ความซ้อน"
+      },
+      {
+        "id": "q04",
+        "prompt": "คำเชื่อม **FANBOYS** ทั้ง 7 คำคือข้อใด",
+        "choices": [
+          "`for, and, not, but, or, yet, so`",
+          "`for, and, nor, because, or, yet, so`",
+          "`for, also, nor, but, or, yet, so`",
+          "`for, and, nor, but, or, yet, so`"
+        ],
+        "answer": 4,
+        "explanation": "FANBOYS คือคำเชื่อมแบบเท่ากัน 7 คำ: **f**or, **a**nd, **n**or, **b**ut, **o**r, **y**et, **s**o\nตัวลวงที่พบบ่อย: `because` เป็นคำเชื่อมนำอนุประโยคพึ่ง ไม่ใช่ FANBOYS ส่วน `not` และ `also` ไม่ใช่คำเชื่อม",
+        "choiceNotes": [
+          "ผิด — N คือ nor ไม่ใช่ not",
+          "ผิด — because ทำให้เป็นอนุประโยคพึ่ง ไม่ใช่ FANBOYS",
+          "ผิด — also ไม่ใช่คำเชื่อม",
+          "ถูก — ครบทั้ง 7 คำ"
+        ],
+        "tip": "because ไม่อยู่ใน FANBOYS"
+      },
+      {
+        "id": "q05",
+        "prompt": "ข้อใดเป็น **comma splice**",
+        "choices": [
+          "`I was hungry, so I made a sandwich.`",
+          "`I was hungry, I made a sandwich.`",
+          "`I was hungry; I made a sandwich.`",
+          "`Because I was hungry, I made a sandwich.`"
+        ],
+        "answer": 2,
+        "explanation": "**comma splice** = อนุประโยคอิสระ 2 ตัวคั่นด้วย comma **อย่างเดียว**\nข้อ 2 มี `I was hungry` , `I made a sandwich` ไม่มีคำเชื่อม จึงเป็น comma splice\nข้ออื่นแก้ถูกแล้ว: ใช้ , so / ใช้ ; / ใช้ because",
+        "choiceNotes": [
+          "ผิด — มี so เชื่อมแล้ว",
+          "ถูก — S + V , S + V ไม่มีคำเชื่อม",
+          "ผิด — semicolon เชื่อมได้ถูกต้อง",
+          "ผิด — because ทำให้ฝั่งแรกเป็นอนุประโยคพึ่ง"
+        ],
+        "tip": "comma อย่างเดียวเชื่อม 2 อิสระไม่ได้"
+      },
+      {
+        "id": "q06",
+        "prompt": "เติมคำในช่องว่าง: `She is very smart, _____ she doesn't study much.`",
+        "choices": [
+          "`so`",
+          "`for`",
+          "`or`",
+          "`yet`"
+        ],
+        "answer": 4,
+        "explanation": "ความหมายสองฝั่ง**ขัดกัน**: เธอฉลาดมาก ↔ เธอไม่ค่อยอ่านหนังสือ\nFANBOYS ที่บอกความขัดแย้งคือ `but` และ `yet` จึงเลือก `yet` (แต่ถึงอย่างนั้น)\n`so` = ผล, `for` = เพราะ, `or` = หรือ ไม่เข้ากับความหมาย",
+        "choiceNotes": [
+          "ผิด — so บอกผล (ฉลาดเลยไม่อ่าน) ไม่สมเหตุสมผล",
+          "ผิด — for = เพราะ ไม่สมเหตุสมผล",
+          "ผิด — or = ทางเลือก ไม่เข้ากับความหมาย",
+          "ถูก — yet บอกความขัดแย้ง"
+        ],
+        "tip": "ขัดแย้ง → but / yet"
+      },
+      {
+        "id": "q07",
+        "prompt": "ควรใส่ comma ตรงไหนใน `After the meeting ended we went home.`",
+        "choices": [
+          "หลัง `ended`",
+          "หลัง `After`",
+          "หลัง `we`",
+          "ไม่ต้องใส่"
+        ],
+        "answer": 1,
+        "explanation": "`After the meeting ended` มี S + V (meeting + ended) และมี after นำ = **อนุประโยคพึ่งที่อยู่หน้า**\nจึงใส่ comma หลัง ended ก่อนเข้าอนุประโยคอิสระ `we went home`",
+        "choiceNotes": [
+          "ถูก — พึ่งอยู่หน้า จบที่ ended",
+          "ผิด — แยก after ออกจากอนุประโยคของมัน",
+          "ผิด — คั่นประธานกับกริยา ผิด",
+          "ผิด — พึ่งนำหน้าต้องมี comma"
+        ],
+        "tip": "พึ่งนำหน้า → comma ก่อนประธานตัวหลัก"
+      },
+      {
+        "id": "q08",
+        "prompt": "ข้อใดใช้ semicolon **ถูกต้อง**",
+        "choices": [
+          "`Because it was late; we took a taxi.`",
+          "`I bought; apples and oranges.`",
+          "`My sister loves to cook; she makes dinner every night.`",
+          "`The man; who lives next door is a doctor.`"
+        ],
+        "answer": 3,
+        "explanation": "semicolon ใช้ได้เฉพาะระหว่าง**อนุประโยคอิสระ 2 ตัว**\nข้อ 3: `My sister loves to cook` ; `she makes dinner every night` ทั้งสองฝั่งยืนเองได้ และความหมายเกี่ยวกัน\nข้อ 1 ฝั่งแรกเป็นอนุประโยคพึ่ง ข้อ 2 และ 4 ไม่มีอนุประโยคอิสระฝั่งใดฝั่งหนึ่ง",
+        "choiceNotes": [
+          "ผิด — ฝั่งแรกมี because = พึ่ง ต้องใช้ comma",
+          "ผิด — ตัดกริยากับกรรมออกจากกัน",
+          "ถูก — อิสระ ; อิสระ",
+          "ผิด — ตัดประธานออกจากกริยา"
+        ],
+        "tip": "ทั้งสองฝั่งของ ; ต้องยืนเองได้"
+      },
+      {
+        "id": "q09",
+        "prompt": "ข้อใดเป็น **run-on sentence** (ประโยคชนกัน)",
+        "choices": [
+          "`The class was boring I fell asleep.`",
+          "`The class was boring, so I fell asleep.`",
+          "`The class was boring. I fell asleep.`",
+          "`I fell asleep because the class was boring.`"
+        ],
+        "answer": 1,
+        "explanation": "**run-on** = อนุประโยคอิสระ 2 ตัวต่อกัน**โดยไม่มีอะไรคั่นเลย**\nข้อ 1 มี `The class was boring` ต่อกับ `I fell asleep` ทันที ไม่มีจุด ไม่มี comma ไม่มีคำเชื่อม\nข้ออื่นคือวิธีแก้ที่ถูกต้อง",
+        "choiceNotes": [
+          "ถูก — 2 อิสระชนกันโดยไม่มีตัวคั่น",
+          "ผิด — มี , so แก้แล้ว",
+          "ผิด — แยกเป็น 2 ประโยคด้วยจุด",
+          "ผิด — because ทำให้เป็นความซ้อนที่ถูกต้อง"
+        ],
+        "tip": "ไม่มีอะไรคั่นเลย = run-on"
+      },
+      {
+        "id": "q10",
+        "prompt": "วิธีใดแก้ `It was cold, I wore a jacket.` ได้**ถูกต้อง**",
+        "choices": [
+          "`It was cold, I wore, a jacket.`",
+          "`It was cold, so I wore a jacket.`",
+          "`It was cold so, I wore a jacket.`",
+          "`It was cold, because I wore a jacket.`"
+        ],
+        "answer": 2,
+        "explanation": "ต้นฉบับเป็น comma splice ต้องเติมคำเชื่อมที่ความหมายถูก\nหนาว → เลยใส่แจ็กเก็ต = ความสัมพันธ์แบบ**เหตุ → ผล** ใช้ `, so`\nข้อ 4 ความหมายกลับด้าน (หนาวเพราะใส่แจ็กเก็ต) ข้อ 1 และ 3 วาง comma ผิดที่",
+        "choiceNotes": [
+          "ผิด — ยังเป็น comma splice และ comma คั่นกริยากับกรรม",
+          "ถูก — , so บอกผล ถูกทั้งเครื่องหมายและความหมาย",
+          "ผิด — comma ต้องอยู่หน้า so ไม่ใช่หลัง",
+          "ผิด — เหตุผลกลับด้าน ไม่สมเหตุสมผล"
+        ],
+        "tip": "เหตุ , so ผล"
+      },
+      {
+        "id": "q11",
+        "prompt": "ข้อใดใช้ comma **ถูกต้อง**",
+        "choices": [
+          "`She opened the door, and walked in.`",
+          "`The girl in the blue dress, is my cousin.`",
+          "`I like apples, and oranges.`",
+          "`She opened the door and walked in.`"
+        ],
+        "answer": 4,
+        "explanation": "ข้อ 4: `walked` ใช้ประธาน She ร่วมกับ opened ฝั่งหลังจึงไม่ใช่อนุประโยคอิสระ → **ไม่ต้องใส่ comma** หน้า and\nข้อ 1 และ 3 ใส่ comma ทั้งที่ฝั่งหลังไม่มีประธานของตัวเอง ข้อ 2 คั่นประธานกับกริยา",
+        "choiceNotes": [
+          "ผิด — walked ไม่มีประธานของตัวเอง ไม่ต้องใส่ comma",
+          "ผิด — ห้าม comma ระหว่างประธานกับกริยา",
+          "ผิด — เชื่อมคำนาม 2 คำ ไม่ต้องใส่ comma",
+          "ถูก — กริยา 2 ตัว ประธานร่วม ไม่ใส่ comma"
+        ],
+        "tip": "ฝั่งหลังไม่มีประธาน → ไม่ใส่ comma"
+      },
+      {
+        "id": "q12",
+        "prompt": "ข้อใดเป็น**ประโยคความเดียว**",
+        "choices": [
+          "`I called him, but he didn't answer.`",
+          "`If you are free, call me.`",
+          "`The students in the front row asked many questions about the test.`",
+          "`She smiled because she was happy.`"
+        ],
+        "answer": 3,
+        "explanation": "ประโยคความเดียวมีกริยาแท้ชุดเดียว\nข้อ 3 มีแค่ `asked` ส่วน `in the front row` และ `about the test` เป็นวลีบุพบท → **ความเดียว** แม้จะยาวที่สุดในบรรดาตัวเลือก\nข้อ 1 ความรวม (called, didn't answer) ข้อ 2 และ 4 ความซ้อน (มี if / because)",
+        "choiceNotes": [
+          "ผิด — 2 อิสระ + but = ความรวม",
+          "ผิด — มี if = ความซ้อน",
+          "ถูก — กริยาแท้ asked ชุดเดียว",
+          "ผิด — มี because = ความซ้อน"
+        ],
+        "tip": "ยาวที่สุดอาจเป็นความเดียว ให้นับกริยาแท้"
+      },
+      {
+        "id": "q13",
+        "prompt": "เติมคำในช่องว่าง: `I was tired, _____ I went to bed early.`",
+        "choices": [
+          "`because`",
+          "`but`",
+          "`so`",
+          "`although`"
+        ],
+        "answer": 3,
+        "explanation": "ฝั่งซ้ายคือ**เหตุ** (ฉันเหนื่อย) ฝั่งขวาคือ**ผล** (เลยเข้านอนเร็ว) → ใช้ `so`\n`because` จะทำให้ความหมายกลับเป็น \"เหนื่อยเพราะเข้านอนเร็ว\" ส่วน `but` และ `although` บอกความขัดแย้ง ซึ่งไม่เข้ากับความหมาย",
+        "choiceNotes": [
+          "ผิด — ความหมายกลับด้าน (เหนื่อยเพราะนอนเร็ว)",
+          "ผิด — ไม่ได้ขัดแย้งกัน",
+          "ถูก — เหตุ , so ผล",
+          "ผิด — ไม่ได้ขัดแย้งกัน"
+        ],
+        "tip": "so ตามด้วยผล because ตามด้วยเหตุ"
+      },
+      {
+        "id": "q14",
+        "prompt": "ข้อใดเป็น**ประโยคไม่สมบูรณ์ (fragment)**",
+        "choices": [
+          "`Although the exam was difficult.`",
+          "`The exam was difficult.`",
+          "`Although the exam was difficult, I passed.`",
+          "`The exam was difficult, but I passed.`"
+        ],
+        "answer": 1,
+        "explanation": "**fragment** = ก้อนที่ใส่จุดเหมือนประโยค แต่ไม่มีอนุประโยคอิสระ\nข้อ 1 มี S + V ก็จริง แต่ `Although` ทำให้เป็นอนุประโยคพึ่ง อยู่ลำพังจึงค้าง (แม้ข้อสอบจะยาก…แล้วไง?)\nแก้โดยเติมอนุประโยคอิสระ เหมือนข้อ 3",
+        "choiceNotes": [
+          "ถูก — มีแต่อนุประโยคพึ่ง",
+          "ผิด — อนุประโยคอิสระ สมบูรณ์",
+          "ผิด — พึ่ง + อิสระ สมบูรณ์",
+          "ผิด — ความรวมที่ถูกต้อง"
+        ],
+        "tip": "มีคำเชื่อมนำแต่ไม่มีตัวหลัก = fragment"
+      },
+      {
+        "id": "q15",
+        "prompt": "ข้อใดอธิบายการใช้ **semicolon (;)** ได้ถูกต้อง",
+        "choices": [
+          "ใช้แทน comma ได้ทุกตำแหน่ง",
+          "ใช้วางหลังคำว่า because เสมอ",
+          "คำที่อยู่หลัง semicolon ต้องขึ้นต้นด้วยตัวพิมพ์ใหญ่",
+          "ใช้เชื่อมอนุประโยคอิสระ 2 ตัวที่ความหมายเกี่ยวกัน โดยไม่ต้องมีคำเชื่อม"
+        ],
+        "answer": 4,
+        "explanation": "semicolon \"หนักกว่า comma แต่เบากว่าจุด\" ใช้เชื่อม**อนุประโยคอิสระ 2 ตัว**ที่เกี่ยวข้องกัน เช่น `The bus was late; I missed the class.`\nใช้แทน comma ทุกที่ไม่ได้ ไม่ใช้กับ because และคำหลัง ; ขึ้นต้นด้วยตัวเล็ก",
+        "choiceNotes": [
+          "ผิด — ใช้ได้เฉพาะระหว่างอนุประโยคอิสระ",
+          "ผิด — because นำอนุประโยคพึ่ง ใช้กับ ; ไม่ได้",
+          "ผิด — หลัง ; ขึ้นต้นตัวเล็ก",
+          "ถูก — นิยามที่ถูกต้อง"
+        ],
+        "tip": "; = อิสระ ; อิสระ"
+      },
+      {
+        "id": "q16",
+        "prompt": "เติมคำในช่องว่าง: `We can take the bus, _____ we can walk.`",
+        "choices": [
+          "`so`",
+          "`or`",
+          "`nor`",
+          "`for`"
+        ],
+        "answer": 2,
+        "explanation": "ประโยคเสนอ**ทางเลือก** 2 ทาง: นั่งรถเมล์ หรือ เดิน → ใช้ `or`\n`so` บอกผล `for` แปลว่าเพราะ และ `nor` ใช้ปฏิเสธต่อ ซึ่งไม่เข้ากับความหมาย (และ nor ต้องตามด้วยกริยาช่วยหน้าประธาน)",
+        "choiceNotes": [
+          "ผิด — การเดินไม่ใช่ผลของการนั่งรถเมล์",
+          "ถูก — or บอกทางเลือก",
+          "ผิด — ประโยคไม่ได้ปฏิเสธ",
+          "ผิด — for = เพราะ ไม่สมเหตุสมผล"
+        ],
+        "tip": "ทางเลือก → or"
+      },
+      {
+        "id": "q17",
+        "prompt": "ข้อใดใช้เครื่องหมายวรรคตอน**ถูกต้อง**",
+        "choices": [
+          "`I will call you; when I arrive.`",
+          "`When I arrive. I will call you.`",
+          "`I will call you, I will arrive soon.`",
+          "`I will call you when I arrive.`"
+        ],
+        "answer": 4,
+        "explanation": "ข้อ 4 เป็นความซ้อนที่อนุประโยคพึ่ง `when I arrive` อยู่**หลัง** จึงไม่ต้องมี comma\nข้อ 1 ใช้ ; หน้าอนุประโยคพึ่ง ข้อ 2 ตัดอนุประโยคพึ่งเป็นประโยคเดี่ยว (fragment) ข้อ 3 เป็น comma splice",
+        "choiceNotes": [
+          "ผิด — ; ใช้หน้าอนุประโยคพึ่งไม่ได้",
+          "ผิด — When I arrive. เป็น fragment",
+          "ผิด — comma splice",
+          "ถูก — พึ่งอยู่หลัง ไม่ต้องใส่ comma"
+        ],
+        "tip": "พึ่งอยู่หลัง → ปกติไม่มี comma"
+      },
+      {
+        "id": "q18",
+        "prompt": "ควรใส่ comma ตรงไหนใน `To improve your English you should read every day.`",
+        "choices": [
+          "หลัง `To`",
+          "หลัง `improve`",
+          "หลัง `English`",
+          "หลัง `should`"
+        ],
+        "answer": 3,
+        "explanation": "`To improve your English` เป็น**วลี to-V ที่นำหน้าประโยค** (เพื่อพัฒนาภาษาอังกฤษ) ประธานของตัวหลักคือ `you`\nจึงใส่ comma หลัง English: `To improve your English, you should read every day.`",
+        "choiceNotes": [
+          "ผิด — แยก to ออกจากกริยา",
+          "ผิด — แยกกริยาออกจากกรรม",
+          "ถูก — ส่วนนำหน้าจบที่ English ก่อนประธาน you",
+          "ผิด — แยกกริยาช่วยออกจากกริยาหลัก"
+        ],
+        "tip": "ส่วนนำหน้าจบที่ไหน comma อยู่ที่นั่น"
+      },
+      {
+        "id": "q19",
+        "prompt": "ข้อใดใช้ comma **ผิด**",
+        "choices": [
+          "`Yesterday, I bought a book.`",
+          "`The book that I bought yesterday, is very interesting.`",
+          "`I bought a book, and I read it at once.`",
+          "`In my opinion, the book is interesting.`"
+        ],
+        "answer": 2,
+        "explanation": "ข้อ 2 ประธานคือ `The book that I bought yesterday` (ยาว แต่ทั้งก้อนเป็นประธาน) กริยาคือ `is`\ncomma ที่วางหลัง yesterday จึงไป**คั่นประธานกับกริยา** ซึ่งห้ามทำ\nข้ออื่นถูก: comma หลังส่วนนำหน้า และ comma หน้า and ที่เชื่อม 2 อิสระ",
+        "choiceNotes": [
+          "ผิด — comma หลังส่วนนำหน้าประโยค",
+          "ถูก — คั่นประธานกับกริยา",
+          "ผิด — อิสระ , and อิสระ",
+          "ผิด — comma หลังวลีนำหน้า"
+        ],
+        "tip": "ประธานยาวแค่ไหนก็ห้ามมี comma ก่อนกริยา"
+      },
+      {
+        "id": "q20",
+        "prompt": "ประโยค**ความรวม**ต่างจากประโยค**ความซ้อน**อย่างไร",
+        "choices": [
+          "ความรวม = อนุประโยคอิสระ 2 ตัวที่เท่ากัน / ความซ้อน = อนุประโยคอิสระ + อนุประโยคพึ่ง",
+          "ความรวมยาวกว่าความซ้อนเสมอ",
+          "ความรวมใช้ because / ความซ้อนใช้ and",
+          "ความรวมไม่มี comma / ความซ้อนต้องมี comma เสมอ"
+        ],
+        "answer": 1,
+        "explanation": "ทั้งสองแบบมีอนุประโยค 2 ตัวขึ้นไป ต่างกันที่**ชนิด**ของอนุประโยค\n- ความรวม: อิสระ + อิสระ เชื่อมด้วย FANBOYS หรือ ;\n- ความซ้อน: อิสระ + พึ่ง (มี because, when, if…)\nความยาวไม่เกี่ยว และความซ้อนที่พึ่งอยู่หลังก็ไม่ต้องมี comma",
+        "choiceNotes": [
+          "ถูก — แยกจากชนิดของอนุประโยค",
+          "ผิด — ความยาวไม่ใช่เกณฑ์",
+          "ผิด — สลับกัน: because อยู่ในความซ้อน and อยู่ในความรวม",
+          "ผิด — ความรวมใช้ comma หน้า FANBOYS"
+        ],
+        "tip": "เท่ากัน = รวม / มีตัวพึ่ง = ซ้อน"
+      },
+      {
+        "id": "q21",
+        "prompt": "เติมคำในช่องว่าง: `Nobody answered the phone, _____ I left a message.`",
+        "choices": [
+          "`so`",
+          "`nor`",
+          "`or`",
+          "`for`"
+        ],
+        "answer": 1,
+        "explanation": "ไม่มีใครรับโทรศัพท์ (**เหตุ**) → ฉันเลยฝากข้อความ (**ผล**) จึงใช้ `so`\n`for` = เพราะ จะกลายเป็น \"ไม่มีใครรับสายเพราะฉันฝากข้อความ\" ซึ่งไม่สมเหตุสมผล `or` และ `nor` ก็ไม่เข้ากับความหมาย",
+        "choiceNotes": [
+          "ถูก — เหตุ , so ผล",
+          "ผิด — ฝั่งหลังไม่ได้ปฏิเสธ",
+          "ผิด — ไม่ใช่ทางเลือก",
+          "ผิด — เหตุผลกลับด้าน"
+        ],
+        "tip": "ฝั่งหลังเป็นผล → so"
+      },
+      {
+        "id": "q22",
+        "prompt": "ข้อใด**ยังผิดอยู่** เมื่อพยายามแก้ `My phone was broken I couldn't call you.`",
+        "choices": [
+          "`My phone was broken, so I couldn't call you.`",
+          "`My phone was broken; I couldn't call you.`",
+          "`My phone was broken, I couldn't call you.`",
+          "`Because my phone was broken, I couldn't call you.`"
+        ],
+        "answer": 3,
+        "explanation": "ต้นฉบับเป็น run-on (อิสระ 2 ตัวไม่มีอะไรคั่น)\nข้อ 3 แค่เติม comma อย่างเดียว ซึ่งกลายเป็น **comma splice** ยังผิดอยู่\nข้อ 1 ใช้ , so ข้อ 2 ใช้ ; ข้อ 4 ทำฝั่งแรกให้เป็นอนุประโยคพึ่ง ล้วนแก้ถูก",
+        "choiceNotes": [
+          "ผิด — แก้ถูกด้วย , so",
+          "ผิด — แก้ถูกด้วย semicolon",
+          "ถูก — เติมแค่ comma = comma splice",
+          "ผิด — แก้ถูกด้วยคำเชื่อมนำ because"
+        ],
+        "tip": "เติม comma อย่างเดียวไม่พอ"
+      },
+      {
+        "id": "q23",
+        "prompt": "เติมคำในช่องว่าง: `He doesn't like coffee, _____ does he like tea.`",
+        "choices": [
+          "`and`",
+          "`but`",
+          "`or`",
+          "`nor`"
+        ],
+        "answer": 4,
+        "explanation": "สังเกตว่าหลังช่องว่างเป็น `does he like` คือ**กริยาช่วยมาอยู่หน้าประธาน** และความหมายคือ \"เขาไม่ชอบกาแฟ และก็ไม่ชอบชาด้วย\"\nFANBOYS ที่ปฏิเสธต่อและต้องสลับกริยาช่วยแบบนี้คือ `nor`",
+        "choiceNotes": [
+          "ผิด — and ไม่ทำให้สลับ does he",
+          "ผิด — ไม่ได้ขัดแย้ง และ but ไม่ทำให้สลับ",
+          "ผิด — or ไม่ทำให้สลับ does he",
+          "ถูก — ปฏิเสธต่อ + สลับกริยาช่วย"
+        ],
+        "tip": "เห็น does he หลังช่องว่าง → nor"
+      },
+      {
+        "id": "q24",
+        "prompt": "ข้อใดเป็น**ประโยคความซ้อน**",
+        "choices": [
+          "`I went to the bank, but it was closed.`",
+          "`I went to the bank after I finished work.`",
+          "`I went to the bank and the post office.`",
+          "`I went to the bank; it was closed.`"
+        ],
+        "answer": 2,
+        "explanation": "ความซ้อน = อิสระ + **พึ่ง**\nข้อ 2: `I went to the bank` (อิสระ) + `after I finished work` (after + S + V = อนุประโยคพึ่ง)\nข้อ 1 และ 4 เป็นความรวม ข้อ 3 เป็นความเดียว (and เชื่อมแค่คำนาม)",
+        "choiceNotes": [
+          "ผิด — อิสระ + , but + อิสระ = ความรวม",
+          "ถูก — มี after + I finished = อนุประโยคพึ่ง",
+          "ผิด — and เชื่อมนามวลี = ความเดียว",
+          "ผิด — อิสระ ; อิสระ = ความรวม"
+        ],
+        "tip": "after + S + V = อนุประโยคพึ่ง"
+      },
+      {
+        "id": "q25",
+        "prompt": "ประโยค `I went to the shop and bought some bread.` ควรใส่ comma หน้า and หรือไม่",
+        "choices": [
+          "ต้องใส่ เพราะมีคำว่า and",
+          "ไม่ต้อง เพราะ bought ไม่มีประธานของตัวเอง ฝั่งหลังไม่ใช่อนุประโยคอิสระ",
+          "ต้องเปลี่ยนเป็น semicolon",
+          "ต้องแยกเป็น 2 ประโยค"
+        ],
+        "answer": 2,
+        "explanation": "comma หน้า FANBOYS ใช้เมื่อ**ทั้งสองฝั่งเป็นอนุประโยคอิสระ**\nฝั่งหลัง `bought some bread` ไม่มีประธาน (ใช้ I ร่วมกับ went) จึงเป็นกริยา 2 ตัวในประโยคความเดียว **ไม่ต้องใส่ comma**",
+        "choiceNotes": [
+          "ผิด — มี and ไม่ได้แปลว่าต้องมี comma",
+          "ถูก — กริยา 2 ตัว ประธานร่วม",
+          "ผิด — ฝั่งหลังไม่ใช่อนุประโยคอิสระ ใช้ ; ไม่ได้",
+          "ผิด — ประโยคถูกต้องอยู่แล้ว"
+        ],
+        "tip": "ฝั่งหลังมีประธานไหม → ไม่มี ไม่ใส่ comma"
+      },
+      {
+        "id": "q26",
+        "prompt": "ข้อความ `Many students work part-time, they need money for their studies.` มีปัญหาอะไร และแก้อย่างไร",
+        "choices": [
+          "ขาดกริยาแท้ ต้องเติม are",
+          "ใช้ semicolon ผิด ต้องเปลี่ยนเป็น comma",
+          "ไม่มีปัญหา เป็นประโยคความเดียว",
+          "เป็น comma splice แก้โดยเติม because หลัง comma"
+        ],
+        "answer": 4,
+        "explanation": "ฝั่งซ้าย `Many students work part-time` และฝั่งขวา `they need money…` เป็นอนุประโยคอิสระทั้งคู่ แต่คั่นด้วย comma อย่างเดียว = **comma splice**\nความหมายฝั่งขวาเป็นเหตุผล จึงแก้เป็น `…work part-time **because** they need money…` (พึ่งอยู่หลัง ไม่ต้องมี comma)",
+        "choiceNotes": [
+          "ผิด — มีกริยาแท้ work และ need ครบแล้ว",
+          "ผิด — ไม่มี semicolon ในข้อความ",
+          "ผิด — มีกริยาแท้ 2 ชุด ไม่ใช่ความเดียว",
+          "ถูก — อิสระ , อิสระ ไม่มีคำเชื่อม"
+        ],
+        "tip": "S + V , S + V → เติมคำเชื่อม"
+      },
+      {
+        "id": "q27",
+        "prompt": "เติมคำในช่องว่าง: `She was born in Chiang Mai, _____ she grew up in Bangkok.`",
+        "choices": [
+          "`but`",
+          "`so`",
+          "`or`",
+          "`nor`"
+        ],
+        "answer": 1,
+        "explanation": "สองฝั่ง**ตัดกัน**: เกิดที่เชียงใหม่ ↔ แต่โตที่กรุงเทพฯ → ใช้ `but`\n`so` จะบอกว่าโตที่กรุงเทพฯเป็นผลจากการเกิดที่เชียงใหม่ ซึ่งไม่สมเหตุสมผล `or` เป็นทางเลือก `nor` ใช้ปฏิเสธต่อ",
+        "choiceNotes": [
+          "ถูก — บอกความตัดกัน",
+          "ผิด — ไม่ใช่เหตุและผล",
+          "ผิด — ไม่ใช่ทางเลือก",
+          "ผิด — ไม่มีการปฏิเสธ"
+        ],
+        "tip": "ตัดกัน → but"
+      },
+      {
+        "id": "q28",
+        "prompt": "ข้อใดใช้เครื่องหมายวรรคตอน**ถูกต้อง**",
+        "choices": [
+          "`Because the road was closed we, had to turn back.`",
+          "`The road was closed, we had to turn back.`",
+          "`Because the road was closed, we had to turn back.`",
+          "`The road was closed we had to turn back.`"
+        ],
+        "answer": 3,
+        "explanation": "ข้อ 3: อนุประโยคพึ่ง `Because the road was closed` อยู่หน้า → ใส่ comma ก่อนอนุประโยคอิสระ `we had to turn back` ถูกต้อง\nข้อ 1 comma คั่นประธานกับกริยา ข้อ 2 comma splice ข้อ 4 run-on",
+        "choiceNotes": [
+          "ผิด — comma อยู่ระหว่าง we กับ had",
+          "ผิด — comma splice",
+          "ถูก — พึ่งนำหน้า + comma + อิสระ",
+          "ผิด — run-on ไม่มีอะไรคั่น"
+        ],
+        "tip": "พึ่งนำหน้า + comma = ปลอดภัย"
+      },
+      {
+        "id": "q29",
+        "prompt": "ข้อใดเป็น**ประโยคความเดียว** แม้จะมีคำกริยา 2 ตัว",
+        "choices": [
+          "`She washed the car, and he cleaned the house.`",
+          "`She washed the car because it was dirty.`",
+          "`When she washed the car, it started to rain.`",
+          "`She washed the car and cleaned the house.`"
+        ],
+        "answer": 4,
+        "explanation": "ข้อ 4: `washed` และ `cleaned` ใช้ประธาน **She ตัวเดียวกัน** เป็นกริยา 2 ตัวในอนุประโยคเดียว จึงยังเป็นความเดียว (และไม่ต้องมี comma หน้า and)\nข้อ 1 มีประธาน he ใหม่ = ความรวม ข้อ 2 และ 3 มีคำเชื่อมนำ = ความซ้อน",
+        "choiceNotes": [
+          "ผิด — มีประธานใหม่ he = อิสระ 2 ตัว = ความรวม",
+          "ผิด — because + it was = ความซ้อน",
+          "ผิด — when + she washed = ความซ้อน",
+          "ถูก — กริยา 2 ตัว ประธานร่วม She"
+        ],
+        "tip": "ประธานร่วม = ยังเป็นอนุประโยคเดียว"
+      },
+      {
+        "id": "q30",
+        "prompt": "ประโยค `I like tea; my brother prefers coffee.` ใช้ semicolon ถูกหรือไม่",
+        "choices": [
+          "ถูก เพราะทั้งสองฝั่งเป็นอนุประโยคอิสระที่ความหมายเกี่ยวกัน",
+          "ผิด ต้องใช้ comma แทน",
+          "ผิด เพราะหลัง ; ต้องมี and",
+          "ผิด เพราะ my ต้องขึ้นต้นด้วยตัวพิมพ์ใหญ่"
+        ],
+        "answer": 1,
+        "explanation": "`I like tea` และ `my brother prefers coffee` ยืนเองได้ทั้งคู่ และเป็นการเปรียบเทียบที่เกี่ยวกัน → ใช้ semicolon **ถูก**\nถ้าใช้ comma อย่างเดียวจะกลายเป็น comma splice หลัง ; ไม่ต้องมีคำเชื่อม และคำแรกหลัง ; ขึ้นต้นด้วยตัวเล็ก",
+        "choiceNotes": [
+          "ถูก — อิสระ ; อิสระ",
+          "ผิด — comma อย่างเดียวจะกลายเป็น comma splice",
+          "ผิด — semicolon ไม่ต้องมีคำเชื่อม",
+          "ผิด — หลัง ; ใช้ตัวเล็ก"
+        ],
+        "tip": "; แทน , + FANBOYS ได้"
+      }
+    ]
+  }
+}

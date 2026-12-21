@@ -1,0 +1,1992 @@
+{
+  "id": "0-14",
+  "part": "0",
+  "unit": "ชนิดของคำ",
+  "order": 14,
+  "title": "ดูท้ายคำแล้วรู้ชนิดของคำ (Suffix)",
+  "titleEn": "Suffixes and Word Families",
+  "summary": "ดูส่วนท้ายคำ (-tion, -ful, -ly …) แล้วรู้ชนิดของคำ ใช้คู่กับตำแหน่งเพื่อเลือกรูปคำ",
+  "minutes": 30,
+  "goals": [
+    "บอกชนิดของคำจากส่วนท้ายของคำนาม กริยา คุณศัพท์ และวิเศษณ์ได้",
+    "อ่านตารางครอบครัวคำ เช่น decide / decision / decisive / decisively ได้",
+    "ใช้ตำแหน่งในประโยคร่วมกับส่วนท้าย เลือกรูปคำที่ถูกในข้อสอบได้",
+    "รู้จักคำที่ส่วนท้ายหลอก เช่น arrival, friendly, bigger"
+  ],
+  "sections": [
+    {
+      "id": "why-suffix",
+      "title": "ทำไมคำเดียวมีหลายหน้าตา",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ในข้อสอบ KU-EPT เราจะเจอช้อยส์แบบนี้บ่อยมาก: `decide` / `decision` / `decisive` / `decisively` ทั้งสี่คำมีความหมายเรื่อง \"ตัดสินใจ\" เหมือนกัน แล้วเราจะเลือกตัวไหน?"
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "label": "ภาษาไทย",
+              "text": "เปลี่ยนชนิดของคำด้วยการ**เติมคำข้างหน้า**: ตัดสินใจ → **การ**ตัดสินใจ → **อย่าง**เด็ดขาด"
+            },
+            {
+              "label": "ภาษาอังกฤษ",
+              "text": "เปลี่ยนชนิดของคำด้วยการ**เปลี่ยนท้ายคำ**: decide → decis**ion** → decis**ive** → decisive**ly**"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Suffix",
+              "th": "ส่วนเติมท้าย / คำลงท้าย",
+              "meaning": "ตัวอักษรกลุ่มเล็กๆ ที่ต่อท้ายคำ แล้วทำให้คำนั้นเปลี่ยนชนิด เช่น จากกริยากลายเป็นคำนาม",
+              "example": "-tion, -ful, -ly"
+            },
+            {
+              "term": "Base word",
+              "th": "คำตั้งต้น",
+              "meaning": "คำเดิมก่อนเติมส่วนท้าย",
+              "example": "`act` ใน `action`"
+            },
+            {
+              "term": "Word family",
+              "th": "ครอบครัวคำ",
+              "meaning": "กลุ่มคำที่มาจากคำตั้งต้นเดียวกัน ความหมายคล้ายกัน แต่ชนิดของคำต่างกัน",
+              "example": "`act`, `action`, `active`, `actively`"
+            }
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "pron"
+            },
+            {
+              "text": "made",
+              "role": "v"
+            },
+            {
+              "text": "a",
+              "role": "det"
+            },
+            {
+              "text": "quick",
+              "role": "adj"
+            },
+            {
+              "text": "decision",
+              "role": "n",
+              "label": "คำนาม (-ion)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอตัดสินใจอย่างรวดเร็ว (ได้การตัดสินใจที่รวดเร็ว)",
+          "note": "decision อยู่หลัง a quick → ตำแหน่งคำนาม และลงท้าย -ion ซึ่งเป็นป้ายของคำนาม"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "pron"
+            },
+            {
+              "text": "decided",
+              "role": "v",
+              "label": "คำกริยา (decide)"
+            },
+            {
+              "text": "quickly",
+              "role": "adv"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอตัดสินใจอย่างรวดเร็ว",
+          "note": "decide อยู่หลังประธาน → กริยา"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "บทที่แล้ว (0-13) เราดู**ตำแหน่ง**เพื่อรู้ว่าช่องว่างต้องเป็นชนิดไหน บทนี้เราดู**ท้ายคำ**เพื่อรู้ว่าช้อยส์แต่ละตัวเป็นชนิดไหน เอาสองอย่างมาจับคู่กัน = ตอบได้",
+          "title": "ตำแหน่ง + ท้ายคำ = คำตอบ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k01",
+          "prompt": "ภาษาอังกฤษเปลี่ยน `decide` (กริยา) ให้เป็นคำนามด้วยวิธีใด",
+          "choices": [
+            "เปลี่ยนท้ายคำเป็น `decision`",
+            "ใส่คำว่า \"การ\" ไว้ข้างหน้าเหมือนภาษาไทย",
+            "ใช้ `decide` เหมือนเดิม ไม่ต้องเปลี่ยน",
+            "เติม `-ly` ท้ายคำ"
+          ],
+          "answer": 1,
+          "explanation": "ภาษาไทยทำคำนามโดย**เติม \"การ\" หรือ \"ความ\" ข้างหน้า** (ตัดสินใจ → การตัดสินใจ) แต่ภาษาอังกฤษ**เปลี่ยนท้ายคำ** ส่วนท้ายนี้เรียกว่า **suffix** (ส่วนเติมท้าย) decide → `decision` ส่วนท้าย -sion/-tion บอกว่าเป็นคำนาม",
+          "choiceNotes": [
+            "ถูก — เติม/เปลี่ยนส่วนท้ายคำ",
+            "ผิด — ภาษาอังกฤษไม่มีคำแบบ \"การ\" มาเติมหน้า",
+            "ผิด — decide เป็นคำนามไม่ได้",
+            "ผิด — -ly ทำให้เป็นวิเศษณ์ ไม่ใช่คำนาม"
+          ],
+          "tip": "ไทยเติมหน้า อังกฤษเปลี่ยนท้าย"
+        }
+      ]
+    },
+    {
+      "id": "noun-suffixes",
+      "title": "ท้ายคำที่บอกว่าเป็นคำนาม",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ลองนึกถึงคำไทย \"**การ**พัฒนา\" \"**ความ**สุข\" \"**นัก**วิทยาศาสตร์\" คำพวกนี้มีป้ายบอกว่าเป็นคำนาม ภาษาอังกฤษก็มีป้ายแบบนี้ แต่อยู่ท้ายคำ"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ส่วนท้าย",
+            "เทียบไทยคร่าวๆ",
+            "คำตั้งต้น → คำนาม"
+          ],
+          "rows": [
+            [
+              "`-tion` / `-sion`",
+              "การ…",
+              "inform → `information`, decide → `decision`"
+            ],
+            [
+              "`-ment`",
+              "การ…",
+              "develop → `development`, agree → `agreement`"
+            ],
+            [
+              "`-ness`",
+              "ความ…",
+              "kind → `kindness`, happy → `happiness`"
+            ],
+            [
+              "`-ity`",
+              "ความ…",
+              "able → `ability`, possible → `possibility`"
+            ],
+            [
+              "`-ance` / `-ence`",
+              "การ… / ความ…",
+              "perform → `performance`, differ → `difference`"
+            ],
+            [
+              "`-er` / `-or`",
+              "ผู้… / คนที่…",
+              "teach → `teacher`, visit → `visitor`"
+            ],
+            [
+              "`-ist`",
+              "นัก… / ผู้เชี่ยวชาญ",
+              "science → `scientist`, art → `artist`"
+            ]
+          ],
+          "caption": "ส่วนท้ายของคำนาม"
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "จำง่ายๆ: `-tion` `-ment` `-ance` มักแปลว่า **\"การ…\"** / `-ness` `-ity` มักแปลว่า **\"ความ…\"** / `-er` `-or` `-ist` มักแปลว่า **\"ผู้… / นัก…\"**"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The",
+              "role": "det"
+            },
+            {
+              "text": "development",
+              "role": "n",
+              "label": "คำนาม (-ment)"
+            },
+            {
+              "text": "of",
+              "role": "prep"
+            },
+            {
+              "text": "the",
+              "role": "det"
+            },
+            {
+              "text": "city",
+              "role": "n"
+            },
+            {
+              "text": "was",
+              "role": "v",
+              "label": "กริยา (be)"
+            },
+            {
+              "text": "rapid",
+              "role": "adj"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "การพัฒนาของเมืองเป็นไปอย่างรวดเร็ว",
+          "note": "development อยู่หลัง The และตามด้วย of → ตำแหน่งคำนาม"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "We need more `information`.",
+              "th": "เราต้องการข้อมูลเพิ่ม",
+              "note": "inform (แจ้ง) + -ation"
+            },
+            {
+              "en": "Her `kindness` made me happy.",
+              "th": "ความใจดีของเธอทำให้ฉันมีความสุข",
+              "note": "kind (ใจดี) + -ness"
+            },
+            {
+              "en": "He has the `ability` to learn fast.",
+              "th": "เขามีความสามารถในการเรียนรู้อย่างรวดเร็ว",
+              "note": "able (สามารถ) → ability"
+            },
+            {
+              "en": "The `performance` was excellent.",
+              "th": "การแสดงยอดเยี่ยมมาก",
+              "note": "perform (แสดง) + -ance"
+            },
+            {
+              "en": "My uncle is a `scientist`.",
+              "th": "ลุงของฉันเป็นนักวิทยาศาสตร์",
+              "note": "science + -ist = คน"
+            },
+            {
+              "en": "Every `visitor` must sign in.",
+              "th": "ผู้มาเยือนทุกคนต้องลงชื่อ",
+              "note": "visit + -or = คน"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k02",
+          "prompt": "คำใดเป็น**คำนาม** โดยดูจากท้ายคำ",
+          "choices": [
+            "`happy`",
+            "`happiness`",
+            "`happily`",
+            "`unhappy`"
+          ],
+          "answer": 2,
+          "explanation": "`-ness` เป็นส่วนท้ายของ**คำนาม** มักแปลว่า \"ความ…\" happy (มีความสุข) + -ness → `happiness` (ความสุข) สังเกตว่า y เปลี่ยนเป็น i ส่วน `happily` ลงท้าย -ly เป็นวิเศษณ์ และ `unhappy` ยังเป็นคุณศัพท์",
+          "choiceNotes": [
+            "ผิด — happy เป็นคุณศัพท์",
+            "ถูก — -ness = ความ… → คำนาม",
+            "ผิด — -ly → วิเศษณ์",
+            "ผิด — ยังเป็นคุณศัพท์ แค่เติมหน้าคำให้ความหมายตรงข้าม"
+          ],
+          "tip": "-ness, -ity = ความ… = คำนาม"
+        }
+      ]
+    },
+    {
+      "id": "verb-suffixes",
+      "title": "ท้ายคำที่บอกว่าเป็นคำกริยา",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยมีคำว่า \"**ทำให้**…\" เช่น ทำให้ทันสมัย ทำให้ง่ายขึ้น ทำให้แข็งแรง ภาษาอังกฤษย่อคำว่า \"ทำให้\" ไว้เป็นส่วนท้ายของกริยา"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ส่วนท้าย",
+            "ความหมาย",
+            "คำตั้งต้น → กริยา"
+          ],
+          "rows": [
+            [
+              "`-ize` / `-ise`",
+              "ทำให้เป็น…",
+              "modern → `modernize`, real → `realize`"
+            ],
+            [
+              "`-ify`",
+              "ทำให้…",
+              "simple → `simplify`, clear → `clarify`"
+            ],
+            [
+              "`-en`",
+              "ทำให้… ขึ้น",
+              "short → `shorten`, strong → `strengthen`, wide → `widen`"
+            ],
+            [
+              "`-ate`",
+              "ทำ… / ทำให้…",
+              "active → `activate`, motive → `motivate`"
+            ]
+          ],
+          "caption": "ส่วนท้ายของคำกริยา"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The",
+              "role": "det"
+            },
+            {
+              "text": "school",
+              "role": "n"
+            },
+            {
+              "text": "will",
+              "role": "v",
+              "label": "กริยาช่วย"
+            },
+            {
+              "text": "modernize",
+              "role": "v",
+              "label": "คำกริยา (-ize)"
+            },
+            {
+              "text": "its",
+              "role": "det"
+            },
+            {
+              "text": "classrooms",
+              "role": "n"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "โรงเรียนจะปรับห้องเรียนให้ทันสมัย",
+          "note": "modernize อยู่หลังกริยาช่วย will → ตำแหน่งกริยา"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Exercise",
+              "role": "n"
+            },
+            {
+              "text": "can",
+              "role": "v",
+              "label": "กริยาช่วย"
+            },
+            {
+              "text": "strengthen",
+              "role": "v",
+              "label": "คำกริยา (-en)"
+            },
+            {
+              "text": "your",
+              "role": "det"
+            },
+            {
+              "text": "heart",
+              "role": "n"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "การออกกำลังกายทำให้หัวใจของคุณแข็งแรงขึ้นได้",
+          "note": "strong (แข็งแรง) + -en → strengthen (ทำให้แข็งแรง)"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Can you `simplify` this sentence?",
+              "th": "คุณทำให้ประโยคนี้ง่ายขึ้นได้ไหม",
+              "note": "simple → simplify"
+            },
+            {
+              "en": "They want to `widen` the road.",
+              "th": "พวกเขาต้องการขยายถนนให้กว้างขึ้น",
+              "note": "wide → widen"
+            },
+            {
+              "en": "Good teachers `motivate` students.",
+              "th": "ครูที่ดีสร้างแรงจูงใจให้นักเรียน",
+              "note": "-ate"
+            },
+            {
+              "en": "Please `clarify` your answer.",
+              "th": "กรุณาอธิบายคำตอบให้ชัดเจน",
+              "note": "clear → clarify"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "`-en` และ `-ate` ไม่ใช่ป้ายของกริยาเสมอไป เช่น `garden` `kitchen` (คำนาม), `golden` `wooden` (คุณศัพท์), `climate` (คำนาม), `private` (คุณศัพท์) ให้ใช้ตำแหน่งยืนยันอีกที"
+        }
+      ],
+      "check": [
+        {
+          "id": "k03",
+          "prompt": "`We need to _____ the instructions; they are too long.` คำใดเหมาะที่สุด",
+          "choices": [
+            "`short`",
+            "`shortly`",
+            "`shorten`",
+            "`shortness`"
+          ],
+          "answer": 3,
+          "explanation": "หลัง `need to` ต้องเป็น**กริยา** และหลังช่องว่างมีกรรม `the instructions` ส่วนท้าย `-en` ทำให้คุณศัพท์กลายเป็นกริยาความหมาย \"ทำให้…ขึ้น\" → `shorten` = ทำให้สั้นลง",
+          "choiceNotes": [
+            "ผิด — short เป็นคุณศัพท์ อยู่หลัง to ไม่ได้ในประโยคนี้",
+            "ผิด — shortly เป็นวิเศษณ์ (ในไม่ช้า)",
+            "ถูก — short + -en = ทำให้สั้นลง เป็นกริยา",
+            "ผิด — shortness เป็นคำนาม"
+          ],
+          "tip": "-ize, -ify, -en, -ate = ทำให้… = กริยา"
+        }
+      ]
+    },
+    {
+      "id": "adj-suffixes",
+      "title": "ท้ายคำที่บอกว่าเป็นคำคุณศัพท์",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "คำคุณศัพท์บอกว่าคำนาม \"เป็นแบบไหน\" ภาษาไทยมักเติมคำว่า \"**มี**…\" \"**ไม่มี**…\" \"**น่า**…\" \"**ที่…ได้**\" ภาษาอังกฤษใช้ส่วนท้ายแทน"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ส่วนท้าย",
+            "ความหมาย",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "`-ful`",
+              "เต็มไปด้วย / มี…",
+              "use → `useful`, help → `helpful`"
+            ],
+            [
+              "`-less`",
+              "ไม่มี… / ปราศจาก",
+              "use → `useless`, care → `careless`"
+            ],
+            [
+              "`-ous`",
+              "มีลักษณะ…",
+              "danger → `dangerous`, fame → `famous`"
+            ],
+            [
+              "`-ive`",
+              "ที่ชอบ… / ที่มีลักษณะ…",
+              "act → `active`, create → `creative`"
+            ],
+            [
+              "`-able` / `-ible`",
+              "…ได้ / น่า…",
+              "read → `readable`, comfort → `comfortable`"
+            ],
+            [
+              "`-al`",
+              "เกี่ยวกับ…",
+              "nation → `national`, culture → `cultural`"
+            ],
+            [
+              "`-ic`",
+              "เกี่ยวกับ… / มีลักษณะ…",
+              "science → `scientific`, economy → `economic`"
+            ]
+          ],
+          "caption": "ส่วนท้ายของคำคุณศัพท์"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "`-ful` กับ `-less` เป็นคู่ตรงข้าม: `useful` (มีประโยชน์) ↔ `useless` (ไม่มีประโยชน์), `careful` (ระมัดระวัง) ↔ `careless` (สะเพร่า) แต่ไม่ใช่ทุกคำที่มีคู่ เช่น `beautiful` ไม่มี beautiless"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "This",
+              "role": "det"
+            },
+            {
+              "text": "is",
+              "role": "v",
+              "label": "กริยา (be)"
+            },
+            {
+              "text": "a",
+              "role": "det"
+            },
+            {
+              "text": "useful",
+              "role": "adj",
+              "label": "คุณศัพท์ (-ful)"
+            },
+            {
+              "text": "website",
+              "role": "n"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "นี่เป็นเว็บไซต์ที่มีประโยชน์",
+          "note": "useful อยู่ระหว่าง a กับ website → ตำแหน่งคุณศัพท์"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The",
+              "role": "det"
+            },
+            {
+              "text": "museum",
+              "role": "n"
+            },
+            {
+              "text": "has",
+              "role": "v"
+            },
+            {
+              "text": "many",
+              "role": "det"
+            },
+            {
+              "text": "cultural",
+              "role": "adj",
+              "label": "คุณศัพท์ (-al)"
+            },
+            {
+              "text": "events",
+              "role": "n"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "พิพิธภัณฑ์มีกิจกรรมทางวัฒนธรรมมากมาย"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Swimming here is `dangerous`.",
+              "th": "การว่ายน้ำตรงนี้อันตราย",
+              "note": "danger (คำนาม) + -ous"
+            },
+            {
+              "en": "She has a `creative` mind.",
+              "th": "เธอมีความคิดสร้างสรรค์",
+              "note": "create (กริยา) + -ive"
+            },
+            {
+              "en": "This chair is very `comfortable`.",
+              "th": "เก้าอี้ตัวนี้สบายมาก",
+              "note": "comfort + -able"
+            },
+            {
+              "en": "It was a `careless` mistake.",
+              "th": "มันเป็นความผิดพลาดที่สะเพร่า",
+              "note": "care + -less"
+            },
+            {
+              "en": "They did a `scientific` study.",
+              "th": "พวกเขาทำการศึกษาทางวิทยาศาสตร์",
+              "note": "science → -ic"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k04",
+          "prompt": "`Smoking is _____ to your health.` คำใดถูกต้อง",
+          "choices": [
+            "`harm`",
+            "`harmfully`",
+            "`harmfulness`",
+            "`harmful`"
+          ],
+          "answer": 4,
+          "explanation": "ขั้นแรกดูตำแหน่ง: หลัง `is` ไม่มี a/the → ต้องเป็น**คุณศัพท์** ขั้นที่สองดูท้ายคำ: `-ful` เป็นป้ายของคุณศัพท์ → `harmful` (เป็นอันตราย) ส่วน -ly เป็นวิเศษณ์ และ -ness เป็นคำนาม",
+          "choiceNotes": [
+            "ผิด — harm เป็นคำนาม/กริยา",
+            "ผิด — -ly → วิเศษณ์ ใช้หลัง is ไม่ได้",
+            "ผิด — -ness → คำนาม",
+            "ถูก — หลัง is ใช้คุณศัพท์ และ -ful เป็นส่วนท้ายคุณศัพท์"
+          ],
+          "tip": "หลัง be → หาคำที่ลงท้าย -ful/-ous/-ive/-al/-ic"
+        }
+      ]
+    },
+    {
+      "id": "adverb-ly",
+      "title": "ท้ายคำที่บอกว่าเป็นคำวิเศษณ์: -ly",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ภาษาไทยเติม \"**อย่าง**…\" หน้าคุณศัพท์เพื่อขยายกริยา (เร็ว → อย่างรวดเร็ว) ภาษาอังกฤษเติม `-ly` ท้าย**คุณศัพท์**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "คุณศัพท์",
+            "+ -ly → วิเศษณ์",
+            "ความหมาย"
+          ],
+          "rows": [
+            [
+              "`careful`",
+              "`carefully`",
+              "อย่างระมัดระวัง"
+            ],
+            [
+              "`quick`",
+              "`quickly`",
+              "อย่างรวดเร็ว"
+            ],
+            [
+              "`clear`",
+              "`clearly`",
+              "อย่างชัดเจน"
+            ],
+            [
+              "`decisive`",
+              "`decisively`",
+              "อย่างเด็ดขาด"
+            ],
+            [
+              "`successful`",
+              "`successfully`",
+              "อย่างประสบความสำเร็จ"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "He",
+              "role": "pron"
+            },
+            {
+              "text": "is",
+              "role": "v",
+              "label": "กริยา (be)"
+            },
+            {
+              "text": "a",
+              "role": "det"
+            },
+            {
+              "text": "careful",
+              "role": "adj"
+            },
+            {
+              "text": "driver",
+              "role": "n"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เขาเป็นคนขับรถที่ระมัดระวัง"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "He",
+              "role": "pron"
+            },
+            {
+              "text": "drives",
+              "role": "v"
+            },
+            {
+              "text": "carefully",
+              "role": "adv",
+              "label": "วิเศษณ์ (-ly)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เขาขับรถอย่างระมัดระวัง",
+          "note": "careful + ly → carefully ขยายกริยา drives"
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "จำจากบท 0-13: **คุณศัพท์ + ly = วิเศษณ์** แต่ **คำนาม + ly = คุณศัพท์** (friend → `friendly`, cost → `costly`) และ `fast` `hard` `late` `early` เป็นวิเศษณ์ได้เลยโดยไม่เติม -ly"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The project ended `successfully`.",
+              "th": "โครงการจบลงอย่างประสบความสำเร็จ",
+              "note": "ขยายกริยา ended"
+            },
+            {
+              "en": "Please read the rules `carefully`.",
+              "th": "กรุณาอ่านกฎอย่างละเอียด",
+              "note": "อยู่หลังกรรม the rules"
+            },
+            {
+              "en": "The test was `surprisingly` easy.",
+              "th": "ข้อสอบง่ายอย่างน่าประหลาดใจ",
+              "note": "ขยายคุณศัพท์ easy"
+            },
+            {
+              "en": "`Finally`, we found the answer.",
+              "th": "ในที่สุด เราก็พบคำตอบ",
+              "note": "ขยายทั้งประโยค"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k05",
+          "prompt": "`The students worked _____ on the project.` คำใดถูกต้อง",
+          "choices": [
+            "`independently`",
+            "`independent`",
+            "`independence`",
+            "`depend`"
+          ],
+          "answer": 1,
+          "explanation": "ช่องว่างอยู่**หลังกริยา** `worked` ซึ่งไม่มีกรรม และบอกว่าทำงาน \"อย่างไร\" → ต้องเป็น**วิเศษณ์** ส่วนท้าย -ly บอกว่า `independently` (อย่างอิสระ / ด้วยตัวเอง) เป็นวิเศษณ์",
+          "choiceNotes": [
+            "ถูก — ขยายกริยา worked → วิเศษณ์ -ly",
+            "ผิด — เป็นคุณศัพท์ ขยายกริยาไม่ได้",
+            "ผิด — -ence → คำนาม",
+            "ผิด — เป็นกริยา และมีกริยา worked แล้ว"
+          ],
+          "tip": "หลังกริยา บอก \"อย่างไร\" → เลือกตัวที่ลงท้าย -ly"
+        }
+      ]
+    },
+    {
+      "id": "spelling",
+      "title": "เติมท้ายแล้วตัวสะกดเปลี่ยน",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "บางทีคำตั้งต้นกับคำที่เติมท้ายแล้วหน้าตาไม่เหมือนกันเป๊ะ ทำให้เราจำไม่ได้ว่าเป็นครอบครัวเดียวกัน กฎที่เจอบ่อยมีไม่กี่ข้อ"
+        },
+        {
+          "type": "table",
+          "head": [
+            "รูปแบบ",
+            "ตัวอย่าง"
+          ],
+          "rows": [
+            [
+              "ตัด e ท้ายก่อนเติมส่วนที่ขึ้นต้นด้วยสระ",
+              "create → `creation`, `creative` / use → `usable`"
+            ],
+            [
+              "y หลังพยัญชนะ เปลี่ยนเป็น i",
+              "happy → `happiness`, `happily` / beauty → `beautiful`"
+            ],
+            [
+              "-de / -t เปลี่ยนเป็น -sion / -ssion",
+              "decide → `decision` / permit → `permission`"
+            ],
+            [
+              "-le เปลี่ยนเป็น -ly",
+              "simple → `simply` / possible → `possibly`"
+            ],
+            [
+              "-ic เติม -ally",
+              "basic → `basically` / scientific → `scientifically`"
+            ],
+            [
+              "เปลี่ยนเสียงสระ",
+              "strong → `strength` / long → `length` / able → `ability`"
+            ]
+          ],
+          "caption": "การเปลี่ยนตัวสะกดที่เจอบ่อย"
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "ในข้อสอบไม่ต้องสะกดเอง แค่**จำให้ได้ว่าคำไหนเป็นครอบครัวเดียวกัน** แล้วดูท้ายคำเพื่อบอกชนิด ส่วนท้ายสำคัญกว่าตัวสะกดตรงกลาง"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She answered the question `easily`.",
+              "th": "เธอตอบคำถามได้อย่างง่ายดาย",
+              "note": "easy → easily (y → i)"
+            },
+            {
+              "en": "We need your `permission`.",
+              "th": "เราต้องได้รับอนุญาตจากคุณ",
+              "note": "permit → permission"
+            },
+            {
+              "en": "It is `basically` the same idea.",
+              "th": "โดยพื้นฐานแล้วมันเป็นความคิดเดียวกัน",
+              "note": "basic → basically"
+            }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "k06",
+          "prompt": "คำใดมาจากคำว่า `strong`",
+          "choices": [
+            "`string`",
+            "`strength`",
+            "`stretch`",
+            "`structure`"
+          ],
+          "answer": 2,
+          "explanation": "`strong` (แข็งแรง) เป็นคุณศัพท์ ครอบครัวของมันคือ `strength` (ความแข็งแรง — คำนาม), `strengthen` (ทำให้แข็งแรง — กริยา), `strongly` (อย่างหนักแน่น — วิเศษณ์) สังเกตว่าสระเปลี่ยนจาก o เป็น e คล้าย long → length",
+          "choiceNotes": [
+            "ผิด — string (เชือก) เป็นอีกคำหนึ่ง ไม่ใช่ครอบครัวเดียวกัน",
+            "ถูก — strong → strength (ความแข็งแรง) เปลี่ยนเสียงสระ",
+            "ผิด — stretch (ยืด) เป็นอีกคำหนึ่ง",
+            "ผิด — structure (โครงสร้าง) เป็นอีกคำหนึ่ง"
+          ],
+          "tip": "ครอบครัวคำความหมายต้องเกี่ยวกัน ไม่ใช่แค่สะกดคล้าย"
+        }
+      ]
+    },
+    {
+      "id": "word-family",
+      "title": "ตารางครอบครัวคำ",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "เอาทุกอย่างมารวมกันในตารางเดียว อ่านจากซ้ายไปขวา: ความหมายเดียวกัน แต่หน้าที่ต่างกัน ลองปิดบางช่องแล้วเดาจากส่วนท้าย"
+        },
+        {
+          "type": "table",
+          "head": [
+            "คำนาม (n.)",
+            "คำกริยา (v.)",
+            "คุณศัพท์ (adj.)",
+            "วิเศษณ์ (adv.)"
+          ],
+          "rows": [
+            [
+              "`decision`",
+              "`decide`",
+              "`decisive`",
+              "`decisively`"
+            ],
+            [
+              "`creation`",
+              "`create`",
+              "`creative`",
+              "`creatively`"
+            ],
+            [
+              "`success`",
+              "`succeed`",
+              "`successful`",
+              "`successfully`"
+            ],
+            [
+              "`action`",
+              "`act`",
+              "`active`",
+              "`actively`"
+            ],
+            [
+              "`difference`",
+              "`differ`",
+              "`different`",
+              "`differently`"
+            ],
+            [
+              "`beauty`",
+              "`beautify`",
+              "`beautiful`",
+              "`beautifully`"
+            ],
+            [
+              "`strength`",
+              "`strengthen`",
+              "`strong`",
+              "`strongly`"
+            ],
+            [
+              "`simplicity`",
+              "`simplify`",
+              "`simple`",
+              "`simply`"
+            ],
+            [
+              "`care`",
+              "`care`",
+              "`careful`",
+              "`carefully`"
+            ],
+            [
+              "`importance`",
+              "—",
+              "`important`",
+              "`importantly`"
+            ]
+          ],
+          "caption": "ครอบครัวคำ (— = ไม่มีรูปที่ใช้บ่อย)"
+        },
+        {
+          "type": "p",
+          "text": "ลองดูครอบครัว `success` ในสี่ตำแหน่ง"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Hard",
+              "role": "adj"
+            },
+            {
+              "text": "work",
+              "role": "n"
+            },
+            {
+              "text": "brings",
+              "role": "v"
+            },
+            {
+              "text": "success",
+              "role": "n",
+              "label": "คำนาม"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "การทำงานหนักนำมาซึ่งความสำเร็จ",
+          "note": "success อยู่หลังกริยา brings เป็นกรรม → คำนาม"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "She",
+              "role": "pron"
+            },
+            {
+              "text": "will",
+              "role": "v",
+              "label": "กริยาช่วย"
+            },
+            {
+              "text": "succeed",
+              "role": "v",
+              "label": "คำกริยา"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เธอจะประสบความสำเร็จ",
+          "note": "หลัง will → กริยา"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "He",
+              "role": "pron"
+            },
+            {
+              "text": "is",
+              "role": "v",
+              "label": "กริยา (be)"
+            },
+            {
+              "text": "a",
+              "role": "det"
+            },
+            {
+              "text": "successful",
+              "role": "adj",
+              "label": "คุณศัพท์ (-ful)"
+            },
+            {
+              "text": "writer",
+              "role": "n"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เขาเป็นนักเขียนที่ประสบความสำเร็จ",
+          "note": "a + ___ + คำนาม → คุณศัพท์"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "They",
+              "role": "pron"
+            },
+            {
+              "text": "finished",
+              "role": "v"
+            },
+            {
+              "text": "the",
+              "role": "det"
+            },
+            {
+              "text": "race",
+              "role": "n"
+            },
+            {
+              "text": "successfully",
+              "role": "adv",
+              "label": "วิเศษณ์ (-ly)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "พวกเขาวิ่งจบการแข่งขันได้สำเร็จ",
+          "note": "หลังกริยา + กรรม → วิเศษณ์"
+        },
+        {
+          "type": "callout",
+          "tone": "thai",
+          "text": "สังเกตว่า `care` เป็นทั้งคำนามและกริยาโดยไม่เปลี่ยนรูป เหมือน `work` ในบท 0-13 กรณีนี้ต้องใช้ตำแหน่งตัดสินอย่างเดียว"
+        }
+      ],
+      "check": [
+        {
+          "id": "k07",
+          "prompt": "ในครอบครัว `differ` คำใดเป็น**คำนาม**",
+          "choices": [
+            "`different`",
+            "`differently`",
+            "`difference`",
+            "`differ`"
+          ],
+          "answer": 3,
+          "explanation": "ครอบครัวนี้คือ `differ` (กริยา: แตกต่าง) → `difference` (คำนาม: ความแตกต่าง) → `different` (คุณศัพท์: ที่แตกต่าง) → `differently` (วิเศษณ์: อย่างแตกต่าง) ส่วนท้าย `-ence` เป็นป้ายของ**คำนาม** ระวังสับสนกับ -ent ซึ่งมักเป็นคุณศัพท์",
+          "choiceNotes": [
+            "ผิด — different เป็นคุณศัพท์",
+            "ผิด — -ly → วิเศษณ์",
+            "ถูก — -ence = ส่วนท้ายคำนาม",
+            "ผิด — differ เป็นกริยา"
+          ],
+          "tip": "-ence/-ance = คำนาม / -ent/-ant มักเป็นคุณศัพท์"
+        }
+      ]
+    },
+    {
+      "id": "choose-by-position",
+      "title": "เลือกรูปคำจากตำแหน่งในประโยค (แบบข้อสอบ)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ตอนนี้เรามีเครื่องมือครบสองอย่างแล้ว: **ตารางตำแหน่ง** (บท 0-13) บอกว่าช่องว่างต้องเป็นชนิดไหน และ**ส่วนท้าย** (บทนี้) บอกว่าช้อยส์ไหนเป็นชนิดนั้น"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "1. ดูช้อยส์",
+              "text": "ถ้าทั้ง 4 ตัวเป็นครอบครัวเดียวกัน แปลว่าข้อนี้ถาม \"ชนิดของคำ\" ไม่ต้องแปลทั้งประโยค"
+            },
+            {
+              "title": "2. ดูคำซ้าย–ขวาของช่องว่าง",
+              "text": "หลัง a/the/my? หลัง be? หลังกริยา? หน้าคำนาม? หน้าคุณศัพท์?"
+            },
+            {
+              "title": "3. ตัดสินว่าต้องเป็นชนิดไหน",
+              "text": "ใช้ตารางตำแหน่ง"
+            },
+            {
+              "title": "4. เลือกช้อยส์ที่ท้ายคำตรงกับชนิดนั้น",
+              "text": "คำนาม: -tion -ment -ness -ity / คุณศัพท์: -ful -ous -ive -al / วิเศษณ์: -ly / กริยา: -ize -ify -en"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "ลองทำด้วยกัน: `The manager made an _____ announcement.` ช้อยส์: `importance` / `important` / `importantly` / `import`"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ขั้น",
+            "คิดอย่างไร"
+          ],
+          "rows": [
+            [
+              "1",
+              "ทุกตัวเป็นครอบครัว import → ถามชนิดของคำ"
+            ],
+            [
+              "2",
+              "ซ้ายคือ `an` ขวาคือ `announcement` (ลงท้าย -ment = คำนาม)"
+            ],
+            [
+              "3",
+              "an + ___ + คำนาม → ต้องเป็นคุณศัพท์"
+            ],
+            [
+              "4",
+              "`importance` (-ance = นาม) ❌ `importantly` (-ly = วิเศษณ์) ❌ → `important` ✅"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "The",
+              "role": "det"
+            },
+            {
+              "text": "manager",
+              "role": "n"
+            },
+            {
+              "text": "made",
+              "role": "v"
+            },
+            {
+              "text": "an",
+              "role": "det"
+            },
+            {
+              "text": "important",
+              "role": "adj"
+            },
+            {
+              "text": "announcement",
+              "role": "n",
+              "label": "คำนาม (-ment)"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "ผู้จัดการได้ประกาศเรื่องสำคัญ"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The `organization` of the event was excellent.",
+              "th": "การจัดงานยอดเยี่ยมมาก",
+              "note": "หลัง The และก่อน of → คำนาม (-tion)"
+            },
+            {
+              "en": "The new rules will `simplify` the process.",
+              "th": "กฎใหม่จะทำให้กระบวนการง่ายขึ้น",
+              "note": "หลัง will → กริยา (-ify)"
+            },
+            {
+              "en": "Our town is `famous` for its food.",
+              "th": "เมืองของเราขึ้นชื่อเรื่องอาหาร",
+              "note": "หลัง is → คุณศัพท์ (-ous)"
+            },
+            {
+              "en": "The prices rose `dramatically`.",
+              "th": "ราคาสูงขึ้นอย่างมาก",
+              "note": "หลังกริยา rose → วิเศษณ์ (-ly)"
+            },
+            {
+              "en": "It was a `surprisingly` good film.",
+              "th": "มันเป็นหนังที่ดีอย่างน่าประหลาดใจ",
+              "note": "a + ___ + คุณศัพท์ → วิเศษณ์"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ในข้อสอบ KU-EPT ข้อแบบนี้ทำได้เร็วมาก ถ้า**ไม่แปลทั้งประโยค** ดูแค่คำซ้าย–ขวาแล้วจับคู่กับส่วนท้าย"
+        }
+      ],
+      "check": [
+        {
+          "id": "k08",
+          "prompt": "`Scientists made an _____ discovery last year.` คำใดถูกต้อง",
+          "choices": [
+            "`excite`",
+            "`exciting`",
+            "`excitement`",
+            "`excitingly`"
+          ],
+          "answer": 2,
+          "explanation": "ขวาของช่องว่างคือ `discovery` (คำนาม) ซ้ายคือ `an` → ตำแหน่ง **an + ___ + คำนาม** ต้องเป็น**คุณศัพท์** ในช้อยส์ `exciting` (น่าตื่นเต้น) เป็นคุณศัพท์แบบ -ing ที่เกริ่นไว้ในบท 0-09 ส่วน -ment เป็นคำนาม -ly เป็นวิเศษณ์",
+          "choiceNotes": [
+            "ผิด — excite เป็นกริยา",
+            "ถูก — an + ___ + คำนาม → คุณศัพท์",
+            "ผิด — -ment → คำนาม ไม่ขยายคำนาม discovery",
+            "ผิด — -ly → วิเศษณ์ ขยายคำนามไม่ได้"
+          ],
+          "tip": "an + ___ + คำนาม → ตัดตัวที่ลงท้าย -ment, -ly ทิ้ง"
+        }
+      ]
+    },
+    {
+      "id": "suffix-traps",
+      "title": "ระวัง: ส่วนท้ายไม่ใช่ป้ายที่ถูก 100%",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "ส่วนท้ายช่วยได้มาก แต่มีคำที่ \"แต่งตัวหลอก\" อยู่บ้าง ถ้าตำแหน่งกับส่วนท้ายไม่ตรงกัน **ให้เชื่อตำแหน่ง**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "ส่วนท้าย",
+            "ปกติเป็น",
+            "คำที่หลอก",
+            "จริงๆ เป็น"
+          ],
+          "rows": [
+            [
+              "`-al`",
+              "คุณศัพท์ (national)",
+              "`arrival`, `proposal`, `approval`, `festival`",
+              "คำนาม"
+            ],
+            [
+              "`-ly`",
+              "วิเศษณ์ (quickly)",
+              "`friendly`, `lovely`, `costly`",
+              "คุณศัพท์"
+            ],
+            [
+              "`-ive`",
+              "คุณศัพท์ (active)",
+              "`representative`, `detective`",
+              "คำนาม (คน)"
+            ],
+            [
+              "`-er`",
+              "คำนาม (teacher)",
+              "`bigger`, `faster`",
+              "คุณศัพท์ (…กว่า)"
+            ],
+            [
+              "`-ate`",
+              "กริยา (activate)",
+              "`climate` / `private`",
+              "คำนาม / คุณศัพท์"
+            ],
+            [
+              "`-en`",
+              "กริยา (shorten)",
+              "`kitchen` / `golden`",
+              "คำนาม / คุณศัพท์"
+            ]
+          ],
+          "caption": "ส่วนท้ายที่หลอกได้"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Her",
+              "role": "det"
+            },
+            {
+              "text": "arrival",
+              "role": "n",
+              "label": "คำนาม (-al)"
+            },
+            {
+              "text": "was",
+              "role": "v",
+              "label": "กริยา (be)"
+            },
+            {
+              "text": "late",
+              "role": "adj"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "การมาถึงของเธอล่าช้า",
+          "note": "arrival อยู่หลัง Her และอยู่หน้ากริยา was → คำนาม แม้ลงท้าย -al"
+        },
+        {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "We",
+              "role": "pron"
+            },
+            {
+              "text": "need",
+              "role": "v"
+            },
+            {
+              "text": "a",
+              "role": "det"
+            },
+            {
+              "text": "national",
+              "role": "adj",
+              "label": "คุณศัพท์ (-al)"
+            },
+            {
+              "text": "plan",
+              "role": "n"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "th": "เราต้องการแผนระดับชาติ",
+          "note": "national อยู่ระหว่าง a กับคำนาม plan → คุณศัพท์"
+        },
+        {
+          "type": "p",
+          "text": "`bigger` = ใหญ่กว่า เป็นรูปเปรียบเทียบของคุณศัพท์ (จะเรียนละเอียดในภาค 1) ส่วน -er ในที่นี้ไม่ได้แปลว่า \"คน\""
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "❌ เห็น `proposal` ลงท้าย -al แล้วเลือกไปใส่หน้าคำนามเหมือนคุณศัพท์ ✅ `The proposal was accepted.` (ข้อเสนอได้รับการยอมรับ) proposal เป็นคำนาม มาจาก propose (เสนอ)"
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "ลำดับการคิด: **ตำแหน่งก่อน ส่วนท้ายทีหลัง** ตำแหน่งบอกว่าต้องการอะไร ส่วนท้ายช่วยหาตัวที่ใช่เร็วขึ้น ถ้าสงสัยให้ทดสอบซ้ำด้วยวิธีจากบท 0-03 (ใส่ the / very / -ed)",
+          "title": "ตำแหน่งชนะเสมอ"
+        }
+      ],
+      "check": [
+        {
+          "id": "k09",
+          "prompt": "คำใดลงท้าย `-al` แต่เป็น**คำนาม**",
+          "choices": [
+            "`natural`",
+            "`personal`",
+            "`musical`",
+            "`approval`"
+          ],
+          "answer": 4,
+          "explanation": "ส่วนท้าย -al ส่วนใหญ่ทำให้คำนามกลายเป็นคุณศัพท์ (nature → natural) แต่ถ้า -al ไปต่อท้าย**กริยา** มักได้**คำนาม** เช่น approve → `approval` (การอนุมัติ), arrive → arrival, propose → proposal ทดสอบ: `the approval` ✅",
+          "choiceNotes": [
+            "ผิด — natural (เป็นธรรมชาติ) เป็นคุณศัพท์",
+            "ผิด — personal (ส่วนตัว) เป็นคุณศัพท์",
+            "ผิด — musical ในความหมาย \"เกี่ยวกับดนตรี\" เป็นคุณศัพท์",
+            "ถูก — approve (อนุมัติ) + -al = การอนุมัติ → คำนาม"
+          ],
+          "tip": "กริยา + al → คำนาม / คำนาม + al → คุณศัพท์"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "ภาษาไทยเปลี่ยนชนิดคำด้วยการเติมหน้า (การ/ความ/อย่าง) ภาษาอังกฤษเปลี่ยน**ท้ายคำ** (suffix)",
+    "คำนาม: -tion -sion -ment -ness -ity -ance -ence / คน: -er -or -ist",
+    "กริยา: -ize -ify -en -ate (= ทำให้…)",
+    "คุณศัพท์: -ful -less -ous -ive -able -al -ic",
+    "วิเศษณ์: คุณศัพท์ + -ly (careful → carefully)",
+    "ครอบครัวคำ: ความหมายเดียวกัน ชนิดต่างกัน เช่น success / succeed / successful / successfully",
+    "วิธีทำข้อสอบ: ดูคำซ้าย–ขวา → รู้ชนิดที่ต้องการ → เลือกช้อยส์ที่ท้ายคำตรงกัน",
+    "ส่วนท้ายหลอกได้ (arrival, friendly, bigger) ถ้าขัดกัน **เชื่อตำแหน่ง**"
+  ],
+  "quiz": {
+    "pick": 8,
+    "pass": 80,
+    "questions": [
+      {
+        "id": "q01",
+        "prompt": "คำใดเป็น**คำนาม**",
+        "choices": [
+          "`decide`",
+          "`decision`",
+          "`decisive`",
+          "`decisively`"
+        ],
+        "answer": 2,
+        "explanation": "ในครอบครัว decide: `decide` (กริยา) / `decision` (คำนาม: การตัดสินใจ) / `decisive` (คุณศัพท์: เด็ดขาด) / `decisively` (วิเศษณ์) ส่วนท้าย **-tion/-sion** เป็นป้ายของ**คำนาม** มักแปลว่า \"การ…\"",
+        "choiceNotes": [
+          "ผิด — เป็นกริยา",
+          "ถูก — -sion = ส่วนท้ายคำนาม",
+          "ผิด — -ive → คุณศัพท์",
+          "ผิด — -ly → วิเศษณ์"
+        ],
+        "tip": "-tion/-sion = การ… = คำนาม"
+      },
+      {
+        "id": "q02",
+        "prompt": "คำใดเป็น**คำคุณศัพท์**",
+        "choices": [
+          "`beauty`",
+          "`beautify`",
+          "`beautiful`",
+          "`beautifully`"
+        ],
+        "answer": 3,
+        "explanation": "`-ful` เป็นส่วนท้ายของ**คุณศัพท์** แปลว่า \"มี… / เต็มไปด้วย…\" beauty (ความสวย) → `beautiful` (สวย) ส่วน `-ify` ทำให้เป็นกริยา (ทำให้สวย) และ `-ly` ทำให้เป็นวิเศษณ์ (อย่างสวยงาม)",
+        "choiceNotes": [
+          "ผิด — เป็นคำนาม (ความสวย)",
+          "ผิด — -ify → กริยา",
+          "ถูก — -ful = ส่วนท้ายคุณศัพท์",
+          "ผิด — -ly → วิเศษณ์"
+        ],
+        "tip": "-ful, -less, -ous, -ive = คุณศัพท์"
+      },
+      {
+        "id": "q03",
+        "prompt": "คำใดเป็น**คำวิเศษณ์**",
+        "choices": [
+          "`careful`",
+          "`care`",
+          "`careless`",
+          "`carefully`"
+        ],
+        "answer": 4,
+        "explanation": "คุณศัพท์ + `-ly` → **วิเศษณ์** careful (ระมัดระวัง) → `carefully` (อย่างระมัดระวัง) ส่วน `careless` (สะเพร่า) ลงท้าย -less ยังเป็นคุณศัพท์ และ `care` เป็นได้ทั้งคำนาม (ความใส่ใจ) และกริยา (ใส่ใจ)",
+        "choiceNotes": [
+          "ผิด — -ful → คุณศัพท์",
+          "ผิด — เป็นคำนาม/กริยา",
+          "ผิด — -less → คุณศัพท์",
+          "ถูก — careful + ly → วิเศษณ์"
+        ],
+        "tip": "คุณศัพท์ + ly = วิเศษณ์"
+      },
+      {
+        "id": "q04",
+        "prompt": "คำใดเป็น**คำกริยา**",
+        "choices": [
+          "`modernize`",
+          "`modern`",
+          "`modernization`",
+          "`modernity`"
+        ],
+        "answer": 1,
+        "explanation": "ส่วนท้าย **-ize** แปลว่า \"ทำให้เป็น…\" และเป็นป้ายของ**กริยา** modern (ทันสมัย) → `modernize` (ทำให้ทันสมัย) ส่วน `modernization` (การทำให้ทันสมัย) และ `modernity` (ความทันสมัย) เป็นคำนาม",
+        "choiceNotes": [
+          "ถูก — -ize = ทำให้… → กริยา",
+          "ผิด — เป็นคุณศัพท์ (ทันสมัย)",
+          "ผิด — -tion → คำนาม",
+          "ผิด — -ity → คำนาม"
+        ],
+        "tip": "-ize, -ify, -en = ทำให้… = กริยา"
+      },
+      {
+        "id": "q05",
+        "prompt": "ส่วนท้าย `-ness` เช่น `kindness`, `darkness` ทำให้คำกลายเป็นคำชนิดใด",
+        "choices": [
+          "คำกริยา (verb)",
+          "คำนาม (noun)",
+          "คำคุณศัพท์ (adjective)",
+          "คำวิเศษณ์ (adverb)"
+        ],
+        "answer": 2,
+        "explanation": "`-ness` ต่อท้าย**คุณศัพท์**แล้วได้**คำนาม** ความหมายเหมือนเติม \"ความ…\" ในภาษาไทย kind (ใจดี) → `kindness` (ความใจดี), dark (มืด) → `darkness` (ความมืด) ใส่ the หน้าได้: `the darkness`",
+        "choiceNotes": [
+          "ผิด — ส่วนท้ายกริยาคือ -ize, -ify, -en",
+          "ถูก — -ness = ความ…",
+          "ผิด — kind, dark เป็นคุณศัพท์อยู่แล้ว เติม -ness แล้วเปลี่ยนเป็นนาม",
+          "ผิด — ส่วนท้ายวิเศษณ์คือ -ly"
+        ],
+        "tip": "-ness = ความ… = คำนาม"
+      },
+      {
+        "id": "q06",
+        "prompt": "ส่วนท้าย `-less` ในคำว่า `homeless`, `useless` มีความหมายว่าอะไร",
+        "choices": [
+          "มีมาก / เต็มไปด้วย",
+          "น้อยกว่า",
+          "ไม่มี… / ปราศจาก…",
+          "คนที่ทำ…"
+        ],
+        "answer": 3,
+        "explanation": "`-less` เป็นส่วนท้ายของ**คุณศัพท์** แปลว่า \"ไม่มี…\" home (บ้าน) → `homeless` (ไร้บ้าน), use (ประโยชน์) → `useless` (ไม่มีประโยชน์) เป็นคู่ตรงข้ามกับ `-ful` เช่น useful ↔ useless",
+        "choiceNotes": [
+          "ผิด — นั่นคือ -ful",
+          "ผิด — less เดี่ยวๆ แปลว่าน้อยกว่า แต่ส่วนท้าย -less แปลว่าไม่มี",
+          "ถูก — homeless = ไม่มีบ้าน",
+          "ผิด — นั่นคือ -er / -ist"
+        ],
+        "tip": "-ful = มี / -less = ไม่มี"
+      },
+      {
+        "id": "q07",
+        "prompt": "คำใดหมายถึง**คน**",
+        "choices": [
+          "`science`",
+          "`scientific`",
+          "`scientifically`",
+          "`scientist`"
+        ],
+        "answer": 4,
+        "explanation": "ส่วนท้าย **-ist** และ **-er/-or** สร้างคำนามที่หมายถึง**คน** เช่น science → `scientist` (นักวิทยาศาสตร์), art → artist, teach → teacher ส่วน `scientific` (ทางวิทยาศาสตร์) เป็นคุณศัพท์",
+        "choiceNotes": [
+          "ผิด — วิทยาศาสตร์ เป็นคำนามแต่ไม่ใช่คน",
+          "ผิด — -ic → คุณศัพท์",
+          "ผิด — -ically → วิเศษณ์",
+          "ถูก — -ist = ผู้เชี่ยวชาญ/นัก…"
+        ],
+        "tip": "-er, -or, -ist = คน"
+      },
+      {
+        "id": "q08",
+        "prompt": "กลุ่มส่วนท้ายใดเป็นป้ายของ**คุณศัพท์**ทั้งหมด",
+        "choices": [
+          "`-ful` `-ous` `-ive`",
+          "`-tion` `-ment` `-ness`",
+          "`-ize` `-ify` `-en`",
+          "`-ly` `-ity` `-er`"
+        ],
+        "answer": 1,
+        "explanation": "จัดกลุ่มส่วนท้าย: **คำนาม** -tion -ment -ness -ity -ance -er -ist / **กริยา** -ize -ify -en -ate / **คุณศัพท์** -ful -less -ous -ive -able -al -ic / **วิเศษณ์** -ly ดังนั้นกลุ่ม `-ful -ous -ive` เป็นคุณศัพท์ทั้งหมด",
+        "choiceNotes": [
+          "ถูก — ทั้งสามทำให้เป็นคุณศัพท์",
+          "ผิด — ทั้งสามเป็นคำนาม",
+          "ผิด — ทั้งสามเป็นกริยา",
+          "ผิด — ปนกัน: -ly วิเศษณ์ / -ity และ -er คำนาม"
+        ],
+        "tip": "จำเป็น 4 กลุ่ม: นาม / กริยา / คุณศัพท์ / วิเศษณ์"
+      },
+      {
+        "id": "q09",
+        "prompt": "`The _____ of the new bridge took two years.` คำใดถูกต้อง",
+        "choices": [
+          "`construction`",
+          "`construct`",
+          "`constructive`",
+          "`constructively`"
+        ],
+        "answer": 1,
+        "explanation": "ช่องว่างอยู่หลัง `The` และตามด้วย `of` ไม่มีคำนามอื่นต่อ → ต้องเป็น**คำนาม** และเป็นประธานของกริยา took ในช้อยส์ ตัวที่ลงท้าย **-tion** คือ `construction` (การก่อสร้าง)",
+        "choiceNotes": [
+          "ถูก — หลัง The และก่อน of → คำนาม",
+          "ผิด — เป็นกริยา",
+          "ผิด — -ive → คุณศัพท์",
+          "ผิด — -ly → วิเศษณ์"
+        ],
+        "tip": "The + ___ + of → คำนาม"
+      },
+      {
+        "id": "q10",
+        "prompt": "`The staff at the hotel were very _____.` คำใดถูกต้อง",
+        "choices": [
+          "`help`",
+          "`helpful`",
+          "`helpfully`",
+          "`helper`"
+        ],
+        "answer": 2,
+        "explanation": "หลัง `were very` เป็นตำแหน่งของ**คุณศัพท์** (very ขยายคุณศัพท์) ส่วนท้าย `-ful` บอกว่า `helpful` (ชอบช่วยเหลือ) เป็นคุณศัพท์ ส่วน `helper` เป็นคำนาม (คน) ต้องมี a/the และ very ขยายคำนามไม่ได้",
+        "choiceNotes": [
+          "ผิด — เป็นคำนาม/กริยา",
+          "ถูก — หลัง were very → คุณศัพท์ (-ful)",
+          "ผิด — -ly → วิเศษณ์",
+          "ผิด — -er → คำนาม (ผู้ช่วย)"
+        ],
+        "tip": "be + very + ___ → คุณศัพท์"
+      },
+      {
+        "id": "q11",
+        "prompt": "`Regular exercise can _____ your muscles.` คำใดถูกต้อง",
+        "choices": [
+          "`strong`",
+          "`strength`",
+          "`strengthen`",
+          "`strongly`"
+        ],
+        "answer": 3,
+        "explanation": "`can` เป็นกริยาช่วยที่ต้องตามด้วย**กริยา** และหลังช่องมีกรรม `your muscles` ในครอบครัว strong มีเพียง `strengthen` (ทำให้แข็งแรง) ที่เป็นกริยา ส่วนท้าย **-en** = ทำให้…ขึ้น",
+        "choiceNotes": [
+          "ผิด — คุณศัพท์",
+          "ผิด — คำนาม",
+          "ถูก — หลัง can → กริยา (-en)",
+          "ผิด — วิเศษณ์"
+        ],
+        "tip": "can/will/should + ___ → กริยา"
+      },
+      {
+        "id": "q12",
+        "prompt": "`He answered all the questions _____.` คำใดถูกต้อง",
+        "choices": [
+          "`polite`",
+          "`politeness`",
+          "`impolite`",
+          "`politely`"
+        ],
+        "answer": 4,
+        "explanation": "กริยา `answered` มีกรรมครบแล้วคือ `all the questions` ช่องว่างท้ายประโยคบอกว่าตอบ \"อย่างไร\" → **วิเศษณ์** ช้อยส์ที่ลงท้าย -ly คือ `politely` (อย่างสุภาพ)",
+        "choiceNotes": [
+          "ผิด — คุณศัพท์",
+          "ผิด — -ness → คำนาม",
+          "ผิด — ยังเป็นคุณศัพท์ (ไม่สุภาพ)",
+          "ถูก — หลังกริยา + กรรม → วิเศษณ์"
+        ],
+        "tip": "กริยา + กรรม + ___ → -ly"
+      },
+      {
+        "id": "q13",
+        "prompt": "`The teacher gave us a _____ explanation.` คำใดถูกต้อง",
+        "choices": [
+          "`simple`",
+          "`simplify`",
+          "`simply`",
+          "`simplicity`"
+        ],
+        "answer": 1,
+        "explanation": "ช่องว่างอยู่ระหว่าง `a` กับ `explanation` (คำนาม -tion) → ต้องเป็น**คุณศัพท์** ในครอบครัวนี้ `simple` เป็นคุณศัพท์อยู่แล้ว (ไม่มีส่วนท้าย) เราจึงตัดตัวที่มีส่วนท้าย -ify -ly -ity ออก",
+        "choiceNotes": [
+          "ถูก — a + ___ + คำนาม → คุณศัพท์",
+          "ผิด — -ify → กริยา",
+          "ผิด — -ly → วิเศษณ์",
+          "ผิด — -ity → คำนาม"
+        ],
+        "tip": "ถ้าไม่มีช้อยส์ลงท้ายแบบคุณศัพท์ คำตั้งต้นอาจเป็นคุณศัพท์เอง"
+      },
+      {
+        "id": "q14",
+        "prompt": "`Fresh vegetables are _____ for your health.` คำใดถูกต้อง",
+        "choices": [
+          "`benefit`",
+          "`beneficial`",
+          "`beneficially`",
+          "`benefits`"
+        ],
+        "answer": 2,
+        "explanation": "หลัง `are` ไม่มี a/the → ตำแหน่ง**คุณศัพท์** ส่วนท้าย **-al** บอกว่า `beneficial` (เป็นประโยชน์) เป็นคุณศัพท์ ประโยคคือ `Fresh vegetables are beneficial for your health.` = ผักสดมีประโยชน์ต่อสุขภาพ",
+        "choiceNotes": [
+          "ผิด — เป็นคำนาม/กริยา",
+          "ถูก — หลัง are → คุณศัพท์ (-al)",
+          "ผิด — -ly → วิเศษณ์",
+          "ผิด — คำนามพหูพจน์/กริยา"
+        ],
+        "tip": "หลัง be → -al/-ful/-ous/-ive"
+      },
+      {
+        "id": "q15",
+        "prompt": "`There is a big _____ between the two plans.` คำใดถูกต้อง",
+        "choices": [
+          "`differ`",
+          "`different`",
+          "`differently`",
+          "`difference`"
+        ],
+        "answer": 4,
+        "explanation": "หลัง `a big` (คำนำหน้านาม + คุณศัพท์) ต้องตามด้วย**คำนาม** และขวาของช่องคือ `between` (บุพบท) ไม่ใช่คำนาม ช่องว่างจึงเป็นคำนามเอง → `difference` (ความแตกต่าง) ลงท้าย **-ence**",
+        "choiceNotes": [
+          "ผิด — กริยา",
+          "ผิด — คุณศัพท์ -ent",
+          "ผิด — วิเศษณ์",
+          "ถูก — a big + ___ → คำนาม"
+        ],
+        "tip": "a + คุณศัพท์ + ___ + บุพบท → คำนาม"
+      },
+      {
+        "id": "q16",
+        "prompt": "`Her _____ in the exam surprised everyone.` คำใดถูกต้อง",
+        "choices": [
+          "`succeed`",
+          "`success`",
+          "`successful`",
+          "`successfully`"
+        ],
+        "answer": 2,
+        "explanation": "`Her` เป็นคำนำหน้านาม (ของเธอ) ต้องตามด้วย**คำนาม** ขวาของช่องคือ `in` (บุพบท) ดังนั้นช่องว่างคือคำนาม → `success` (ความสำเร็จ) คำนี้ไม่มีส่วนท้ายแบบคำนามที่เห็นชัด จึงต้องจำครอบครัว succeed / success / successful / successfully",
+        "choiceNotes": [
+          "ผิด — กริยา",
+          "ถูก — หลัง Her → คำนาม",
+          "ผิด — -ful → คุณศัพท์",
+          "ผิด — -ly → วิเศษณ์"
+        ],
+        "tip": "Her/my/the + ___ + บุพบท → คำนาม"
+      },
+      {
+        "id": "q17",
+        "prompt": "ประโยค `She made a very importance decision.` มีคำใด**ผิด**",
+        "choices": [
+          "`made`",
+          "`very`",
+          "`importance`",
+          "`decision`"
+        ],
+        "answer": 3,
+        "explanation": "ก้อนนามคือ `a very ___ decision` ตำแหน่ง a + very + ___ + คำนาม ต้องเป็น**คุณศัพท์** แต่ `importance` ลงท้าย **-ance** เป็นคำนาม จึงผิด ต้องแก้เป็น `important` → `She made a very important decision.` (เธอตัดสินใจเรื่องที่สำคัญมาก)",
+        "choiceNotes": [
+          "ผิด — made เป็นกริยาที่ถูกต้อง",
+          "ผิด — very ขยายคุณศัพท์ ถูกต้อง",
+          "ถูก — ต้องเป็น important (คุณศัพท์) เพราะอยู่หน้าคำนาม",
+          "ผิด — decision เป็นคำนาม ถูกตำแหน่ง"
+        ],
+        "tip": "very + ___ + คำนาม → คุณศัพท์ ไม่ใช่ -ance"
+      },
+      {
+        "id": "q18",
+        "prompt": "`The company wants to _____ the application process.` คำใดถูกต้อง",
+        "choices": [
+          "`simplify`",
+          "`simple`",
+          "`simplicity`",
+          "`simply`"
+        ],
+        "answer": 1,
+        "explanation": "หลัง `wants to` ต้องเป็น**กริยา**รูปธรรมดา และหลังช่องมีกรรม `the application process` ส่วนท้าย **-ify** (ทำให้…) บอกว่า `simplify` (ทำให้ง่ายขึ้น) เป็นกริยา",
+        "choiceNotes": [
+          "ถูก — หลัง to + มีกรรม → กริยา (-ify)",
+          "ผิด — คุณศัพท์",
+          "ผิด — -ity → คำนาม",
+          "ผิด — -le → -ly วิเศษณ์"
+        ],
+        "tip": "want to / need to + ___ + กรรม → กริยา"
+      },
+      {
+        "id": "q19",
+        "prompt": "`Driving after drinking is extremely _____.` คำใดถูกต้อง",
+        "choices": [
+          "`danger`",
+          "`dangerously`",
+          "`endanger`",
+          "`dangerous`"
+        ],
+        "answer": 4,
+        "explanation": "หลัง `is` และ `extremely` (วิเศษณ์บอกระดับ) ต้องเป็น**คุณศัพท์** ส่วนท้าย **-ous** บอกว่า `dangerous` (อันตราย) เป็นคุณศัพท์ ส่วน `endanger` เป็นกริยาที่เติม en- ข้างหน้า (เรื่องคำนำหน้าเรียนในบท 0-15)",
+        "choiceNotes": [
+          "ผิด — คำนาม",
+          "ผิด — -ly → วิเศษณ์",
+          "ผิด — กริยา (ทำให้ตกอยู่ในอันตราย)",
+          "ถูก — หลัง is extremely → คุณศัพท์ (-ous)"
+        ],
+        "tip": "be + very/extremely + ___ → คุณศัพท์"
+      },
+      {
+        "id": "q20",
+        "prompt": "`Could you _____ what you mean?` คำใดถูกต้อง",
+        "choices": [
+          "`clarity`",
+          "`clarify`",
+          "`clearly`",
+          "`clarification`"
+        ],
+        "answer": 2,
+        "explanation": "`could` เป็นกริยาช่วย ต้องตามด้วย**กริยา** ในช้อยส์มีเพียง `clarify` (ทำให้ชัดเจน / อธิบายให้ชัด) ที่ลงท้าย **-ify** ซึ่งเป็นป้ายกริยา ส่วน -ity และ -tion เป็นคำนาม",
+        "choiceNotes": [
+          "ผิด — -ity → คำนาม",
+          "ถูก — หลัง Could you → กริยา (-ify)",
+          "ผิด — -ly → วิเศษณ์",
+          "ผิด — -tion → คำนาม"
+        ],
+        "tip": "could/can + ___ → หาตัวที่ลงท้าย -ify/-ize/-en"
+      },
+      {
+        "id": "q21",
+        "prompt": "คำใดลงท้าย `-al` แต่เป็น**คำนาม**",
+        "choices": [
+          "`arrival`",
+          "`natural`",
+          "`national`",
+          "`personal`"
+        ],
+        "answer": 1,
+        "explanation": "-al ส่วนใหญ่เปลี่ยนคำนามเป็นคุณศัพท์ (nation → national) แต่เมื่อ -al ต่อท้าย**กริยา** มักได้**คำนาม** arrive (มาถึง) → `arrival` (การมาถึง) ทดสอบ: `the arrival of the train` ✅",
+        "choiceNotes": [
+          "ถูก — arrive + al = การมาถึง",
+          "ผิด — คุณศัพท์",
+          "ผิด — คุณศัพท์",
+          "ผิด — คุณศัพท์"
+        ],
+        "tip": "กริยา + al → คำนาม"
+      },
+      {
+        "id": "q22",
+        "prompt": "`It was _____ cold last night.` คำใดถูกต้อง",
+        "choices": [
+          "`extreme`",
+          "`extremity`",
+          "`extremely`",
+          "`extremes`"
+        ],
+        "answer": 3,
+        "explanation": "ขวาของช่องว่างคือ `cold` (คุณศัพท์) คำที่ขยาย**คุณศัพท์**ต้องเป็น**วิเศษณ์** → `extremely` (อย่างมาก / สุดๆ) ส่วน `extreme` เป็นคุณศัพท์ ใช้ขยายคำนาม เช่น `extreme weather`",
+        "choiceNotes": [
+          "ผิด — คุณศัพท์ ขยายคุณศัพท์ไม่ได้",
+          "ผิด — -ity → คำนาม",
+          "ถูก — หน้าคุณศัพท์ cold → วิเศษณ์บอกระดับ",
+          "ผิด — คำนามพหูพจน์"
+        ],
+        "tip": "___ + คุณศัพท์ → -ly"
+      },
+      {
+        "id": "q23",
+        "prompt": "ข้อใดเรียงครอบครัวคำเป็น **คำนาม – กริยา – คุณศัพท์** ได้ถูกต้อง",
+        "choices": [
+          "`creation` – `create` – `creative`",
+          "`create` – `creation` – `creative`",
+          "`creative` – `create` – `creation`",
+          "`creation` – `creative` – `creatively`"
+        ],
+        "answer": 1,
+        "explanation": "`creation` ลงท้าย **-tion** → คำนาม (การสร้าง) / `create` เป็นคำตั้งต้น → กริยา (สร้าง) / `creative` ลงท้าย **-ive** → คุณศัพท์ (สร้างสรรค์) / `creatively` ลงท้าย -ly → วิเศษณ์",
+        "choiceNotes": [
+          "ถูก — -tion / กริยาตั้งต้น / -ive",
+          "ผิด — สลับคำนามกับกริยา",
+          "ผิด — สลับคำนามกับคุณศัพท์",
+          "ผิด — creative ไม่ใช่กริยา และ creatively เป็นวิเศษณ์"
+        ],
+        "tip": "-tion นาม / -ive คุณศัพท์ / -ly วิเศษณ์"
+      },
+      {
+        "id": "q24",
+        "prompt": "`Water is _____ for all living things.` คำใดถูกต้อง",
+        "choices": [
+          "`essence`",
+          "`essential`",
+          "`essentially`"
+        ],
+        "answer": 2,
+        "explanation": "หลัง `is` ไม่มี a/the ต้องเป็น**คุณศัพท์** ส่วนท้าย **-al** บอกว่า `essential` (จำเป็นอย่างยิ่ง) เป็นคุณศัพท์ ประโยคแปลว่า น้ำจำเป็นสำหรับสิ่งมีชีวิตทุกชนิด",
+        "choiceNotes": [
+          "ผิด — -ence → คำนาม",
+          "ถูก — หลัง is → คุณศัพท์ (-al)",
+          "ผิด — -ly → วิเศษณ์"
+        ],
+        "tip": "หลัง be → -al"
+      },
+      {
+        "id": "q25",
+        "prompt": "`The new system works very _____.` คำใดถูกต้อง",
+        "choices": [
+          "`efficient`",
+          "`efficiency`",
+          "`efficiently`",
+          "`inefficient`"
+        ],
+        "answer": 3,
+        "explanation": "กับดักคือ `very` หลายคนเห็น very แล้วเลือกคุณศัพท์ทันที แต่ต้องดูว่าทั้งก้อน `very ___` ขยายอะไร → ขยายกริยา `works` (ทำงานอย่างไร) จึงต้องเป็น**วิเศษณ์** `efficiently` (อย่างมีประสิทธิภาพ) very ขยายวิเศษณ์ได้ เช่น `very quickly`",
+        "choiceNotes": [
+          "ผิด — คุณศัพท์ ขยายกริยาไม่ได้",
+          "ผิด — คำนาม (-ency)",
+          "ถูก — ขยายกริยา works → วิเศษณ์",
+          "ผิด — ยังเป็นคุณศัพท์"
+        ],
+        "tip": "กริยา + very + ___ → ยังต้องเป็น -ly"
+      },
+      {
+        "id": "q26",
+        "prompt": "คำใดลงท้าย `-er` แต่**ไม่ใช่**คำนาม",
+        "choices": [
+          "`teacher`",
+          "`player`",
+          "`singer`",
+          "`bigger`"
+        ],
+        "answer": 4,
+        "explanation": "ส่วนท้าย `-er` ที่ต่อท้าย**กริยา**ได้**คำนาม (คน)** เช่น teach → teacher, play → player, sing → singer แต่ `-er` ที่ต่อท้าย**คุณศัพท์**ได้รูป \"…กว่า\" เช่น big → `bigger` (ใหญ่กว่า) ยังเป็น**คุณศัพท์** (รูปเปรียบเทียบเรียนละเอียดในภาค 1)",
+        "choiceNotes": [
+          "ผิด — ครู → คำนาม",
+          "ผิด — ผู้เล่น → คำนาม",
+          "ผิด — นักร้อง → คำนาม",
+          "ถูก — ใหญ่กว่า → คุณศัพท์รูปเปรียบเทียบ"
+        ],
+        "tip": "กริยา + er = คน / คุณศัพท์ + er = …กว่า"
+      },
+      {
+        "id": "q27",
+        "prompt": "`The villagers live _____ and happily.` คำใดถูกต้อง",
+        "choices": [
+          "`peace`",
+          "`peaceful`",
+          "`peacefully`",
+          "`peacefulness`"
+        ],
+        "answer": 3,
+        "explanation": "ช่องว่างอยู่หลังกริยา `live` และเชื่อมด้วย `and` กับ `happily` ซึ่งเป็นวิเศษณ์ คำที่ `and` เชื่อมกันมักเป็นชนิดเดียวกัน (บท 0-12) จึงต้องเป็น**วิเศษณ์** → `peacefully` (อย่างสงบสุข)",
+        "choiceNotes": [
+          "ผิด — คำนาม",
+          "ผิด — คุณศัพท์ ขยายกริยาไม่ได้",
+          "ถูก — คู่กับ happily ขยายกริยา live → วิเศษณ์",
+          "ผิด — คำนาม (-ness)"
+        ],
+        "tip": "and เชื่อมคำชนิดเดียวกัน: ___ and happily → -ly"
+      },
+      {
+        "id": "q28",
+        "prompt": "`The report contains several _____ that need to be corrected.` คำใดถูกต้อง",
+        "choices": [
+          "`inaccurate`",
+          "`inaccuracies`",
+          "`inaccurately`",
+          "`inaccuracy`"
+        ],
+        "answer": 2,
+        "explanation": "`several` (หลาย) เป็นคำนำหน้านามที่ต้องตามด้วย**คำนามพหูพจน์** ขั้นแรกตัดคุณศัพท์และวิเศษณ์ออก เหลือคำนาม 2 ตัว คือ `inaccuracy` (เอกพจน์) และ `inaccuracies` (พหูพจน์ y → ies) จึงเลือก `inaccuracies` (ความไม่ถูกต้องหลายจุด)",
+        "choiceNotes": [
+          "ผิด — คุณศัพท์",
+          "ถูก — several + คำนามพหูพจน์",
+          "ผิด — วิเศษณ์",
+          "ผิด — คำนามเอกพจน์ ใช้หลัง several ไม่ได้"
+        ],
+        "tip": "several/many + คำนามเติม -s"
+      },
+      {
+        "id": "q29",
+        "prompt": "`Their first project was _____ successful.` คำใดถูกต้อง",
+        "choices": [
+          "`highly`",
+          "`high`",
+          "`height`",
+          "`heighten`"
+        ],
+        "answer": 1,
+        "explanation": "หลัง `was` มีคุณศัพท์ `successful` อยู่แล้ว ช่องว่างอยู่**หน้าคุณศัพท์** จึงต้องเป็น**วิเศษณ์บอกระดับ** → `highly` (อย่างมาก) เช่น `highly successful`, `highly important` ส่วน `heighten` ลงท้าย -en เป็นกริยา (ทำให้สูงขึ้น)",
+        "choiceNotes": [
+          "ถูก — หน้าคุณศัพท์ successful → วิเศษณ์บอกระดับ",
+          "ผิด — คุณศัพท์",
+          "ผิด — คำนาม",
+          "ผิด — กริยา (-en)"
+        ],
+        "tip": "was + ___ + คุณศัพท์ → วิเศษณ์"
+      },
+      {
+        "id": "q30",
+        "prompt": "`The manager rejected the _____ because it was too expensive.` คำใดถูกต้อง",
+        "choices": [
+          "`propose`",
+          "`proposed`",
+          "`proposing`",
+          "`proposal`"
+        ],
+        "answer": 4,
+        "explanation": "หลัง `the` และขวาของช่องคือ `because` (คำเชื่อม) → ช่องว่างต้องเป็น**คำนาม** และเป็นกรรมของ rejected `proposal` (ข้อเสนอ) ลงท้าย -al แต่เป็นคำนามเพราะมาจากกริยา propose (เสนอ) นี่คือกรณีที่**ตำแหน่งชนะส่วนท้าย**",
+        "choiceNotes": [
+          "ผิด — กริยา",
+          "ผิด — กริยารูปอดีต",
+          "ผิด — กริยาเติม -ing ใช้หลัง the ตรงนี้ไม่ได้",
+          "ถูก — the + ___ + because → คำนาม (-al แต่เป็นคำนาม)"
+        ],
+        "tip": "ตำแหน่งก่อน ส่วนท้ายทีหลัง"
+      }
+    ]
+  }
+}
